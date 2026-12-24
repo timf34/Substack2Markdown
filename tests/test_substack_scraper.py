@@ -335,3 +335,18 @@ def test_clean_linked_images_preserves_youtube_thumbnail_links():
     )
 
     assert ss.clean_linked_images(md) == md
+
+
+def test_browser_manager_driver_platform_darwin():
+    """Verify _driver_platform resolves mac-arm64 and mac64_m1 on Apple Silicon."""
+    with patch("os.name", "posix"), patch("sys.platform", "darwin"):
+        with patch("os.uname") as mock_uname:
+            mock_uname.return_value.machine = "arm64"
+            assert ss.BrowserManager._driver_platform("chrome") == "mac-arm64"
+            assert ss.BrowserManager._driver_platform("edge") == "mac64_m1"
+
+        with patch("os.uname") as mock_uname:
+            mock_uname.return_value.machine = "x86_64"
+            assert ss.BrowserManager._driver_platform("chrome") == "mac-x64"
+            assert ss.BrowserManager._driver_platform("edge") == "mac64"
+

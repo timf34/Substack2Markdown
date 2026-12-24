@@ -234,17 +234,26 @@ class BrowserManager:
                         except Exception:
                             pass
             else:  # macOS/Linux
-                try:
-                    result = subprocess.run(
-                        ['google-chrome', '--version'], 
-                        capture_output=True, text=True, timeout=10
-                    )
-                    if result.returncode == 0:
-                        match = re.search(r'(\d+\.\d+\.\d+\.\d+)', result.stdout)
-                        if match:
-                            version = match.group(1)
-                except Exception:
-                    pass
+                candidates = [
+                    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+                    os.path.expanduser("~/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"),
+                    "google-chrome",  # Linux PATH fallback
+                    "chromium",
+                    "chromium-browser",
+                ]
+                for candidate in candidates:
+                    try:
+                        result = subprocess.run(
+                            [candidate, "--version"],
+                            capture_output=True, text=True, timeout=10
+                        )
+                        if result.returncode == 0:
+                            match = re.search(r'(\d+\.\d+\.\d+\.\d+)', result.stdout)
+                            if match:
+                                version = match.group(1)
+                                break
+                    except Exception:
+                        continue
                     
         elif browser == 'edge':
             if os.name == 'nt':  # Windows
@@ -265,19 +274,41 @@ class BrowserManager:
                         except Exception:
                             pass
             else:  # macOS/Linux
-                try:
-                    result = subprocess.run(
-                        ['microsoft-edge', '--version'], 
-                        capture_output=True, text=True, timeout=10
-                    )
-                    if result.returncode == 0:
-                        match = re.search(r'(\d+\.\d+\.\d+\.\d+)', result.stdout)
-                        if match:
-                            version = match.group(1)
-                except Exception:
-                    pass
+                candidates = [
+                    "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge",
+                    os.path.expanduser("~/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge"),
+                    "microsoft-edge",  # Linux PATH fallback
+                ]
+                for candidate in candidates:
+                    try:
+                        result = subprocess.run(
+                            [candidate, "--version"],
+                            capture_output=True, text=True, timeout=10
+                        )
+                        if result.returncode == 0:
+                            match = re.search(r'(\d+\.\d+\.\d+\.\d+)', result.stdout)
+                            if match:
+                                version = match.group(1)
+                                break
+                    except Exception:
+                        continue
         
         return version
+
+    @staticmethod
+    def _driver_platform(browser: str) -> str:
+        """Return the Chrome-for-Testing / Edge driver platform string for the current OS/arch.
+
+        Detects ARM vs Intel on macOS so Apple Silicon gets mac-arm64 instead of mac-x64.
+        """
+        if os.name == 'nt':
+            return 'win64'
+        if sys.platform == 'darwin':
+            is_arm = os.uname().machine == 'arm64'
+            if browser == 'edge':
+                return 'mac64_m1' if is_arm else 'mac64'
+            return 'mac-arm64' if is_arm else 'mac-x64'
+        return 'linux64'
     
     @staticmethod
     def get_driver_version(driver_path: str) -> Optional[str]:
