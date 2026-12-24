@@ -1,0 +1,335 @@
+[
+    {
+        "id": 99802196,
+        "body": "Thanks Nate, very helpful article ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks Nate, very helpful article"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 158879324,
+        "user_id": 220062,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-03-12T01:01:26.314Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Josh Holt",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f62a3714-f9eb-4df3-9c12-083fc84350d3_1098x1096.jpeg",
+        "handle": "holt",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 99802620,
+                "body": "Glad it's helpful! I was tired of being confused by the noise myself lol",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Glad it's helpful! I was tired of being confused by the noise myself lol"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 158879324,
+                "user_id": 119476445,
+                "ancestor_path": "99802196",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-03-12T01:03:27.668Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "holt",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Joshua’s Newsletter",
+                "id": 59081,
+                "base_url": "https://holt.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 103089334,
+        "body": "I want to point out that MCP does not couple you to Claude in any way. MCP can be used with ANY model that supports tool use. It's not even mutually exclusive with LangGraph. You could build a library of tools and prompts with MCP, and then orchestrate their use with MCP.\n\nGreat article, thanks for making it public.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I want to point out that MCP does not couple you to Claude in any way. MCP can be used with ANY model that supports tool use. It's not even mutually exclusive with LangGraph. You could build a library of tools and prompts with MCP, and then orchestrate their use with MCP."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great article, thanks for making it public."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 158879324,
+        "user_id": 328096507,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-03-24T21:54:42.526Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ben",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/75e17645-5c1f-4dd0-b4d5-fcb8bdbae79a_144x144.png",
+        "handle": "liftandcode",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "liftandcode",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 99847475,
+        "body": "Nicely put Nate. Thanks",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nicely put Nate. Thanks"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 158879324,
+        "user_id": 317979437,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-03-12T06:39:18.704Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Riccardo Vezza",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6518e1a5-9c9b-45a9-913e-3d6096d40594_256x256.png",
+        "handle": "ricvezza",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ricvezza",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

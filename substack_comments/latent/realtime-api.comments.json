@@ -1,0 +1,172 @@
+[
+    {
+        "id": 94207224,
+        "body": "Really appreciate the detailed post Kwindla! \n\nAfter a couple of hundred hours of Realtime API usage, there's some things that have us looking at Pipecat and owning more of the Voice AI pipeline versus waiting on Realtime to reach GA:\n\n1. Turn-detection + hallucination bugs - we've found it fairly easy for the API to \"go off the rails\" if there are rapid interruptions. The API will initially respect the end-of-speech settings, but rapid interruptions seem to dramatically reduce this. When this happens, the API occasionally generates audio completions that are both (1) far off the topic area and (2) do not appear in the output transcript. I can't reproduce the behavior with gpt-4o.\n2. Sometimes OpenAI does not appear to send audio deltas associated w/the transcript. This appears as long pauses in a conversation audio recording. \n\nThe completions are not as deterministic as gpt-4o, but they have been \"close enough\". The above two (esc the first) have been hard to get around for production use cases as this point for us.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Really appreciate the detailed post Kwindla!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "After a couple of hundred hours of Realtime API usage, there's some things that have us looking at Pipecat and owning more of the Voice AI pipeline versus waiting on Realtime to reach GA:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1. Turn-detection + hallucination bugs - we've found it fairly easy for the API to \"go off the rails\" if there are rapid interruptions. The API will initially respect the end-of-speech settings, but rapid interruptions seem to dramatically reduce this. When this happens, the API occasionally generates audio completions that are both (1) far off the topic area and (2) do not appear in the output transcript. I can't reproduce the behavior with gpt-4o."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2. Sometimes OpenAI does not appear to send audio deltas associated w/the transcript. This appears as long pauses in a conversation audio recording."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The completions are not as deterministic as gpt-4o, but they have been \"close enough\". The above two (esc the first) have been hard to get around for production use cases as this point for us."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 151961459,
+        "user_id": 22172195,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-02-17T20:13:36.794Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Derek Haynes",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6f21feca-10a4-41ed-ab0e-e59d9f8aed17_144x144.png",
+        "handle": "dlitefulai",
+        "reactor_names": [
+            "Kwindla Hultman Kramer"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "dlitefulai",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 99477409,
+        "body": "Have you tried feeding in realtime voice input to realtime API with text output? Is that even possible with realtime API and are there cost benefits of that?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Have you tried feeding in realtime voice input to realtime API with text output? Is that even possible with realtime API and are there cost benefits of that?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 151961459,
+        "user_id": 190429098,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-03-10T20:06:12.010Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Sandeep N",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5414113f-37b1-49b3-80fe-469ad7b7bbb8_144x144.png",
+        "handle": "sandeepn3",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "sandeepn3",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

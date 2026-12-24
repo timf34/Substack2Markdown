@@ -1,0 +1,2934 @@
+[
+    {
+        "id": 133490159,
+        "body": "I've \"scratched my own itch\" and built get-scoops.com to get my full list of 1k+ Linkedin saved posts, then tag them and search/filter them. This helps me find advice, examples, insights from people I admire and implement them right when I need them. \n\nThe vision for this is to turn it into a RAG where you can get information pulling not only from Linkedin posts, but also newsletters and blog articles. This is useful for me but now I'm trying to find out if it's useful for others too.\n\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've \"scratched my own itch\" and built "
+                        },
+                        {
+                            "type": "text",
+                            "text": "get-scoops.com",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://get-scoops.com"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " to get my full list of 1k+ Linkedin saved posts, then tag them and search/filter them. This helps me find advice, examples, insights from people I admire and implement them right when I need them."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The vision for this is to turn it into a RAG where you can get information pulling not only from Linkedin posts, but also newsletters and blog articles. This is useful for me but now I'm trying to find out if it's useful for others too."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 7180567,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-09T09:04:06.669Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Adelina",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3f6787d5-e49a-42a6-bc73-3c91930da8ce_200x200.jpeg",
+        "handle": "productknowmad",
+        "reactor_names": [
+            "Lenny Rachitsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 5
+        },
+        "reaction_count": 5,
+        "children": [
+            {
+                "id": 133788759,
+                "body": "So smart!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "So smart!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 166994045,
+                "user_id": 1849774,
+                "ancestor_path": "133490159",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-10T03:26:08.507Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "productknowmad",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 10,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 133390058,
+        "body": "Vibe-coding bookkeeping software for myself and clients: https://growthy.com/. It's intensely complex, though it's one of the things I know best, and I'm tired of all the other tools out there. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Vibe-coding bookkeeping software for myself and clients: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://growthy.com/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://growthy.com/"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ". It's intensely complex, though it's one of the things I know best, and I'm tired of all the other tools out there."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 22146124,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-08T23:18:15.916Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Bobby Huang",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/501785eb-76f0-4ad3-a459-0888d09f4b69_960x1280.jpeg",
+        "handle": "growthy",
+        "reactor_names": [
+            "Lenny Rachitsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 133440910,
+                "body": "Incredible! Do you plan to sell this to others, or just use it yourself?",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Incredible! Do you plan to sell this to others, or just use it yourself?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 166994045,
+                "user_id": 1849774,
+                "ancestor_path": "133390058",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-09T02:58:35.674Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 143204039,
+                        "body": "I plan to use it entirely for my various companies (and to move away from QuickBooks) and also intend to make it available to others. I've been making good progress since this was posted. Focusing on SaaS first for the product.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I plan to use it entirely for my various companies (and to move away from QuickBooks) and also intend to make it available to others. I've been making good progress since this was posted. Focusing on SaaS first for the product."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 10845,
+                        "post_id": 166994045,
+                        "user_id": 22146124,
+                        "ancestor_path": "133390058.133440910",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-08-07T21:22:12.156Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Bobby Huang",
+                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/501785eb-76f0-4ad3-a459-0888d09f4b69_960x1280.jpeg",
+                        "handle": "growthy",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "growthy",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Data-Driven Marketing & Growth",
+                                "id": 336671,
+                                "base_url": "https://growthy.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "growthy",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Data-Driven Marketing & Growth",
+                "id": 336671,
+                "base_url": "https://growthy.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 8,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 133220543,
+        "body": "I vibe-coded https://pollen.li in a couple of days then iterated over the next month, using Claude (in the days before Claude Code)\n\nBuilt it because it’s the most obvious functionality LinkedIn’s never bothered to build (profile tags, comments, reminders etc)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I vibe-coded "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://pollen.li",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://pollen.li"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " in a couple of days then iterated over the next month, using Claude (in the days before Claude Code)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Built it because it’s the most obvious functionality LinkedIn’s never bothered to build (profile tags, comments, reminders etc)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 4900124,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-08T14:15:17.272Z",
+        "edited_at": "2025-07-08T14:15:35.320Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Paul Smith",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1d8723f5-518e-4bc5-b334-5cda696e4666_144x144.png",
+        "handle": "twitchhiker",
+        "reactor_names": [
+            "Lenny Rachitsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 133325795,
+                "body": "Thanks for sharing!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Thanks for sharing!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 166994045,
+                "user_id": 1849774,
+                "ancestor_path": "133220543",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-08T19:36:28.325Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "twitchhiker",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 133941383,
+        "body": "I vibe coded ApplyWise, a tool that allows you to tailor your resume for a specific job, and also prepare questions answers grounded on the job and resume.  Give it a spin here https://applywise2.lovable.app \n\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I vibe coded ApplyWise, a tool that allows you to tailor your resume for a specific job, and also prepare questions answers grounded on the job and resume. Give it a spin here "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://applywise2.lovable.app",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://applywise2.lovable.app"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 957054,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-10T16:11:11.440Z",
+        "edited_at": "2025-07-10T21:14:05.617Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Manoj Aggarwal",
+        "photo_url": null,
+        "handle": "manjo808738",
+        "reactor_names": [
+            "Lenny Rachitsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 134270804,
+                "body": "So practical! Thank you for sharing.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "So practical! Thank you for sharing."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 166994045,
+                "user_id": 1849774,
+                "ancestor_path": "133941383",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-11T16:03:22.565Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "manjo808738",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 133667223,
+        "body": "I went meta and made an interactive comparison table about LLMs. Of course, it's too much to keep updated :) https://lpcode808.github.io/Comparison/",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I went meta and made an interactive comparison table about LLMs. Of course, it's too much to keep updated :) "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://lpcode808.github.io/Comparison/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://lpcode808.github.io/Comparison/"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 254104074,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-09T19:37:46.409Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Justin Lai",
+        "photo_url": null,
+        "handle": "justinlai2",
+        "reactor_names": [
+            "Lenny Rachitsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 134270865,
+                "body": "useful!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "useful!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 166994045,
+                "user_id": 1849774,
+                "ancestor_path": "133667223",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-11T16:03:34.401Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "justinlai2",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 133464243,
+        "body": "Vibe coded activity picker 'Wheel of Fun' for my young kids to keep them busy in summers. No more coming to me with 'I'm bored'. They spin it, choose it, and go on! They can add activities or remove as they like. https://activity-picker.vercel.app/",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Vibe coded activity picker 'Wheel of Fun' for my young kids to keep them busy in summers. No more coming to me with 'I'm bored'. They spin it, choose it, and go on! They can add activities or remove as they like. "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://activity-picker.vercel.app/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://activity-picker.vercel.app/"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 113842644,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-09T05:27:53.694Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Arpana Prajapati",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/dd1df129-0d78-4f73-aaa9-970adbe0b824_1024x1024.jpeg",
+        "handle": "arp4na",
+        "reactor_names": [
+            "Lenny Rachitsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 133788858,
+                "body": "Looks like I’m doing art tonight",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Looks like I’m doing art tonight"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 166994045,
+                "user_id": 1849774,
+                "ancestor_path": "133464243",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-10T03:26:36.606Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "arp4na",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 133429191,
+        "body": "I recently subscribed to your premium membership, which was supposed to include complimentary access to Cursor. Though I subscribed promptly, I delayed redeeming the benefit. When I attempted to do so a few days later, it was no longer available. I wasn’t informed that this offer was limited in quantity or availability.\n\nAdditionally, I’ve been unable to reach you directly despite multiple attempts—all my email records remain unanswered. Given these circumstances, I kindly request a full refund of my subscription fee.\n\nThank you for your understanding and assistance.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I recently subscribed to your premium membership, which was supposed to include complimentary access to Cursor. Though I subscribed promptly, I delayed redeeming the benefit. When I attempted to do so a few days later, it was no longer available. I wasn’t informed that this offer was limited in quantity or availability."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Additionally, I’ve been unable to reach you directly despite multiple attempts—all my email records remain unanswered. Given these circumstances, I kindly request a full refund of my subscription fee."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thank you for your understanding and assistance."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 333998518,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-09T02:03:08.658Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ethan Clark",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/921c8ecf-bee8-49b4-8bc8-84a9657872b8_144x144.png",
+        "handle": "ethanclark134873",
+        "reactor_names": [
+            "Lenny Rachitsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 133441060,
+                "body": "Hey Ethan, let's figure out what's going on and get you a full refund. Email support@lennyrachitsky.com.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Hey Ethan, let's figure out what's going on and get you a full refund. Email support@lennyrachitsky.com."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 166994045,
+                "user_id": 1849774,
+                "ancestor_path": "133429191",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-09T02:59:25.107Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ethanclark134873",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Ethan Clark",
+                "id": 4820791,
+                "base_url": "https://ethanclark134873.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 133409739,
+        "body": "I vibe-coded https://birthday-bubbles.com/. It's a simple birthday calendar app that sends you email reminders of birthdays coming up next week and birthdays occurring today. I love that it's separate from the rest of my calendars and phone notifications. I also love that I can favorite specific birthdays and those then show up with a star icon next to them in the app and in email reminders. It also is pretty beautiful (no bias ofc...).",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I vibe-coded "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://birthday-bubbles.com/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://birthday-bubbles.com/"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ". It's a simple birthday calendar app that sends you email reminders of birthdays coming up next week and birthdays occurring today. I love that it's separate from the rest of my calendars and phone notifications. I also love that I can favorite specific birthdays and those then show up with a star icon next to them in the app and in email reminders. It also is pretty beautiful (no bias ofc...)."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 14186173,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-09T00:39:26.583Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Matias Beeck",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ad518dd3-9a63-4997-ac29-b5db1b04b100_824x824.png",
+        "handle": "matiasb",
+        "reactor_names": [
+            "Lenny Rachitsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 133441116,
+                "body": "Want! What did you build it with?",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Want! What did you build it with?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 166994045,
+                "user_id": 1849774,
+                "ancestor_path": "133409739",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-09T02:59:45.888Z",
+                "edited_at": "2025-07-09T03:00:18.763Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [
+                    {
+                        "id": 133660016,
+                        "body": "Happy to help you set it up if needed, but the import functionality is pretty straightforward! And here's a free coupon code for early users: bb4free\n\nBuilt it with Replit!",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Happy to help you set it up if needed, but the import functionality is pretty straightforward! And here's a free coupon code for early users: bb4free"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Built it with Replit!"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 10845,
+                        "post_id": 166994045,
+                        "user_id": 14186173,
+                        "ancestor_path": "133409739.133441116",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-07-09T19:14:31.506Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Matias Beeck",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ad518dd3-9a63-4997-ac29-b5db1b04b100_824x824.png",
+                        "handle": "matiasb",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "matiasb",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": null
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "matiasb",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202989948,
+        "body": "Created a way to track AI image prompts and the results (so you know what worked where) as well as a way to learn the lexicon of image prompting- all for iphone, all just by prompting with AI. First ever app- live on the app store (https://promptfolio.mikelaaron.com/). ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Created a way to track AI image prompts and the results (so you know what worked where) as well as a way to learn the lexicon of image prompting- all for iphone, all just by prompting with AI. First ever app- live on the app store ("
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://promptfolio.mikelaaron.com/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://promptfolio.mikelaaron.com/"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ")."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 439966624,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-21T16:22:20.479Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Michael Aaron",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/81e46333-2515-44c9-ae25-4b1bcf54b8a8_2316x2316.jpeg",
+        "handle": "mikelaaron",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mikelaaron",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 198565041,
+        "body": "Was inspired by this and vibe coded a showcase site of the apps mentioned, here's the  link: https://showcase-seven-chi.vercel.app/\n\nTried a couple of vibe coding tools but ended up with Claude Code running in Cursor",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Was inspired by this and vibe coded a showcase site of the apps mentioned, here's the link: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://showcase-seven-chi.vercel.app/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://showcase-seven-chi.vercel.app/"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Tried a couple of vibe coding tools but ended up with Claude Code running in Cursor"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 22329982,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-12T01:40:52.989Z",
+        "edited_at": "2026-01-12T03:28:35.932Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Richard Sheng",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0a0bde0a-df97-44cd-8b5d-24225b6e6d92_584x584.png",
+        "handle": "rcsheng",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "rcsheng",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 156500533,
+        "body": "Vibe coded a rucking app (getrucky.com) and now a mobile vibe coding IDE (viremo.app). ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Vibe coded a rucking app ("
+                        },
+                        {
+                            "type": "text",
+                            "text": "getrucky.com",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://getrucky.com"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ") and now a mobile vibe coding IDE ("
+                        },
+                        {
+                            "type": "text",
+                            "text": "viremo.app",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://viremo.app"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ")."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 25411632,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-16T10:18:09.701Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Rory O'Rourke",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f5ee0e91-be98-47e8-b87b-ee4cc95e6862_144x144.png",
+        "handle": "roryorourke670745",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "roryorourke670745",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 139682714,
+        "body": "I used twitter extensively but when they came with For you tab, it was cluttered with content I didn't want and I'd spend some time, get frustrated and close app. So, I built a chrome extension that automatically switches to following tab when I open x.com!\n\nhttps://chrome.google.com/webstore/devconsole/a3e870f1-dcb2-4563-adfa-ac62d2cf1506/mmelfadbgdhhcndkejcidjemobkeelnd/edit",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I used twitter extensively but when they came with For you tab, it was cluttered with content I didn't want and I'd spend some time, get frustrated and close app. So, I built a chrome extension that automatically switches to following tab when I open "
+                        },
+                        {
+                            "type": "text",
+                            "text": "x.com",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://x.com"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": "!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://chrome.google.com/webstore/devconsole/a3e870f1-dcb2-4563-adfa-ac62d2cf1506/mmelfadbgdhhcndkejcidjemobkeelnd/edit",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://chrome.google.com/webstore/devconsole/a3e870f1-dcb2-4563-adfa-ac62d2cf1506/mmelfadbgdhhcndkejcidjemobkeelnd/edit"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 2837322,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-28T09:32:05.348Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Shobhit",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9d09c38d-86cc-419b-b9f2-bfa1cfdfdd24_432x432.jpeg",
+        "handle": "shobhit",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "shobhit",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Shobhit’s Newsletter",
+                "id": 15578,
+                "base_url": "https://shobhit.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 133583675,
+        "body": "If anyone wants help to scale your vibe-coded projects to a more enterprise level setups, my buddy and I are looking for early adopters of our small cloud scaling side business we just launched. We want to quickly turn vibe-coded apps into well-architected products that can grow. I am a PM and he is a Principal AWS Engineer, and we would love to hear from anyone interested! ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If anyone wants help to scale your vibe-coded projects to a more enterprise level setups, my buddy and I are looking for early adopters of our small cloud scaling side business we just launched. We want to quickly turn vibe-coded apps into well-architected products that can grow. I am a PM and he is a Principal AWS Engineer, and we would love to hear from anyone interested!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 15368425,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-09T15:22:56.286Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Matt Ashton",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1478286e-4cd8-4544-b154-b3006264b897_1422x1422.jpeg",
+        "handle": "mattashton",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mattashton",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Matt Ashton",
+                "id": 8929274,
+                "base_url": "https://mattashton.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 133564786,
+        "body": "Hi Lenny, I'm curious about your statement : what's the male-female ratio in the responses for this question (vs in average)? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi Lenny, I'm curious about your statement : what's the male-female ratio in the responses for this question (vs in average)?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 344178940,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-09T14:28:41.076Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Romain",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a27f1206-f952-4d4c-bfa6-a67115b0346e_144x144.png",
+        "handle": "romain157002",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "romain157002",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 133391627,
+        "body": "I built a fun project called https://panelofadvisors.com/, inspired from a sketch from Sketchplanations by Jonathan Hey.\n\nyou can create your panel of advisors( you can Steve Jobs, or Yoda or Aristotle in your panel) and input a problem/question you've in your mind, and you’ll get some advises from their perspective.\n\nplatforms used: initially prototyped it with google AI studio, eventually downloaded the project and prompt coded the rest of it with the help of Cursor",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I built a fun project called "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://panelofadvisors.com/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://panelofadvisors.com/"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ", inspired from a sketch from Sketchplanations by Jonathan Hey."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "you can create your panel of advisors( you can Steve Jobs, or Yoda or Aristotle in your panel) and input a problem/question you've in your mind, and you’ll get some advises from their perspective."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "platforms used: initially prototyped it with google AI studio, eventually downloaded the project and prompt coded the rest of it with the help of Cursor"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 18105675,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-08T23:24:24.472Z",
+        "edited_at": "2025-07-08T23:29:07.019Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Waris",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6f646bbb-4b5a-4542-ac45-fe9a3305450d_144x144.png",
+        "handle": "warismir",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 133441182,
+                "body": "Very cool! Thanks for sharing!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Very cool! Thanks for sharing!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 166994045,
+                "user_id": 1849774,
+                "ancestor_path": "133391627",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-09T03:00:09.732Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "warismir",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 133318135,
+        "body": "I created https://firenumber.co to provide financial clarity to any salaried individual. The application helps anyone visualize their current financial status, scenario plan for future without spending a dime for wealth advisors and also predict the success based on the historical asset performance, in countries like United States, India and Canada. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I created "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://firenumber.co",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://firenumber.co"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " to provide financial clarity to any salaried individual. The application helps anyone visualize their current financial status, scenario plan for future without spending a dime for wealth advisors and also predict the success based on the historical asset performance, in countries like United States, India and Canada."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 16041538,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-08T19:11:44.290Z",
+        "edited_at": "2025-07-08T20:21:46.111Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Vijay Balachandran",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/99398d8f-b5d6-419c-ad65-c07b54f7e896_4088x4088.jpeg",
+        "handle": "vijaybalachandran",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 133325895,
+                "body": "So useful! Thanks for sharing.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "So useful! Thanks for sharing."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 166994045,
+                "user_id": 1849774,
+                "ancestor_path": "133318135",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-08T19:36:47.408Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "vijaybalachandran",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 133302168,
+        "body": "Thanks for featuring mealmuse.ai and I, Lenny! This list is super inspiring. So many cool ideas!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for featuring "
+                        },
+                        {
+                            "type": "text",
+                            "text": "mealmuse.ai",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://mealmuse.ai"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " and I, Lenny! This list is super inspiring. So many cool ideas!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 103312294,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-08T18:20:18.887Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Nick Markman",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ac6b0c06-1a9e-4ef0-9905-55278942e852_1053x1053.jpeg",
+        "handle": "nickmarkman943439",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 133325999,
+                "body": "What a beautiful app! Thanks for the share.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "What a beautiful app! Thanks for the share."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 166994045,
+                "user_id": 1849774,
+                "ancestor_path": "133302168",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-08T19:37:05.358Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "nickmarkman943439",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Spin-to-Ship",
+                "id": 5343992,
+                "base_url": "https://nickmarkman943439.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 133294315,
+        "body": "Built gnh.lovable.app a new way of keeping promises while doing good with donation",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Built "
+                        },
+                        {
+                            "type": "text",
+                            "text": "gnh.lovable.app",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://gnh.lovable.app"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " a new way of keeping promises while doing good with donation"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 166994045,
+        "user_id": 126977,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-08T17:55:38.379Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Abhinay",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe8f41af8-6c47-45ea-9b4a-df4b74ef9758_541x436.png",
+        "handle": "abhinay",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 133326053,
+                "body": "Love that logo",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Love that logo"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 166994045,
+                "user_id": 1849774,
+                "ancestor_path": "133294315",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-08T19:37:16.237Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "abhinay",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Running Thoughts",
+                "id": 63327,
+                "base_url": "https://abhinay.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

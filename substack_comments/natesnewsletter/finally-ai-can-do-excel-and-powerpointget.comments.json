@@ -1,0 +1,2259 @@
+[
+    {
+        "id": 154937090,
+        "body": "Looks awesome! \n\nWhen I first watched the video, I thought it's creating the pivot tables by \"hardcoding\" it, not creating an actual dynamic pivot table. \n\nI went to play with it for a while, and was surprised to see that it's instead using formulas to replicate the functionality. Even though impressive, it's not yet creating the table by using the actual pivot table functionality. That makes it unfortunately way harder to adjust down the line.\n\nThe formulas are definitely way better than hardcoding the values, just not entirely there yet. Excel functions will need quite a lot of testing as that's a beast of a tool to get right. But impressive move forward.\n\nEDIT: After further testing, it managed to get the data into an actual \"Table\". I was prompting it to use specifically the Pivot Table Excel function and not to replicate the functionality through formulas or value hardcoding. In the end, it re-created the layout of the pivot, but created it as a standard \"Table\" and hardcoded the values inside (incorrectly at that). In the documentation sheet which it created without prompting, it describes in detail how to create the dynamic pivot table from the original sheet. \n\nThat raises a lot of questions and testing that will be interesting. Since it actually applies the \"Table\", it obviously is able to use some of the native functions, even though it seems very hesitant to do so. Excel is a beast of a tool and getting it right would be awesome (though getting Excel right opens a whole new sphere of impact on the office jobs). \n\nThere is the tryshortcut.ai service, which uses a premium pricing to bring the ai to Excel. Ran out of the trial a while ago and not intending to subscribe, but if someone who has it active could compare the capabilities, that might also be quite interesting.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Looks awesome!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When I first watched the video, I thought it's creating the pivot tables by \"hardcoding\" it, not creating an actual dynamic pivot table."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I went to play with it for a while, and was surprised to see that it's instead using formulas to replicate the functionality. Even though impressive, it's not yet creating the table by using the actual pivot table functionality. That makes it unfortunately way harder to adjust down the line."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The formulas are definitely way better than hardcoding the values, just not entirely there yet. Excel functions will need quite a lot of testing as that's a beast of a tool to get right. But impressive move forward."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "EDIT: After further testing, it managed to get the data into an actual \"Table\". I was prompting it to use specifically the Pivot Table Excel function and not to replicate the functionality through formulas or value hardcoding. In the end, it re-created the layout of the pivot, but created it as a standard \"Table\" and hardcoded the values inside (incorrectly at that). In the documentation sheet which it created without prompting, it describes in detail how to create the dynamic pivot table from the original sheet."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That raises a lot of questions and testing that will be interesting. Since it actually applies the \"Table\", it obviously is able to use some of the native functions, even though it seems very hesitant to do so. Excel is a beast of a tool and getting it right would be awesome (though getting Excel right opens a whole new sphere of impact on the office jobs)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "There is the "
+                        },
+                        {
+                            "type": "text",
+                            "text": "tryshortcut.ai",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://tryshortcut.ai"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " service, which uses a premium pricing to bring the ai to Excel. Ran out of the trial a while ago and not intending to subscribe, but if someone who has it active could compare the capabilities, that might also be quite interesting."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 173331815,
+        "user_id": 78935635,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-11T20:09:12.442Z",
+        "edited_at": "2025-09-11T20:59:40.984Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Stepan",
+        "photo_url": null,
+        "handle": "stepan476185",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 155086054,
+                "body": "I dug into this and it's not a Claude smarts / tool call issue\n\nIt's a Microsoft lawyers issue. \n\nMicrosoft has locked down pivot formulas to their proprietary tech, and other companies can't use that exact formula, so Claude will code around with other kinds of formulas if properly prompted (and can still build the pivot table with python as a backend tool).",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I dug into this and it's not a Claude smarts / tool call issue"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "It's a Microsoft lawyers issue."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Microsoft has locked down pivot formulas to their proprietary tech, and other companies can't use that exact formula, so Claude will code around with other kinds of formulas if properly prompted (and can still build the pivot table with python as a backend tool)."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 173331815,
+                "user_id": 119476445,
+                "ancestor_path": "154937090",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-12T06:00:00.971Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 155894050,
+                        "body": "I think the “Activate 365…” banner at the top Nate’s screen share triggered a MSFT survival instinct. ",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I think the “Activate 365…” banner at the top Nate’s screen share triggered a MSFT survival instinct."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 173331815,
+                        "user_id": 120552009,
+                        "ancestor_path": "154937090.155086054",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-09-14T15:47:32.380Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "SoySauceSyntax",
+                        "photo_url": null,
+                        "handle": "soysaucesyntax",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "soysaucesyntax",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    },
+                    {
+                        "id": 155501708,
+                        "body": "Ah, that’s quite interesting. Wondering if something might change down the line since Microsoft started using Claude for some of their services? If they end up going the route of using Claude’s models for Office tasks, that might open the door.\n\nThank you for the update!",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Ah, that’s quite interesting. Wondering if something might change down the line since Microsoft started using Claude for some of their services? If they end up going the route of using Claude’s models for Office tasks, that might open the door."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thank you for the update!"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 173331815,
+                        "user_id": 78935635,
+                        "ancestor_path": "154937090.155086054",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-09-13T11:38:26.428Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Stepan",
+                        "photo_url": null,
+                        "handle": "stepan476185",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "stepan476185",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "founding": true,
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 2,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "stepan476185",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 8,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 156486693,
+        "body": "Looks like you will probably need Opus for this to work well, has anyone tried this with Sonnet with comparable results? (have actually stopped the Claude sub for now, because the rate limits were driving me nuts and am still figuring out where to put my money but don’t see an ROI on the 200USD plans for my specific situation at the moment)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Looks like you will probably need Opus for this to work well, has anyone tried this with Sonnet with comparable results? (have actually stopped the Claude sub for now, because the rate limits were driving me nuts and am still figuring out where to put my money but don’t see an ROI on the 200USD plans for my specific situation at the moment)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 173331815,
+        "user_id": 201662926,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-16T08:34:03.648Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Thijs Leufkens",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6ca33b41-f32f-4e35-a353-0900d88f0d72_1122x1120.jpeg",
+        "handle": "thijsleufkens",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 157158688,
+                "body": "So I think initially when I made the demo it was only available on Max plans and you can get Opus of course there. I did try with sonnet and I think the answer is use it for simpler asks or you may go wrong—or maybe have another LLM plan the sheet ",
+                "body_json": {
+                    "type": "doc",
+                    "content": [
+                        {
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "So I think initially when I made the demo it was only available on Max plans and you can get Opus of course there. I did try with sonnet and I think the answer is use it for simpler asks or you may go wrong—or maybe have another LLM plan the sheet "
+                                }
+                            ],
+                            "type": "paragraph"
+                        }
+                    ],
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    }
+                },
+                "publication_id": 1373231,
+                "post_id": 173331815,
+                "user_id": 119476445,
+                "ancestor_path": "156486693",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-18T01:48:05.905Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "thijsleufkens",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 154928656,
+        "body": "Mind. Blown. Away. That was a fantastic off-the-cuff improv demo – whoa!\n\nFYI: I've been following Cinelytic for the past 3 years – they're a LA-based entertainment analytics company that highlights being the \"Leading the AI Revolution in the Entertainment Industry\" on their website. I think you may have just disrupted the sleep patterns of most of their founders and dev team.\n\nGoing to play with your prompts today. Many thanks, Nate – this is seriously fun stuff.\n\nhttps://www.cinelytic.com\nhttps://www.cinelytic.com/platform/\nhttps://www.cinelytic.com/about/",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Mind. Blown. Away. That was a fantastic off-the-cuff improv demo – whoa!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "FYI: I've been following Cinelytic for the past 3 years – they're a LA-based entertainment analytics company that highlights being the \"Leading the AI Revolution in the Entertainment Industry\" on their website. I think you may have just disrupted the sleep patterns of most of their founders and dev team."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Going to play with your prompts today. Many thanks, Nate – this is seriously fun stuff."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://www.cinelytic.com",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.cinelytic.com"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://www.cinelytic.com/platform/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.cinelytic.com/platform/"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://www.cinelytic.com/about/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.cinelytic.com/about/"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 173331815,
+        "user_id": 20900765,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-11T19:45:43.953Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Eric Rhodes",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d3dffa39-8a7b-4f13-b615-77620b12b49c_1080x1080.png",
+        "handle": "erickrhodes",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 155085203,
+                "body": "hahaha, well have fun with the prompts and glad you enjoyed the live demo! It was a lot of fun to do",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "hahaha, well have fun with the prompts and glad you enjoyed the live demo! It was a lot of fun to do"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 173331815,
+                "user_id": 119476445,
+                "ancestor_path": "154928656",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-12T05:53:53.959Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "erickrhodes",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 154860275,
+        "body": "it’s so much fun to see how excited Nate is! he really looks like a kid with a new toy! Haha\n\nThanks for sharing the workflow and use cases!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "it’s so much fun to see how excited Nate is! he really looks like a kid with a new toy! Haha"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for sharing the workflow and use cases!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 173331815,
+        "user_id": 798832,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-11T16:40:47.024Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Arthur Castro",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ebb4d5de-1b39-40e7-9bd0-60d24bdff24e_800x800.jpeg",
+        "handle": "arthurcastro",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 155085122,
+                "body": "How much of a nerd does that make me lol",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "How much of a nerd does that make me lol"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 173331815,
+                "user_id": 119476445,
+                "ancestor_path": "154860275",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-12T05:53:20.876Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "arthurcastro",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Brilliant Basics",
+                "id": 1569462,
+                "base_url": "https://arthurcastro.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 154811297,
+        "body": "I was trying (expecting) m365 co-pilot to create a powerpoint yesterday, it could but would have been quicker doing it myself. Interesting to read that Microsoft is going to use claude shortly.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I was trying (expecting) m365 co-pilot to create a powerpoint yesterday, it could but would have been quicker doing it myself. Interesting to read that Microsoft is going to use claude shortly."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 173331815,
+        "user_id": 369026728,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-11T14:36:32.454Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Doug",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9dc4299e-1d2e-41cb-9e1b-63a72b710290_144x144.png",
+        "handle": "dandyfop",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 155085095,
+                "body": "I would absolutely bet on Claude > Copilot on this one yeah",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I would absolutely bet on Claude > Copilot on this one yeah"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 173331815,
+                "user_id": 119476445,
+                "ancestor_path": "154811297",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-12T05:53:09.245Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "dandyfop",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 154806954,
+        "body": "I got excited to test, when straight to the prompt templates, built my own and then... went back and found this:\n\n\"Yes, we don’t really know when Pro plans get this, and I know that’s painful!\"\n\nI agree...  :(",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I got excited to test, when straight to the prompt templates, built my own and then... went back and found this:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"Yes, we don’t really know when Pro plans get this, and I know that’s painful!\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I agree... :("
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 173331815,
+        "user_id": 110183139,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-11T14:25:48.190Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Morgan Price",
+        "photo_url": null,
+        "handle": "drpriceless",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 155085054,
+                "body": "IT IS painful",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "IT IS painful"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 173331815,
+                "user_id": 119476445,
+                "ancestor_path": "154806954",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-12T05:52:50.188Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "drpriceless",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 154791528,
+        "body": "Is anyone noticing extreme generation issues with Claude today? I am continuously getting:\n\n“Taking longer than usual. Trying again shortly (attempt x/10)”",
+        "body_json": {
+            "content": [
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Is anyone noticing extreme generation issues with Claude today? I am continuously getting:"
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "“Taking longer than usual. Trying again shortly (attempt x/10)”"
+                        }
+                    ],
+                    "type": "paragraph"
+                }
+            ],
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 173331815,
+        "user_id": 19763717,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-11T13:46:53.599Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tyler Dodd",
+        "photo_url": null,
+        "handle": "tdodd7",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 154958835,
+                "body": "Yup me too (in new Zealand) ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Yup me too (in new Zealand)"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 173331815,
+                "user_id": 109054387,
+                "ancestor_path": "154791528",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-11T21:12:25.427Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Julian Suggate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/938df40f-d69e-4c33-8849-bb06dc1029f8_2208x2208.jpeg",
+                "handle": "juliansuggate",
+                "reactor_names": [
+                    "Nate"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 155085024,
+                        "body": "I think that Claude got popular again and is having the typical inference issues. ",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I think that Claude got popular again and is having the typical inference issues."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 173331815,
+                        "user_id": 119476445,
+                        "ancestor_path": "154791528.154958835",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-09-12T05:52:38.278Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Nate",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                        "handle": "natesnewsletter",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "natesnewsletter",
+                        "metadata": {
+                            "is_author": true,
+                            "membership_state": null,
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Nate’s Substack",
+                                "id": 1373231,
+                                "base_url": "https://natesnewsletter.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": 10000,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": 10000,
+                            "subscriberTier": 1,
+                            "leaderboard": {
+                                "ranking": "paid",
+                                "rank": 2,
+                                "publicationName": "Nate’s Substack",
+                                "label": "Technology",
+                                "categoryId": "4",
+                                "publicationId": 1373231
+                            },
+                            "vip": false,
+                            "badge": {
+                                "type": "bestseller",
+                                "tier": 10000
+                            },
+                            "subscriber": null
+                        },
+                        "score": 10,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "juliansuggate",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Julian Suggate",
+                        "id": 7435337,
+                        "base_url": "https://juliansuggate.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 6,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tdodd7",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 154780755,
+        "body": "Any commentary on portability to Google Sheets? (native via mcp/api or build xlsx and migrate?) What about Claude Code CLI — are features coming there?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Any commentary on portability to Google Sheets? (native via mcp/api or build xlsx and migrate?) What about Claude Code CLI — are features coming there?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 173331815,
+        "user_id": 25363064,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-11T13:17:52.832Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Matt Rutledge",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d74045ec-a4cc-4767-8e0f-1f443564e142_400x400.jpeg",
+        "handle": "snapster",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 155033697,
+                "body": "Matt,\nGood day.\nIt looks like Anthropic is using Google Docs and Sheets in the first two videos on the following page.\nhttps://support.anthropic.com/en/articles/12143746-create-and-edit-files-with-claude-to-eliminate-hours-of-busy-work",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Matt,"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Good day."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "It looks like Anthropic is using Google Docs and Sheets in the first two videos on the following page."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "https://support.anthropic.com/en/articles/12143746-create-and-edit-files-with-claude-to-eliminate-hours-of-busy-work",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://support.anthropic.com/en/articles/12143746-create-and-edit-files-with-claude-to-eliminate-hours-of-busy-work"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 173331815,
+                "user_id": 334237021,
+                "ancestor_path": "154780755",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-12T01:27:00.258Z",
+                "edited_at": "2025-09-12T01:32:50.758Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Michael S",
+                "photo_url": null,
+                "handle": "designatedtypist",
+                "reactor_names": [
+                    "Nate"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 155084942,
+                        "body": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-for-sheets",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-for-sheets",
+                                            "marks": [
+                                                {
+                                                    "type": "link",
+                                                    "attrs": {
+                                                        "href": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-for-sheets"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 173331815,
+                        "user_id": 119476445,
+                        "ancestor_path": "154780755.155033697",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-09-12T05:52:00.161Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Nate",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                        "handle": "natesnewsletter",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "natesnewsletter",
+                        "metadata": {
+                            "is_author": true,
+                            "membership_state": null,
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Nate’s Substack",
+                                "id": 1373231,
+                                "base_url": "https://natesnewsletter.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": 10000,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": 10000,
+                            "subscriberTier": 1,
+                            "leaderboard": {
+                                "ranking": "paid",
+                                "rank": 2,
+                                "publicationName": "Nate’s Substack",
+                                "label": "Technology",
+                                "categoryId": "4",
+                                "publicationId": 1373231
+                            },
+                            "vip": false,
+                            "badge": {
+                                "type": "bestseller",
+                                "tier": 10000
+                            },
+                            "subscriber": null
+                        },
+                        "score": 5,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "designatedtypist",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "The Designated Typist",
+                        "id": 6270536,
+                        "base_url": "https://designatedtypist.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 5,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 5,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 6,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 155084976,
+                "body": "Yep it does google sheets too: https://docs.anthropic.com/en/docs/agents-and-tools/claude-for-sheets",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Yep it does google sheets too: "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-for-sheets",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-for-sheets"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 173331815,
+                "user_id": 119476445,
+                "ancestor_path": "154780755",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-12T05:52:15.351Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "snapster",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 155891170,
+        "body": "My favorite video, useful and great energy, like Siskel and Ebert but for AI models instead of movies!  👍👍",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My favorite video, useful and great energy, like Siskel and Ebert but for AI models instead of movies! 👍👍"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 173331815,
+        "user_id": 120552009,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-14T15:39:01.065Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "SoySauceSyntax",
+        "photo_url": null,
+        "handle": "soysaucesyntax",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "soysaucesyntax",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 155271069,
+        "body": "Is it possible to leverage this capability via api call?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Is it possible to leverage this capability via api call?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 173331815,
+        "user_id": 19763717,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-12T17:56:19.473Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tyler Dodd",
+        "photo_url": null,
+        "handle": "tdodd7",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tdodd7",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

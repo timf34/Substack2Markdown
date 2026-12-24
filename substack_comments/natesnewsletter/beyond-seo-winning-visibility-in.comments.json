@@ -1,0 +1,1246 @@
+[
+    {
+        "id": 137806181,
+        "body": "Hi Nate,\n\nFirst, thanks for all of your insightful and actionable content! Second, based on your advice, I asked our biz website service provider, MoPro, to optimize our site for LLMs. They said they've done so, but how can I confirm? \n\nHere's the link they shared: https://www.jazzleadershipproject.com/?cache=flush.\n\nBest,\nGreg Thomas ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi Nate,"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "First, thanks for all of your insightful and actionable content! Second, based on your advice, I asked our biz website service provider, MoPro, to optimize our site for LLMs. They said they've done so, but how can I confirm?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Here's the link they shared: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://www.jazzleadershipproject.com/?cache=flush",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.jazzleadershipproject.com/?cache=flush"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": "."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Best,"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Greg Thomas"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 168527816,
+        "user_id": 2697456,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-22T16:21:32.104Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Greg Thomas",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bd51ab83-800c-4dd1-8fce-5257febd955c_2064x2064.jpeg",
+        "handle": "gregthomas265617",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 138359716,
+                "body": "well to start with they should probably be able to explain how in a provable way. The fact that they can’t explain it to you in a way you can understand isn’t a trust builder. FWIW I asked o3 to parse it from an LLM perspective and o3 was not impressed. \n\nIn fact I’ll just quote o3 here in case you need it lol: \n\n“Unless the vendor can point to concrete extras—e.g., robust JSON-LD, an embeddings-oriented content API, or deliberate prompt-chunk design—calling this site “LLM-optimized” is almost certainly just a buzzword-y selling line. Regular SEO and accessible HTML are necessary for LLMs, but they’re not sufficient to claim special optimization. In other words: they’re overselling it.”",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "well to start with they should probably be able to explain how in a provable way. The fact that they can’t explain it to you in a way you can understand isn’t a trust builder. FWIW I asked o3 to parse it from an LLM perspective and o3 was not impressed. "
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "In fact I’ll just quote o3 here in case you need it lol: "
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "“Unless the vendor can point to concrete extras—e.g., robust JSON-LD, an embeddings-oriented content API, or deliberate prompt-chunk design—calling this site “LLM-optimized” is almost certainly just a buzzword-y selling line. Regular SEO and accessible HTML are "
+                                },
+                                {
+                                    "type": "text",
+                                    "marks": [
+                                        {
+                                            "type": "bold"
+                                        }
+                                    ],
+                                    "text": "necessary"
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " for LLMs, but they’re not "
+                                },
+                                {
+                                    "type": "text",
+                                    "marks": [
+                                        {
+                                            "type": "bold"
+                                        }
+                                    ],
+                                    "text": "sufficient"
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " to claim special optimization. In other words: they’re overselling it.”"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 168527816,
+                "user_id": 119476445,
+                "ancestor_path": "137806181",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-24T05:39:52.762Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 138383992,
+                        "body": "Nate,\n\nI appreciate your response. Thx for putting the link into o3; now I have a concrete basis to hold their feet to the fire!\n\nGreg",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Nate,"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I appreciate your response. Thx for putting the link into o3; now I have a concrete basis to hold their feet to the fire!"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Greg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 168527816,
+                        "user_id": 2697456,
+                        "ancestor_path": "137806181.138359716",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-07-24T08:56:05.460Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Greg Thomas",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bd51ab83-800c-4dd1-8fce-5257febd955c_2064x2064.jpeg",
+                        "handle": "gregthomas265617",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "gregthomas265617",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Greg Thomas",
+                                "id": 3490933,
+                                "base_url": "https://gregthomas265617.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": null
+                            },
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "gregthomas265617",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Greg Thomas",
+                "id": 3490933,
+                "base_url": "https://gregthomas265617.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 136557589,
+        "body": "I find it odd that Google positions its ai results above its money-maker - search ads. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I find it odd that Google positions its ai results above its money-maker - search ads."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 168527816,
+        "user_id": 26742627,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-18T15:57:16.023Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Amma Lamma",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0c8131f6-bc9c-4bcd-ba69-c8ae0d4c5fc6_708x710.png",
+        "handle": "amberlamma",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 136558132,
+                "body": "they’re gonna figure out how to monetize ai",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "they’re gonna figure out how to monetize ai"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 168527816,
+                "user_id": 119476445,
+                "ancestor_path": "136557589",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-18T15:58:51.114Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "amberlamma",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Amma Lamma",
+                "id": 7604123,
+                "base_url": "https://amberlamma.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 136385830,
+        "body": "This is incredible. Thanks!\n\nBTW, you reference this:\n\"Google still processes 9 billion searches annually\"\n\nWhile this is technically true, we believe that a portion of those searches now come from other LLMs' training runs. Currently estimating around 8%, based on some of what we see through analytics data. DeepSeek was the biggest source when I last checked.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is incredible. Thanks!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "BTW, you reference this:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"Google still processes 9 billion searches annually\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "While this is technically true, we believe that a portion of those searches now come from other LLMs' training runs. Currently estimating around 8%, based on some of what we see through analytics data. DeepSeek was the biggest source when I last checked."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 168527816,
+        "user_id": 55709387,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-18T01:32:04.060Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Bill Mulligan",
+        "photo_url": "http://pbs.twimg.com/profile_images/378800000078760491/2a9be00775b81f1ff783f72d1bda3c82_normal.jpeg",
+        "handle": "mulliganbill",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 136386558,
+                "body": "Haha funny enough that one was a mis-speak I corrected in the article: it’s 9B per Day! \n\nBut yes, interesting additional piece of context there ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Haha funny enough that one was a mis-speak I corrected in the article: it’s 9B per Day!"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "But yes, interesting additional piece of context there"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 168527816,
+                "user_id": 119476445,
+                "ancestor_path": "136385830",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-18T01:34:57.799Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mulliganbill",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 136244150,
+        "body": "Thank you this is very helpful, how long do you think it will take until the coin is flipped and most searches are AI searches / AI summaries? Its increasing substantially already but what is your forecast ... the base of my question is - I am wondering how much time do I have to implement what you suggest. Thanks!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thank you this is very helpful, how long do you think it will take until the coin is flipped and most searches are AI searches / AI summaries? Its increasing substantially already but what is your forecast ... the base of my question is - I am wondering how much time do I have to implement what you suggest. Thanks!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 168527816,
+        "user_id": 361201755,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-17T17:12:12.234Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Wendy",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/2b747d39-ab72-42fd-8f7e-ffc974adad4d_1463x1463.jpeg",
+        "handle": "brujapower",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 136387145,
+                "body": "As noted in the article I think you have 2 years at most. AI searches will take longer but you’re competing for parameter space in an increasingly crowded neural network ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "As noted in the article I think you have 2 years at most. AI searches will take longer but you’re competing for parameter space in an increasingly crowded neural network"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 168527816,
+                "user_id": 119476445,
+                "ancestor_path": "136244150",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-18T01:37:22.753Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "brujapower",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 136239326,
+        "body": "Nate I am so so thankful for this! Holy moly \n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate I am so so thankful for this! Holy moly"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 168527816,
+        "user_id": 275743958,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-17T16:57:17.667Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tayrik",
+        "photo_url": null,
+        "handle": "tayrik",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 136387195,
+                "body": "Glad you liked it!",
+                "body_json": {
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Glad you liked it!"
+                                }
+                            ]
+                        }
+                    ],
+                    "type": "doc"
+                },
+                "publication_id": 1373231,
+                "post_id": 168527816,
+                "user_id": 119476445,
+                "ancestor_path": "136239326",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-18T01:37:33.585Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tayrik",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Tayrik",
+                "id": 8329709,
+                "base_url": "https://tayrik.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 136224800,
+        "body": "Thanks, Nate, for this real wake-up call for the future of SEO. But I was expecting a clear strategy here for local markets or resource-limited newcomers. Without knowing how these AI-first tactics play out for regional brands and non-English audiences, this risks affecting the level playing field for access, representation, and digital opportunity, not just for the big brands, but for everyone, everywhere. GEO (Generative Engine Optimization) and equity factors deserve as much tactical focus as parameter lock-in. We need to push further to adapt by adding real solutions for fair access and localization. I think the future of digital visibility is AI-generated content, governed and optimized by AI-powered monitoring tools, all tailored for GEO = AI content + AI monitoring + equity-aware, localized strategy.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks, Nate, for this real wake-up call for the future of SEO. But I was expecting a clear strategy here for local markets or resource-limited newcomers. Without knowing how these AI-first tactics play out for regional brands and non-English audiences, this risks affecting the level playing field for access, representation, and digital opportunity, not just for the big brands, but for everyone, everywhere. GEO (Generative Engine Optimization) and equity factors deserve as much tactical focus as parameter lock-in. We need to push further to adapt by adding real solutions for fair access and localization. I think the future of digital visibility is AI-generated content, governed and optimized by AI-powered monitoring tools, all tailored for GEO = AI content + AI monitoring + equity-aware, localized strategy."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 168527816,
+        "user_id": 285389951,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-17T16:13:33.752Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "El Capitano",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+        "handle": "elcapitano0o",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 136387433,
+                "body": "I think you may get more time than you think in other languages—those are separate parameters and may not be as crowded ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I think you may get more time than you think in other languages—those are separate parameters and may not be as crowded"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 168527816,
+                "user_id": 119476445,
+                "ancestor_path": "136224800",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-18T01:38:30.206Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "elcapitano0o",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Otman Mechbal (El Capitano)",
+                "id": 5057424,
+                "base_url": "https://elcapitano0o.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

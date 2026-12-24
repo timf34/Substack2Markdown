@@ -1,0 +1,1709 @@
+[
+    {
+        "id": 188075955,
+        "body": "In his book \"This is for Everyone\", Tim Berners-Lee (the inventor of www and html) writes about how fortunate he was to be a physics student at Oxford in the 70's, just as the industry made buying a 1024 bit memory chip for his home built computer affordable and possible: \n\n\"That's why I feel my cohort - not my generation of baby boomers but more specifically the kids born close to 1955 - had a magic-carpet ride through the wave of tech. A few years earlier, everything would have been much too expensive or impossible. A few years later, it was all taken for granted and old hat.\" \n\nI think we are at the same point in time, and are a very fortunate bunch that we can appreciate the power of AI in our work and learn how to adjust our work MO to properly use it and, more importantly, how to adapt our thought process to this evolutionary jump in tech - before it becomes something that is taken for granted.   \n\nThis is the NBJ inspired decision flowchart I built for running deep research using my personal AI toolbelt - I've been working with it for the past few weeks and the ROI on speed and accuracy of outputs is 10x what I could've ever imagined is possible, so again - thank you NBJ, my AI Yoda :)  \n\nSTART: What type of task?\n\n├── RETRIEVAL (Find what exists)\n│   ├── Broad discovery → Perplexity Pro Research\n│   ├── Specific facts → Perplexity Pro\n│   └── Targeted gaps → Claude Research\n│\n├── SYNTHESIS (Make sense of mess)\n│   ├── Massive documents → Gemini 3 Pro\n│   │   └── Then validate with NotebookLM\n│   └── Moderate scope → Claude Opus 4.5\n│\n├── ANALYSIS (Draw conclusions)\n│   ├── Things must add up → ChatGPT 5.2\n│   │   └── Use MAP→CHECK→ANALYZE→BRIEF\n│   └── Patterns in chaos → Gemini 3 Pro\n│       └── Then validate with NotebookLM\n│\n├── VALIDATION (Check sources)\n│   └── ≥2 sources → NotebookLM Pro\n│\n└── PRODUCTION (Create output)\n    ├── Final deliverables → Claude Opus 4.5\n    ├── Corp communications → Claude Opus 4.5\n    └── Narrative polish → Gemini 3 Pro\n        └── Then verify with Claude",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In his book \"This is for Everyone\", Tim Berners-Lee (the inventor of www and html) writes about how fortunate he was to be a physics student at Oxford in the 70's, just as the industry made buying a 1024 bit memory chip for his home built computer affordable and possible:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"That's why I feel my cohort - not my generation of baby boomers but more specifically the kids born close to 1955 - had a magic-carpet ride through the wave of tech. A few years earlier, everything would have been much too expensive or impossible. A few years later, it was all taken for granted and old hat.\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I think we are at the same point in time, and are a very fortunate bunch that we can appreciate the power of AI in our work and learn how to adjust our work MO to properly use it and, more importantly, how to adapt our thought process to this evolutionary jump in tech - before it becomes something that is taken for granted."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is the NBJ inspired decision flowchart I built for running deep research using my personal AI toolbelt - I've been working with it for the past few weeks and the ROI on speed and accuracy of outputs is 10x what I could've ever imagined is possible, so again - thank you NBJ, my AI Yoda :)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "START: What type of task?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "├── RETRIEVAL (Find what exists)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│ ├── Broad discovery → Perplexity Pro Research"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│ ├── Specific facts → Perplexity Pro"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│ └── Targeted gaps → Claude Research"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "├── SYNTHESIS (Make sense of mess)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│ ├── Massive documents → Gemini 3 Pro"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│ │ └── Then validate with NotebookLM"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│ └── Moderate scope → Claude Opus 4.5"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "├── ANALYSIS (Draw conclusions)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│ ├── Things must add up → ChatGPT 5.2"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│ │ └── Use MAP→CHECK→ANALYZE→BRIEF"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│ └── Patterns in chaos → Gemini 3 Pro"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│ └── Then validate with NotebookLM"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "├── VALIDATION (Check sources)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│ └── ≥2 sources → NotebookLM Pro"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "│"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "└── PRODUCTION (Create output)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "├── Final deliverables → Claude Opus 4.5"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "├── Corp communications → Claude Opus 4.5"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "└── Narrative polish → Gemini 3 Pro"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "└── Then verify with Claude"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 181651323,
+        "user_id": 198367871,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-15T16:32:57.352Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "OmriS",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f0dfd04b-7a72-470e-abd6-d86976acbf9e_1024x1024.jpeg",
+        "handle": "omrixai",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 188644856,
+                "body": "Nice flow!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Nice flow!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 181651323,
+                "user_id": 119476445,
+                "ancestor_path": "188075955",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-17T01:59:15.315Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 188136261,
+                "body": "Don't mind if I borrow that flow too? 😉👍",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Don't mind if I borrow that flow too? 😉👍"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 181651323,
+                "user_id": 370090190,
+                "ancestor_path": "188075955",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-15T19:08:58.174Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "The RAD Man",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c55e9118-44cd-4c8f-a681-74aad26c9e38_326x326.jpeg",
+                "handle": "theradman",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "theradman",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "The RAD Man",
+                        "id": 6360978,
+                        "base_url": "https://theradman.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 203806383,
+                "body": "Love to see you do a write up breaking this decision flowchart down further (or point out what was most helpful in putting it together). Either way, thanks for sharing!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Love to see you do a write up breaking this decision flowchart down further (or point out what was most helpful in putting it together). Either way, thanks for sharing!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 181651323,
+                "user_id": 46964561,
+                "ancestor_path": "188075955",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-01-23T08:44:22.099Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Three Days Deep",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/aab11188-e674-4d04-a22b-e1cb9c577451_928x928.png",
+                "handle": "threedaysdeep",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "threedaysdeep",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Three Days Deep Seven Days Under",
+                        "id": 6376547,
+                        "base_url": "https://threedays.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "omrixai",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 9,
+        "children_count": 3,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 188039555,
+        "body": "\"The only way to see in 4K is to get close enough to your own work that you start noticing the texture.\" - well said re: comparing different models.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"The only way to see in 4K is to get close enough to your own work that you start noticing the texture.\" - well said re: comparing different models."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 181651323,
+        "user_id": 148223345,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-15T14:59:03.652Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Adam",
+        "photo_url": null,
+        "handle": "adamphelps",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 188644911,
+                "body": "there's no other way!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "there's no other way!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 181651323,
+                "user_id": 119476445,
+                "ancestor_path": "188039555",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-17T01:59:27.396Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "adamphelps",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 188223883,
+        "body": "What stood out to me here isn’t the specific model comparisons, but the discipline behind “simple wins” as a control mechanism.\n\nThe strongest point is the implicit rejection of sophistication as a trust signal. Benchmarks, clever prompts, and “best model” debates all fail the same way: they reward coherence and novelty instead of finished work. Framing adoption around small, repeatable, business-shaped artifacts with obvious success criteria is the only evaluation method that survives scale and change.\n\nThere’s also an important, understated implication: this approach only works if it’s enforced when inconvenient. The moment preference, identity, or sunk cost overrides the “simple win” test, the whole system collapses back into vibes and narratives.\n\nSeen that way, this isn’t a model review so much as an operating philosophy for working with powerful systems without lying to yourself.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What stood out to me here isn’t the specific model comparisons, but the discipline behind “simple wins” as a control mechanism."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The strongest point is the implicit rejection of sophistication as a trust signal. Benchmarks, clever prompts, and “best model” debates all fail the same way: they reward coherence and novelty instead of finished work. Framing adoption around small, repeatable, business-shaped artifacts with obvious success criteria is the only evaluation method that survives scale and change."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "There’s also an important, understated implication: this approach only works if it’s enforced when inconvenient. The moment preference, identity, or sunk cost overrides the “simple win” test, the whole system collapses back into vibes and narratives."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Seen that way, this isn’t a model review so much as an operating philosophy for working with powerful systems without lying to yourself."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 181651323,
+        "user_id": 389816169,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-15T23:23:08.016Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Garmin",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/00b17636-9adf-4da9-81fd-3f9e3cb159c2_1440x1440.jpeg",
+        "handle": "mindlesslykillingtime",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 188644999,
+                "body": "Yes, it has to be enforced when inconvenient, and that is (tbh) a human problem.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Yes, it has to be enforced when inconvenient, and that is (tbh) a human problem."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 181651323,
+                "user_id": 119476445,
+                "ancestor_path": "188223883",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-17T01:59:50.690Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mindlesslykillingtime",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 188199632,
+        "body": "I am trying to better understand workflow and when it’s okay to not need in depth prompt just for trying to do a ai style google search style research. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I am trying to better understand workflow and when it’s okay to not need in depth prompt just for trying to do a ai style google search style research."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 181651323,
+        "user_id": 24839032,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-15T22:07:10.428Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ryan Eger",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f718c5f5-94df-42cc-a255-2e1e6d87eb6e_1144x1146.jpeg",
+        "handle": "rjeger",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 188645107,
+                "body": "If you can get it in 5 minutes with google it's definitely not a workflow!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "If you can get it in 5 minutes with google it's definitely not a workflow!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 181651323,
+                "user_id": 119476445,
+                "ancestor_path": "188199632",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-17T02:00:13.934Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 188929039,
+                        "body": "Thanks. As COO I am trying to get better and I appreciate what you talk about it helps a lot. ",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks. As COO I am trying to get better and I appreciate what you talk about it helps a lot."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 181651323,
+                        "user_id": 24839032,
+                        "ancestor_path": "188199632.188645107",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-12-17T20:54:09.250Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Ryan Eger",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f718c5f5-94df-42cc-a255-2e1e6d87eb6e_1144x1146.jpeg",
+                        "handle": "rjeger",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "rjeger",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Ryan Eger",
+                                "id": 4343160,
+                                "base_url": "https://rjeger.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": null
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "rjeger",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Ryan Eger",
+                "id": 4343160,
+                "base_url": "https://rjeger.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 188131275,
+        "body": "A huge drawback of ChatGPT is that you can’t connect projects to Google Drive or to live documents like you can in Claude. It’s uploading and re-uploading where Claude just reread the files. Honestly, I’m surprised we didn’t see it in this last update. It’s a glaring competitor advantage. If anyone knows a way around it, I am all ears. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A huge drawback of ChatGPT is that you can’t connect projects to Google Drive or to live documents like you can in Claude. It’s uploading and re-uploading where Claude just reread the files. Honestly, I’m surprised we didn’t see it in this last update. It’s a glaring competitor advantage. If anyone knows a way around it, I am all ears."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 181651323,
+        "user_id": 26742627,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-15T18:55:22.649Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Amma Lamma",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0c8131f6-bc9c-4bcd-ba69-c8ae0d4c5fc6_708x710.png",
+        "handle": "amberlamma",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 188645205,
+                "body": "I think it speaks to the user base. Claude is leaned way in on professionals. ChatGPT is not.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I think it speaks to the user base. Claude is leaned way in on professionals. ChatGPT is not."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 181651323,
+                "user_id": 119476445,
+                "ancestor_path": "188131275",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-17T02:00:38.499Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "amberlamma",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Amma Lamma",
+                "id": 7604123,
+                "base_url": "https://amberlamma.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 188104214,
+        "body": "I think we're still very early, so no need to pick a model. I look at these models like tools in a toolkit. keep what works, toss what doesn’t. I got an email from Meta saying they own whatever I use their AI app for. So, I promptly deleted the Meta AI app. Bye!",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I think we're still very early, so no need to pick a model. I look at these models like tools in a toolkit. keep what works, toss what doesn’t. I got an email from Meta saying they own whatever I use their AI app for. So, I promptly deleted the Meta AI app. Bye!"
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 181651323,
+        "user_id": 112566,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-15T17:44:59.567Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "A.J. Cave",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8ecda2ab-727c-4477-9842-298032274b2e_1254x1254.png",
+        "handle": "ajcave",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 188645275,
+                "body": "hahhaahahha love that Meta line",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "hahhaahahha love that Meta line"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 181651323,
+                "user_id": 119476445,
+                "ancestor_path": "188104214",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-17T02:00:52.662Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ajcave",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "A.J. Cave",
+                "id": 6871079,
+                "base_url": "https://ajcave.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 188088914,
+        "body": "How do you log tests? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How do you log tests?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 181651323,
+        "user_id": 8800653,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-15T17:05:45.687Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Cam M",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7db46102-b7af-45a7-bdbf-0db12669966f_896x896.png",
+        "handle": "cam259014",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 188645325,
+                "body": "in Notion! Really easy to write up.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "in Notion! Really easy to write up."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 181651323,
+                "user_id": 119476445,
+                "ancestor_path": "188088914",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-17T02:01:04.411Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cam259014",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Cam M",
+                "id": 4864417,
+                "base_url": "https://cam259014.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

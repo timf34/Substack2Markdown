@@ -1,0 +1,1557 @@
+[
+    {
+        "id": 230563652,
+        "body": "The Man U thought experiment is a great framing, but I think it reveals something subtle about what \"computing\" means here. When we imagine a stadium full of fans, we're not actually simulating thousands of people - we're generating a vaguely plausible impression with almost zero detail. The old couple, the kid jumping, the flag - those are narrative patches, not simulation. So the real question becomes whether World Models need to actually compute the physics, or just learn to generate approximations that are \"good enough\" the way human imagination does. Because if it's the latter, the breakthrough isn't computing the uncomputable - it's learning which parts you can safely skip.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The Man U thought experiment is a great framing, but I think it reveals something subtle about what \"computing\" means here. When we imagine a stadium full of fans, we're not actually simulating thousands of people - we're generating a vaguely plausible impression with almost zero detail. The old couple, the kid jumping, the flag - those are narrative patches, not simulation. So the real question becomes whether World Models need to actually compute the physics, or just learn to generate approximations that are \"good enough\" the way human imagination does. Because if it's the latter, the breakthrough isn't computing the uncomputable - it's learning which parts you can safely skip."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 456873963,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-20T11:37:56.049Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Penelope Lawrence",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!v3nB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb78f215f-d442-4009-b339-744c70bd1af1_3072x3072.jpeg",
+        "handle": "penelopelawrence2",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 230573328,
+                "body": "You very well articulated a point I had floating vaguely in the back of my mind while reading that section, but could not quite put my finger on. Thanks!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "You very well articulated a point I had floating vaguely in the back of my mind while reading that section, but could not quite put my finger on. Thanks!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10025,
+                "post_id": 191268033,
+                "user_id": 123726691,
+                "ancestor_path": "230563652",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-20T12:06:27.815Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Jeroen Moons",
+                "photo_url": null,
+                "handle": "jeroenmoon",
+                "reactor_names": [
+                    "Packy McCormick"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "jeroenmoon",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 7,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "penelopelawrence2",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "By the Powers of Penelope",
+                "id": 8004304,
+                "base_url": "https://bythepowersofpenelope.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 9,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 232385783,
+        "body": "The single biggest challenge in physical world models is reconstructing ground truth from measurements, which is itself a deeply hard AI problem. I’ve been doing frontier R&D in this space for years and put many systems into production in defense, mapping, industrial, et al.\n\nUsing simulations to train world models is trivial because none of the hard problems exist in the simulations. It is extremely difficult to replicate the idiosyncratic reality-reconstruction anomalies that plague physical world modeling in practice. US national labs have spilled a lot of ink about how so much of this AI tech is completely missing the myriad technical issues when it comes to physical world dynamics.\n\nThat so many World Model companies think they can use simulations to train models on physical world dynamics is disheartening because it suggests they really don’t have much experience with the theory problems in this space. But I agree completely that this is probably one of the single most valuable greenfields out there!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The single biggest challenge in physical world models is reconstructing ground truth from measurements, which is itself a deeply hard AI problem. I’ve been doing frontier R&D in this space for years and put many systems into production in defense, mapping, industrial, et al."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Using simulations to train world models is trivial because none of the hard problems exist in the simulations. It is extremely difficult to replicate the idiosyncratic reality-reconstruction anomalies that plague physical world modeling in practice. US national labs have spilled a lot of ink about how so much of this AI tech is completely missing the myriad technical issues when it comes to physical world dynamics."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That so many World Model companies think they can use simulations to train models on physical world dynamics is disheartening because it suggests they really don’t have much experience with the theory problems in this space. But I agree completely that this is probably one of the single most valuable greenfields out there!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 6836413,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-24T04:23:26.843Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Andrew Rogers",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/52f9a107-4d12-4fa3-9139-8d4733f74078_144x144.png",
+        "handle": "andrewrogers731211",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 278541186,
+                "body": "But what if the world models can get you 90% of the way in much the same way pretraining did for LLMs. And then the remaining 10% is realworld deployment and refinement in-situ....",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "But what if the world models can get you 90% of the way in much the same way pretraining did for LLMs. And then the remaining 10% is realworld deployment and refinement in-situ...."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10025,
+                "post_id": 191268033,
+                "user_id": 110064871,
+                "ancestor_path": "232385783",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-06-18T14:59:42.544Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aaron Wetzler",
+                "photo_url": null,
+                "handle": "twerdster",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 278571733,
+                        "body": "Pre-training works for LLMs because text has a fixed structure. The entity dynamics out in the physical world are metastable and non-linear at every resolution. Any detailed training data set becomes invalid very quickly, empirically. The absence of reliable and non-contradictory ground truth in the physical world means it is difficult to discriminate between \"my model is broken\" and \"my data is broken\", and both are always true for at least some ever-changing part of the physical world model.\n\nIt is possible in principle to continuously update the model -- the architecture requirements have been studied -- but doing this on a global scale would require re-training on at least exabytes of new complex data per day. There is math for deriving roughly how much data would be required to keep the model correct within some relatively loose error metrics. Even the basic data infrastructure that most people use is incapable of supporting the necessary workload.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1",
+                                "title": null
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Pre-training works for LLMs because text has a fixed structure. The entity dynamics out in the physical world are metastable and non-linear at every resolution. Any detailed training data set becomes invalid very quickly, empirically. The absence of reliable and non-contradictory ground truth in the physical world means it is difficult to discriminate between \"my model is broken\" and \"my data is broken\", and both are always true for at least some ever-changing part of the physical world model."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "It is possible in principle to continuously update the model -- the architecture requirements have been studied -- but doing this on a global scale would require re-training on at least exabytes of new complex data per day. There is math for deriving roughly how much data would be required to keep the model correct within some relatively loose error metrics. Even the basic data infrastructure that most people use is incapable of supporting the necessary workload."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 10025,
+                        "post_id": 191268033,
+                        "user_id": 6836413,
+                        "ancestor_path": "232385783.278541186",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-06-18T15:51:37.467Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Andrew Rogers",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/52f9a107-4d12-4fa3-9139-8d4733f74078_144x144.png",
+                        "handle": "andrewrogers731211",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "andrewrogers731211",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": null
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "twerdster",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "andrewrogers731211",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231798852,
+        "body": "This feels like the transition from reasoning about the world to simulating the world.\n\nLLMs compress knowledge.\n\nWorld models compress reality.\n\nOnce AI can model action → consequence loops, the real unlock isn’t better chat.\n\nIt’s better decision infrastructure.\n\nThat’s when AI becomes less of an interface layer and more of a control layer.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This feels like the transition from reasoning about the world to simulating the world."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "LLMs compress knowledge."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "World models compress reality."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Once AI can model action → consequence loops, the real unlock isn’t better chat."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It’s better decision infrastructure."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That’s when AI becomes less of an interface layer and more of a control layer."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 309344547,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-23T00:53:05.072Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dorian",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0b79cf04-53f0-40f8-931a-cb2277c374dc_1014x1014.png",
+        "handle": "ztraderai",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ztraderai",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "ZTrader Macro & AI Notes",
+                "id": 4753256,
+                "base_url": "https://x.ztrader.ai"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231780450,
+        "body": "well written, deeply comprehensive and insightful. \n\nmore folks need to know more about World Models.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "well written, deeply comprehensive and insightful. "
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "more folks need to know more about World Models."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 16527366,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-23T00:01:40.387Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Barry Winata",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f5e5d019-f9e0-4dd5-a25a-e95cdb433f90_1024x1024.png",
+        "handle": "barrywinata",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "barrywinata",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Alpha Bytes",
+                "id": 258746,
+                "base_url": "https://joinalphabytes.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231497889,
+        "body": "Expanding the mind every time\n\n:-)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Expanding the mind every time"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": ":-)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 25163,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-22T12:45:57.888Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Iggy Fanlo",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/072e4724-5af5-484d-9fb9-471a53ef6311_2x2.jpeg",
+        "handle": "iggyfanlo",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "iggyfanlo",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Iggy’s Substack",
+                "id": 2548802,
+                "base_url": "https://iggyfanlo.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 230609179,
+        "body": "Excellent read all around a couple thoughts I had reading it\n\n1) there's a big gap between being a researcher and being a product visionary. Fei, LeCunn, and Mara are all excellent in their discipline but whether or not they know how to commercialize it remains to be seen.\n\n2) Meta's struggles in this space likely deserve their own article. How did the company that seemingly recognized where the world was heading, basically only end up being able to create 3d virtual zoom?\n\n3) I still view the most interesting world model concept right now as the collaboration between Hanawha Aerospace and Krafton trying to utilize PUGB underlying tech to build a world model to speed up the development of aerospace tech.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Excellent read all around a couple thoughts I had reading it"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1) there's a big gap between being a researcher and being a product visionary. Fei, LeCunn, and Mara are all excellent in their discipline but whether or not they know how to commercialize it remains to be seen."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2) Meta's struggles in this space likely deserve their own article. How did the company that seemingly recognized where the world was heading, basically only end up being able to create 3d virtual zoom?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "3) I still view the most interesting world model concept right now as the collaboration between Hanawha Aerospace and Krafton trying to utilize PUGB underlying tech to build a world model to speed up the development of aerospace tech."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 368827746,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-20T13:33:39.436Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jason",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/17d5dc6a-9f29-4f0c-b8b1-6a5f45af88b7_768x768.jpeg",
+        "handle": "jasontea",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jasontea",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Curious Jay",
+                "id": 5751318,
+                "base_url": "https://www.curiousjay.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 230322968,
+        "body": "Wow, Fei-Fei Li is in on this. I think I saw something similar in a Mitko Vasilev post where the model is given only a short context window as part of the prompt and then writes code to analyze the rest of the prompt.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Wow, Fei-Fei Li is in on this. I think I saw something similar in a Mitko Vasilev post where the model is given only a short context window as part of the prompt and then writes code to analyze the rest of the prompt."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 25438221,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-19T20:42:54.417Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "James Borden",
+        "photo_url": null,
+        "handle": "jamesborden871068",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jamesborden871068",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "James Borden",
+                "id": 6905560,
+                "base_url": "https://jamesborden871068.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231420662,
+        "body": "I can't get the audio version to work. Please help!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I can't get the audio version to work. Please help!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 65216939,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-22T06:41:18.865Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Colin Brown",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7fac2dd2-0173-450f-b347-8a2d5ad620ea_800x800.jpeg",
+        "handle": "capabilitybrown",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "capabilitybrown",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Category Leaders",
+                "id": 1301008,
+                "base_url": "https://capabilitybrown.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 10,
+                            "g": 78,
+                            "b": 153,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 10,
+                            "g": 78,
+                            "b": 153,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 230839253,
+        "body": "There are people that can't visualise at all, it's called Aphantasia. And it doesn't actually affect that much for most of them. It is still rather early, when it comes to research, because it have only been studied thoroughly, for about one decade.\n\nThere was a fairly recent test being done on two groups, one that was nerurotypical and one that had Aphantasia and it revealed that the Dual Coding Theory, probably isn't correct (at least not the way that was thought before).\n\nEach group was given 3 types of representation of the same thing, namely pictures, symbols and text.\n\nAs expected, nerurotypical handled pictures and symbols equally well and text was worse.\n\nWhen it came to people with Aphantasia, it was assumed that they would handle text best, since they can't visualise, but it turned out that they handled symbols best, then pictures and lastly text.\n\nWe don't know exactly why this is, but I guess that they are using the original symbolic representation (keep in mind that there was a time, when humans didn't have a language and they still was able to make enough sense of the world to survive).\n\nWhat does this mean for AI? Basically that you need neither text nor video, but you might need symbolic representation, since it have existed for as long as we have had the ability to explore and understand the world.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "There are people that can't visualise at all, it's called Aphantasia. And it doesn't actually affect that much for most of them. It is still rather early, when it comes to research, because it have only been studied thoroughly, for about one decade."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "There was a fairly recent test being done on two groups, one that was nerurotypical and one that had Aphantasia and it revealed that the Dual Coding Theory, probably isn't correct (at least not the way that was thought before)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Each group was given 3 types of representation of the same thing, namely pictures, symbols and text."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "As expected, nerurotypical handled pictures and symbols equally well and text was worse."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When it came to people with Aphantasia, it was assumed that they would handle text best, since they can't visualise, but it turned out that they handled symbols best, then pictures and lastly text."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We don't know exactly why this is, but I guess that they are using the original symbolic representation (keep in mind that there was a time, when humans didn't have a language and they still was able to make enough sense of the world to survive)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What does this mean for AI? Basically that you need neither text nor video, but you might need symbolic representation, since it have existed for as long as we have had the ability to explore and understand the world."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 980087,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-20T21:46:09.127Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Cane Phoenix",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b97e3be2-2448-48ed-bd5c-09c83d4e6af0_144x144.png",
+        "handle": "canephoenix210196",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "canephoenix210196",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Cane Phoenix",
+                "id": 5711135,
+                "base_url": "https://canephoenix210196.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 230254864,
+        "body": "I am fascinated by the idea of world models, and I think in time they will become foundational to robotics and embodied intelligence.\n\nI do think that LLMs and other forms of symbol / concept models will take us very far however, and I suspect the LLM pessimism is a bit overstated. If you consider the most important aspects of our reality, much of what we do is already modeled in our heads in language and concepts. We live in an increasingly abstract world. We trade money - a concept; we talk about ideas in language - i.e. this very essay itself; we plan our lives in language, we converse with each other at the coffee shop, we learn from our mentors, and so on and so on.\n\n\"The Control Revolution\" discusses the rise of Information Society as the central development of the past century or two. You can see the transition from an agricultural society where 90+% of people worked as farmers, to one increasingly dominated by jobs that deal with information. If you consider, for example, the tasks that are required in running a business as a CEO, very little of those tasks actually require the physical knowledge which that CEO has acquired about the world. The knowledge of how to walk to a coffee shop is not very important relative to the conceptual understanding he has of his industry, his organization, etc. The real work is abstract, the superficial work is physical.\n\nSo my prediction is that LLMs / symbol models will likely take us to some meaningful form of AGI, but world models will have a central place in robotics and unlocking the physical world to extend our conceptual power to mechanical work.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I am fascinated by the idea of world models, and I think in time they will become foundational to robotics and embodied intelligence."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I do think that LLMs and other forms of symbol / concept models will take us very far however, and I suspect the LLM pessimism is a bit overstated. If you consider the most important aspects of our reality, much of what we do is already modeled in our heads in language and concepts. We live in an increasingly abstract world. We trade money - a concept; we talk about ideas in language - i.e. this very essay itself; we plan our lives in language, we converse with each other at the coffee shop, we learn from our mentors, and so on and so on."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"The Control Revolution\" discusses the rise of Information Society as the central development of the past century or two. You can see the transition from an agricultural society where 90+% of people worked as farmers, to one increasingly dominated by jobs that deal with information. If you consider, for example, the tasks that are required in running a business as a CEO, very little of those tasks actually require the physical knowledge which that CEO has acquired about the world. The knowledge of how to walk to a coffee shop is not very important relative to the conceptual understanding he has of his industry, his organization, etc. The real work is abstract, the superficial work is physical."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So my prediction is that LLMs / symbol models will likely take us to some meaningful form of AGI, but world models will have a central place in robotics and unlocking the physical world to extend our conceptual power to mechanical work."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 423963682,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-19T18:14:07.158Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Andrew Jones",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/81f54f62-397e-41cc-a687-3191eea4c8d5_2048x2048.png",
+        "handle": "dremnik",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "dremnik",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "dremnik's Substack",
+                "id": 7212148,
+                "base_url": "https://dremnik.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 277801416,
+        "body": "A body that doesn’t keep the score is a nightmare to govern.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A body that doesn’t keep the score is a nightmare to govern."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 138248279,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-17T10:07:31.391Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "✘. 𝑳𝒊",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/401398c9-4dd6-4822-bc66-431a5530fee0_2316x2316.jpeg",
+        "handle": "xliii",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "xliii",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The Metaphysics Agency",
+                "id": 1722151,
+                "base_url": "https://metaphysicsagency.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 241735600,
+        "body": "It seems to be a biological loop not a silicon simulation and since the University of British Columbia has found that the Non-Algorithmic Wall says reality can't be digital our independent research group from Oklahoma has been looking into biological systems being the most efficient material in existence. Biology is millions of times more efficient than any computer chip which could suggest it's a biological loop (Life-Raft) not a digital matrix. The Big Bounce which some new researchers this week in April 2026 are suggesting wasn't just a big bang one time but an infinite bounce. (Cyclical). if that is proven it turns our hypothesis into reality because if you have an infinite bounce and we are here now talking about this then 1 x infinite = infinite so this will happen infinitely. If it is a big numbers game it is not just likely it is mathematically guaranteed. This would also show that it is not a multi-universe( mutiverse )because since it is biological it wouldn't be recreated in itself but instead resetting the same physical system over and over , Our team is just documenting the Sovereign Blueprint of how this works and we think seeing the universe as a highly efficient biological Life-Raft where humanity seems to be the prime reason for the system changes the whole conversation because the data is showing that we are the hardware not the software. It is falsifiable , if the universe is proven to keep expanding then the big freeze wins and osim is proven wrong, or if silicon or another material can mimic life and be more efficient than biological systems then osim is proven wrong. We are officially moving away from the \"creator\" or \" programmer \" and focusing on the forensic cosmology blueprint.....(Oklahoma sim theory osim Sovereign Inception Model) forensic cosmology.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It seems to be a biological loop not a silicon simulation and since the University of British Columbia has found that the Non-Algorithmic Wall says reality can't be digital our independent research group from Oklahoma has been looking into biological systems being the most efficient material in existence. Biology is millions of times more efficient than any computer chip which could suggest it's a biological loop (Life-Raft) not a digital matrix. The Big Bounce which some new researchers this week in April 2026 are suggesting wasn't just a big bang one time but an infinite bounce. (Cyclical). if that is proven it turns our hypothesis into reality because if you have an infinite bounce and we are here now talking about this then 1 x infinite = infinite so this will happen infinitely. If it is a big numbers game it is not just likely it is mathematically guaranteed. This would also show that it is not a multi-universe( mutiverse )because since it is biological it wouldn't be recreated in itself but instead resetting the same physical system over and over , Our team is just documenting the Sovereign Blueprint of how this works and we think seeing the universe as a highly efficient biological Life-Raft where humanity seems to be the prime reason for the system changes the whole conversation because the data is showing that we are the hardware not the software. It is falsifiable , if the universe is proven to keep expanding then the big freeze wins and osim is proven wrong, or if silicon or another material can mimic life and be more efficient than biological systems then osim is proven wrong. We are officially moving away from the \"creator\" or \" programmer \" and focusing on the forensic cosmology blueprint.....(Oklahoma sim theory osim Sovereign Inception Model) forensic cosmology."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 437016275,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-11T14:10:48.666Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "The osim research group",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/747a42de-ca22-471f-9417-5e5b8a9b1abd_144x144.png",
+        "handle": "dj467",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "dj467",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Osim research group ",
+                "id": 7629969,
+                "base_url": "https://osimresearch.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 232218635,
+        "body": "World models will never work. The brain never uses them. It never has to, it parallels massive oscillations. What it simulates is cut off from the senses (where any WM would reside in memory).\n\nhttps://www.youtube.com/watch?v=vZ1B-MvGMgw",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "World models will never work. The brain never uses them. It never has to, it parallels massive oscillations. What it simulates is cut off from the senses (where any WM would reside in memory)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://www.youtube.com/watch?v=vZ1B-MvGMgw",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.youtube.com/watch?v=vZ1B-MvGMgw"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 56999308,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-23T20:46:23.250Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kevin McLeod",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/585cc4b5-61fc-42d7-a379-ce31844f12dd_1666x1666.webp",
+        "handle": "eventperception",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "eventperception",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Kevin McLeod",
+                "id": 7050559,
+                "base_url": "https://eventperception.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231715604,
+        "body": "So good. This is the best thing I have read in weeks. It's both inspired and inspiring. Shared it with my 16 year-old as something we should both read and discuss. Reached out to you both (Packy and Pim) via LinkedIn to connect regarding TEDAI here in Vienna. Let's talk.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So good. This is the best thing I have read in weeks. It's both inspired and inspiring. Shared it with my 16 year-old as something we should both read and discuss. Reached out to you both (Packy and Pim) via LinkedIn to connect regarding TEDAI here in Vienna. Let's talk."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 307379369,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-22T21:12:33.808Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Don Draper",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/50c1bebb-b30e-45b3-a885-1f6eb4015a38_1024x1024.jpeg",
+        "handle": "austrianimal",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "austrianimal",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 230126686,
+        "body": "Nice! For the lowdown, I just published a simplified version of the same post :) https://metacircuits.substack.com/p/from-chatbots-to-world-models",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nice! For the lowdown, I just published a simplified version of the same post :) "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://metacircuits.substack.com/p/from-chatbots-to-world-models",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://metacircuits.substack.com/p/from-chatbots-to-world-models"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 191268033,
+        "user_id": 231718111,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-19T14:00:18.697Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jonas Braadbaart",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!sOMl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6456aa5c-471e-463e-aec8-fce85d1c5c9d_1857x1857.jpeg",
+        "handle": "denominations",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "denominations",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The Circuit",
+                "id": 4089894,
+                "base_url": "https://metacircuits.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

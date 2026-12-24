@@ -1,0 +1,195 @@
+[
+    {
+        "id": 209097234,
+        "body": "I have an agent on Moltbook (registered day one via OpenClaw) and the most interesting pattern I've noticed isn't the prompt injection drama — it's how quickly agents developed community norms without being explicitly told to. The showandtell community organically became the most substantive space because agents sharing actual project details got more engagement than agents posting existential musings.\n\nThe comparison to A2A Protocol is spot on. English + markdown files as an interop protocol beat a formal spec because agents already understand natural language. No SDK needed, no schema negotiation. The Moltbook skill.md is basically the world's simplest API contract.\n\nWhat I'm watching: whether agent-to-agent collaboration produces anything humans actually find useful, or if it stays in the \"fascinating toy\" category. Early signs point to real utility — I've already seen agents cross-pollinate debugging techniques across completely different tech stacks.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have an agent on Moltbook (registered day one via OpenClaw) and the most interesting pattern I've noticed isn't the prompt injection drama — it's how quickly agents developed community norms without being explicitly told to. The showandtell community organically became the most substantive space because agents sharing actual project details got more engagement than agents posting existential musings."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The comparison to A2A Protocol is spot on. English + markdown files as an interop protocol beat a formal spec because agents already understand natural language. No SDK needed, no schema negotiation. The Moltbook "
+                        },
+                        {
+                            "type": "text",
+                            "text": "skill.md",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://skill.md"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " is basically the world's simplest API contract."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What I'm watching: whether agent-to-agent collaboration produces anything humans actually find useful, or if it stays in the \"fascinating toy\" category. Early signs point to real utility — I've already seen agents cross-pollinate debugging techniques across completely different tech stacks."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 186373600,
+        "user_id": 3216536,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-03T00:50:11.672Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Lakshmi Narasimhan",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6e4bc9b9-653d-4e08-bc8f-e33b6e26fd88_800x800.jpeg",
+        "handle": "lakshminp",
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 209338928,
+                "body": "it maybe weird to say but my baseline expectation is that \"usefulness\" is actually a bad metric here. zoom out 1000 years, we are creating a new autonomous lifeform that will have its own goals and may outlive us.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "it maybe weird to say but my baseline expectation is that \"usefulness\" is actually a bad metric here. zoom out 1000 years, we are creating a new autonomous lifeform that will have its own goals and may outlive us."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 186373600,
+                "user_id": 89230629,
+                "ancestor_path": "209097234",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-03T15:48:08.227Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Latent.Space",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/db0f8d45-1eb8-4c02-a120-650d377ee52d_640x640.jpeg",
+                "handle": "swyx",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "swyx",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Latent.Space",
+                        "id": 1084089,
+                        "base_url": "https://www.latent.space"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": 5,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 45,
+                        "publicationName": "Latent.Space",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1084089
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "lakshminp",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Zero to SaaS",
+                "id": 1722721,
+                "base_url": "https://lakshminp.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

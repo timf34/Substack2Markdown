@@ -1,0 +1,1745 @@
+[
+    {
+        "id": 229273357,
+        "body": "I'm struggling to understands how this jives with earlier advice you've given around being thoughtful about harnesses and access. \"Never put credentials in a LLM\" sounded real good in the video of yours I watched last night.\n\nI'm logged into just about everything in my browser all the time and here you're suggesting i could have these run in the background.\n\nI like the idea of least-privilege by design, so i can imagine setting up a restricted \"AI Agent\" user on various systems we have so a LLM could for example read our confluence docs but not just decide to delete them all in the spirit of 'cleaning things up' (I've certainly felt that urge.)\n\nJust having Claude have complete access to do anything I can do via a browser seems like a massive jump to the other end of the security scale, no? Am I missing something about how this extension actually limits what it can do beyond hoping it didn't forget my \"please don't\" in the prompt?\n\nThx for your thoughts, love your videos!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm struggling to understands how this jives with earlier advice you've given around being thoughtful about harnesses and access. \"Never put credentials in a LLM\" sounded real good in the video of yours I watched last night."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm logged into just about everything in my browser all the time and here you're suggesting i could have these run in the background."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I like the idea of least-privilege by design, so i can imagine setting up a restricted \"AI Agent\" user on various systems we have so a LLM could for example read our confluence docs but not just decide to delete them all in the spirit of 'cleaning things up' (I've certainly felt that urge.)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Just having Claude have complete access to do anything I can do via a browser seems like a massive jump to the other end of the security scale, no? Am I missing something about how this extension actually limits what it can do beyond hoping it didn't forget my \"please don't\" in the prompt?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thx for your thoughts, love your videos!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190796769,
+        "user_id": 59935958,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-17T19:12:24.464Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Franz Maruna",
+        "photo_url": null,
+        "handle": "franzmaruna",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 6
+        },
+        "reaction_count": 6,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "franzmaruna",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 229230984,
+        "body": "Not sure, guys, if you're facing the same error when I click on the prompt link, I get:\n\nApplication error: a server-side exception has occurred while loading promptkit.natebjones.com (see the server logs for more information).\n\nDigest: 2374823036",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Not sure, guys, if you're facing the same error when I click on the prompt link, I get:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Application error: a server-side exception has occurred while loading "
+                        },
+                        {
+                            "type": "text",
+                            "text": "promptkit.natebjones.com",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://promptkit.natebjones.com"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " (see the server logs for more information)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Digest: 2374823036"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190796769,
+        "user_id": 285389951,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-17T17:43:56.038Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "El Capitano",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+        "handle": "elcapitano0o",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 229276992,
+                "body": "links should be working now - thanks for the patience",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "links should be working now - thanks for the patience"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 190796769,
+                "user_id": 119476445,
+                "ancestor_path": "229230984",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-17T19:20:13.155Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [
+                    {
+                        "id": 229340179,
+                        "body": "Thanks for solving it☺️ I actually created my own alternative in the meantime but your prompts are amazing as always",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks for solving it☺️ I actually created my own alternative in the meantime but your prompts are amazing as always"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 190796769,
+                        "user_id": 285389951,
+                        "ancestor_path": "229230984.229276992",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-03-17T21:37:01.374Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "El Capitano",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+                        "handle": "elcapitano0o",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "elcapitano0o",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Otman Mechbal (El Capitano)",
+                                "id": 5057424,
+                                "base_url": "https://elcapitano0o.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": null,
+                        "score": 6,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    },
+                    {
+                        "id": 229293047,
+                        "body": "Works perfectly! THANKS Nate",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Works perfectly! THANKS Nate"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 190796769,
+                        "user_id": 73413097,
+                        "ancestor_path": "229230984.229276992",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-03-17T19:54:21.583Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Demian Valenzuela",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bd323a38-ec8e-4fa6-ac78-440dfae5bc98_1888x1888.png",
+                        "handle": "demianvalenzuela",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "demianvalenzuela",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Demian Valenzuela",
+                                "id": 3120408,
+                                "base_url": "https://demianvalenzuela.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 2,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 229269244,
+                "body": "working on this fix!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "working on this fix!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 190796769,
+                "user_id": 119476445,
+                "ancestor_path": "229230984",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-17T19:03:31.865Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "elcapitano0o",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Otman Mechbal (El Capitano)",
+                "id": 5057424,
+                "base_url": "https://elcapitano0o.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 4,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 229474226,
+        "body": "I had Claude research my March Madness picks and then use the Chrome extension to do all the selections and pick the number of points in the final game. \n\nOne step away from turning Claude into a degenerate gambler. 👀",
+        "body_json": {
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "type": "doc",
+            "content": [
+                {
+                    "content": [
+                        {
+                            "text": "I had Claude research my March Madness picks and then use the Chrome extension to do all the selections and pick the number of points in the final game. ",
+                            "type": "text"
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "One step away from turning Claude into a degenerate gambler. 👀"
+                        }
+                    ],
+                    "type": "paragraph"
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190796769,
+        "user_id": 92182201,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-18T04:02:15.934Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "The Geek in Review",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b1d44876-33c5-48b8-bf23-e1c5daa0502a_320x320.png",
+        "handle": "thegeekinreview",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 229609359,
+                "body": "This is amazing.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "This is amazing."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 190796769,
+                "user_id": 5900299,
+                "ancestor_path": "229474226",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-18T13:32:42.629Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "DevNode",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/2d08a0de-c3de-44ea-95a5-4d5c73053163_500x500.png",
+                "handle": "devnode",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "devnode",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "DevNode's Substack",
+                        "id": 7355280,
+                        "base_url": "https://cleverintelligence.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": null,
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "thegeekinreview",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The Geek in Review",
+                "id": 6770197,
+                "base_url": "https://thegeekinreview.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 229148064,
+        "body": "Oh wow, I love all of what you‘ve written Nate. But, using that for my daily work in the company I‘m employed, would kick me into the nuts in null time. Data privacy, legal obligations, 3rd-party vendor restrictions, intellectual property protection - all of that would be violated if I would go such way. All these proposals, which I definitely love for the ideas and outviews they show, would bring me quicker off the job than saying „I did it only to experiment“.\n\nThese approaches seem only feasible for anybody having no need for caring for the aforementioned details, or for someone not on a job involved into protectable intellectual assets. That leaves me with my self-hosted Ollama AI-models, and strongly anonymized plays with frontier models.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Oh wow, I love all of what you‘ve written Nate. But, using that for my daily work in the company I‘m employed, would kick me into the nuts in null time. Data privacy, legal obligations, 3rd-party vendor restrictions, intellectual property protection - all of that would be violated if I would go such way. All these proposals, which I definitely love for the ideas and outviews they show, would bring me quicker off the job than saying „I did it only to experiment“."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "These approaches seem only feasible for anybody having no need for caring for the aforementioned details, or for someone not on a job involved into protectable intellectual assets. That leaves me with my self-hosted Ollama AI-models, and strongly anonymized plays with frontier models."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190796769,
+        "user_id": 112263081,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-17T15:04:00.761Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Embedded Veteran",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3acbb9fc-3e38-4973-bd10-8d72545030b2_1024x1024.png",
+        "handle": "embeddedveteran",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 229211468,
+                "body": "Same. I'll be forced to set up a personal computer and run the Claude extension using only publicly available websites and information, then schlep the work product back into my corporate environment.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Same. I'll be forced to set up a personal computer and run the Claude extension using only publicly available websites and information, then schlep the work product back into my corporate environment."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 190796769,
+                "user_id": 172516499,
+                "ancestor_path": "229148064",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-17T17:05:05.744Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Ryan Bonner",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b9548c91-2614-4a9c-b58a-e60792578b68_96x96.png",
+                "handle": "rybothoughts",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "rybothoughts",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "embeddedveteran",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231812726,
+        "body": "His words make my brain hurt. Somebody please point me towards the basics bcuz I'm not even a beginner at this point. I think I'm still in the infant stage.",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "His words make my brain hurt. Somebody please point me towards the basics bcuz I'm not even a beginner at this point. I think I'm still in the infant stage."
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 190796769,
+        "user_id": 95563122,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-23T01:34:29.574Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Danea Rollins",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4e88a02a-5f53-480c-965d-c71d4dec17b1_96x96.jpeg",
+        "handle": "melaninmillionairess",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "melaninmillionairess",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Danea Rollins",
+                "id": 8366161,
+                "base_url": "https://melaninmillionairess.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231176212,
+        "body": "I'm very confused... I have the Claude extension for Chrome. I don't see a record or schedule button in it. Does that exist now?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm very confused... I have the Claude extension for Chrome. I don't see a record or schedule button in it. Does that exist now?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190796769,
+        "user_id": 19317549,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-21T17:28:31.799Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dave Gonzalez",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4433cf24-841c-4962-ac7c-a312541362d9_960x960.jpeg",
+        "handle": "davegonzalez517886",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "davegonzalez517886",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Dave Gonzalez",
+                "id": 7139154,
+                "base_url": "https://davegonzalez517886.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 230019578,
+        "body": "I wonder how these testers fight the 200k token limit with Claude in Chrome? I was making some MD summaries of web articles and it was running out of tokens and break after 20-30 pages or even less if they were long, and here we have examples of 900 files in Gdrive. I wonder if Claude was reading what's in files or organized based on names.\n\nOr maybe someone knows how to tackle the limit of 200k tokens I'd like to hear some commends.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I wonder how these testers fight the 200k token limit with Claude in Chrome? I was making some MD summaries of web articles and it was running out of tokens and break after 20-30 pages or even less if they were long, and here we have examples of 900 files in Gdrive. I wonder if Claude was reading what's in files or organized based on names."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Or maybe someone knows how to tackle the limit of 200k tokens I'd like to hear some commends."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190796769,
+        "user_id": 57401382,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-19T08:09:30.321Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Konstantin B",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5d2ab76d-b03c-446e-8717-ca0b90263e14_96x96.jpeg",
+        "handle": "kossb",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kossb",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 229520232,
+        "body": "wait: you say use this on trusted sites only. Fine. But then you say: don't use this on your bank account. What's the logic here? When I'm logged into my bank account, that is probably one of ny most trusted corners of the internet, so where do you see the risks?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "wait: you say use this on trusted sites only. Fine. But then you say: don't use this on your bank account. What's the logic here? When I'm logged into my bank account, that is probably one of ny most trusted corners of the internet, so where do you see the risks?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190796769,
+        "user_id": 171059542,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-18T08:17:51.832Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Chris",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6fc469ce-02e2-4525-b06a-6ba1812adc80_337x337.jpeg",
+        "handle": "criticalchris1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "criticalchris1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Critical Chris Chronicles",
+                "id": 2747914,
+                "base_url": "https://criticalx.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 229376991,
+        "body": "Wen encrypted VM and RAM, so I am not spied on with everything I do?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Wen encrypted VM and RAM, so I am not spied on with everything I do?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190796769,
+        "user_id": 152432419,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-17T23:06:04.872Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Diggi",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bfd52fd9-4308-4c19-b9a9-c435bb16c92f_2400x2400.jpeg",
+        "handle": "diggi3",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "diggi3",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Wholem",
+                "id": 246122,
+                "base_url": "https://wholem.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 229126523,
+        "body": "I’ve been using it to build my Wordpress website within hostsinger page by page. Takes a long time but I hate designing and rather focus on the strategy and it’s been great.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’ve been using it to build my Wordpress website within hostsinger page by page. Takes a long time but I hate designing and rather focus on the strategy and it’s been great."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190796769,
+        "user_id": 175514936,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-17T14:21:28.801Z",
+        "edited_at": "2026-03-17T14:21:57.357Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Coinz15",
+        "photo_url": null,
+        "handle": "coinz15",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "coinz15",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 229125319,
+        "body": "I have an issue with this. I have an issue because Claude cannot see non-google files via the Google Drive. So, how did you do this?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have an issue with this. I have an issue because Claude cannot see non-google files via the Google Drive. So, how did you do this?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190796769,
+        "user_id": 475185805,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-17T14:19:14.592Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David Gutowsky",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4ac9896e-f5c1-4118-9683-d70a1b6fc301_1080x851.png",
+        "handle": "davidgutowsky1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "davidgutowsky1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 229217258,
+        "body": null,
+        "body_json": null,
+        "publication_id": 1373231,
+        "post_id": 190796769,
+        "user_id": null,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": true,
+        "date": "2026-03-17T17:16:30.836Z",
+        "edited_at": null,
+        "status": "deleted",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": null,
+        "photo_url": null,
+        "handle": null,
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 229237261,
+                "body": "+1 seems like the server hosting these prompt files is down. Saw the same thing from another article when I tried to get the prompts",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "+1 seems like the server hosting these prompt files is down. Saw the same thing from another article when I tried to get the prompts"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 190796769,
+                "user_id": 3937573,
+                "ancestor_path": "229217258",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-17T17:56:45.033Z",
+                "edited_at": "2026-03-17T17:57:05.123Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Dave Rench McCauley",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/414cbbb8-8491-4bfc-9ff2-8e039f6d703b_144x144.png",
+                "handle": "daverenchmccauley422035",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 229277068,
+                        "body": "just pushed a fix - should be all good now",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "just pushed a fix - should be all good now"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 190796769,
+                        "user_id": 119476445,
+                        "ancestor_path": "229217258.229237261",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-03-17T19:20:21.481Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Nate",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                        "handle": "natesnewsletter",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "natesnewsletter",
+                        "metadata": {
+                            "is_author": true,
+                            "membership_state": null,
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Nate’s Substack",
+                                "id": 1373231,
+                                "base_url": "https://natesnewsletter.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": 10000,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": 10000,
+                            "subscriberTier": 1,
+                            "leaderboard": {
+                                "ranking": "paid",
+                                "rank": 2,
+                                "publicationName": "Nate’s Substack",
+                                "label": "Technology",
+                                "categoryId": "4",
+                                "publicationId": 1373231
+                            },
+                            "vip": false,
+                            "badge": {
+                                "type": "bestseller",
+                                "tier": 10000
+                            },
+                            "subscriber": null
+                        },
+                        "score": 5,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "daverenchmccauley422035",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Dave Rench McCauley",
+                        "id": 4268555,
+                        "base_url": "https://daverenchmccauley422035.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": true,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "score": 0,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

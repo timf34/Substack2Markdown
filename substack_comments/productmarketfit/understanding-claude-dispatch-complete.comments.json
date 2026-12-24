@@ -1,0 +1,393 @@
+[
+    {
+        "id": 232214444,
+        "body": "Hi guillermo.\n\nVery useful article.\n\nQuick point of clarification if I may\n\nI understand the following step and this allows a message to be sent from your phone to prompt an action on your desktop in cowork.\n\nStep 5: Pair Dispatch with your phone\n\nInside Cowork, open the Dispatch section, click “Get started,” and complete the pairing flow with the Claude mobile app. You will also need to grant the relevant permissions for local access.\n\n→ At that point, your phone becomes an interface into the same persistent Claude session running on your desktop.\n\nHowever; if you have set up a recurring task by invoking “/schedule” - have you not set this up in cowork anyway and therefore don’t need your phone to prompt an action on your desktop in cowork.\n\nOr have I missed the point on something?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi guillermo."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Very useful article."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Quick point of clarification if I may"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I understand the following step and this allows a message to be sent from your phone to prompt an action on your desktop in cowork."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Step 5: Pair Dispatch with your phone"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Inside Cowork, open the Dispatch section, click “Get started,” and complete the pairing flow with the Claude mobile app. You will also need to grant the relevant permissions for local access."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "→ At that point, your phone becomes an interface into the same persistent Claude session running on your desktop."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "However; if you have set up a recurring task by invoking “/schedule” - have you not set this up in cowork anyway and therefore don’t need your phone to prompt an action on your desktop in cowork."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Or have I missed the point on something?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 494303,
+        "post_id": 191844059,
+        "user_id": 332254507,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-23T20:37:24.650Z",
+        "edited_at": "2026-03-23T20:38:04.793Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Andy",
+        "photo_url": null,
+        "handle": "andy123423",
+        "reactor_names": [
+            "Guillermo Flor"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 232431626,
+                "body": "You’re right, I probably didn’t frame that clearly enough!\n\nAs you said, Dispatch is the trigger, while /schedule is automation. They don’t depend on each other.\n\nThe reason I included Step 6 right after Dispatch was to show the complete setup of the system and give a more complete workflow, where you’re covered end-to-end.\n\nThanks for the clarification!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "You’re right, I probably didn’t frame that clearly enough!"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "As you said, Dispatch is the trigger, while /schedule is automation. They don’t depend on each other."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The reason I included Step 6 right after Dispatch was to show the complete setup of the system and give a more complete workflow, where you’re covered end-to-end."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Thanks for the clarification!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 494303,
+                "post_id": 191844059,
+                "user_id": 48117658,
+                "ancestor_path": "232214444",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-24T08:35:07.395Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Guillermo Flor",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/82d37b92-10bc-4b85-b19b-c7e595cc9d35_1290x1290.jpeg",
+                "handle": "guillermoflor",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 232469423,
+                        "body": "Thanks for the clarification.\n\nWhat it does show is the power of using dispatch if you have not yet set up an automation - and how this can be triggered from your phone. I guess the caveat is that cowork/your pc needs to be turned on for the dispatch trigger to be effective",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks for the clarification."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "What it does show is the power of using dispatch if you have not yet set up an automation - and how this can be triggered from your phone. I guess the caveat is that cowork/your pc needs to be turned on for the dispatch trigger to be effective"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 494303,
+                        "post_id": 191844059,
+                        "user_id": 332254507,
+                        "ancestor_path": "232214444.232431626",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-03-24T11:17:22.829Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Andy",
+                        "photo_url": null,
+                        "handle": "andy123423",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "andy123423",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 5,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 5,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 103,
+                                            "b": 25,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 255,
+                                            "g": 103,
+                                            "b": 25,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "guillermoflor",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Product Market Fit",
+                        "id": 494303,
+                        "base_url": "https://www.productmarketfit.tech"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": null,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 7,
+                        "publicationName": "Product Market Fit",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 494303
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "andy123423",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 255,
+                            "g": 103,
+                            "b": 25,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 103,
+                            "b": 25,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

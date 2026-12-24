@@ -1,0 +1,242 @@
+[
+    {
+        "id": 233856805,
+        "body": "The \"personal agent OS\" framing is compelling — and the memory management layer is where this gets really interesting. What's your take on running long-context agents when KV cache costs are a bottleneck? Google's TurboQuant compression (16-bit to 3-bit, zero accuracy loss) changes the economics significantly for persistent agent state. The implications for products like Dreamer feel underappreciated right now.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The \"personal agent OS\" framing is compelling — and the memory management layer is where this gets really interesting. What's your take on running long-context agents when KV cache costs are a bottleneck? Google's TurboQuant compression (16-bit to 3-bit, zero accuracy loss) changes the economics significantly for persistent agent state. The implications for products like Dreamer feel underappreciated right now."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 191603783,
+        "user_id": 327963017,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-26T22:31:53.020Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Qarp",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1d282f27-5c14-4bf1-8244-06139915fa04_1024x1024.png",
+        "handle": "qarpinvestor",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "qarpinvestor",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Qarp Fund",
+                "id": 4483472,
+                "base_url": "https://www.qarpfund.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231262859,
+        "body": "\"Agent that builds agents\" is ambitious. What I've found building a personal agent system (8 months now) is that the hard part isn't the SDK or the tool layer. It's identity persistence. My agent has a memory file it maintains, personality preferences it's learned, correction history it references. That context makes it useful in a way that a fresh agent instance never is. Dreamer's approach of centralizing the stack makes sense for distribution, but I'm curious how they handle the personalization layer. A generic agent OS gives you capability. A personalized one gives you taste.\n\nDetails on how I built the identity/memory system: https://thoughts.jock.pl/p/wiz-ai-agent-self-improvement-architecture",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"Agent that builds agents\" is ambitious. What I've found building a personal agent system (8 months now) is that the hard part isn't the SDK or the tool layer. It's identity persistence. My agent has a memory file it maintains, personality preferences it's learned, correction history it references. That context makes it useful in a way that a fresh agent instance never is. Dreamer's approach of centralizing the stack makes sense for distribution, but I'm curious how they handle the personalization layer. A generic agent OS gives you capability. A personalized one gives you taste."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Details on how I built the identity/memory system: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://thoughts.jock.pl/p/wiz-ai-agent-self-improvement-architecture",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://thoughts.jock.pl/p/wiz-ai-agent-self-improvement-architecture"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 191603783,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-21T20:57:43.238Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 230899894,
+        "body": "You know you've reached peak agentic lifeformmaxxing when you dream about your agents and you wake up in a cold sweat b/c you thought that one of them stopped their loop prematurely.\n\nGawd, sick. :)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You know you've reached peak agentic lifeformmaxxing when you dream about your agents and you wake up in a cold sweat b/c you thought that one of them stopped their loop prematurely."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Gawd, sick. :)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 191603783,
+        "user_id": 54423,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-21T00:35:57.374Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "8Lee",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6992612f-3d11-4a2c-83c1-0518674db408_1024x1024.jpeg",
+        "handle": "8lee",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "8lee",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Onigiri",
+                "id": 7373375,
+                "base_url": "https://blog.yen.chat"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

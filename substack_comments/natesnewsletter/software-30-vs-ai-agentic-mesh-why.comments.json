@@ -1,0 +1,1886 @@
+[
+    {
+        "id": 128707046,
+        "body": "@nate, this resonates. We are seeing the same split you describe: builders finding real value out of partial autonomy, while boardrooms chase fully agentic architectures that buckle in production. At Clevyr, our acceleration comes from Karpathy’s generation-verification loop: clear natural-language prompts, instant AI output, rigorous human review, repeat. (We just didn't call it that so elegantly...) Quiet, repeatable wins outshine slide-deck moonshots every time.\n\nWe treat LLMs like high-powered coprocessors, astonishing at pattern synthesis yet unpredictable at edge-case reasoning. Every workflow ships with guardrails, telemetry, and a human checkpoint. It lets us deploy AI safely today instead of betting the farm on a mesh that is still mostly marketing art.\n\nSoftware 3.0 is not a future promise; it is already refactoring how we build and who gets to build. Thanks for grounding the conversation in working code, tight feedback loops, and honest constraints.\n\nAnd on a personal note, your videos are perfect, and I love reading the details later in the day when it calms down for me. thx",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "@nate, this resonates. We are seeing the same split you describe: builders finding real value out of partial autonomy, while boardrooms chase fully agentic architectures that buckle in production. At Clevyr, our acceleration comes from Karpathy’s generation-verification loop: clear natural-language prompts, instant AI output, rigorous human review, repeat. (We just didn't call it that so elegantly...) Quiet, repeatable wins outshine slide-deck moonshots every time."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We treat LLMs like high-powered coprocessors, astonishing at pattern synthesis yet unpredictable at edge-case reasoning. Every workflow ships with guardrails, telemetry, and a human checkpoint. It lets us deploy AI safely today instead of betting the farm on a mesh that is still mostly marketing art."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Software 3.0 is not a future promise; it is already refactoring how we build and who gets to build. Thanks for grounding the conversation in working code, tight feedback loops, and honest constraints."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And on a personal note, your videos are perfect, and I love reading the details later in the day when it calms down for me. thx"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 166546220,
+        "user_id": 14675075,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-23T20:40:23.208Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Matthew Williamson",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/454ea545-7e18-4267-89aa-6ceb87f59dfd_1286x1284.jpeg",
+        "handle": "matthewwilliamson657973",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 128772786,
+                "body": "glad the videos and articles combo is working for you! I love this example from Clevyr, makes a lot of sense and matches how I've seen actual AI work in practice in other engagements as well. It's all about letting LLMs do what they do best and sticking them in architectures where they can thrive.\n",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "glad the videos and articles combo is working for you! I love this example from Clevyr, makes a lot of sense and matches how I've seen actual AI work in practice in other engagements as well. It's all about letting LLMs do what they do best and sticking them in architectures where they can thrive."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 166546220,
+                "user_id": 119476445,
+                "ancestor_path": "128707046",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-06-24T00:49:16.378Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "matthewwilliamson657973",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Matthew Williamson",
+                "id": 3089457,
+                "base_url": "https://matthewwilliamson657973.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 128631451,
+        "body": "I couldn't agree more with the code 3.0 standpoint. For my corporate implementation, I've found that adopting what Andrej calls 'LLM deep wikis' has been a very successful strategy. While I haven't tested it for agentic systems yet, it's incredibly successful from a human implementation standpoint, essentially creating an 'expert' in a given narrow focus. This has allowed my teams to onboard new technologies significantly faster, because the LLM's contextual understanding and grasp of the overall 'vision' provide them with a deep, foundational understanding of the topic.\n\nThis aligns nicely with the general idea presented in a Google DeepMind paper on causal models last year, where they suggest that efforts to improve LLM robustness may benefit from incorporating mechanisms that enhance causal reasoning.\n\nFor reference, the paper is \"ROBUST AGENTS LEARN CAUSAL WORLD MODELS\".",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I couldn't agree more with the code 3.0 standpoint. For my corporate implementation, I've found that adopting what Andrej calls 'LLM deep wikis' has been a very successful strategy. While I haven't tested it for agentic systems yet, it's incredibly successful from a human implementation standpoint, essentially creating an 'expert' in a given narrow focus. This has allowed my teams to onboard new technologies significantly faster, because the LLM's contextual understanding and grasp of the overall 'vision' provide them with a deep, foundational understanding of the topic."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This aligns nicely with the general idea presented in a Google DeepMind paper on causal models last year, where they suggest that efforts to improve LLM robustness may benefit from incorporating mechanisms that enhance causal reasoning."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For reference, the paper is \"ROBUST AGENTS LEARN CAUSAL WORLD MODELS\"."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 166546220,
+        "user_id": 353872616,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-23T16:39:51.612Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Alex Fuller",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5c14d8a9-a7d2-421d-91b3-1128a8c221c3_600x600.jpeg",
+        "handle": "alexfuller8",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 128633068,
+                "body": "Thanks Alex, makes a lot of sense! Love getting the specifics here. Linking the paper so I remember it: https://arxiv.org/abs/2402.10877",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Thanks Alex, makes a lot of sense! Love getting the specifics here. Linking the paper so I remember it: "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "https://arxiv.org/abs/2402.10877",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://arxiv.org/abs/2402.10877"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 166546220,
+                "user_id": 119476445,
+                "ancestor_path": "128631451",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-06-23T16:45:01.416Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "alexfuller8",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 131082557,
+        "body": "Nice, consensus accepted ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nice, consensus accepted"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 166546220,
+        "user_id": 263002833,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-01T16:08:19.039Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Neim musa",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/21fbf65f-9c5e-4b6b-868e-6e68da76375c_144x144.png",
+        "handle": "neimmusa",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "neimmusa",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Neim’s Substack",
+                "id": 5511799,
+                "base_url": "https://neimmusa.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 130664059,
+        "body": "The term “Software 3.0” doesn’t work at board level. It’s vague, technically loaded, and not strategy-friendly. Boards don’t buy APIs, models, or architectural evolution, they buy narratives they can communicate to peers. That’s why firms like McKinsey and Gartner are racing to brand AI delivery frameworks the same way they branded “Agile” and “Digital Transformation”. These aren’t technical paradigms. They’re consulting strategies in disguise.\n\nIf we want boards to invest seriously in AI-native delivery models, we need a narrative that’s legible, repeatable, and defensible. I initially thought “AI Factory”, it's a bit coarse, but it comes close. But it needs more:\n\nWhere’s the value?\nWhat controls do we have?\nHow do our people govern the quality and output?\n\nYour Iron Man analogy is interesting, but I would evolve it. I'm thinking of an AI-native organisation as a supervised exoskeleton. English Natural language moves the limbs (goals, logic, policies), but under the surface, layers of AI components do the lifting—each one continually improving as models get better, but each requiring control, override, and auditing. The more critical the function, the deeper and more supervision we put in place.\n\nWe’re not talking about building a “new software model”. We’re talking about building a governable AI production line, a system where requirements are expressed in English LLM, tested internally, deployed as agents, and constantly monitored for bugs or compliance gaps. \nIf this resonates, what could it be called so the CEO can say over dinner, \"we've decided to adopt....\"? My first stab, \"simply. \"We've decided to implement Governed AI\"",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The term “Software 3.0” doesn’t work at board level. It’s vague, technically loaded, and not strategy-friendly. Boards don’t buy APIs, models, or architectural evolution, they buy narratives they can communicate to peers. That’s why firms like McKinsey and Gartner are racing to brand AI delivery frameworks the same way they branded “Agile” and “Digital Transformation”. These aren’t technical paradigms. They’re consulting strategies in disguise."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If we want boards to invest seriously in AI-native delivery models, we need a narrative that’s legible, repeatable, and defensible. I initially thought “AI Factory”, it's a bit coarse, but it comes close. But it needs more:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Where’s the value?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What controls do we have?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How do our people govern the quality and output?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your Iron Man analogy is interesting, but I would evolve it. I'm thinking of an AI-native organisation as a supervised exoskeleton. English Natural language moves the limbs (goals, logic, policies), but under the surface, layers of AI components do the lifting—each one continually improving as models get better, but each requiring control, override, and auditing. The more critical the function, the deeper and more supervision we put in place."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We’re not talking about building a “new software model”. We’re talking about building a governable AI production line, a system where requirements are expressed in English LLM, tested internally, deployed as agents, and constantly monitored for bugs or compliance gaps."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If this resonates, what could it be called so the CEO can say over dinner, \"we've decided to adopt....\"? My first stab, \"simply. \"We've decided to implement Governed AI\""
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 166546220,
+        "user_id": 359963664,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-30T09:46:13.266Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Terry Benge",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3ef8df28-1268-4209-affa-8b128101d8f4_564x564.png",
+        "handle": "terrybenge",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 130778375,
+                "body": "I think the issue isn’t really messaging, it’s distribution of that message. The CEOs I speak with outside Silicon Valley are looking for AI narrative (as you correctly call out), but they are very open to a Software 3.0 narrative (I know because I’ve walked through the bones of that narrative and they immediately get it). McKinsey has excellent distribution, so to a CEO looking for a narrative, they seem great at first glance!\n\nHaving seeing both narratives sell well, I don’t think McKinsey gets credit for just creating narrative and consulting when a correct technical vision can still be put into a perfectly digestible narrative. Especially when I’ve heard story after story of companies dumping out McKinsey AI work and having to restart—they’re accountable for the way way their technical perspective breeds misunderstanding.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I think the issue isn’t really messaging, it’s distribution of that message. The CEOs I speak with outside Silicon Valley are looking for AI narrative (as you correctly call out), but they are very open to a Software 3.0 narrative (I know because I’ve walked through the bones of that narrative and they immediately get it). McKinsey has excellent distribution, so to a CEO looking for a narrative, they seem great at first glance!"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Having seeing both narratives sell well, I don’t think McKinsey gets credit for just creating narrative and consulting when a correct technical vision can still be put into a perfectly digestible narrative. Especially when I’ve heard story after story of companies dumping out McKinsey AI work and having to restart—they’re accountable for the way way their technical perspective breeds misunderstanding."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 166546220,
+                "user_id": 119476445,
+                "ancestor_path": "130664059",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-06-30T17:13:52.381Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "terrybenge",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 128676611,
+        "body": "From my experience, human help at the design end at the beginning, as well as validating at the end",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "From my experience, human help at the design end at the beginning, as well as validating at the end"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 166546220,
+        "user_id": 1685287,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-23T19:00:58.375Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kenneth Tyler",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7be4ada2-f5eb-4d77-ab52-245e5c91ed88_216x288.jpeg",
+        "handle": "thetimethatremains",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "thetimethatremains",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "The Time That Remains",
+                "id": 2584816,
+                "base_url": "https://thetimethatremains.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 128597386,
+        "body": "Great post. I’m encouraged by the idea that the best systems, at least for the near future, will best serve businesses that have the personnel to verify and sometimes correct the output of our LLM. Automation is intended to benefit both the customer and the human agents because it does 80%, and sometimes even 99%, of the lifting it is intended to do or help with.\nWe are currently “crawling” towards a solution for our team and customers. In the face of every other company trying to spend as little time as possible being an effective service model (cutting time and people), we see the technology as helping us deliver on the promise of dedicating MORE time to a customer and covering the things that may matter more, but we could never get to them. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great post. I’m encouraged by the idea that the best systems, at least for the near future, will best serve businesses that have the personnel to verify and sometimes correct the output of our LLM. Automation is intended to benefit both the customer and the human agents because it does 80%, and sometimes even 99%, of the lifting it is intended to do or help with."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We are currently “crawling” towards a solution for our team and customers. In the face of every other company trying to spend as little time as possible being an effective service model (cutting time and people), we see the technology as helping us deliver on the promise of dedicating MORE time to a customer and covering the things that may matter more, but we could never get to them."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 166546220,
+        "user_id": 26590628,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-23T14:55:05.793Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Paul",
+        "photo_url": null,
+        "handle": "paul695080",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 128633410,
+                "body": "I like that frame and it fits with a lot of the successful patterns I see in AI use—essentially expanding time-on-station for what a business does best by giving employees longer/wider spans.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I like that frame and it fits with a lot of the successful patterns I see in AI use—essentially expanding time-on-station for what a business does best by giving employees longer/wider spans."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 166546220,
+                "user_id": 119476445,
+                "ancestor_path": "128597386",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-06-23T16:45:55.511Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "paul695080",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 128587086,
+        "body": "I loved karpathy’s presentation\n\nNow I need to go check out the other one 😳",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "I loved karpathy’s presentation",
+                            "type": "text"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Now I need to go check out the other one 😳"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 166546220,
+        "user_id": 1390626,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-23T14:24:47.254Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Saint Peguero",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/685ab155-740e-4ae5-b7e3-20b9afa0297c_646x646.jpeg",
+        "handle": "saintpeguero",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 128633671,
+                "body": "LOL it’s quite a read.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "LOL it’s quite a read."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 166546220,
+                "user_id": 119476445,
+                "ancestor_path": "128587086",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-06-23T16:46:36.882Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "saintpeguero",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Govcon Weekly",
+                "id": 8119636,
+                "base_url": "https://www.govconweekly.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 128581459,
+        "body": "How about treating Software 3.0 as the current reality while treating the \"agentic mesh\" as a vision for the future? There's nothing wrong with a vision as long as everyone is clear that a significant number of problems (context, identity, security, complexity, etc) still need solving. McKinsey can be blamed for selling a dream.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How about treating Software 3.0 as the current reality while treating the \"agentic mesh\" as a vision for the future? There's nothing wrong with a vision as long as everyone is clear that a significant number of problems (context, identity, security, complexity, etc) still need solving. McKinsey can be blamed for selling a dream."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 166546220,
+        "user_id": 180601888,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-23T14:07:34.804Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jurgen Appelo",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/39a53022-7f5b-4098-b626-c084dcd8d92a_1958x1958.jpeg",
+        "handle": "jurgenappelo",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 128634520,
+                "body": "The problem to me is that it's not even a particularly compelling vision. McKinsey is definitely selling a dream here, but the dream is...suspiciously like the existing process wrapped up in an agentic trenchcoat. It's not particularly disruptive or novel. And so I take issue both with their positioning (selling what isn't really buildable) and also with the paucity of vision (there is much more interesting thinking around the future of AI for business out there).",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The problem to me is that it's not even a particularly compelling vision. McKinsey is definitely selling a dream here, but the dream is...suspiciously like the existing process wrapped up in an agentic trenchcoat. It's not particularly disruptive or novel. And so I take issue both with their positioning (selling what isn't really buildable) and also with the paucity of vision (there is much more interesting thinking around the future of AI for business out there)."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 166546220,
+                "user_id": 119476445,
+                "ancestor_path": "128581459",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-06-23T16:48:57.785Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 128645930,
+                        "body": "Yeah, that's typical for McKinsey. Reminds me of their \"Helix model\" which was supposed to be completely different from a matrix structure but was actually the very same thing in all but the name. I destroyed that idea a few years ago.\nhttps://unfix.com/blog/lets-unfix-helix",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Yeah, that's typical for McKinsey. Reminds me of their \"Helix model\" which was supposed to be completely different from a matrix structure but was actually the very same thing in all but the name. I destroyed that idea a few years ago."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "https://unfix.com/blog/lets-unfix-helix",
+                                            "marks": [
+                                                {
+                                                    "type": "link",
+                                                    "attrs": {
+                                                        "href": "https://unfix.com/blog/lets-unfix-helix"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 166546220,
+                        "user_id": 180601888,
+                        "ancestor_path": "128581459.128634520",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-06-23T17:18:00.576Z",
+                        "edited_at": "2025-06-23T17:18:29.576Z",
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Jurgen Appelo",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/39a53022-7f5b-4098-b626-c084dcd8d92a_1958x1958.jpeg",
+                        "handle": "jurgenappelo",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "jurgenappelo",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "unsubscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "The Solo Chief",
+                                "id": 2960395,
+                                "base_url": "https://substack.jurgenappelo.com"
+                            }
+                        },
+                        "user_bestseller_tier": 100,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": 100,
+                            "subscriberTier": 10,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "bestseller",
+                                "tier": 100
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jurgenappelo",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "The Solo Chief",
+                "id": 2960395,
+                "base_url": "https://substack.jurgenappelo.com"
+            }
+        },
+        "user_bestseller_tier": 100,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": 100,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "bestseller",
+                "tier": 100
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 128562678,
+        "body": "Agentic Mesh sounds like a marketing buzzword. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Agentic Mesh sounds like a marketing buzzword."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 166546220,
+        "user_id": 164770931,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-23T13:06:17.994Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Alexander G. Fassbender",
+        "photo_url": null,
+        "handle": "alexandergfassbender",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "alexandergfassbender",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Alexander G. Fassbender",
+                "id": 6666004,
+                "base_url": "https://alexandergfassbender.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 129030895,
+        "body": "1. Nate, a fan and subscriber. Here, YT, and TT.\n2. As a former Goldman Sachs Partner, and founder of its Internet Equities Research, your message on the 'Grand Canyon' between the rapidly changing AI technologies and Boardrooms, resonates resoundingly.\n3. As someone who writes about AI more from the business/finance/investment/boardrooms perspective, at AI: Reset to Zero substack, I'm a fellow AI Analyst from the other end of the spectrum.\n4. AGREE that the gap is widening between the tech and the investors. Seeing it every day.\n5. Would be great to discuss live if you're interestd. Reachable at mpgoogATgmail.com and 917.940.3336. Michael Parekh\nMore at michaelparekh.substack.com/about\n\nThanks again for all your work on AI and getting the real messages out.\n\nmichael\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1. Nate, a fan and subscriber. Here, YT, and TT."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2. As a former Goldman Sachs Partner, and founder of its Internet Equities Research, your message on the 'Grand Canyon' between the rapidly changing AI technologies and Boardrooms, resonates resoundingly."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "3. As someone who writes about AI more from the business/finance/investment/boardrooms perspective, at AI: Reset to Zero substack, I'm a fellow AI Analyst from the other end of the spectrum."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "4. AGREE that the gap is widening between the tech and the investors. Seeing it every day."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "5. Would be great to discuss live if you're interestd. Reachable at "
+                        },
+                        {
+                            "type": "text",
+                            "text": "mpgoogATgmail.com",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://mpgoogatgmail.com"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " and 917.940.3336. Michael Parekh"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "More at "
+                        },
+                        {
+                            "type": "text",
+                            "text": "michaelparekh.substack.com/about",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://michaelparekh.substack.com/about"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks again for all your work on AI and getting the real messages out."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "michael"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 166546220,
+        "user_id": 37467,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-24T20:27:56.254Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Michael Parekh",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/608453d4-b43c-4981-929c-ac64bd59c50c_400x400.jpeg",
+        "handle": "michaelparekh",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "michaelparekh",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "AI: Reset to Zero",
+                "id": 684161,
+                "base_url": "https://michaelparekh.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 128848159,
+        "body": "If the goal is to apply the culture change you mentioned across all knowledge workers, it may be harder to achieve than the hypothetical automation of the entire customer success line. I say this because I’m not sure I see every knowledge worker thinking in terms of “software 3.0”, whereas people who have skills that product managers, software engineers, and system analysts traditionally have, possess a huge advantage in acquiring and applying these AI-augmentation skills. \n\nSo while all employees will need to become AI users, only some will go on to become AI “integrators” or “solution builders”. The bifurcated questions then become, what culture change will surface and foster integration/building skills in individuals who have them? And, what culture change will support future AI users in learning and embracing the solutions? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If the goal is to apply the culture change you mentioned across all knowledge workers, it may be harder to achieve than the hypothetical automation of the entire customer success line. I say this because I’m not sure I see every knowledge worker thinking in terms of “software 3.0”, whereas people who have skills that product managers, software engineers, and system analysts traditionally have, possess a huge advantage in acquiring and applying these AI-augmentation skills."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So while all employees will need to become AI users, only some will go on to become AI “integrators” or “solution builders”. The bifurcated questions then become, what culture change will surface and foster integration/building skills in individuals who have them? And, what culture change will support future AI users in learning and embracing the solutions?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 166546220,
+        "user_id": 130747798,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-24T09:25:06.432Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Bruna",
+        "photo_url": null,
+        "handle": "brunaweber",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "brunaweber",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 146516721,
+        "body": "I have very STRONG feelings about McKensey.  I will keep it to myself.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have very STRONG feelings about McKensey. I will keep it to myself."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 166546220,
+        "user_id": 11988376,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-08-18T03:22:57.077Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "James Allen",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/86d00e5d-c440-418a-a0a0-78f41158b7d8_144x144.png",
+        "handle": "jamesallen460700",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jamesallen460700",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

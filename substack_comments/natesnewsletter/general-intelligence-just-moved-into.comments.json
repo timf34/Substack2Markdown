@@ -1,0 +1,804 @@
+[
+    {
+        "id": 214169360,
+        "body": "What happened in the 2:09 time to the audio in the video?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What happened in the 2:09 time to the audio in the video?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 187553057,
+        "user_id": 21456643,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-13T20:10:42.844Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Joël Pittet",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9e5f6820-c8e4-4fe5-9f95-8730edf60a2f_144x144.png",
+        "handle": "joelpittet",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 6
+        },
+        "reaction_count": 6,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joelpittet",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 214153962,
+        "body": "Erm, how does Claude process a company's sensitive data without sending it to a cloud? \nIf some company can't use a cloud - not even on an enterprise plan those usually have reasonably data security rules - to store the files, most likely they would not be allowed by the same rules / regulations to use Claude (or any other LLM served thru an API). IIRC Claude Pro's terms aren't so clean, you would have to pay for the team or enterprise if you really handle any sensitive data.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Erm, how does Claude process a company's sensitive data without sending it to a cloud?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If some company can't use a cloud - not even on an enterprise plan those usually have reasonably data security rules - to store the files, most likely they would not be allowed by the same rules / regulations to use Claude (or any other LLM served thru an API). IIRC Claude Pro's terms aren't so clean, you would have to pay for the team or enterprise if you really handle any sensitive data."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 187553057,
+        "user_id": 440238777,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-13T19:33:53.639Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ákos",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/292f004a-ce7b-4f16-be69-155c3e94f6c7_144x144.png",
+        "handle": "kos1398817",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 214166630,
+                "body": "That’s correct. I can’t process my own professional data on Claude right now except under my BAA through Google and Azure which have quota problems.",
+                "body_json": {
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "That’s correct. I can’t process my own professional data on Claude right now except under my BAA through Google and Azure which have quota problems."
+                                }
+                            ]
+                        }
+                    ],
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "type": "doc"
+                },
+                "publication_id": 1373231,
+                "post_id": 187553057,
+                "user_id": 330595112,
+                "ancestor_path": "214153962",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-13T20:04:16.695Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Ben the Psychologist",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!74QB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f7beec1-6620-48a0-94ec-9e337edcb4ff_516x516.jpeg",
+                "handle": "benthepsychologist",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "benthepsychologist",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Ben the Psychologist",
+                        "id": 7081700,
+                        "base_url": "https://benthepsychologist.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kos1398817",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 214232634,
+        "body": "I built my own DCF, P/E and P/R model in just a few days using Claude & Next.js.... Still has a few hicups... But hey...  Brave new world. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I built my own DCF, P/E and P/R model in just a few days using Claude & Next.js.... Still has a few hicups... But hey... Brave new world."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 187553057,
+        "user_id": 30585345,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-13T22:53:18.627Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "TMoney",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b55218cd-258c-4ca1-bbc5-0910a3547ea8_4032x3024.jpeg",
+        "handle": "tmoney2025",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tmoney2025",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 214205423,
+        "body": "Literally just discovered this week that I could upload our corporate ppt template and create my decks with it.  Game changer. And the quality of docs it creates is so good!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Literally just discovered this week that I could upload our corporate ppt template and create my decks with it. Game changer. And the quality of docs it creates is so good!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 187553057,
+        "user_id": 194801218,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-13T21:42:14.828Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Cat Scannell",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/809987ef-9f8f-46b7-8688-887ab8a24fe1_1170x1170.png",
+        "handle": "catscan67",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "catscan67",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 215176415,
+        "body": "Nate :) you are great! but are you real or maybe an AI avatar with LLM connected?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate :) you are great! but are you real or maybe an AI avatar with LLM connected?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 187553057,
+        "user_id": 298229191,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-16T07:44:13.109Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mateusz Ordyk",
+        "photo_url": null,
+        "handle": "matchrome",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "matchrome",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 215001478,
+        "body": "As a CFO I am super excited about this, and the real missing piece for making this truly a game changer on the operating company side is when Cowork can drive the Excel plugin directly, and operate it within a project where there is a set of files and resources that it needs to reference. I fully expect this will get fixed in the next month or so.\n\nRight now just operating in the confines of a plugin chat interface is cool, but keeps it confined to somewhat lightweight applications or toy examples. Having the luxury of building something from a blank sheet virtually never happens in real life - what's needed is this capability to grapple with a complex set of existing messy and imperfect resources.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "As a CFO I am super excited about this, and the real missing piece for making this truly a game changer on the operating company side is when Cowork can drive the Excel plugin directly, and operate it within a project where there is a set of files and resources that it needs to reference. I fully expect this will get fixed in the next month or so."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Right now just operating in the confines of a plugin chat interface is cool, but keeps it confined to somewhat lightweight applications or toy examples. Having the luxury of building something from a blank sheet virtually never happens in real life - what's needed is this capability to grapple with a complex set of existing messy and imperfect resources."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 187553057,
+        "user_id": 3624607,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-15T20:51:50.965Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ben Suppe",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1a067ef6-b6fb-426b-90ab-7ff18f1d6375_144x144.png",
+        "handle": "snowcreature",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "snowcreature",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 214377182,
+        "body": "You built a credit crisis in how many prompts?  🤔 😂 ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "You built a credit crisis in how many prompts?  🤔 😂 ",
+                            "type": "text"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 187553057,
+        "user_id": 8800653,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-14T09:19:36.920Z",
+        "edited_at": "2026-02-14T09:20:28.433Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Cam M",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7db46102-b7af-45a7-bdbf-0db12669966f_896x896.png",
+        "handle": "cam259014",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cam259014",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Cam M",
+                "id": 4864417,
+                "base_url": "https://cam259014.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 214108353,
+        "body": "Claude code in excel is also extremely good in structuring text analysis, I was surprised how it could retrieve regulations, slice it, and make a full gap analysis versus a set of directives. Not sure I could achieve such a structured work with anything alse at the moment. It also translated it and provided the update recommendations ready to review and pack back into a new written document.",
+        "body_json": {
+            "content": [
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Claude code in excel is also extremely good in structuring text analysis, I was surprised how it could retrieve regulations, slice it, and make a full gap analysis versus a set of directives. Not sure I could achieve such a structured work with anything alse at the moment. It also translated it and provided the update recommendations ready to review and pack back into a new written document."
+                        }
+                    ],
+                    "type": "paragraph"
+                }
+            ],
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 187553057,
+        "user_id": 440033577,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-13T17:50:40.447Z",
+        "edited_at": "2026-02-13T17:55:02.080Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "mikael thomas",
+        "photo_url": null,
+        "handle": "aegeanenvisions",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "aegeanenvisions",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

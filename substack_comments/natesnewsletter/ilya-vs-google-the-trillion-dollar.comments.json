@@ -1,0 +1,771 @@
+[
+    {
+        "id": 183026833,
+        "body": "You write about \"current systems as \"\"amnesiacs with tools\"” - agents that can call APIs and take actions but retain little persistent, structured memory. The model runs, completes a task, forgets everything it learned\".\n\nI don't see this in spec-driven development. Today we have the file system as memory, and we can instruct the bots in our prompt to generate files (in markdown format) that capture a relevant summary of what they have found out so far, and use this in the next step.\n\nFor instance, I can ask it to list all components on a page that initiate a state transition, then list the state transitions, then list test definitions for each of these, and then generate the tests themselves. I not only help the bots to remember what they did and work systematically, I can verify their work by looking at these lists (in files).",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You write about \"current systems as \"\"amnesiacs with tools\"” - agents that can call APIs and take actions but retain little persistent, structured memory. The model runs, completes a task, forgets everything it learned\"."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I don't see this in spec-driven development. Today we have the file system as memory, and we can instruct the bots in our prompt to generate files (in markdown format) that capture a relevant summary of what they have found out so far, and use this in the next step."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For instance, I can ask it to list all components on a page that initiate a state transition, then list the state transitions, then list test definitions for each of these, and then generate the tests themselves. I not only help the bots to remember what they did and work systematically, I can verify their work by looking at these lists (in files)."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 180278324,
+        "user_id": 19664848,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-01T15:39:22.524Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Marc Schluper",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+        "handle": "marc97229",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 183067924,
+                "body": "See https://www.youtube.com/watch?v=XwhwO5Yzg1w",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "See "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "https://www.youtube.com/watch?v=XwhwO5Yzg1w",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://www.youtube.com/watch?v=XwhwO5Yzg1w"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 180278324,
+                "user_id": 19664848,
+                "ancestor_path": "183026833",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-01T17:34:45.301Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Marc Schluper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+                "handle": "marc97229",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "marc97229",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Marc Schluper",
+                        "id": 7934609,
+                        "base_url": "https://marc97229.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 183088360,
+                "body": "So in spec-driven development we would not have a prompt like *Adaptive v2* \n\nInstead, we'd have well-defined artifacts persisted in wel-defined formats.\n\nOur process definition would prescribe to start a new user story implementation with analyzing whether it conflicts with all previous artifacts: user stories, generated intermediate artifacts, generated code, generated tests, generated tutorials/user training,\n\nrather than collecting this all to paste in a prompt.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "So in spec-driven development we would not have a prompt like *Adaptive v2*"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Instead, we'd have well-defined artifacts persisted in wel-defined formats."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Our process definition would prescribe to start a new user story implementation with analyzing whether it conflicts with all previous artifacts: user stories, generated intermediate artifacts, generated code, generated tests, generated tutorials/user training,"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "rather than collecting this all to paste in a prompt."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 180278324,
+                "user_id": 19664848,
+                "ancestor_path": "183026833",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-01T18:32:27.964Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Marc Schluper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+                "handle": "marc97229",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "marc97229",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Marc Schluper",
+                        "id": 7934609,
+                        "base_url": "https://marc97229.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "marc97229",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Marc Schluper",
+                "id": 7934609,
+                "base_url": "https://marc97229.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 183244354,
+        "body": "I would push back slightly and argue that Google is not betting it all on pre-training and RL post-training. Demis Hassabis has consistently stated, and recently affirmed at Gemini 3 launch, that a handful more breakthroughs are needed before AGI. \n\nGoogle / DM is also the only lab visibly investing in a variety of non-LLM work (after Meta dismissed the FAIR division and YLC), including AlphaFold, world models, nested learning, Titan architecture, and so on. \n\nThe main difference is that Ilya wants to go straight to AGI / continual learning, whereas Google is happy to make a healthy buck along the way with “checkpoints” releases, such as Gemini 3. Google has every economic and product incentive to squeeze the juice from scaling pre- and post-training from Transformer LLMs and their various architecture optimizations. They did state they see “no walls in sight”, but that’s a commentary on how much further we can get with the current paradigm, not a belief that the current paradigm will get us to AGI. \n\nI’m more personally worried about OpenAI and Anthropic betting it all on scaling. They do not seem to have any other fallbacks or secretive stuff brewing in the background, as Google does. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I would push back slightly and argue that Google is not betting it all on pre-training and RL post-training. Demis Hassabis has consistently stated, and recently affirmed at Gemini 3 launch, that a handful more breakthroughs are needed before AGI."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Google / DM is also the only lab visibly investing in a variety of non-LLM work (after Meta dismissed the FAIR division and YLC), including AlphaFold, world models, nested learning, Titan architecture, and so on."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The main difference is that Ilya wants to go straight to AGI / continual learning, whereas Google is happy to make a healthy buck along the way with “checkpoints” releases, such as Gemini 3. Google has every economic and product incentive to squeeze the juice from scaling pre- and post-training from Transformer LLMs and their various architecture optimizations. They did state they see “no walls in sight”, but that’s a commentary on how much further we can get with the current paradigm, not a belief that the current paradigm will get us to AGI."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’m more personally worried about OpenAI and Anthropic betting it all on scaling. They do not seem to have any other fallbacks or secretive stuff brewing in the background, as Google does."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 180278324,
+        "user_id": 470634,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-02T03:31:50.415Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Leo C",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/33baa294-dd8b-4ab7-acdc-5b3a17e9971c_2320x3088.jpeg",
+        "handle": "leoch12",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "leoch12",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Leo C",
+                "id": 6888530,
+                "base_url": "https://leoch12.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 184026696,
+        "body": "I watched the entire Ilya Podcast yesterday. I think couple of things that stood out were things that I have faced myself while vibe coding. Especially the \"you are right I should fix the bug\". Although the latest models have become better at it. The concept of the models also having a value system like us is also something that I have thought of before, especially the Continuos learning part.  ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I watched the entire Ilya Podcast yesterday. I think couple of things that stood out were things that I have faced myself while vibe coding. Especially the \"you are right I should fix the bug\". Although the latest models have become better at it. The concept of the models also having a value system like us is also something that I have thought of before, especially the Continuos learning part."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 180278324,
+        "user_id": 124576697,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-04T05:31:45.264Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "theedgeworks",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1e224ff9-6f44-4a19-b8b5-6bdce9302df1_1206x1206.jpeg",
+        "handle": "theedgeworks",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "theedgeworks",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "theedgeworks",
+                "id": 6181882,
+                "base_url": "https://ravichillerega.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 183823227,
+        "body": "I watched the entire Ilya | Dwarkesh interview last night, which helped me tremendously to follow your analysis. I strongly agree with your summary, and I appreciate that you reminded us of the significant value of the AI we have today, and that we are coming out of the trough of disillusionment on schedule with adjusted expectations.\n\nAs a side note, I wonder if Google thinks scaling isn't done because they are devising a plan to harvest their years of users' search data, which must be massive, and thereby add a large corpus of previously unseen data to Gemini. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I watched the entire Ilya | Dwarkesh interview last night, which helped me tremendously to follow your analysis. I strongly agree with your summary, and I appreciate that you reminded us of the significant value of the AI we have today, and that we are coming out of the trough of disillusionment on schedule with adjusted expectations."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "As a side note, I wonder if Google thinks scaling isn't done because they are devising a plan to harvest their years of users' search data, which must be massive, and thereby add a large corpus of previously unseen data to Gemini."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 180278324,
+        "user_id": 46129040,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-03T17:49:25.587Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Craig Calder",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35c28a91-f21f-4057-8eaa-b394f8dbb424_2749x2749.jpeg",
+        "handle": "craigcalder",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "craigcalder",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Craig’s Substack",
+                "id": 1253059,
+                "base_url": "https://craigcalder.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 183218514,
+        "body": "Great article as usual Nate.\n\nOne point I'd like to challenge. The analogy of a teenager learning to drive in 10 hours is off by a few orders of magnitude. It takes roughly ~140000 hours to learn to drive. From day we're born we're learning to navigate a complex 3D world with physical forces at play. The actual driving part might be substantially shorter, I've seen 10-year-olds driving - but I sense the value function that projects into the future takes much longer to align.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great article as usual Nate."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "One point I'd like to challenge. The analogy of a teenager learning to drive in 10 hours is off by a few orders of magnitude. It takes roughly ~140000 hours to learn to drive. From day we're born we're learning to navigate a complex 3D world with physical forces at play. The actual driving part might be substantially shorter, I've seen 10-year-olds driving - but I sense the value function that projects into the future takes much longer to align."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 180278324,
+        "user_id": 6518450,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-02T01:44:46.272Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "antdou",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0731d06b-af3b-4aa3-97f4-3f3eacdf7f8e_3024x3024.jpeg",
+        "handle": "antdou",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "antdou",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "antdou",
+                "id": 6233812,
+                "base_url": "https://antdou.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

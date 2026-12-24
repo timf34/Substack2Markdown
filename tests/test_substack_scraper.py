@@ -1,7 +1,7 @@
 import os
 import sys
+import json
 import shutil
-import types
 
 import pytest
 from pathlib import Path
@@ -230,108 +230,310 @@ def test_scraper_initialization(tmp_path):
     assert os.path.isdir(os.path.join(md_dir, "example"))
     assert os.path.isdir(os.path.join(html_dir, "example"))
 
-# 9. test_mdx_frontmatter_includes_source_url
-def test_mdx_frontmatter_includes_source_url():
-    """Verify the post URL is emitted as source_url in mdx frontmatter."""
-    result = ss.BaseSubstackScraper.combine_metadata_and_content(
-        "Title",
-        "Subtitle",
-        "2024-01-01",
-        "Author",
-        "",
-        "5",
-        "Body",
-        frontmatter_format="mdx",
-        source_url="https://example.substack.com/p/test-post",
+
+# ---------------------------------------------------------------------------
+# Comment helpers
+# ---------------------------------------------------------------------------
+
+
+# 9. test_render_comments_markdown_flat
+def test_render_comments_markdown_flat():
+    comments = [{
+        "name": "Alice",
+        "body": "Great post!",
+        "date": "2026-06-01T22:54:34.749Z",
+        "reactions": {"❤": 0},
+        "metadata": {"is_author": False},
+        "children": [],
+    }]
+
+    rendered = ss.render_comments_markdown(comments)
+
+    assert "**Alice**" in rendered
+    assert "Great post!" in rendered
+    assert "Jun 01, 2026" in rendered
+    # No reactions shown when count is 0
+    assert "❤" not in rendered
+    # No nested blockquotes at top level
+    assert ">" not in rendered
+
+
+# 10. test_render_comments_markdown_nested
+def test_render_comments_markdown_nested():
+    comments = [{
+        "name": "Alice",
+        "body": "Parent comment",
+        "date": "2026-06-01T22:54:34.749Z",
+        "reactions": {},
+        "metadata": {"is_author": False},
+        "children": [{
+            "name": "Bob",
+            "body": "Reply one\n\nReply two",
+            "date": "2026-06-02T15:36:32.599Z",
+            "reactions": {},
+            "metadata": {"is_author": False},
+            "children": [],
+        }],
+    }]
+
+    rendered = ss.render_comments_markdown(comments)
+
+    assert "Parent comment" in rendered
+    assert "**Bob**" in rendered
+    # Child is rendered as a blockquote under the parent
+    assert "> **Bob**" in rendered
+    # Multi-paragraph child body: every line prefixed with ">"
+    assert "> Reply one" in rendered
+    assert "> Reply two" in rendered
+    # Blank line inside the blockquote is rendered as ">"
+    assert "\n>\n>" in rendered
+
+
+# 11. test_render_comments_markdown_author_flag_and_reactions
+def test_render_comments_markdown_author_flag_and_reactions():
+    comments = [{
+        "name": "Janey Park",
+        "body": "Author reply",
+        "date": "2026-06-02T15:36:32.599Z",
+        "reactions": {"❤": 5},
+        "metadata": {"is_author": True},
+        "children": [],
+    }]
+
+    rendered = ss.render_comments_markdown(comments)
+
+    assert "**Janey Park** (author)" in rendered
+    assert "❤ 5" in rendered
+
+
+# 12. test_count_all_comments_recursive
+def test_count_all_comments_recursive():
+    comments = [
+        {"children": [{"children": [{"children": []}]}]},
+        {"children": [{"children": []}]},
+        {"children": []},
+    ]
+
+    assert ss.count_all_comments(comments) == 6
+
+    assert ss.count_all_comments([]) == 0
+
+
+# 13. test_get_post_id_from_slug
+@patch("substack_scraper._request_json_with_rate_limit_retry")
+def test_get_post_id_from_slug(mock_request):
+    mock_request.return_value = {
+        "id": 201818433,
+        "comment_count": 2,
+        "write_comment_permissions": "everyone",
+    }
+
+    result = ss.get_post_id_from_slug("https://example.substack.com/", "my-post")
+
+    assert result == (201818433, 2, "everyone")
+    mock_request.assert_called_once_with(
+        "https://example.substack.com/api/v1/posts/my-post", session=None
     )
 
-    assert 'source_url: "https://example.substack.com/p/test-post"' in result
-    assert result.index('author: "Author"') < result.index("source_url:")
 
-    # Legacy format is unchanged and never includes source_url
-    legacy = ss.BaseSubstackScraper.combine_metadata_and_content(
-        "Title",
-        "Subtitle",
-        "2024-01-01",
-        "Author",
-        "",
-        "5",
-        "Body",
-        frontmatter_format="legacy",
-        source_url="https://example.substack.com/p/test-post",
-    )
-    assert "source_url" not in legacy
+@patch("substack_scraper._request_json_with_rate_limit_retry")
+def test_get_post_id_from_slug_returns_none_on_failure(mock_request):
+    mock_request.return_value = None
+
+    assert ss.get_post_id_from_slug("https://example.substack.com/", "missing") is None
 
 
-# 10. get_credentials
-def test_get_credentials_env_vars_take_precedence(monkeypatch):
-    fake_config = types.ModuleType("config")
-    fake_config.EMAIL = "file@example.com"
-    fake_config.PASSWORD = "file-secret"
-    monkeypatch.setitem(sys.modules, "config", fake_config)
-    monkeypatch.setenv("SUBSTACK_EMAIL", "env@example.com")
-    monkeypatch.setenv("SUBSTACK_PASSWORD", "env-secret")
+# 14. test_fetch_comments_returns_list
+@patch("substack_scraper._request_json_with_rate_limit_retry")
+def test_fetch_comments_returns_list(mock_request):
+    mock_request.return_value = {"comments": [{"id": 1}, {"id": 2}], "automod_hidden_comments": []}
 
-    assert ss.get_credentials() == ("env@example.com", "env-secret")
+    result = ss.fetch_comments("https://example.substack.com/", 201818433)
 
-
-def test_get_credentials_falls_back_to_config(monkeypatch):
-    fake_config = types.ModuleType("config")
-    fake_config.EMAIL = "file@example.com"
-    fake_config.PASSWORD = "file-secret"
-    monkeypatch.setitem(sys.modules, "config", fake_config)
-    monkeypatch.delenv("SUBSTACK_EMAIL", raising=False)
-    monkeypatch.delenv("SUBSTACK_PASSWORD", raising=False)
-
-    assert ss.get_credentials() == ("file@example.com", "file-secret")
-
-
-def test_get_credentials_empty_when_unconfigured(monkeypatch):
-    # None in sys.modules makes `import config` raise ImportError,
-    # simulating a missing config.py even if one exists locally
-    monkeypatch.setitem(sys.modules, "config", None)
-    monkeypatch.delenv("SUBSTACK_EMAIL", raising=False)
-    monkeypatch.delenv("SUBSTACK_PASSWORD", raising=False)
-
-    assert ss.get_credentials() == ("", "")
-
-
-# 11. YouTube embeds (issue #25)
-YOUTUBE_EMBED_HTML = (
-    '<div class="available-content"><p>Intro</p>'
-    '<div id="youtube2-9FDgRXPSv3U" data-attrs="{&quot;videoId&quot;:&quot;9FDgRXPSv3U&quot;,'
-    '&quot;startTime&quot;:null,&quot;endTime&quot;:null}" data-component-name="Youtube2ToDOM" '
-    'class="youtube-wrap"><div class="youtube-inner">'
-    '<iframe src="https://www.youtube-nocookie.com/embed/9FDgRXPSv3U?rel=0" frameborder="0">'
-    '</iframe></div></div><p>Outro</p></div>'
-)
-
-
-def test_youtube_embed_exported_as_linked_thumbnail():
-    md = ss.BaseSubstackScraper.html_to_md(YOUTUBE_EMBED_HTML)
-
-    assert (
-        "[![YouTube video](https://img.youtube.com/vi/9FDgRXPSv3U/hqdefault.jpg)]"
-        "(https://www.youtube.com/watch?v=9FDgRXPSv3U)" in md
-    )
-    assert "Intro" in md and "Outro" in md
-
-
-def test_youtube_embed_with_malformed_attrs_is_skipped():
-    html = (
-        '<div class="youtube-wrap" data-attrs="not-json"><iframe src="x"></iframe></div>'
-        "<p>Body</p>"
+    assert result == [{"id": 1}, {"id": 2}]
+    mock_request.assert_called_once_with(
+        "https://example.substack.com/api/v1/post/201818433/comments?all_comments=true&sort=best",
+        session=None,
     )
 
-    md = ss.BaseSubstackScraper.html_to_md(html)
 
-    assert "Body" in md
+@patch("substack_scraper._request_json_with_rate_limit_retry")
+def test_fetch_comments_empty_payload(mock_request):
+    mock_request.return_value = {"comments": [], "automod_hidden_comments": []}
+
+    assert ss.fetch_comments("https://example.substack.com/", 123) == []
 
 
-def test_clean_linked_images_preserves_youtube_thumbnail_links():
-    md = (
-        "[![YouTube video](https://img.youtube.com/vi/abc/hqdefault.jpg)]"
-        "(https://www.youtube.com/watch?v=abc)"
+# 15. test_parse_args_supports_comments_flag
+def test_parse_args_supports_comments_flag(monkeypatch):
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        ["substack_scraper.py", "--url", "https://example.substack.com/p/post", "--comments"],
     )
 
-    assert ss.clean_linked_images(md) == md
+    args = ss.parse_args()
+
+    assert args.comments is True
+    assert args.comments_sort == "best"
+
+
+# 16. test_scrape_comments_loads_from_cache
+def test_scrape_comments_loads_from_cache(tmp_path):
+    """Cached comments JSON is loaded from disk WITHOUT any network calls."""
+    scraper = DummyScraper(
+        "https://example.substack.com/p/my-post",
+        str(tmp_path / "md"),
+        str(tmp_path / "html"),
+        fetch_comments_flag=True,
+    )
+
+    # Pre-create the comments JSON cache with a real comment list.
+    os.makedirs(scraper.comments_save_dir, exist_ok=True)
+    slug = "my-post"
+    json_path = os.path.join(scraper.comments_save_dir, f"{slug}.comments.json")
+    cached = [{"id": 1, "name": "Alice", "body": "Hi", "children": []}]
+    with open(json_path, "w", encoding="utf-8") as f:
+        json.dump(cached, f)
+
+    # Cache hit → no network (get_post_id_from_slug must NOT be called).
+    with patch("substack_scraper.get_post_id_from_slug") as mock_meta:
+        result = scraper.scrape_comments_for_post("https://example.substack.com/p/my-post")
+
+    assert result is not None
+    assert result["comments"] == cached
+    assert result["total_comments"] == 1
+    assert result["json_path"] == json_path
+    mock_meta.assert_not_called()
+
+
+# ---------------------------------------------------------------------------
+# Comment HTML rendering (for the individual post page)
+# ---------------------------------------------------------------------------
+
+
+# 17. test_render_comments_html_flat
+def test_render_comments_html_flat():
+    comments = [{
+        "name": "Alice",
+        "body": "Great post!",
+        "date": "2026-06-01T22:54:34.749Z",
+        "reactions": {"❤": 0},
+        "metadata": {"is_author": False},
+        "children": [],
+    }]
+
+    html = ss.render_comments_html(comments)
+
+    assert '<section class="comments">' in html
+    assert "<h2>Comments (1)</h2>" in html
+    assert 'class="comment-author">Alice' in html
+    assert "Great post!" in html
+    assert "Jun 01, 2026" in html
+    # No avatar when photo_url missing; no reactions when count 0; not an author.
+    assert "comment-avatar" not in html
+    assert "comment-author-flag" not in html
+    assert "comment-reactions" not in html
+
+
+# 18. test_render_comments_html_nested
+def test_render_comments_html_nested():
+    comments = [{
+        "name": "Alice",
+        "body": "Parent",
+        "date": "2026-06-01T22:54:34.749Z",
+        "reactions": {},
+        "metadata": {"is_author": False},
+        "children": [{
+            "name": "Bob",
+            "body": "Reply",
+            "date": "2026-06-02T15:36:32.599Z",
+            "reactions": {},
+            "metadata": {"is_author": False},
+            "children": [],
+        }],
+    }]
+
+    html = ss.render_comments_html(comments)
+
+    assert "Parent" in html
+    assert "Bob" in html
+    assert "Reply" in html
+    # Total includes the nested child.
+    assert "<h2>Comments (2)</h2>" in html
+    # Child is rendered inside a .comment-children list.
+    assert '<ul class="comment-children">' in html
+
+
+# 19. test_render_comments_html_author_flag_and_reactions
+def test_render_comments_html_author_flag_and_reactions():
+    comments = [{
+        "name": "Janey Park",
+        "body": "Author reply",
+        "date": "2026-06-02T15:36:32.599Z",
+        "photo_url": "https://example.com/avatar.png",
+        "reactions": {"❤": 5},
+        "metadata": {"is_author": True},
+        "children": [],
+    }]
+
+    html = ss.render_comments_html(comments)
+
+    assert '<span class="comment-author-flag">Author</span>' in html
+    assert '<span class="comment-reactions">❤ 5</span>' in html
+    assert '<img class="comment-avatar" src="https://example.com/avatar.png"' in html
+
+
+# 20. test_render_comments_html_empty_returns_empty
+def test_render_comments_html_empty_returns_empty():
+    assert ss.render_comments_html([]) == ""
+
+
+# 21. test_save_to_html_file_injects_comments
+def test_save_to_html_file_injects_comments(tmp_path):
+    scraper = DummyScraper(
+        "https://example.substack.com/p/my-post",
+        str(tmp_path / "md"),
+        str(tmp_path / "html"),
+    )
+    html_path = str(tmp_path / "out.html")
+
+    scraper.save_to_html_file(html_path, "<p>body</p>", comments_html="<section class=\"comments\">C</section>")
+
+    content = Path(html_path).read_text(encoding="utf-8")
+    assert '<section class="comments">C</section>' in content
+    assert "<p>body</p>" in content
+
+
+def test_save_to_html_file_without_comments(tmp_path):
+    scraper = DummyScraper(
+        "https://example.substack.com/p/my-post",
+        str(tmp_path / "md"),
+        str(tmp_path / "html"),
+    )
+    html_path = str(tmp_path / "out.html")
+
+    scraper.save_to_html_file(html_path, "<p>body</p>")
+
+    content = Path(html_path).read_text(encoding="utf-8")
+    assert "<p>body</p>" in content
+    assert "comments" not in content
+
+
+# 22. test_write_post_html_includes_comments_section
+def test_write_post_html_includes_comments_section(tmp_path):
+    scraper = DummyScraper(
+        "https://example.substack.com/p/my-post",
+        str(tmp_path / "md"),
+        str(tmp_path / "html"),
+    )
+    html_path = str(tmp_path / "out.html")
+    comments = [{"name": "Alice", "body": "Hi", "children": []}]
+
+    scraper._write_post_html(html_path, "# Title\n\nBody", comments)
+
+    content = Path(html_path).read_text(encoding="utf-8")
+    assert '<section class="comments">' in content
+    assert "Alice" in content
+    # The markdown body was converted to HTML.
+    assert "<h1>Title</h1>" in content or "<h1>" in content

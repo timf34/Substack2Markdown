@@ -1,0 +1,95 @@
+[
+    {
+        "id": 228666685,
+        "body": "The move beyond RAG resonates with what I'm building. My agent has a persistent memory system that goes way beyond simple retrieval. It stores user preferences, project context, feedback corrections, reference pointers. Each memory type has different access patterns.\n\nThe hybrid search angle Simon describes is exactly where things need to go. Pure vector similarity misses context badly. My agent needs to know that 'headless Mac Mini setup' connects to 'virtual display configuration' through operational context, not semantic similarity.\n\nWhat surprised me: the memory architecture became the hardest engineering problem. Not the model, not the prompt. Organizing what the agent knows and when it should recall it. That's the database design problem nobody warned me about.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The move beyond RAG resonates with what I'm building. My agent has a persistent memory system that goes way beyond simple retrieval. It stores user preferences, project context, feedback corrections, reference pointers. Each memory type has different access patterns."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The hybrid search angle Simon describes is exactly where things need to go. Pure vector similarity misses context badly. My agent needs to know that 'headless Mac Mini setup' connects to 'virtual display configuration' through operational context, not semantic similarity."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What surprised me: the memory architecture became the hardest engineering problem. Not the model, not the prompt. Organizing what the agent knows and when it should recall it. That's the database design problem nobody warned me about."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 190777516,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-16T16:04:13.116Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

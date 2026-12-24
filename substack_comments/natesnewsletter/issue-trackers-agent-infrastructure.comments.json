@@ -1,0 +1,1682 @@
+[
+    {
+        "id": 252766985,
+        "body": "Nate—this is one of the clearest articulations I’ve seen of what’s actually happening beneath the “agent hype.”\n\nIMO: The point about issue trackers isn’t really about Jira or Linear—it’s about the accidental discovery that durable, structured coordination systems are the only environments agents can reliably operate within. The five properties you outline (state, transitions, ownership, verbs, history) aren’t features—they’re prerequisites for non-trivial autonomy.\n\nWhere I think this gets even more interesting is one layer up.\n\nThese systems solve coordination. They make work legible, persistent, and actionable. But they don’t fully solve authority.\n\nA ticket can be perfectly structured and still:\n\n- represent the wrong interpretation of reality\n\n- encode stale or conflicting intent\n\n- trigger actions that are syntactically valid but contextually incorrect\n\nIn other words, structure makes agents operational. It doesn’t necessarily make them \"trustworthy\".\n\nWhat seems to be emerging is a second layer—less visible than MCP servers or agent frameworks—that sits above these systems and governs:\n\n- what the underlying state is allowed to mean\n\n- which transitions are semantically valid (not just structurally valid)\n\n- whether a proposed action should be allowed to execute at all\n\n- how that decision can be audited, replayed, and defended later\n\nIf issue trackers (and CRMs, ERPs, etc.) are becoming the control plane for coordination, then this layer becomes the control plane for authority.\n\nMy guess is the next phase of the stack isn’t about replacing these “boring systems,” but about making them safe to operate through at scale, especially in environments where errors aren’t just bugs—they’re financial, legal, or operational liabilities.\n\nThe substrate story is exactly right.\n\nThank you for another excellent post! Cheers from North Kohala Hawaii...",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate—this is one of the clearest articulations I’ve seen of what’s actually happening beneath the “agent hype.”"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "IMO: The point about issue trackers isn’t really about Jira or Linear—it’s about the accidental discovery that durable, structured coordination systems are the only environments agents can reliably operate within. The five properties you outline (state, transitions, ownership, verbs, history) aren’t features—they’re prerequisites for non-trivial autonomy."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Where I think this gets even more interesting is one layer up."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "These systems solve coordination. They make work legible, persistent, and actionable. But they don’t fully solve authority."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A ticket can be perfectly structured and still:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- represent the wrong interpretation of reality"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- encode stale or conflicting intent"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- trigger actions that are syntactically valid but contextually incorrect"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In other words, structure makes agents operational. It doesn’t necessarily make them \"trustworthy\"."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What seems to be emerging is a second layer—less visible than MCP servers or agent frameworks—that sits above these systems and governs:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- what the underlying state is allowed to mean"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- which transitions are semantically valid (not just structurally valid)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- whether a proposed action should be allowed to execute at all"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- how that decision can be audited, replayed, and defended later"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If issue trackers (and CRMs, ERPs, etc.) are becoming the control plane for coordination, then this layer becomes the control plane for authority."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My guess is the next phase of the stack isn’t about replacing these “boring systems,” but about making them safe to operate through at scale, especially in environments where errors aren’t just bugs—they’re financial, legal, or operational liabilities."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The substrate story is exactly right."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thank you for another excellent post! Cheers from North Kohala Hawaii..."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196178651,
+        "user_id": 20900765,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-02T20:56:44.378Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Eric Rhodes",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d3dffa39-8a7b-4f13-b615-77620b12b49c_1080x1080.png",
+        "handle": "erickrhodes",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 6
+        },
+        "reaction_count": 6,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "erickrhodes",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 252762575,
+        "body": "Yes Nate!\n\nAgreed! not boring at all; it's the essential substrate of state management to effectively leverage stateless LLMs!\n\nI've also been thinking a lot along these lines of ~agent native control planes for work coordination.\n\nBoth inside and outside of enterprise context I keep finding the need for this kind of statefulness & coordination that the agents are effective at self managing without burning tons of tokens on markdown file rewrites, and 3-4 tool calls for every atomic action.\n\nThe hobby project, an early idea, an experiment, a PoC that may or may not ever turn into a more 'official' company asset with more than one or two collaborators... it's not worth the overhead to connect to jira or Linear, but it still benefits hugely from having something. I've run into this so frequently I built my own local first light-weight project management CLI with agents in mind as the primary user. https://github.com/npatten/Clew\n\n(Hoping this isn't a faux pas to share the link since it's open source and it seems highly relevant to the conversation).\n\nI'm still experimenting with what the right degree of customization vs. hard coded stages and what's most conducive to building software with agents. I actively dislike the term 'issue' since it has the wrong connotation to describe the general unit of work that's most ideal for agent and human to engage with. (Exactly as you call out w/ Bugzilla, issue was normalized for bug tracking specifically, not work tracking)\n\nWould love any feedback / reactions if it catches your attention even a little.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Yes Nate!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Agreed! not boring at all; it's the essential substrate of state management to effectively leverage stateless LLMs!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've also been thinking a lot along these lines of ~agent native control planes for work coordination."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Both inside and outside of enterprise context I keep finding the need for this kind of statefulness & coordination that the agents are effective at self managing without burning tons of tokens on markdown file rewrites, and 3-4 tool calls for every atomic action."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The hobby project, an early idea, an experiment, a PoC that may or may not ever turn into a more 'official' company asset with more than one or two collaborators... it's not worth the overhead to connect to jira or Linear, but it still benefits hugely from having something. I've run into this so frequently I built my own local first light-weight project management CLI with agents in mind as the primary user. "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.com/npatten/Clew",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/npatten/Clew"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "(Hoping this isn't a faux pas to share the link since it's open source and it seems highly relevant to the conversation)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm still experimenting with what the right degree of customization vs. hard coded stages and what's most conducive to building software with agents. I actively dislike the term 'issue' since it has the wrong connotation to describe the general unit of work that's most ideal for agent and human to engage with. (Exactly as you call out w/ Bugzilla, issue was normalized for bug tracking specifically, not work tracking)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Would love any feedback / reactions if it catches your attention even a little."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196178651,
+        "user_id": 7338036,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-02T20:45:33.801Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Nikko",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f8cfb432-9209-4753-918f-86b1193856b6_96x96.jpeg",
+        "handle": "npatten",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "npatten",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Nikko",
+                "id": 5281375,
+                "base_url": "https://npatten.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 252667901,
+        "body": "Reading this from the personal-career layer — the same diagnostic applies one level down. Building the Professional Record Store inside Kitsuno (AI career intelligence for European job seekers), I've been trying to articulate why CVs and ChatGPT-memory dumps fail as substrate for career agents while a structured evidence library works. Your five questions name it cleanly.\n\nRun them on a CV: 0 of 5. On a ChatGPT memory dump: 1. On a structured PRS — records, lifecycle states, ownership-as-field, structural verbs, queryable xAPI history — 5 of 5.\n\nSame shape as Linear, one layer down. The boring architectural choices win at the personal level too. Wrote it up here, with a hat tip back to your piece: https://turkawka.substack.com/p/a-cv-is-text-your-career-is-a-network",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Reading this from the personal-career layer — the same diagnostic applies one level down. Building the Professional Record Store inside Kitsuno (AI career intelligence for European job seekers), I've been trying to articulate why CVs and ChatGPT-memory dumps fail as substrate for career agents while a structured evidence library works. Your five questions name it cleanly."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Run them on a CV: 0 of 5. On a ChatGPT memory dump: 1. On a structured PRS — records, lifecycle states, ownership-as-field, structural verbs, queryable xAPI history — 5 of 5."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Same shape as Linear, one layer down. The boring architectural choices win at the personal level too. Wrote it up here, with a hat tip back to your piece: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://turkawka.substack.com/p/a-cv-is-text-your-career-is-a-network",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://turkawka.substack.com/p/a-cv-is-text-your-career-is-a-network"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196178651,
+        "user_id": 2292670,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-02T17:03:53.089Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Gregory Turkawka",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ed007868-79ee-4313-87ef-bf350b3583d2_1024x1024.png",
+        "handle": "turkawka",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "turkawka",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Gregory Turkawka",
+                "id": 8399926,
+                "base_url": "https://turkawka.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 253387552,
+        "body": "This piece nails something I've been seeing from the other end of the telescope. I build operational systems for small and mid-size businesses, mostly in Notion, and the \"swamp tax\" framing is exactly the conversation I've been having with clients for the past six months.\n\nThe five-question diagnostic maps perfectly to what we see in practice. The businesses that invested in clean data models, proper status fields, ownership properties, and structured handoffs aren't just \"well organised.\" They accidentally built agent substrate. The ones that run on spreadsheets, Slack threads, and tribal knowledge are now looking at a retrofit bill they didn't budget for.\n\nThe UX → clean data → agent readiness chain is the bit I think deserves more airtime. We've seen it consistently: teams that actually like their tools fill them in honestly, and honest data is what agents need. The tool with the flashiest AI features is almost never the one producing the cleanest state. It's the one people stopped fighting three years ago.\n\nI've written about this from the practitioner side. Structure is the Strategy (https://substack.com/home/post/p-195312006) covers how AI retrieval depends on workspace design rather than prompting, and Zuck Built an AI Agent to Run Meta. I Built 30 to Run My Consulting Practice (https://substack.com/home/post/p-193773915) walks through the actual architecture of running 30+ AI skills on top of structured Notion databases. The substrate argument in this piece is the strategic version of what we're building at the workspace level every day.\n\nThe boring tools won. Now the boring work of making them legible is the highest-leverage thing most businesses can do.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This piece nails something I've been seeing from the other end of the telescope. I build operational systems for small and mid-size businesses, mostly in Notion, and the \"swamp tax\" framing is exactly the conversation I've been having with clients for the past six months."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The five-question diagnostic maps perfectly to what we see in practice. The businesses that invested in clean data models, proper status fields, ownership properties, and structured handoffs aren't just \"well organised.\" They accidentally built agent substrate. The ones that run on spreadsheets, Slack threads, and tribal knowledge are now looking at a retrofit bill they didn't budget for."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The UX → clean data → agent readiness chain is the bit I think deserves more airtime. We've seen it consistently: teams that actually like their tools fill them in honestly, and honest data is what agents need. The tool with the flashiest AI features is almost never the one producing the cleanest state. It's the one people stopped fighting three years ago."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've written about this from the practitioner side. Structure is the Strategy ("
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://substack.com/home/post/p-195312006",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://substack.com/home/post/p-195312006"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ") covers how AI retrieval depends on workspace design rather than prompting, and Zuck Built an AI Agent to Run Meta. I Built 30 to Run My Consulting Practice ("
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://substack.com/home/post/p-193773915",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://substack.com/home/post/p-193773915"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ") walks through the actual architecture of running 30+ AI skills on top of structured Notion databases. The substrate argument in this piece is the strategic version of what we're building at the workspace level every day."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The boring tools won. Now the boring work of making them legible is the highest-leverage thing most businesses can do."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196178651,
+        "user_id": 288451206,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-04T05:00:27.350Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tim Jeffries",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bf1b019a-4bb6-4f01-964b-b1a685788c65_1120x1120.jpeg",
+        "handle": "smoothopsconsulting",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "smoothopsconsulting",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Tim Jeffries",
+                "id": 5952260,
+                "base_url": "https://smoothopsconsulting.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 253177650,
+        "body": "thank you Nate! i am building mine as i type this, amazing \"state machine\" centralization and management of intent to result!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "thank you Nate! i am building mine as i type this, amazing \"state machine\" centralization and management of intent to result!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196178651,
+        "user_id": 15671283,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-03T18:42:46.278Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Howeird",
+        "photo_url": null,
+        "handle": "howeird574678",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 253179339,
+                "body": "to be clear, i am preparing to launch a public beta of \"IdeaPlace\", and would love your thoughts and feedback on my design INTENT at this stage. And if you are interested in joining my waitlist, I expect to release a limited private beta this month, and broader public beta over the summer. thanks! ;-)\n\nhttps://ideaplace.com/",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "to be clear, i am preparing to launch a public beta of \"IdeaPlace\", and would love your thoughts and feedback on my design INTENT at this stage. And if you are interested in joining my waitlist, I expect to release a limited private beta this month, and broader public beta over the summer. thanks! ;-)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "https://ideaplace.com/",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://ideaplace.com/"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 196178651,
+                "user_id": 15671283,
+                "ancestor_path": "253177650",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-05-03T18:46:42.454Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Howeird",
+                "photo_url": null,
+                "handle": "howeird574678",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "howeird574678",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "howeird574678",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 253153174,
+        "body": "Well that's a first.  I actually disagree with Nate on something.  From my experience working with S&P 100 companies for the past twenty years, I can safely assert that that the “Rube Goldberg” - \"spit and bailing wire\" processes that have been cobbled together over decades at these companies will not easily lend themselves to being agentic substrates.  I believe this is true due to the massive context cost of simply finding \"the next step\" in these convoluted processes.  Human hand-offs frequently are needed between these systems.  Payrolls are justified by the speed at which folks can type, CTRL+C, CTRL+V. These processes are replete with contradictions and open loops. The cost of using these \"process repositories\" would negate any benefit in agentic work without some serious re-engineering. It's simply more efficient to pick up the phone and \"authorize an exception.\"  I don’t believe that AI has negated the rubric of “optimize first – then automate.”\n\nMy God, one of my clients advocates using AI to refine user stories and summarize sprints. AI generated stories are pasted into Jira to be handed off to developers to craft into a prompt. Hardly anyone has moved to level two in Nate’s maturity model. They are still using Change Advisory Boards, where one expert being absent from a round robin review call could sink the company for a week. It has happened! A clean substrate is needed.\n\nIn practice, large firms are not collapsing the coordination layers. They are amplifying the size and speed of dispersal of communication, requiring human coordination – all at AI speed!  “Yeah, we have more beautiful reports to read! We won’t read the new reports either.” AI is pumping out more for humans to consume.  There is no strategy. No one has slowed down long enough to to whiteboard and think ahead three to five moves. All of this makes the the middle manager the new Luddite! They have effectivly thrown a spanner in the works by burning tokens on cruft generation.\n\nAs a note to all consumers of Nate's content; there is work out there for consultants that can create strategic AI plans for large companies. \n\nMy point of disagreement? I am confident in asserting that large firms will eventually realize the need for greenfield re-engineering of processes to affect any sort of agentic future. A clean substrate is needed.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Well that's a first.  I actually disagree with Nate on something.  From my experience working with S&P 100 companies for the past twenty years, I can safely assert that that the “Rube Goldberg” - \"spit and bailing wire\" processes that have been cobbled together over decades at these companies will not easily lend themselves to being agentic substrates.  I believe this is true due to the massive context cost of simply finding \"the next step\" in these convoluted processes.  Human hand-offs frequently are needed between these systems.  Payrolls are justified by the speed at which folks can type, CTRL+C, CTRL+V. These processes are replete with contradictions and open loops. The cost of using these \"process repositories\" would negate any benefit in agentic work without some serious re-engineering. It's simply more efficient to pick up the phone and \"authorize an exception.\"  I don’t believe that AI has negated the rubric of “optimize first – then automate.”"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My God, one of my clients advocates using AI to refine user stories and summarize sprints. AI generated stories are pasted into Jira to be handed off to developers to craft into a prompt. Hardly anyone has moved to level two in Nate’s maturity model. They are still using Change Advisory Boards, where one expert being absent from a round robin review call could sink the company for a week. It has happened! A clean substrate is needed."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In practice, large firms are not collapsing the coordination layers. They are amplifying the size and speed of dispersal of communication, requiring human coordination – all at AI speed!  “Yeah, we have more beautiful reports to read! We won’t read the new reports either.” AI is pumping out more for humans to consume.  There is no strategy. No one has slowed down long enough to to whiteboard and think ahead three to five moves. All of this makes the the middle manager the new Luddite! They have effectivly thrown a spanner in the works by burning tokens on cruft generation."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "As a note to all consumers of Nate's content; there is work out there for consultants that can create strategic AI plans for large companies. "
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My point of disagreement? I am confident in asserting that large firms will eventually realize the need for greenfield re-engineering of processes to affect any sort of agentic future. A clean substrate is needed."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196178651,
+        "user_id": 478617473,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-03T17:47:54.221Z",
+        "edited_at": "2026-05-03T18:03:43.902Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David S",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c951b133-6fed-4e85-ae01-73b17f206389_130x130.jpeg",
+        "handle": "agilerabbitdied",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "agilerabbitdied",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 253091151,
+        "body": "Nate - Karri has it right. And yes Symphony is the right class of play.\n\nAgentOps Top Tip: \"verb_descriptor_noun\" linear issue naming pattern.\n\nhave your agents create them this way\n\nor rewrite them this way ;)\n\nturns issues to outcomes\n\nSpoiler: this becomes your / your agent's / their subagent's, now biased-for-action, decision-making and action-taking Job-to-Be-Done (JtBD)\n\nWhy: Completion of that little 'phrase' in now your and your agent's transparent, repeatable, auditable, replayable points of value delivery - a splendid new unit and 'handled' surface of work.\n\nBonus\n\nAvoidable anti-pattern Top-Tip: Don't use 'dots' as the verb.descriptor.noun delimiters. As a carbon cognate, I love a good dot notatation and ontology short hand as much as the next. Just don't set your silicon cognates and their agents up to fail this way. Avoid the escaping issues, URL collisions - no 'dots' as delimeters in the issue names.\n\nEnjoy. Jim",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate - Karri has it right. And yes Symphony is the right class of play."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "AgentOps Top Tip: \"verb_descriptor_noun\" linear issue naming pattern."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "have your agents create them this way"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "or rewrite them this way ;)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "turns issues to outcomes"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Spoiler: this becomes your / your agent's / their subagent's, now biased-for-action, decision-making and action-taking Job-to-Be-Done (JtBD)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Why: Completion of that little 'phrase' in now your and your agent's transparent, repeatable, auditable, replayable points of value delivery - a splendid new unit and 'handled' surface of work."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Bonus"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Avoidable anti-pattern Top-Tip: Don't use 'dots' as the verb.descriptor.noun delimiters. As a carbon cognate, I love a good dot notatation and ontology short hand as much as the next. Just don't set your silicon cognates and their agents up to fail this way. Avoid the escaping issues, URL collisions - no 'dots' as delimeters in the issue names."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Enjoy. Jim"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196178651,
+        "user_id": 353138282,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-03T15:33:41.169Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "James Meck",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!Eui6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c7e832b-a2a5-4728-881c-15fe014455bc_1112x1112.png",
+        "handle": "jimmeck1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jimmeck1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 253027110,
+        "body": "For sap isn’t Joule it’s agent for issue tracking?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For sap isn’t Joule it’s agent for issue tracking?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196178651,
+        "user_id": 33115124,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-03T13:14:05.039Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Victor Cuevas",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7bbb2431-fa7a-4e4e-9ec5-11993e814d90_200x200.jpeg",
+        "handle": "theknowledgejar",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "theknowledgejar",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 252759756,
+        "body": "There's a question here as to if an existing incumbent platform lacks the right structure and connectors, where is the line at which people would switch to a new platform and lose history in order to be able to provide a functional substrate for their agents",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "There's a question here as to if an existing incumbent platform lacks the right structure and connectors, where is the line at which people would switch to a new platform and lose history in order to be able to provide a functional substrate for their agents"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196178651,
+        "user_id": 22747069,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-02T20:38:40.652Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "James Ellis-Jones",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0885c2d8-2bea-4fc1-bcd2-573acd5df300_144x144.png",
+        "handle": "jamesej67",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jamesej67",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 252635910,
+        "body": "I'm surprised that you didn't discuss beads by Steve Yegge. It's an issue tracker actually meant for AI.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm surprised that you didn't discuss beads by Steve Yegge. It's an issue tracker actually meant for AI."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196178651,
+        "user_id": 1851647,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-02T15:56:17.452Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David Hite",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/69e345e2-bdca-4d50-99ec-ed75dcd7d2c0_144x144.png",
+        "handle": "davidhite830997",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "davidhite830997",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "David Hite",
+                "id": 4840050,
+                "base_url": "https://davidhite830997.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 252635467,
+        "body": "How can I get the guide? I am subscribed to your substack.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How can I get the guide? I am subscribed to your substack."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196178651,
+        "user_id": 106413712,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-02T15:55:23.611Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Javi Seera",
+        "photo_url": null,
+        "handle": "javiseera",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "javiseera",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 252592935,
+        "body": "I use Linear, but I rarely look at it. Claude pushes everything to Linear and the only useful thing in there are test steps, which are usually common sense illuminated by the issue's title.",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I use Linear, but I rarely look at it. Claude pushes everything to Linear and the only useful thing in there are test steps, which are usually common sense illuminated by the issue's title."
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 196178651,
+        "user_id": 431276869,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-02T14:27:35.980Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Grahem Cuthbertson",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66b9593e-c71c-44a0-8c34-fc0103aefbfe_96x96.png",
+        "handle": "grahemcuthbertson",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "grahemcuthbertson",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

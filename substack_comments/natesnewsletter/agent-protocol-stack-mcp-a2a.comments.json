@@ -1,0 +1,413 @@
+[
+    {
+        "id": 261646923,
+        "body": "This is a much more digestible pace. Previous posts at full speed have been pretty tough to absorb. Great content.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is a much more digestible pace. Previous posts at full speed have been pretty tough to absorb. Great content."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 198302871,
+        "user_id": 272607187,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-19T15:47:19.244Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "edu1",
+        "photo_url": null,
+        "handle": "edu1798822",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "edu1798822",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 262196760,
+        "body": "Strong breakdown, Nate. One framework I think belongs in this conversation is the Sigil Open Framework (http://www.sigilcore.com)\n\nAP2’s mandate model is important because it moves agent payments toward cryptographic proof of user authorization. But payments are only one execution surface. Enterprises are going to need the same kind of pre-execution proof before an agent calls a tool, writes a file, hits an API, signs a transaction, releases a credential, or triggers an operational workflow.\n\nThat is the lane SOF has been working in since February 2026: open, implementation-agnostic pre-execution authorization for autonomous agents. The core primitive is an Intent Attestation: a short-lived signed proof that a proposed agent action was evaluated against a specific policy before it executed. The policy is hash-bound into the attestation, verifiable through JWKS, and designed so any enterprise or third-party signer can adopt the standard rather than depending on one vendor’s runtime.\n\nSo I’d frame AP2 as the commerce/payment-specific version of a much broader control pattern: signed authorization before execution. SOF generalizes that pattern beyond checkout and settlement into governed agent action across tools, APIs, credentials, wallets, and audit trails.\n\nWe also mapped SOF to enterprise control language because this is not just a protocol problem; it is a governance and assurance problem. The public control mapping is here: https://www.sigilgovernance.com/resources/control-mapping\n\nSmall team, but a serious entry in the agent authorization space. I’d love to see SOF included in future protocol-stack discussions alongside MCP, A2A, AG-UI, AP2, and x402 because the missing question for enterprise deployments is not only “can the agent pay?” It is “what cryptographically proves the agent was allowed to act at all?”",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Strong breakdown, Nate. One framework I think belongs in this conversation is the Sigil Open Framework ("
+                        },
+                        {
+                            "type": "text",
+                            "text": "http://www.sigilcore.com",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://www.sigilcore.com"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ")"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "AP2’s mandate model is important because it moves agent payments toward cryptographic proof of user authorization. But payments are only one execution surface. Enterprises are going to need the same kind of pre-execution proof before an agent calls a tool, writes a file, hits an API, signs a transaction, releases a credential, or triggers an operational workflow."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That is the lane SOF has been working in since February 2026: open, implementation-agnostic pre-execution authorization for autonomous agents. The core primitive is an Intent Attestation: a short-lived signed proof that a proposed agent action was evaluated against a specific policy before it executed. The policy is hash-bound into the attestation, verifiable through JWKS, and designed so any enterprise or third-party signer can adopt the standard rather than depending on one vendor’s runtime."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So I’d frame AP2 as the commerce/payment-specific version of a much broader control pattern: signed authorization before execution. SOF generalizes that pattern beyond checkout and settlement into governed agent action across tools, APIs, credentials, wallets, and audit trails."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We also mapped SOF to enterprise control language because this is not just a protocol problem; it is a governance and assurance problem. The public control mapping is here: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://www.sigilgovernance.com/resources/control-mapping",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.sigilgovernance.com/resources/control-mapping"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Small team, but a serious entry in the agent authorization space. I’d love to see SOF included in future protocol-stack discussions alongside MCP, A2A, AG-UI, AP2, and x402 because the missing question for enterprise deployments is not only “can the agent pay?” It is “what cryptographically proves the agent was allowed to act at all?”"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 198302871,
+        "user_id": 457993711,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-20T14:31:38.817Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Vernstacks",
+        "photo_url": null,
+        "handle": "vernstacks1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "vernstacks1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 261800256,
+        "body": "The A2A section is the right one to push on. Your example reads enterprise-internal — Box, Salesforce, ServiceNow, MongoDB delegating across product surfaces. The harder case is consumer-side cross-company: hiring.\n\nTwo agents meet across a company boundary, neither one's customer is the other's. The candidate's agent needs to disclose enough to be matchable. The employer's agent needs to commit enough to be evaluable. Neither can be opaque, neither can over-share. A2A's Agent Card handles capabilities and routing. It doesn't handle staged identity exchange under revocable consent — which is the actual hard part once you cross the consumer boundary.\n\nWe've been shipping that as an open protocol on top of A2A. Three disclosure tiers (public match signal → structured PRS-sourced payload → human-clicked identity release). No free text on the wire — tick-based category expansion so the structural shape of consent is enforceable, not promised. Apache 2.0, federated via well-known feeds.\n\nSpec + code: github.com/kitsuno-ai/kitso-handshake-agents\n\nWorked example with last week's funnel numbers: turkawka.substack.com/p/two-ai-agents-walk-into-a-hiring",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The A2A section is the right one to push on. Your example reads enterprise-internal — Box, Salesforce, ServiceNow, MongoDB delegating across product surfaces. The harder case is consumer-side cross-company: hiring."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Two agents meet across a company boundary, neither one's customer is the other's. The candidate's agent needs to disclose enough to be matchable. The employer's agent needs to commit enough to be evaluable. Neither can be opaque, neither can over-share. A2A's Agent Card handles capabilities and routing. It doesn't handle staged identity exchange under revocable consent — which is the actual hard part once you cross the consumer boundary."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We've been shipping that as an open protocol on top of A2A. Three disclosure tiers (public match signal → structured PRS-sourced payload → human-clicked identity release). No free text on the wire — tick-based category expansion so the structural shape of consent is enforceable, not promised. Apache 2.0, federated via well-known feeds."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Spec + code: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "github.com/kitsuno-ai/kitso-handshake-agents",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://github.com/kitsuno-ai/kitso-handshake-agents"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Worked example with last week's funnel numbers: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "turkawka.substack.com/p/two-ai-agents-walk-into-a-hiring",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://turkawka.substack.com/p/two-ai-agents-walk-into-a-hiring"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 198302871,
+        "user_id": 2292670,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-19T20:27:35.511Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Gregory Turkawka",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ed007868-79ee-4313-87ef-bf350b3583d2_1024x1024.png",
+        "handle": "turkawka",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "turkawka",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Gregory Turkawka",
+                "id": 8399926,
+                "base_url": "https://turkawka.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

@@ -1,0 +1,407 @@
+[
+    {
+        "id": 827263,
+        "body": "Heyhey lovely people!\n\nThanks Lenny for writing this up, I will recommend it to my teams to have a mental model around experimentation.\n\nI often use Evan Miller's calculator as a base for 2 reasons:\n1. Straightforward to use for sample size calc and allows the link to store the input values (like 10% baseline, 5% relative MDE). I link this to experiment docs, so when anyone clicks on the link if they want to check the numbers it keeps the values filled in. This comes handy when people miss that there is a difference between absolute and relative MDE. Absolute MDE difference of 5% on a 10% baseline would allow a range of 5%-15% while a relative 5% MDE on a 10% baseline would be 9.5%-10.5%. Also, find it intuitive that the bars represent the range for MDE.\n\nExample with 10% baseline, 5% relative MDE, 80% power, 5% significance level: https://www.evanmiller.org/ab-testing/sample-size.html#!10;80;5;5;1\n\n2. It also has chi-squared test on the tabs which is there to evaluate your outcomes post-experiment. For example using the above-mentioned settings for having 57k participants per variant, in an AB, we will need 114k participants (57k for control and 57k for treatment).\n\nLet's say variant A (control) got 5700 conversions out of the 57k participants. That is 10% (which is in the range of what we set in baseline conversion before). Variant B (treatment) got 5950 conversions out of the 57k participants. \n\nhttps://www.evanmiller.org/ab-testing/chi-squared.html#!5700/57000;5950/57000@95\n\nIt is clearly a winner that with 250 more conversions in B that variant is better than A. Congrats! :)\n\nCaveat: If variant B got 5900 conversions out of 57k participants (so 200 more than variant A), on a default 95% confidence level, it would be considered part of random chance and variant B wouldn't be called a winner.\n\nTo sum up:\n\nHaving these two tools next to each other, with the ability to embed the links with exact figures and those handy visual confidence interval bars, makes experimentation setup just a bit more transparent (up until your company is big enough to bake this into your experimentation tooling where you wouldn't see any of this).",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 20149350,
+        "user_id": 11460636,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2020-12-03T17:57:16.647Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Gabor Kiss",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3dbb484-e145-46bc-b3dd-0abc0dac1ed6_212x240.png",
+        "handle": "gaborkiss118363",
+        "reactor_names": [
+            "Lenny Rachitsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 827414,
+                "body": "Thank you so much for sharing this Gabor!",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 20149350,
+                "user_id": 1849774,
+                "ancestor_path": "827263",
+                "type": "comment",
+                "deleted": false,
+                "date": "2020-12-03T18:17:37.774Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "gaborkiss118363",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 850696,
+        "body": "When do you use holdout groups vs not? Lets say you launch a new feature and have a hold out group. Then there's a lot of marketing buzz around the feature, but the holdout group never sees the feature. Isn't this confusing user experience where the holdout sees marketing of the feature, but never experiences the actual feature? ",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 20149350,
+        "user_id": 1240138,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2020-12-08T19:16:55.844Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kiran N",
+        "photo_url": null,
+        "handle": "kirann376011",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 851208,
+                "body": "Yes it is. Holdout groups are very hard to do for big splashy launches.",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 20149350,
+                "user_id": 1849774,
+                "ancestor_path": "850696",
+                "type": "comment",
+                "deleted": false,
+                "date": "2020-12-08T20:41:02.671Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kirann376011",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 825335,
+        "body": "gold standard rules in ab testing: (sharing)\nhttps://hookedondata.org/guidelines-for-ab-testing/\nhttps://www.reforge.com/blog/good-experiment-bad-experiment",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 20149350,
+        "user_id": 1369080,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2020-12-03T10:30:23.024Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "APF",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a4c3e5ad-55fa-4ce0-b645-809b160cee8d_144x144.png",
+        "handle": "cryptobuilders",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cryptobuilders",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "CryptoBuilders",
+                "id": 1591681,
+                "base_url": "https://cryptobuilders.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 819203,
+        "body": "Hi Lenny. Really insightful post! A couple of questions as a follow up of it:\n\n1. Totally agree with your suggestion of investing on a better experimentation framework in case that you don't have a good one in place.\nCan anyone suggest good resources / readings on this?\n\n2. What about running experiments in B2B context?\nI'm working in a B2B with mid-market and Enterprise customers and the number of users that we can reach is by far, less that is usual in a B2C context (we have around 600 users). What are your experiences in this scenario? \n\nThanks!",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 20149350,
+        "user_id": 21463674,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2020-12-01T22:40:45.638Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Gabi Albert",
+        "photo_url": null,
+        "handle": "gabialbert298636",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 820330,
+                "body": "On (1), the main ones I'm aware of are Optimizely/Unbounce/Google Optimize.\n\nOn (2), experiments simply don't make sense in that context, unfortunately.",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 20149350,
+                "user_id": 1849774,
+                "ancestor_path": "819203",
+                "type": "comment",
+                "deleted": false,
+                "date": "2020-12-02T04:45:43.190Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "gabialbert298636",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

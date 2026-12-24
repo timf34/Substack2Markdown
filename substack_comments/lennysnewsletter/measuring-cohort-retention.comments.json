@@ -1,0 +1,756 @@
+[
+    {
+        "id": 8780921,
+        "body": "Great stuff, thanks for writing this both!\n\nCouple of additions:\n1) I was a bit surprised there was no mention to the Reforge approach to identifying your retention metric. Each product might have multiple use cases (eg. renting and hosting for Airbnb) which have different frequencies (daily, weekly, monthly). This might land teams to monitor different retention metrics for different customers.\n2) Once retention curves are visualized, it might be helpful to segment them by criteria like: geo, device, UTM parameters, etc to deepen the insights from the retention metric\n3) Appreciate the detailed SQL guide and reference to the usual suspects of product analytics. Lately, I’ve been using June.so which directly visualizes retention cohorts and segments based on Segment events. It’s so easy and delightful!\n\nHope this helps, keep up the great work! 🤝",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 70174617,
+        "user_id": 4647602,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-09-01T18:57:10.849Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Matteo Tittarelli",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b7154de3-abc2-467a-8813-21ef7b23f1f2_800x800.png",
+        "handle": "matteotitta",
+        "reactor_names": [
+            "Olga Berezovsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 8785573,
+                "body": "Hi Matteo, thank you! \n\nAbsolutely, replicating retention for your product personas (user types) is important. This article aims to serve as a consolidated guide on getting retention calculation and process steps. Regardless which retention KPI your team agrees, (R(Day 1), R(Day 7), or R(Day 30), you still have to go through the same steps of setting your baseline for retention. \n\nAnd you are right, many products out there may require a more tailored approach (for example, bucketed retention and not X-Day or rolling) or more segmented retention reporting, and it can get really complex (especially if you have a mix of customers, free users, referrers or some type of \"whales\" on your platform). That's why setting the right active user metric (Step 1 and Step 2) is so important.\n\nI haven't used June.so yet, but I'll check it out, sounds interesting!",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 70174617,
+                "user_id": 10490439,
+                "ancestor_path": "8780921",
+                "type": "comment",
+                "deleted": false,
+                "date": "2022-09-01T22:52:41.268Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Olga Berezovsky",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!DpYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c458316-65d0-4bcb-a698-dca783e2f875_3224x3224.jpeg",
+                "handle": "dataanalysis",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "dataanalysis",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Data Analysis Journal",
+                        "id": 56671,
+                        "base_url": "https://dataanalysis.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 100,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 100,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 100
+                    },
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "matteotitta",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "The Genesys",
+                "id": 861922,
+                "base_url": "https://newsletter.genesysgrowth.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 9,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 8728408,
+        "body": "Oh my god this is exactly what I needed. Thanks, Olga and Lenny!",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 70174617,
+        "user_id": 10699405,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-08-30T16:51:21.423Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "pratyush",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/105d46d5-3354-4657-828f-53d0d94591ff_400x400.jpeg",
+        "handle": "bantr",
+        "reactor_names": [
+            "Lenny Rachitsky",
+            "Olga Berezovsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "bantr",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "pratyush’s Substack",
+                "id": 1398588,
+                "base_url": "https://bantr.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 8,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 8730519,
+        "body": "This is some next level content. Thank you Olga and Lenny!",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 70174617,
+        "user_id": 5427104,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-08-30T18:04:48.034Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Irina Issakova",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e96eecba-7def-4aff-ace7-cdb67554a01a_3024x4032.jpeg",
+        "handle": "irinai",
+        "reactor_names": [
+            "Olga Berezovsky",
+            "Lenny Rachitsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "irinai",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 17818637,
+        "body": "Thank you for the fantastic guide. What does the snapshot_date refer to? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thank you for the fantastic guide. What does the snapshot_date refer to?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 70174617,
+        "user_id": 54413110,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-06-27T16:52:59.949Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Souraya Mitri",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/acdcdc99-4df7-462b-ad6f-1e7ea8e9f17c_144x144.png",
+        "handle": "sourayam",
+        "reactor_names": [
+            "Olga Berezovsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 17844385,
+                "body": "If you are using a table in a database, the snapshot date may stand for the data refresh date or the most recent activity date you are able to access. ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "If you are using a table in a database, the snapshot date may stand for the data refresh date or the most recent activity date you are able to access."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 70174617,
+                "user_id": 10490439,
+                "ancestor_path": "17818637",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-06-28T07:17:32.666Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Olga Berezovsky",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!DpYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c458316-65d0-4bcb-a698-dca783e2f875_3224x3224.jpeg",
+                "handle": "dataanalysis",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "dataanalysis",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Data Analysis Journal",
+                        "id": 56671,
+                        "base_url": "https://dataanalysis.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 100,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 100,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 100
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "sourayam",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12628076,
+        "body": "Hi Olga, is this query for unbounded on X-day retention? ",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 70174617,
+        "user_id": 128642341,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-08T23:58:13.498Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Su Jaques",
+        "photo_url": null,
+        "handle": null,
+        "reactor_names": [
+            "Olga Berezovsky"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 12635012,
+                "body": "This is for unbounded retention. You can see the activity date is set as a range : \n  AND (n.signup_date + interval '30 days') >= a.activity_date -- retention data for the next 30 days after signup\n\nFor X-day you would have to define a specific activity date, for example: \n  AND (n.signup_date + interval '30 days') = a.activity_date \n\nline #36:\nhttps://gist.github.com/ks--ks/446e6d78e8a49048d4eabf55c3363309",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 70174617,
+                "user_id": 10490439,
+                "ancestor_path": "12628076",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-09T06:24:13.611Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Olga Berezovsky",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!DpYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c458316-65d0-4bcb-a698-dca783e2f875_3224x3224.jpeg",
+                "handle": "dataanalysis",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 41783215,
+                        "body": "Hi Olga, thank you so much for this great article! \nI hope I'm wrong, but isn't the provided code for X-day retention? \nSince we count the number of active users group by sign up date and period. \nFor me, this filter:\nAND (n.signup_date + interval '30 days') >= a.activity_date\nis just to limit the activity timeframe to 30 days after signup, in reality we might extend it to the last activity date per user.\n\nTo my understanding, unbounded retention shows the number of users who are active on or after a specific day. It's the reverse of churn. If we subtract unbounded retention from 1, we'd be able to know how many users would never come back after that day.\nI'd be happy to hear your thoughts on this. Thank you!",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Hi Olga, thank you so much for this great article!"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I hope I'm wrong, but isn't the provided code for X-day retention?"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Since we count the number of active users group by sign up date and period."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "For me, this filter:"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "AND (n.signup_date + interval '30 days') >= a.activity_date"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "is just to limit the activity timeframe to 30 days after signup, in reality we might extend it to the last activity date per user."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "To my understanding, unbounded retention shows the number of users who are active on or after a specific day. It's the reverse of churn. If we subtract unbounded retention from 1, we'd be able to know how many users would never come back after that day."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I'd be happy to hear your thoughts on this. Thank you!"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 10845,
+                        "post_id": 70174617,
+                        "user_id": 69682080,
+                        "ancestor_path": "12628076.12635012",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2023-10-13T13:10:22.382Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Cong Muc",
+                        "photo_url": null,
+                        "handle": "congmuc",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "congmuc",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "dataanalysis",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Data Analysis Journal",
+                        "id": 56671,
+                        "base_url": "https://dataanalysis.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 100,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 100,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 100
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "128642341-su-jaques",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 8931931,
+        "body": "Is there any value in looking at company retention rather than user retention? E.g., anyone from a certain company active makes that company active. ",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 70174617,
+        "user_id": 15995601,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-09-08T20:18:09.989Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Yanis Mellata",
+        "photo_url": null,
+        "handle": "yanismellata409995",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 8939915,
+                "body": "In my experience this is not something I usually look at. I recommend to \"follow the user\" in analytics, because I haven't seen a product that grows fast with low user engagement. Usually, strong DAU, DAU/MAU ratio, and Retention enable and/or accelerate growth.  ",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 70174617,
+                "user_id": 10490439,
+                "ancestor_path": "8931931",
+                "type": "comment",
+                "deleted": false,
+                "date": "2022-09-09T04:52:31.403Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Olga Berezovsky",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!DpYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c458316-65d0-4bcb-a698-dca783e2f875_3224x3224.jpeg",
+                "handle": "dataanalysis",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "dataanalysis",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Data Analysis Journal",
+                        "id": 56671,
+                        "base_url": "https://dataanalysis.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 100,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 100,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 100
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "yanismellata409995",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

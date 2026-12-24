@@ -1,0 +1,167 @@
+[
+    {
+        "id": 225633852,
+        "body": "I love how they kept it real, being who they are instead of trying to be something they're not. Hard to do but really obvious in a world of vibe-coded products and vibe-coded cultures.\n\nReally indexing into passion was an interesting way of putting it. I kinda like that. \"Momentum is the only authority\" is also a good one.\n\nTwo very fun guys.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I love how they kept it real, being who they are instead of trying to be something they're not. Hard to do but really obvious in a world of vibe-coded products and vibe-coded cultures."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Really indexing into passion was an interesting way of putting it. I kinda like that. \"Momentum is the only authority\" is also a good one."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Two very fun guys."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 190477229,
+        "user_id": 54423,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-10T07:47:55.486Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "8Lee",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6992612f-3d11-4a2c-83c1-0518674db408_1024x1024.jpeg",
+        "handle": "8lee",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "8lee",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Onigiri",
+                "id": 7373375,
+                "base_url": "https://blog.yen.chat"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 233856311,
+        "body": "The framing of \"speed of light\" inference is fascinating — it maps directly to a tension that's playing out at the hardware layer too. Google's recent TurboQuant work (KV cache compression from 16-bit to 3-bit, 8x attention speedup on H100s) suggests we may be entering a phase where algorithmic efficiency gains outpace the need for raw memory bandwidth. Curious whether Dynamo's scheduling approach accounts for this kind of variable precision — or whether that's an orthogonal optimization layer. Wrote about what it means for AI builders here: https://agenticwork.substack.com/p/turboquant-the-algorithm-that-crashed",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The framing of \"speed of light\" inference is fascinating — it maps directly to a tension that's playing out at the hardware layer too. Google's recent TurboQuant work (KV cache compression from 16-bit to 3-bit, 8x attention speedup on H100s) suggests we may be entering a phase where algorithmic efficiency gains outpace the need for raw memory bandwidth. Curious whether Dynamo's scheduling approach accounts for this kind of variable precision — or whether that's an orthogonal optimization layer. Wrote about what it means for AI builders here: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://agenticwork.substack.com/p/turboquant-the-algorithm-that-crashed",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://agenticwork.substack.com/p/turboquant-the-algorithm-that-crashed"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 190477229,
+        "user_id": 327963017,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-26T22:30:42.780Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Qarp",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1d282f27-5c14-4bf1-8244-06139915fa04_1024x1024.png",
+        "handle": "qarpinvestor",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "qarpinvestor",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Qarp Fund",
+                "id": 4483472,
+                "base_url": "https://www.qarpfund.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

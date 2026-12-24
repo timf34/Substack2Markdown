@@ -1,0 +1,1777 @@
+[
+    {
+        "id": 255322122,
+        "body": "Hi Nate any chance you could share insights on Hermes vs OpenClaw? I'm three weeks into Hermes and it's been rock solid.\n\nQuick context: I'm a management consultant, wife is a Navy Nurse. Neither of us are technical, but your channel and a few others got us power-using agentic workflows, which has been a real force multiplier in our day jobs.\n\nMy main frustration with OpenClaw was the black-box behavior and constant break-points. You'd hand it a task on the go and get maybe 40–60% completion reliability. I worked around it by chunking asks, babysitting the context window, and looping until done, which kind of defeats the point.\n\nOpus 4.7 made it worse. I stripped out adaptive thinking, played with effort levels, defaulted to Max, and the workflows still degraded.\n\nSwitched to Hermes with OAuth to Codex 5.5 X-high effort and started one-shotting complex asks. The skill-creation-on-the-fly from chatting is the biggest unlock way less troubleshooting, full visibility into what it's doing, and it orchestrates Claude Code and Codex locally on my machine. OpenClaw couldn't touch any of that.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi Nate any chance you could share insights on Hermes vs OpenClaw? I'm three weeks into Hermes and it's been rock solid."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Quick context: I'm a management consultant, wife is a Navy Nurse. Neither of us are technical, but your channel and a few others got us power-using agentic workflows, which has been a real force multiplier in our day jobs."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My main frustration with OpenClaw was the black-box behavior and constant break-points. You'd hand it a task on the go and get maybe 40–60% completion reliability. I worked around it by chunking asks, babysitting the context window, and looping until done, which kind of defeats the point."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Opus 4.7 made it worse. I stripped out adaptive thinking, played with effort levels, defaulted to Max, and the workflows still degraded."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Switched to Hermes with OAuth to Codex 5.5 X-high effort and started one-shotting complex asks. The skill-creation-on-the-fly from chatting is the biggest unlock way less troubleshooting, full visibility into what it's doing, and it orchestrates Claude Code and Codex locally on my machine. OpenClaw couldn't touch any of that."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 291703269,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-07T18:39:32.553Z",
+        "edited_at": "2026-05-09T15:29:39.296Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "CJ Pulido",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/e1fd0b3f-9eff-455c-81fc-b33de2ff688d_1337x1337.jpeg",
+        "handle": "aurelius808",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 256271491,
+                "body": "Would love to see this!!",
+                "body_json": {
+                    "content": [
+                        {
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Would love to see this!!"
+                                }
+                            ],
+                            "type": "paragraph"
+                        }
+                    ],
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    }
+                },
+                "publication_id": 1373231,
+                "post_id": 196693689,
+                "user_id": 13677796,
+                "ancestor_path": "255322122",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-05-09T14:37:33.779Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "David Oliver",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/2aca3941-f491-43b1-8163-92e9d7240b43_764x764.jpeg",
+                "handle": "moonshotconsulting",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "moonshotconsulting",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Moonshot Substack",
+                        "id": 3143806,
+                        "base_url": "https://davidoliver112.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "aurelius808",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "CJ Pulido",
+                "id": 5013361,
+                "base_url": "https://aurelius808.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 5,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255211764,
+        "body": "For what it’s worth all the github links are returning “404 - page not found\n\nThe\n\nmain\n\nbranch of\n\nOB1\n\ndoes not contain the path\n\nrecipes/openclaw-agent-memory/metadata.json.” I am approaching this from iPhone. Will have to look into it later.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For what it’s worth all the github links are returning “404 - page not found"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "main"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "branch of"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "OB1"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "does not contain the path"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "recipes/openclaw-agent-memory/metadata.json.” I am approaching this from iPhone. Will have to look into it later."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 34870093,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-07T15:06:29.636Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Matt Collum",
+        "photo_url": null,
+        "handle": "mrbill700",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 255275488,
+                "body": "Seeing the same on desktop",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Seeing the same on desktop"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 196693689,
+                "user_id": 308973392,
+                "ancestor_path": "255211764",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-05-07T17:06:18.962Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Mike",
+                "photo_url": null,
+                "handle": "mike363712",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [
+                    {
+                        "id": 255422564,
+                        "body": "this should be sorted, thanks for your patience!",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1",
+                                "title": null
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "this should be sorted, thanks for your patience!"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 196693689,
+                        "user_id": 119476445,
+                        "ancestor_path": "255211764.255275488",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-05-07T22:17:37.391Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Nate",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                        "handle": "natesnewsletter",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 2
+                        },
+                        "reaction_count": 2,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "natesnewsletter",
+                        "metadata": {
+                            "is_author": true,
+                            "membership_state": null,
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Nate’s Substack",
+                                "id": 1373231,
+                                "base_url": "https://natesnewsletter.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": 10000,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": 10000,
+                            "subscriberTier": 1,
+                            "leaderboard": {
+                                "ranking": "paid",
+                                "rank": 2,
+                                "publicationName": "Nate’s Substack",
+                                "label": "Technology",
+                                "categoryId": "4",
+                                "publicationId": 1373231
+                            },
+                            "vip": false,
+                            "badge": {
+                                "type": "bestseller",
+                                "tier": 10000
+                            },
+                            "subscriber": null
+                        },
+                        "score": 15,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "mike363712",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 3,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mrbill700",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255204903,
+        "body": "Feels like some new tools to explore ones behind PC.\n\nWanted to hear some credible tutorial about openclaw for a while👍",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Feels like some new tools to explore ones behind PC."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Wanted to hear some credible tutorial about openclaw for a while👍"
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 57401382,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-07T14:53:59.078Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Konstantin B",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5d2ab76d-b03c-446e-8717-ca0b90263e14_96x96.jpeg",
+        "handle": "kossb",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kossb",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255776375,
+        "body": "Great topic.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great topic."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 18497711,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-08T15:11:24.229Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Bill",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5a6a48eb-8f70-4bbb-827d-f117a2b9f335_144x144.png",
+        "handle": "by2sell",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "by2sell",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Bill's Substack",
+                "id": 8974908,
+                "base_url": "https://by2sell.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255463218,
+        "body": "Best AI article I have read in ages",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Best AI article I have read in ages"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 5383541,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-08T00:05:36.782Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "V3",
+        "photo_url": null,
+        "handle": "jj12272348",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jj12272348",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255461531,
+        "body": "Excellent article",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Excellent article"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 5383541,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-08T00:00:44.946Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "V3",
+        "photo_url": null,
+        "handle": "jj12272348",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jj12272348",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255460647,
+        "body": "Again you are describing Palantir’s ontology",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Again you are describing Palantir’s ontology"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 5383541,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-07T23:58:20.213Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "V3",
+        "photo_url": null,
+        "handle": "jj12272348",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jj12272348",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255459984,
+        "body": "You just described why Palantir is thriving in the enterprise (not a political statement but an architectural one)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You just described why Palantir is thriving in the enterprise (not a political statement but an architectural one)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 5383541,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-07T23:56:26.518Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "V3",
+        "photo_url": null,
+        "handle": "jj12272348",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jj12272348",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255452352,
+        "body": "The architectural insight here is sharp — memory has to live outside the model, the labs will keep fighting over the brain, the runtime is the strategic layer. The same principle applies on the human side and most of the conversation hasn't reached it yet. If the brain is swappable, then what makes a human useful in AI partnership can't live inside any one prompt either. It has to live in the body, in the practice, in the well that doesn't drain when the conversation ends. Wrote about it here: https://danielhirtz.com/the-brain-is-swappable-the-ground-isnt/",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The architectural insight here is sharp — memory has to live outside the model, the labs will keep fighting over the brain, the runtime is the strategic layer. The same principle applies on the human side and most of the conversation hasn't reached it yet. If the brain is swappable, then what makes a human useful in AI partnership can't live inside any one prompt either. It has to live in the body, in the practice, in the well that doesn't drain when the conversation ends. Wrote about it here: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://danielhirtz.com/the-brain-is-swappable-the-ground-isnt/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://danielhirtz.com/the-brain-is-swappable-the-ground-isnt/"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 92124410,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-07T23:35:09.202Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Daniel Hirtz",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/68d824d6-90ff-473b-8a04-f2d5ed9a1781_1478x1478.jpeg",
+        "handle": "danielhirtz",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "danielhirtz",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Daniel Hirtz",
+                "id": 5649894,
+                "base_url": "https://danielhirtz.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255372338,
+        "body": "I have been working on my own integration with openbrain from my claw, this looks awesome! only problem when I try to install: \"ClawHub package \"@natebjones/ob1-agent-memory\" has no installable version.\"",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have been working on my own integration with openbrain from my claw, this looks awesome! only problem when I try to install: \"ClawHub package \"@natebjones/ob1-agent-memory\" has no installable version.\""
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 24163697,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-07T20:24:24.655Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ell",
+        "photo_url": null,
+        "handle": "elleington",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "elleington",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255365681,
+        "body": "It feels as if Nate has been watching exactly what I've been dealing with. He clearly explains the issues I'm facing and offers practical solutions. Of course, about half the time I've already come up with my own approaches, but it's still very comforting to know I'm not totally off-base on the problems I continue to encounter.\n\nI run bake-offs with leading-edge LLMs on the most critical tasks to see which ones can actually handle massive, real-world work. Simplier tasks are handled my local LLM's. I maintain a fleet of machines running various local LLMs, while also using paid models for the really large and complex steps. On top of that, I'm combining 33 different types of agents (OpenClaw and Hermes) to build an autonomous software engineering factory — one that can take project initiation documents and detailed requirements all the way to a finished, commercial-quality product with minimal human involvement.\n\nTo make this actually work, I’ve had to handcuff the LLMs heavily. Every single gate in the pipeline exists because an LLM, left to its own devices, will:\n\nInvent function names that don’t exist in the database\n\nImport packages that aren’t installed\n\nWrite inline SQL instead of calling stored procedures\n\nCombine 6 programs into one 2000-line monster file\n\nSkip writing the file entirely and spend 30 turns “analyzing” instead\n\nApprove its own broken code in review\n\nWrite tests full of .skip() and .todo() and call it done\n\nHallucinate a passing gate and report success\n\n… and that’s just a small sample of the ways they’ve screwed up.\n\nNo LLM can handle the orchestration of a large project on its own because of context rot. That’s where the bash script comes in as the orchestration layer. It manages queue management, file routing, gate checks, and dispatch. The actual work — design specs, database functions, TypeScript code, reviews, and tests — is all LLM-generated output from the design/code/test loop.\n\nThe bash doesn’t write code. Only 4 agent types run in the bash script, because no LLM could handle managing the design, coding, code reviews and testing of hundred of programs at once. It simply enforces the engineering discipline that the LLMs can’t (or won’t) enforce on themselves. The pipeline is the constraint system; the LLMs are the labor.\n\nThose constraints came directly from watching LLMs fail in practice. Every gate in worker.sh traces back to a specific defect recorded in my Defect Registry. The pipeline evolved organically from real failures rather than from upfront design.\n\nSo the most accurate description of what i created: a deterministic constraint framework that governs an LLM-driven software factory. The bash is maybe 5% of the system by output volume — the other 95% is generated specs, DDL, functions, TypeScript, and reviews.\n\nNow I'm implementing OpenBrain. Every agent reads from disk and writes to disk. The file on disk is the contract — not what the LLM said it did, not what Hermes logged, and not what any agent claims happened. This file-on-disk discipline is what makes OpenBrain fit so naturally. OpenBrain isn’t replacing the file-on-disk contract. It’s a layer above it — providing cross-run memory about patterns, failures, and lessons that no single file can capture. The files are the evidence; OpenBrain is the institutional knowledge built from what those files taught us. We'll see how the next test run works with OpenBrain.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It feels as if Nate has been watching exactly what I've been dealing with. He clearly explains the issues I'm facing and offers practical solutions. Of course, about half the time I've already come up with my own approaches, but it's still very comforting to know I'm not totally off-base on the problems I continue to encounter."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I run bake-offs with leading-edge LLMs on the most critical tasks to see which ones can actually handle massive, real-world work. Simplier tasks are handled my local LLM's. I maintain a fleet of machines running various local LLMs, while also using paid models for the really large and complex steps. On top of that, I'm combining 33 different types of agents (OpenClaw and Hermes) to build an autonomous software engineering factory — one that can take project initiation documents and detailed requirements all the way to a finished, commercial-quality product with minimal human involvement."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "To make this actually work, I’ve had to handcuff the LLMs heavily. Every single gate in the pipeline exists because an LLM, left to its own devices, will:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Invent function names that don’t exist in the database"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Import packages that aren’t installed"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Write inline SQL instead of calling stored procedures"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Combine 6 programs into one 2000-line monster file"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Skip writing the file entirely and spend 30 turns “analyzing” instead"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Approve its own broken code in review"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Write tests full of .skip() and .todo() and call it done"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hallucinate a passing gate and report success"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "… and that’s just a small sample of the ways they’ve screwed up."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "No LLM can handle the orchestration of a large project on its own because of context rot. That’s where the bash script comes in as the orchestration layer. It manages queue management, file routing, gate checks, and dispatch. The actual work — design specs, database functions, TypeScript code, reviews, and tests — is all LLM-generated output from the design/code/test loop."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The bash doesn’t write code. Only 4 agent types run in the bash script, because no LLM could handle managing the design, coding, code reviews and testing of hundred of programs at once. It simply enforces the engineering discipline that the LLMs can’t (or won’t) enforce on themselves. The pipeline is the constraint system; the LLMs are the labor."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Those constraints came directly from watching LLMs fail in practice. Every gate in "
+                        },
+                        {
+                            "type": "text",
+                            "text": "worker.sh",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://worker.sh"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " traces back to a specific defect recorded in my Defect Registry. The pipeline evolved organically from real failures rather than from upfront design."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So the most accurate description of what i created: a deterministic constraint framework that governs an LLM-driven software factory. The bash is maybe 5% of the system by output volume — the other 95% is generated specs, DDL, functions, TypeScript, and reviews."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Now I'm implementing OpenBrain. Every agent reads from disk and writes to disk. The file on disk is the contract — not what the LLM said it did, not what Hermes logged, and not what any agent claims happened. This file-on-disk discipline is what makes OpenBrain fit so naturally. OpenBrain isn’t replacing the file-on-disk contract. It’s a layer above it — providing cross-run memory about patterns, failures, and lessons that no single file can capture. The files are the evidence; OpenBrain is the institutional knowledge built from what those files taught us. We'll see how the next test run works with OpenBrain."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 119544658,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-07T20:10:22.992Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "MIchael Scalise",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ddcf025c-9061-40f1-8dd2-5964a416809c_144x144.png",
+        "handle": "michaelscalise390030",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "michaelscalise390030",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255322187,
+        "body": "A Java for models? :)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A Java for models? :)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 431946881,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-07T18:39:40.522Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Brandon Passanisi",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/39e75438-5b69-4bba-86f8-ca000cbbc9e2_96x96.jpeg",
+        "handle": "bpassanation",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "bpassanation",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255233683,
+        "body": "I just wrote something related to this: https://patterninterruption.substack.com/p/inverting-the-task-management-paradigm",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I just wrote something related to this: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://patterninterruption.substack.com/p/inverting-the-task-management-paradigm",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://patterninterruption.substack.com/p/inverting-the-task-management-paradigm"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 1040410,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-07T15:46:27.947Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Roger Collins",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/32a5c8af-7a08-4808-93ab-1aa2700d0d11_850x850.jpeg",
+        "handle": "patterninterruption",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "patterninterruption",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Roger Collins",
+                "id": 8155731,
+                "base_url": "https://patterninterruption.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255227845,
+        "body": "matreshki",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "matreshki"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 196693689,
+        "user_id": 1826725,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-07T15:35:50.154Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Anatoly",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0bb627ef-adb4-4a3f-b1d2-c29a58c6691e_144x144.png",
+        "handle": "anatoly178561",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "anatoly178561",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

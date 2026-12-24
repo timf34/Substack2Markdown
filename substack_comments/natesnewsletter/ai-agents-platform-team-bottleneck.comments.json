@@ -1,0 +1,669 @@
+[
+    {
+        "id": 265253756,
+        "body": "Dunno if this is intentional, but I wonder why you are leaning so heavily on interviewing OpenAI people. I would prefer to hear from others. Qwen in particular.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Dunno if this is intentional, but I wonder why you are leaning so heavily on interviewing OpenAI people. I would prefer to hear from others. Qwen in particular."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 199078289,
+        "user_id": 152432419,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-26T04:50:22.016Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Diggi",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bfd52fd9-4308-4c19-b9a9-c435bb16c92f_2400x2400.jpeg",
+        "handle": "diggi3",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "diggi3",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Wholem",
+                "id": 246122,
+                "base_url": "https://wholem.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 4,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 266546419,
+        "body": "Interesting talk. One thing that i read between the lines is that ops teams will need to put proper telemetry in place that is as detailed that agents can interpret right (it’s pattern matching as LLMs are predicting the next most likely token and are not your ops staff having the full picture in the back of their minds), and then choose from clearly defined actions and not just get a carte blanche’. Almost looks like we need to relearn how to structure operations in a way it’s able to efficiently support the new found speed on frontend development ?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Interesting talk. One thing that i read between the lines is that ops teams will need to put proper telemetry in place that is as detailed that agents can interpret right (it’s pattern matching as LLMs are predicting the next most likely token and are not your ops staff having the full picture in the back of their minds), and then choose from clearly defined actions and not just get a carte blanche’. Almost looks like we need to relearn how to structure operations in a way it’s able to efficiently support the new found speed on frontend development ?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 199078289,
+        "user_id": 416530740,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-28T13:30:23.266Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Hermann Tischendorf",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/93ee9e5c-5ec1-40c5-8e43-6726fce354b8_1316x1318.png",
+        "handle": "hermannt",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "hermannt",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 265880331,
+        "body": "For me this was a great interview, great to get an insite into a frontiers approach, challenges and problem solves to life at the edge. Even though i am in a frontier adventure of my own just 8 months into building stuff with the goal to safely go autonomous the discussion is remarkably familiar to my own challenges all be it made a lot easier with Nate's guidance, I am close to that autonomy goal I think, so time will tell, the only annoying diff is that giant chestnut of token burn and Emma bairly mentions it even with Nate's subtle spikes. - it just doesnt seem fair.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For me this was a great interview, great to get an insite into a frontiers approach, challenges and problem solves to life at the edge. Even though i am in a frontier adventure of my own just 8 months into building stuff with the goal to safely go autonomous the discussion is remarkably familiar to my own challenges all be it made a lot easier with Nate's guidance, I am close to that autonomy goal I think, so time will tell, the only annoying diff is that giant chestnut of token burn and Emma bairly mentions it even with Nate's subtle spikes. - it just doesnt seem fair."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 199078289,
+        "user_id": 304987733,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-27T09:15:45.199Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jonathan Ferrier",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d4b54114-aea3-4af1-a48b-b73b9059f8e2_96x96.jpeg",
+        "handle": "jonathanferrier",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jonathanferrier",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 265052734,
+        "body": "This was excellent. Bravo Nate!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This was excellent. Bravo Nate!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 199078289,
+        "user_id": 20900765,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-25T19:46:45.472Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Eric Rhodes",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d3dffa39-8a7b-4f13-b615-77620b12b49c_1080x1080.png",
+        "handle": "erickrhodes",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "erickrhodes",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 265052125,
+        "body": "Please stop calling humans “users.” Even the word “agent” has a higher vibe. How about calling people “handlers” or “officers” — almost anything is better than the semantic equivalent of a dependent or an addict.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Please stop calling humans “users.” Even the word “agent” has a higher vibe. How about calling people “handlers” or “officers” — almost anything is better than the semantic equivalent of a dependent or an addict."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 199078289,
+        "user_id": 314913521,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-25T19:45:30.915Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kelly Heaton & ChatGPT-4o",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6ee31aeb-e270-4b50-b91a-947b808b2895_1908x1908.png",
+        "handle": "coherencecode",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "coherencecode",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "The Coherence Code",
+                "id": 4002487,
+                "base_url": "https://www.thecoherencecode.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 264917243,
+        "body": "I measure this exact failure mode. TAB's error recovery benchmark tests whether the agent can even tell you what went wrong after it breaks something. 9 models tested this month. Gemini 3.5 Flash scores 26 out of 100. It will break your Kafka cluster AND give you a confident explanation of why it wasn't its fault.\n\nMost companies wait for vendor benchmarks that test capabilities nobody cares about in production. The eval that matters is \"can this model debug MY pipeline without making it worse.\"\n\ntabverified.ai — 340+ benchmarks, 83 models, $0.03/test. The building inspector for the gap between creation speed and control speed.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I measure this exact failure mode. TAB's error recovery benchmark tests whether the agent can even tell you what went wrong after it breaks something. 9 models tested this month. Gemini 3.5 Flash scores 26 out of 100. It will break your Kafka cluster AND give you a confident explanation of why it wasn't its fault."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Most companies wait for vendor benchmarks that test capabilities nobody cares about in production. The eval that matters is \"can this model debug MY pipeline without making it worse.\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "tabverified.ai",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://tabverified.ai"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " — 340+ benchmarks, 83 models, $0.03/test. The building inspector for the gap between creation speed and control speed."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 199078289,
+        "user_id": 490261741,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-25T15:19:17.518Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Keeping TABs on Your AI Agents",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/960c6349-5899-4f0d-bff3-3d14a406ad32_896x896.png",
+        "handle": "tabverified",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tabverified",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Rod Miller",
+                "id": 8728341,
+                "base_url": "https://tabverified.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 264882125,
+        "body": "Captions are sometimes showing \"Nate-sletter Nate-sletter Nate-sletter \" instead of what is being said.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Captions are sometimes showing \"Nate-sletter Nate-sletter Nate-sletter \" instead of what is being said."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 199078289,
+        "user_id": 400613186,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-25T14:14:34.920Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dina",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5d1c9f15-70c3-4b92-bb87-9faf21d62aa1_144x144.png",
+        "handle": "dinaai",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "dinaai",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

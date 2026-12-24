@@ -1,0 +1,110 @@
+[
+    {
+        "id": 268942780,
+        "body": "I guess my concern about the Karpathy Loop, as someone who is definitely not an expert in the field, is this: \n\nHow do we bridge the gap between automated optimization for small, bounded, objective metrics, like your example of page load times, and larger, more nebulous and often subjective improvements? \n\nI am thinking of things like improvements to projects with many steps to their design, long horizon tasks, UX issues, or broad problems that have a lot of elements that sit outside of the agents' \"sandbox\" (for example, a digital storefront that needs to get a better conversion rate, where AI agents burn a bunch of tokens, fundamentally changing things and wasting money because they can't see that the problem is being caused by an issue with the third-party payment processor)\n\nI think it seems like a very good system for efficiently solving precisely definable, bounded problems, but I don't really see it as reason to sound the \"agents can replace humans\" trumpets.\n\nYour article is good, informative, and thought-provoking. thank you!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I guess my concern about the Karpathy Loop, as someone who is definitely not an expert in the field, is this: "
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How do we bridge the gap between automated optimization for small, bounded, objective metrics, like your example of page load times, and larger, more nebulous and often subjective improvements? "
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I am thinking of things like improvements to projects with many steps to their design, long horizon tasks, UX issues, or broad problems that have a lot of elements that sit outside of the agents' \"sandbox\" (for example, a digital storefront that needs to get a better conversion rate, where AI agents burn a bunch of tokens, fundamentally changing things and wasting money because they can't see that the problem is being caused by an issue with the third-party payment processor)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I think it seems like a very good system for efficiently solving precisely definable, bounded problems, but I don't really see it as reason to sound the \"agents can replace humans\" trumpets."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your article is good, informative, and thought-provoking. thank you!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 2125183,
+        "post_id": 199678388,
+        "user_id": 470209679,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-01T21:11:53.829Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Leo Hake",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4af9e38d-8ad4-4011-9067-e90f3304f8e4_800x800.jpeg",
+        "handle": "leohake",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "leohake",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Baby Robot",
+                "id": 8182517,
+                "base_url": "https://babyrobot.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

@@ -1,0 +1,547 @@
+[
+    {
+        "id": 5825008,
+        "body": "Lenny, for the metric \"CAC/LTV, payback period, or contribution margin: Cost to acquire a new user vs. money you make from each new user\", assuming you charge only one side of the platform and subsidize the other (eg. revenue comes from a take rate on the supply-side), how should you calculate your CAC/LTV considering you have costs to acquire and serve users from both sides of the marketplace? Does it make sense to have a combined CAC/LTV or you should focus and track this metric for each of the sides in the marketplace? Wondering what's the best practice here. Thanks!",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 50706212,
+        "user_id": 40247753,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-03-31T21:55:15.185Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "JP Lemos",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/41286c00-1ad3-4718-8d85-9476cc6c572d_771x810.png",
+        "handle": "jplemos",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 5858447,
+                "body": "Definitely treat them as their own customer. What’s your acquisition efficiency for demand, and for supply. ",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 50706212,
+                "user_id": 1849774,
+                "ancestor_path": "5825008",
+                "type": "comment",
+                "deleted": false,
+                "date": "2022-04-03T02:38:17.047Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 6416175,
+                        "body": "Thanks. Clear for acquisition, there's a CAC for each. What about payback, LTV and ROI, if one of the marketplace sides is subsidized? For example, does Airbnb monitors LTV/ROI for both the Hosts as well as Guests in their marketplace, and if so, how? Thx",
+                        "body_json": null,
+                        "publication_id": 10845,
+                        "post_id": 50706212,
+                        "user_id": 40247753,
+                        "ancestor_path": "5825008.5858447",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2022-05-05T17:23:08.275Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "JP Lemos",
+                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/41286c00-1ad3-4718-8d85-9476cc6c572d_771x810.png",
+                        "handle": "jplemos",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [
+                            {
+                                "id": 6420413,
+                                "body": "Yep! Though eventually the team moved from LTV to contribution margin on the guest side.",
+                                "body_json": null,
+                                "publication_id": 10845,
+                                "post_id": 50706212,
+                                "user_id": 1849774,
+                                "ancestor_path": "5825008.5858447.6416175",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2022-05-05T21:10:12.595Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Lenny Rachitsky",
+                                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                                "handle": "lenny",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "lenny",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": null,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Lenny's Newsletter",
+                                        "id": 10845,
+                                        "base_url": "https://www.lennysnewsletter.com"
+                                    }
+                                },
+                                "user_bestseller_tier": 10000,
+                                "can_dm": false,
+                                "userStatus": {
+                                    "bestsellerTier": 10000,
+                                    "subscriberTier": 10,
+                                    "leaderboard": {
+                                        "ranking": "paid",
+                                        "rank": 1,
+                                        "publicationName": "Lenny's Newsletter",
+                                        "label": "Business",
+                                        "categoryId": "62",
+                                        "publicationId": 10845
+                                    },
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 10000
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 10,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "jplemos",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jplemos",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 5812608,
+        "body": "In Careem (bought by Uber) we were using Reliability in terms of terminology rather than liquidity...",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 50706212,
+        "user_id": 10707991,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-03-31T11:26:31.670Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Retro Car Dispatch",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/65410aec-a7d7-4201-9e55-900bf3407b19_1024x1024.png",
+        "handle": "retrocardispatch",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 5858449,
+                "body": "I like that a lot",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 50706212,
+                "user_id": 1849774,
+                "ancestor_path": "5812608",
+                "type": "comment",
+                "deleted": false,
+                "date": "2022-04-03T02:38:28.039Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "retrocardispatch",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "RetroCar Dispatch",
+                "id": 316124,
+                "base_url": "https://retrocardispatch.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 5783638,
+        "body": "In what situations would it make sense for a marketplace NOT to charge a fee per transaction (e.g. charge a flat fee for access to the marketplace)?",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 50706212,
+        "user_id": 15627023,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-03-29T20:14:47.684Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Maia",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/aff40eb6-f825-469f-8d1a-f8defba28aba_322x322.png",
+        "handle": "maiascience",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 5783779,
+                "body": "Check this out https://www.sharetribe.com/academy/how-top-100-marketplaces-monetize/",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 50706212,
+                "user_id": 1849774,
+                "ancestor_path": "5783638",
+                "type": "comment",
+                "deleted": false,
+                "date": "2022-03-29T20:23:25.319Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 5801149,
+                        "body": "This is awesome, thank you.",
+                        "body_json": null,
+                        "publication_id": 10845,
+                        "post_id": 50706212,
+                        "user_id": 15627023,
+                        "ancestor_path": "5783638.5783779",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2022-03-30T18:01:18.594Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Maia",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/aff40eb6-f825-469f-8d1a-f8defba28aba_322x322.png",
+                        "handle": "maiascience",
+                        "reactor_names": [
+                            "Lenny Rachitsky"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "maiascience",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "unsubscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Maia Science",
+                                "id": 2687974,
+                                "base_url": "https://maiascience.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": null
+                            },
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "maiascience",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Maia Science",
+                "id": 2687974,
+                "base_url": "https://maiascience.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

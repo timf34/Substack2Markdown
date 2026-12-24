@@ -1,0 +1,536 @@
+[
+    {
+        "id": 12531241,
+        "body": "I'd say presumption that it'll level out before society is completely disrupted is more shameless.\n\nhttps://gwern.net/scaling-hypothesis\n\n> GPT-3 in 2020 makes as good a point as any to take a look back on the past decade. It’s remarkable to reflect that someone who started a PhD because they were excited by these new “ResNets” would still not have finished it by now—that is how recent even resnets are, never mind Transformers, and how rapid the pace of progress is. In 2010, one could easily fit everyone in the world who genuinely believed in deep learning into a moderate-sized conference room (assisted slightly by the fact that 3 of them were busy founding DeepMind).\n\n>  In 2010, who would have predicted that over the next 10 years, deep learning would undergo a Cambrian explosion causing a mass extinction of alternative approaches throughout machine learning, that models would scale up to 175,000 million parameters, and that these enormous models would just spontaneously develop all these capabilities?\n\n> No one. That is, no one aside from a few diehard connectionists written off as willfully-deluded old-school fanatics by the rest of the AI community (never mind the world), such as Moravec⁠, Schmidhuber, Sutskever⁠, Legg, & Amodei? One of the more shocking things about looking back is realizing how unsurprising and easily predicted all of this was if you listened to the right people. In 1998, 22 years ago, Moravec noted that AI research could be deceptive... “AI research must wait for the power to become more affordable.”\n\n> Affordable meaning a workstation roughly ~$1,930 ($1,000 in 1998); sufficiently cheap compute to rival a human would arrive sometime in the 2020s, with the 2010s seeing affordable systems in the lizard–mouse range.\n\n> As it happens, the start of the DL revolution is typically dated to AlexNet in 2012, by a grad student⁠⁠ using 2 GTX 580 3GB GPUs (launch list price of $683 ($500 in 2010), for a system build cost of perhaps $1,979 ($1,500 in 2012). 2020 saw GPT-3 arrive, and as discussed before, there are many reasons to expect the cost to fall, in addition to the large hardware compute gains that are being forecast for the 2020s despite the general deceleration of Moore’s law\n\n> The accelerating pace of the last 10 years should wake anyone from their dogmatic slumber and make them sit upright. And there are 28 years left in Moravec’s forecast…\n\n> Even in 2015, the scaling hypothesis seemed highly dubious: you needed something to scale, after all, and it was all too easy to look at flaws in existing systems and imagine that they would never go away and progress would sigmoid any month now, soon.\n\n>  ...the future arrived at first slowly and then quickly. Yet, here we are: all honor to the fanatics, shame and humiliation to the critics!⁠⁠ If only one could go back 10 years, or even 5, to watch every AI researchers’ head explode reading this paper… Unfortunately, few heads appear to be exploding now, because human capacity for hindsight & excuses is boundless\n\n",
+        "body_json": null,
+        "publication_id": 1084089,
+        "post_id": 100909881,
+        "user_id": 8445546,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-05T19:04:07.515Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Sinity",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ff70ce2c-9d9b-4d21-9b8e-afabc1796fbf_96x96.jpeg",
+        "handle": "sinity",
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 12571438,
+                "body": "society will have a few waves of disruption for sure. i'm less sure how the 8 quoted paras support the argument. progress is impressive yes, this is not in dispute. but there have also been many AI summers and winters past.",
+                "body_json": null,
+                "publication_id": 1084089,
+                "post_id": 100909881,
+                "user_id": 89230629,
+                "ancestor_path": "12531241",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-07T05:30:12.422Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Latent.Space",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/db0f8d45-1eb8-4c02-a120-650d377ee52d_640x640.jpeg",
+                "handle": "swyx",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "swyx",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Latent.Space",
+                        "id": 1084089,
+                        "base_url": "https://www.latent.space"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": 5,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 45,
+                        "publicationName": "Latent.Space",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1084089
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "sinity",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12511106,
+        "body": "I’m gonna steal “foomerism” on my own Substack. This is spot on.",
+        "body_json": null,
+        "publication_id": 1084089,
+        "post_id": 100909881,
+        "user_id": 22541131,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-04T22:47:47.703Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jon Stokes",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3d7b5bab-927c-4870-ba66-def4fea0569b_400x400.jpeg",
+        "handle": "vectorized",
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 12558028,
+                "body": "You and swyx are the 2 best \"AI\" substacks right now.",
+                "body_json": null,
+                "publication_id": 1084089,
+                "post_id": 100909881,
+                "user_id": 4269239,
+                "ancestor_path": "12511106",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-06T18:40:01.128Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Alexander Nevedovsky",
+                "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4a2994c1-dfad-41bf-a2be-891c376d9c78_713x1070.jpeg",
+                "handle": "ednevsky",
+                "reactor_names": [
+                    "Latent.Space"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "ednevsky",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Ednevsky Blog",
+                        "id": 1339731,
+                        "base_url": "https://www.ednevsky.blog"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 6,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 12511394,
+                "body": "please do! i did not even invent it (https://twitter.com/search?q=foomerism&src=typed_query) i just like the sound of it",
+                "body_json": null,
+                "publication_id": 1084089,
+                "post_id": 100909881,
+                "user_id": 89230629,
+                "ancestor_path": "12511106",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-04T23:03:00.956Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Latent.Space",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/db0f8d45-1eb8-4c02-a120-650d377ee52d_640x640.jpeg",
+                "handle": "swyx",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "swyx",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Latent.Space",
+                        "id": 1084089,
+                        "base_url": "https://www.latent.space"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": 5,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 45,
+                        "publicationName": "Latent.Space",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1084089
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "vectorized",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12522544,
+        "body": "Top quality article, thanks a lot!",
+        "body_json": null,
+        "publication_id": 1084089,
+        "post_id": 100909881,
+        "user_id": 127623041,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-05T14:06:39.179Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Josh Rezer",
+        "photo_url": null,
+        "handle": null,
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "127623041-josh-rezer",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 13143050,
+        "body": "Followup: Jason Cohen (of WP Engine fame) writes about the surprising lack of exponentials in businses: https://longform.asmartbear.com/exponential-growth/ and coins the \"Elephant Curve\"",
+        "body_json": null,
+        "publication_id": 1084089,
+        "post_id": 100909881,
+        "user_id": 89230629,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-27T13:42:07.166Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Latent.Space",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/db0f8d45-1eb8-4c02-a120-650d377ee52d_640x640.jpeg",
+        "handle": "swyx",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "swyx",
+        "metadata": {
+            "is_author": true,
+            "membership_state": null,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Latent.Space",
+                "id": 1084089,
+                "base_url": "https://www.latent.space"
+            }
+        },
+        "user_bestseller_tier": 1000,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": 1000,
+            "subscriberTier": 5,
+            "leaderboard": {
+                "ranking": "paid",
+                "rank": 45,
+                "publicationName": "Latent.Space",
+                "label": "Technology",
+                "categoryId": "4",
+                "publicationId": 1084089
+            },
+            "vip": false,
+            "badge": {
+                "type": "bestseller",
+                "tier": 1000
+            },
+            "subscriber": null
+        },
+        "score": 5,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12525739,
+        "body": "What a daft and pathetic take on Covid numbers. Do you know why the numbers hit an \"invisible asymptote\"? Because people heeded those warning and a lot took it serious. \n\nSure some fell for the conspiracy theories, perhaps too many, that it was simultaneously a scam and not a real pandemic and also genetically engineered in Chinese labs to kill us all. Then they waited for the numbers to drop and claimed, \"See! It was all fake!\". \n\nThe same nuance you preach to challenge lies, you don't follow for the anti-Covid conspiracy theorists. Sad.",
+        "body_json": null,
+        "publication_id": 1084089,
+        "post_id": 100909881,
+        "user_id": 127629212,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-05T16:17:19.272Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Salvi",
+        "photo_url": null,
+        "handle": null,
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 12538869,
+                "body": "Covid, shmovid.  \n\nThe simple fact is that trees don't grow to the sky.   Exponential growth runs into limits; therefore, growth curves are at BEST sigmoid (and at worst logarithmic).\n\nThe problem is that it's REALLY HARD to predict the inflection points of a sigmoid curve from limited data, which was Constance Crozier's point.",
+                "body_json": null,
+                "publication_id": 1084089,
+                "post_id": 100909881,
+                "user_id": 15496470,
+                "ancestor_path": "12525739",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-06T00:24:51.521Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Eric Brown",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8d009033-9f46-4305-bf02-75dc3d436a29_400x400.png",
+                "handle": "ericbrown717278",
+                "reactor_names": [
+                    "Latent.Space"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "ericbrown717278",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Eric Brown",
+                        "id": 3048131,
+                        "base_url": "https://ericbrown717278.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 10,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 10,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 6,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "127629212-salvi",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

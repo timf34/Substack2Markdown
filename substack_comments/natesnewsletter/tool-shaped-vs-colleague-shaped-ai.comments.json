@@ -1,0 +1,1222 @@
+[
+    {
+        "id": 202970514,
+        "body": "It just clicked in my head, and this blindspot could be turned into a real pivot for Cursor. (Maybe I could be wrong and it worth considering but) I think more about Machine Speed vs. Trust Speed. The failure mode of current software is trying to force humans into the fast loop (notifications, constant approval requests) or forcing agents into the slow loop (waiting for human input on trivial tasks).\n\nMost APIs are built for developers (humans reading docs). They are rarely built for agents (machines reading schemas). That’s what 90% of the AI companies are missing this in the API design. \n\nWhat if the real move isn’t faster AI agents, but systems where agents talk to agents at machine speed, and humans step in only when judgment, risk, or accountability actually matter?\n\nThe real constraint isn’t compute, it’s attention. Forcing humans to constantly adapt to changing interfaces burns trust. Humans aren’t slow because they’re inefficient, they’re slow because learning, consensus, and responsibility live at human speed. So instead of speeding humans up, the system should reduce how often humans are needed at all.\n\nThat flips the structure. The fast loop becomes agent-to-agent. Agents plan and execute in milliseconds. Humans move up a layer and act as governors at checkpoints, money, security, policy, irreversible actions.\n\nOnce that clicks, the product isn’t an interface anymore. It’s a set of contracts.\n\nUX is the human Experience, stable mental models.\nDX is the builder or Dev Experience, stable APIs and predictable behavior.\nAX is the Agent Experience , schemas, permissions, audit logs, deterministic outcomes.\n\nSame trust problem, different surfaces layers.\n\nSpeed compounds only when it lives inside agent loops, with humans stepping in only when real judgment is required.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It just clicked in my head, and this blindspot could be turned into a real pivot for Cursor. (Maybe I could be wrong and it worth considering but) I think more about Machine Speed vs. Trust Speed. The failure mode of current software is trying to force humans into the fast loop (notifications, constant approval requests) or forcing agents into the slow loop (waiting for human input on trivial tasks)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Most APIs are built for developers (humans reading docs). They are rarely built for agents (machines reading schemas). That’s what 90% of the AI companies are missing this in the API design."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What if the real move isn’t faster AI agents, but systems where agents talk to agents at machine speed, and humans step in only when judgment, risk, or accountability actually matter?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The real constraint isn’t compute, it’s attention. Forcing humans to constantly adapt to changing interfaces burns trust. Humans aren’t slow because they’re inefficient, they’re slow because learning, consensus, and responsibility live at human speed. So instead of speeding humans up, the system should reduce how often humans are needed at all."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That flips the structure. The fast loop becomes agent-to-agent. Agents plan and execute in milliseconds. Humans move up a layer and act as governors at checkpoints, money, security, policy, irreversible actions."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Once that clicks, the product isn’t an interface anymore. It’s a set of contracts."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "UX is the human Experience, stable mental models."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "DX is the builder or Dev Experience, stable APIs and predictable behavior."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "AX is the Agent Experience , schemas, permissions, audit logs, deterministic outcomes."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Same trust problem, different surfaces layers."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Speed compounds only when it lives inside agent loops, with humans stepping in only when real judgment is required."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 185185491,
+        "user_id": 285389951,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-21T15:42:47.343Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "El Capitano",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+        "handle": "elcapitano0o",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 203140352,
+                "body": "I'd argue that we've already found the last UI and it doesn't need to change: tapping the communicator on your chest and saying \"computer, do the thing\" or \"tell me the thing\". Everything else just gets in the way of that. ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I'd argue that we've already found the last UI and it doesn't need to change: tapping the communicator on your chest and saying \"computer, do the thing\" or \"tell me the thing\". Everything else just gets in the way of that."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 185185491,
+                "user_id": 11591741,
+                "ancestor_path": "202970514",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-01-21T21:51:11.716Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Chris Sells",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/184c2f72-e96c-4da8-af27-71f66128633f_500x500.png",
+                "handle": "csells99",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "csells99",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Chris Sells",
+                        "id": 7561001,
+                        "base_url": "https://csells99.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "elcapitano0o",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Otman Mechbal (El Capitano)",
+                "id": 5057424,
+                "base_url": "https://elcapitano0o.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 5,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 203020929,
+        "body": "I use a hybrid model here. Ours 4.5 is fantastic for the iterative planning and even the “update this plan thoroughly for completeness and consistency” step. Then GPT 5.2 is great at turning those plans into working code. 5/5. Would recommend to a friend.",
+        "body_json": {
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I use a hybrid model here. Ours 4.5 is fantastic for the iterative planning and even the “update this plan thoroughly for completeness and consistency” step. Then GPT 5.2 is great at turning those plans into working code. 5/5. Would recommend to a friend."
+                        }
+                    ]
+                }
+            ],
+            "type": "doc"
+        },
+        "publication_id": 1373231,
+        "post_id": 185185491,
+        "user_id": 11591741,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-21T17:25:22.843Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Chris Sells",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/184c2f72-e96c-4da8-af27-71f66128633f_500x500.png",
+        "handle": "csells99",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 203139588,
+                "body": "Doh. Stupid autocorrect. I meant *Opus* 4.5. ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Doh. Stupid autocorrect. I meant *Opus* 4.5."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 185185491,
+                "user_id": 11591741,
+                "ancestor_path": "203020929",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-01-21T21:49:20.864Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Chris Sells",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/184c2f72-e96c-4da8-af27-71f66128633f_500x500.png",
+                "handle": "csells99",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "csells99",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Chris Sells",
+                        "id": 7561001,
+                        "base_url": "https://csells99.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "csells99",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Chris Sells",
+                "id": 7561001,
+                "base_url": "https://csells99.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 203238896,
+        "body": "Another great piece! I certainly know which camp I'm in. Though if what you say is as true as it sounds, then senior people should be counterintuitively more valuable when they bump DOWN a level, right? Because letting them learn/iterate/struggle with problems at their level and having others down the chain do the same is compoundingly less efficent than knocking all the not-quite-senior level work over to agents managed by a senior person. Or even taking \"senior\" out of the equation, it would seem that having everyone capable of spec-first work just do that from the bottom up would be the winning operational strategy. Do you see anyone doing that yet?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Another great piece! I certainly know which camp I'm in. Though if what you say is as true as it sounds, then senior people should be counterintuitively more valuable when they bump DOWN a level, right? Because letting them learn/iterate/struggle with problems at their level and having others down the chain do the same is compoundingly less efficent than knocking all the not-quite-senior level work over to agents managed by a senior person. Or even taking \"senior\" out of the equation, it would seem that having everyone capable of spec-first work just do that from the bottom up would be the winning operational strategy. Do you see anyone doing that yet?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 185185491,
+        "user_id": 23656692,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-22T02:19:26.162Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Sam Rogers",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/cd6ffc5c-dfb0-4447-8522-0417d4d0e99b_2002x2002.png",
+        "handle": "srogers",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "srogers",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Signals & Subtractions",
+                "id": 6286745,
+                "base_url": "https://signalsandsubtractions.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 203020410,
+        "body": "Would it be accurate to say this is waterfall vs agile? I would have thought that engineers would like the agile version, Claude code",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Would it be accurate to say this is waterfall vs agile? I would have thought that engineers would like the agile version, Claude code"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 185185491,
+        "user_id": 36614668,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-21T17:24:16.610Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ian",
+        "photo_url": null,
+        "handle": "ian1694932",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ian1694932",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202973001,
+        "body": "Nate want to buy subscription for my dev team do you have that as an option? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate want to buy subscription for my dev team do you have that as an option?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 185185491,
+        "user_id": 24839032,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-21T15:47:56.331Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ryan Eger",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f718c5f5-94df-42cc-a255-2e1e6d87eb6e_1144x1146.jpeg",
+        "handle": "rjeger",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "rjeger",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Ryan Eger",
+                "id": 4343160,
+                "base_url": "https://rjeger.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202972740,
+        "body": "I think one of the reasons that I love Claude is because it is an active collaborator. I am not a developer by any stretch of the imagination. But I know enterprise architecture and I know my database object model and I know what my business is trying to accomplish. Being able to engage in a conversation with Claude allows me to learn, but also to apply my knowledge to blindspots that it might have. It also helps me to explain what we built together because I was an active collaborator as well.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I think one of the reasons that I love Claude is because it is an active collaborator. I am not a developer by any stretch of the imagination. But I know enterprise architecture and I know my database object model and I know what my business is trying to accomplish. Being able to engage in a conversation with Claude allows me to learn, but also to apply my knowledge to blindspots that it might have. It also helps me to explain what we built together because I was an active collaborator as well."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 185185491,
+        "user_id": 194801218,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-21T15:47:21.682Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Cat Scannell",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/809987ef-9f8f-46b7-8688-887ab8a24fe1_1170x1170.png",
+        "handle": "catscan67",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "catscan67",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 204230191,
+        "body": "Great stuff",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great stuff"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 185185491,
+        "user_id": 12736489,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-24T04:16:41.421Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Keegan Moody",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!rAeD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3e0ffd1-6f1b-438a-88e7-dbdd96eabc2c_1034x1036.jpeg",
+        "handle": "lecturesfrom",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "lecturesfrom",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Keegan Moody",
+                "id": 4674807,
+                "base_url": "https://lecturesfrom.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 203445396,
+        "body": "I'm not a developer, I'm a Business Analyst, been doing it over a decade so I know how to write good 'business' specifications, RDD's FDD's but not TDD's. I've had some good success with Codex for home projects, fully spec'ing out the user stories, acceptance criteria, wireframes and data model and UA Tests is enough.\n\nI'm just starting to use Claude Code and the learning curve is waaaaay, higher. this fits with what you've mentioned about Codex being more autonamous and Coaude Code being much more of a partnerships.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm not a developer, I'm a Business Analyst, been doing it over a decade so I know how to write good 'business' specifications, RDD's FDD's but not TDD's. I've had some good success with Codex for home projects, fully spec'ing out the user stories, acceptance criteria, wireframes and data model and UA Tests is enough."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm just starting to use Claude Code and the learning curve is waaaaay, higher. this fits with what you've mentioned about Codex being more autonamous and Coaude Code being much more of a partnerships."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 185185491,
+        "user_id": 310551530,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-22T15:22:22.591Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Darren Hodgson",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5ddaf716-e1e7-461e-b63d-01548eb4016e_96x96.png",
+        "handle": "darrenhodgson",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "darrenhodgson",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Darren Hodgson",
+                "id": 4835955,
+                "base_url": "https://darrenhodgson.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 203440132,
+        "body": "open co 呢？",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "open co 呢？"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 185185491,
+        "user_id": 147708895,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-22T15:11:06.680Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "weichao ren",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/09f541a4-468d-4154-89c9-a4d7d538d415_144x144.png",
+        "handle": "weichaoren1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "weichaoren1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 203220016,
+        "body": "I've only been 'developing' for two years. I say that with quotations because I've been using AI. However, I do know a little about programming so I'm not completely without background. My experience is that Codex is very good. I'm obviously not a developer with 20 years of experience. However, I do use ChatGPT 5.2 to do a lot of upfront and create a strong PRD. I then encourage Codex to ask clarifying questions and I effectively mediate the conversation between gpt5.2 and codex and clarify where I need to while insuring that the implementation doesn't drift from the vision or intent. That has allowed me to punch well above my weight.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've only been 'developing' for two years. I say that with quotations because I've been using AI. However, I do know a little about programming so I'm not completely without background. My experience is that Codex is very good. I'm obviously not a developer with 20 years of experience. However, I do use ChatGPT 5.2 to do a lot of upfront and create a strong PRD. I then encourage Codex to ask clarifying questions and I effectively mediate the conversation between gpt5.2 and codex and clarify where I need to while insuring that the implementation doesn't drift from the vision or intent. That has allowed me to punch well above my weight."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 185185491,
+        "user_id": 135565627,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-22T01:22:56.962Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Brian Berge",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/61df215e-0508-4560-8f60-948c39db5289_96x96.jpeg",
+        "handle": "867five309",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "867five309",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Brian Berge",
+                "id": 7705969,
+                "base_url": "https://867five309.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 203016247,
+        "body": "Hey Nate, this was a super insightful piece. Totally understand why I vibe so harder with CC vs. Codex. \n\nQuick request, moving forward, would you be willing to link to the X posts where you get some of these insights, I'd love to see them for myself. I know that might be hard given the daily upload schedule. But it would give me a lot more confidence in some of these opinions!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hey Nate, this was a super insightful piece. Totally understand why I vibe so harder with CC vs. Codex."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Quick request, moving forward, would you be willing to link to the X posts where you get some of these insights, I'd love to see them for myself. I know that might be hard given the daily upload schedule. But it would give me a lot more confidence in some of these opinions!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 185185491,
+        "user_id": 185251749,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-21T17:15:35.446Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Christian North",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/577713e3-0735-41a0-89e9-70db9e9b2263_534x534.jpeg",
+        "handle": "christiannorth",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "christiannorth",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Christian North",
+                "id": 4047226,
+                "base_url": "https://christiannorth.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

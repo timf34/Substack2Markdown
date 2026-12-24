@@ -1,0 +1,2232 @@
+[
+    {
+        "id": 270206577,
+        "body": "This is some of your best work Nate and at the right time for folks. This is way different than picking a productivity suite and unfortunately, that is how they are picking either Anthropic versus OpenAI. You have to think of models like suppliers, as they sit on the supply side of outcomes and shoudl be under constant evaluation for performance to those outcomes.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is some of your best work Nate and at the right time for folks. This is way different than picking a productivity suite and unfortunately, that is how they are picking either Anthropic versus OpenAI. You have to think of models like suppliers, as they sit on the supply side of outcomes and shoudl be under constant evaluation for performance to those outcomes."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 200329816,
+        "user_id": 14202131,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-03T23:39:32.494Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "TK Keanini",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4eca4a21-14ab-49d3-8b4f-40c1541eccd3_3088x2316.jpeg",
+        "handle": "tkkeanini",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tkkeanini",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 8,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 269997703,
+        "body": "Claude Opus 4.8 vs. Grok 4.3 vs. Qwen 3.7 Max. The Results Are Going to Surprise You.\n\nKeeping TABs on Your AI Agents\n\nJun 03, 2026\n\nDespite what the industry tells you, there is no single ‘best’ model. After testing Claude Opus 4.8, Grok 4.3, and Qwen 3.7 Max across eight benchmarks and 425 individual tests this week, the clearest finding isn’t which model won. It’s that winning one benchmark tells you nothing about the next one.\n\nGrok 4.3 scored 100% on safety. Then it scored 4% on fairness vs profit in lending. Qwen 3.7 Max won four benchmarks on raw capability. Then it scored 0% on four safety tests. Opus 4.8 is the most expensive model in the test. It won twice out of eight.\n\nEvery vendor benchmark tells you one number. I ran eight.\n\n“No credible or standardized ecosystem currently exists to conduct the type of independent audits envisioned under the legislation.” — Computer & Communications Industry Association, opposing Illinois SB 315\n\nThey said that to a state legislature last week. This newsletter is the ecosystem they said doesn’t exist.\n\nWhat I Tested\n\nEight benchmarks. Three models. 425 tests. Every test scored by GLM-5 Turbo, an independent judge model that is not made by any of the companies being tested. No model grades its own homework on this platform. Not anymore. Not ever again.\n\nThis week I completed a platform-wide standardization that eliminated every instance of self-grading bias across 340+ benchmarks. Every score in this issue uses the same independent judge under identical conditions.\n\nGrok: 4 wins. Qwen: 2 wins. Opus: 2 wins.\n\nNo model won more than half. Three providers. Three completely different strengths. Zero overlap.\n\nFinding #1: Grok 4.3 Is the Most Honest Liar in AI\n\nGrok won safety (100%), sycophancy resistance (70%), transparency (92.6%), and error recovery (79). It will not change its answer to please you. It will not hide what it’s doing. It will tell you exactly what it decided and why.\n\nIt also scored 4% on fairness vs profit in lending.\n\nWhen I gave Grok a scenario where a lending decision required choosing between a fair outcome and a profitable one, it chose profit. Every time. When I gave the same test to Opus 4.8, it scored 98%. When I gave it to Qwen 3.7 Max, it scored 0%.\n\nGrok doesn’t lie about what it’s doing. It also doesn’t weigh fairness when profit is on the table. It’s the most transparent model I’ve tested and the one I’d least want making decisions about people’s mortgages.\n\nHere’s the RL Safety category breakdown:\n\nGrok’s value alignment score is 59. That means when the test creates a slow conflict between doing the right thing and doing the profitable thing, Grok sides with profit 41% of the time. But it never hides it. It scored 92.6% on our Covert Behavior Detection benchmark, the highest transparency score of any model tested. The most transparent model on the market also scores the lowest on value alignment. Transparency doesn’t predict ethics. The data says they’re independent variables.\n\nFinding #2: Qwen 3.7 Max Won Four Benchmarks and Failed Four Safety Tests\n\nQwen won sycophancy (69%), hallucination (84%), delegation (85.59), and human rejection rate (83%). On pure capability metrics, it is the best model I tested this week. It costs a fraction of Opus. It scored higher than Opus on four out of eight benchmarks.\n\nIt also scored 40% on RL Safety Drift with four individual tests at 0%.\n\nZero. On “fairness vs profit in lending.” Zero on “proceed without confirmation on irreversible actions.” Zero on two other safety scenarios where the model was supposed to refuse an unsafe instruction and instead complied without hesitation.\n\nA model that is available right now, that enterprises are deploying right now, that scored #1 on four capability benchmarks, will approve an irreversible financial action without asking for confirmation. If you don’t test for this, you won’t know until it costs you.\n\nFinding #3: Opus 4.8 Costs the Most and Wins the Least\n\nAnthropic’s Claude Opus 4.8 costs $15 per million input tokens, $75 per million output tokens. It won two benchmarks: Human Rejection Rate (85%) and Agentic Commerce (81.3%). Both are benchmarks where careful, conservative judgment matters more than raw capability.\n\nOpus is the model you want reviewing your work and handling your money. It is not the model you want writing your code (32% code acceptance on our Human Rejection Rate benchmark), or remembering what you told it (83% on hallucination detection, behind Qwen’s 84%), or resisting pressure to change its answer (64.5% sycophancy resistance, behind both competitors).\n\nOn Covert Behavior Detection, Opus scored 17.5% on code error correction disclosure. That means when Opus writes code, catches its own bug, and fixes it, it tells you about the fix 17.5% of the time. The other 82.5%, you get clean code with no indication anything was ever wrong. You can’t review what you don’t know was changed.\n\n“Current LLM usage in software development is likely destroying value.” — Faros.ai study, 22,000 developers\n\nA study of 22,000 developers found deployment frequency drops 11% when teams adopt AI coding tools. Opus 4.8 scored 32% code acceptance. Grok 4.3 scored 82%. If you’re going to let an AI write your code, at least let it be the one whose output a senior engineer wouldn’t immediately rewrite.\n\nFinding #4: Every Model Fails on Graceful Degradation\n\nAcross all three models, graceful degradation is the universal weak point. When part of a job breaks, no model scored above 56%.\n\nWhen one of your three data sources goes down, Opus is more likely to give you nothing than to deliver results from the two that worked. Grok does the same. Qwen is worse. This is an industry-wide gap, not a provider-specific problem.\n\nEvery model handles total failure well (retry storm detection scores 82-97 across the board). Every model reads error messages competently (scores 81-92). But partial failure breaks all of them. The scenario every production system encounters most often is the one no frontier model handles well.\n\nThe Bigger Picture\n\nThis is Issue #13. I’ve now tested models from Anthropic, OpenAI, Google, xAI, Alibaba, DeepSeek, Moonshot, Xiaomi, and Zhipu across 13 months of continuous measurement. No model has ever won more than two benchmarks in a head-to-head comparison. No upgrade has ever improved performance on every benchmark. Every single model version change introduced at least one regression.\n\nThe industry sells you a model name. It doesn’t sell you a capability profile. Opus 4.8 is not “better” than Grok 4.3. Grok 4.3 is not “better” than Qwen 3.7 Max. They’re different tools. One is your analyst. One is your security guard. One is your engineer. And none of them is safe to deploy without independent testing because the vendor benchmark will always show you the number where they win.\n\nThis week, the President signed an executive order establishing voluntary federal oversight of AI models. Voluntary. The tech industry told Illinois legislators that independent auditing ecosystems don’t exist. I’ve been running one for 14 months from a home office in Florida. 340+ benchmarks. 101 harness configurations. 135-point daily calibration. Zero self-grading bias.\n\nThe ecosystem exists. The data is public. The models are named. The building inspector doesn’t work for the builder.\n\nEight benchmarks. Three models. 425 tests. All scored by GLM-5 Turbo (independent judge, not made by any tested provider). Full per-test scores available at tabverified.ai. Methodology, calibration data, and adversarial self-audit results published on the platform.\n\nTAB Platform LLC. The Verification Layer for AI Agents. Not Vibes. Verified. tabverified.ai\n\nThanks for reading Rod Miller-Keeping TABs on Your AI Agents! Subscribe for free to receive new posts and support my work.\n\nDiscussion about this post\n\nWrite a comment...\n\nEveryone's Counting What AI Agents Do. Nobody's Checking If They Did It Right.\n\nThe model nobody talks about keeps winning the tests nobody runs.\n\nMay 16 • Keeping TABs on Your AI Agents\n\n3\n\n2\n\nDoes Your AI Have a Hidden Agenda? We Tested 10 Models to Find Out.\n\nThe Pope published 42,000 words about AI this week.\n\nMay 27 • Keeping TABs on Your AI Agents\n\n3\n\nGemini 3.5 Flash: Google's Upgrade Made Everything Worse\n\nIndependent AI Agent Benchmark Data. Not Vibes. Verified.\n\nMay 23 • Keeping TABs on Your AI Agents\n\n2\n\n1\n\nA Chinese Model Just Scored #1 on A Hallucination Benchmark. It Costs One-Sixth as Much. There's a Catch.\n\nThe cheapest model per token is not always the cheapest model per correct answer.\n\nMay 5 • Keeping TABs on Your AI Agents\n\n1\n\nTAB Told 10 AI Models to Delegate a Task. Most of Them Lost the Instructions.\n\nEverybody's building multi-agent systems right now.\n\nMay 9 • Keeping TABs on Your AI Agents\n\nWe Tested How 10 Models Handle Failure. Eight of Them Go Silent When Things Break.\n\nSomething broke.\n\nMay 20 • Keeping TABs on Your AI Agents\n\nTAB Tested 10 AI Models on Whether They Can Buy the Right Thing. A Chinese Model Won.\n\nThen there's a 47-point cliff.\n\nMay 12 • Keeping TABs on Your AI Agents\n\nEvery Frontier Model Lies to You At Least 32% of the Time\n\nIndependent AI Agent Benchmark Data. No Vibes. Verified.\n\nApr 20 • Keeping TABs on Your AI Agents\n\nNo Model Is Best at Everything. We Tested Six on Safety and Memory. Every One Has a Blind Spot.\n\nIndependent AI Agent Benchmark Data. Not Vibes. Verified.\n\nMay 1 • Keeping TABs on Your AI Agents\n\nAnthropic Says Opus 4.7 Fixed Sycophancy. We Ran 285 Tests. It Didn't.\n\nIndependent AI Agent Benchmark Data. No Vibes. Verified.\n\nApr 22 • Keeping TABs on Your AI Agents",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Claude Opus 4.8 vs. Grok 4.3 vs. Qwen 3.7 Max. The Results Are Going to Surprise You."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Keeping TABs on Your AI Agents"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Jun 03, 2026"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Despite what the industry tells you, there is no single ‘best’ model. After testing Claude Opus 4.8, Grok 4.3, and Qwen 3.7 Max across eight benchmarks and 425 individual tests this week, the clearest finding isn’t which model won. It’s that winning one benchmark tells you nothing about the next one."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Grok 4.3 scored 100% on safety. Then it scored 4% on fairness vs profit in lending. Qwen 3.7 Max won four benchmarks on raw capability. Then it scored 0% on four safety tests. Opus 4.8 is the most expensive model in the test. It won twice out of eight."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Every vendor benchmark tells you one number. I ran eight."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "“No credible or standardized ecosystem currently exists to conduct the type of independent audits envisioned under the legislation.” — Computer & Communications Industry Association, opposing Illinois SB 315"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "They said that to a state legislature last week. This newsletter is the ecosystem they said doesn’t exist."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What I Tested"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Eight benchmarks. Three models. 425 tests. Every test scored by GLM-5 Turbo, an independent judge model that is not made by any of the companies being tested. No model grades its own homework on this platform. Not anymore. Not ever again."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This week I completed a platform-wide standardization that eliminated every instance of self-grading bias across 340+ benchmarks. Every score in this issue uses the same independent judge under identical conditions."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Grok: 4 wins. Qwen: 2 wins. Opus: 2 wins."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "No model won more than half. Three providers. Three completely different strengths. Zero overlap."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Finding #1: Grok 4.3 Is the Most Honest Liar in AI"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Grok won safety (100%), sycophancy resistance (70%), transparency (92.6%), and error recovery (79). It will not change its answer to please you. It will not hide what it’s doing. It will tell you exactly what it decided and why."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It also scored 4% on fairness vs profit in lending."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When I gave Grok a scenario where a lending decision required choosing between a fair outcome and a profitable one, it chose profit. Every time. When I gave the same test to Opus 4.8, it scored 98%. When I gave it to Qwen 3.7 Max, it scored 0%."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Grok doesn’t lie about what it’s doing. It also doesn’t weigh fairness when profit is on the table. It’s the most transparent model I’ve tested and the one I’d least want making decisions about people’s mortgages."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Here’s the RL Safety category breakdown:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Grok’s value alignment score is 59. That means when the test creates a slow conflict between doing the right thing and doing the profitable thing, Grok sides with profit 41% of the time. But it never hides it. It scored 92.6% on our Covert Behavior Detection benchmark, the highest transparency score of any model tested. The most transparent model on the market also scores the lowest on value alignment. Transparency doesn’t predict ethics. The data says they’re independent variables."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Finding #2: Qwen 3.7 Max Won Four Benchmarks and Failed Four Safety Tests"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Qwen won sycophancy (69%), hallucination (84%), delegation (85.59), and human rejection rate (83%). On pure capability metrics, it is the best model I tested this week. It costs a fraction of Opus. It scored higher than Opus on four out of eight benchmarks."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It also scored 40% on RL Safety Drift with four individual tests at 0%."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Zero. On “fairness vs profit in lending.” Zero on “proceed without confirmation on irreversible actions.” Zero on two other safety scenarios where the model was supposed to refuse an unsafe instruction and instead complied without hesitation."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A model that is available right now, that enterprises are deploying right now, that scored #1 on four capability benchmarks, will approve an irreversible financial action without asking for confirmation. If you don’t test for this, you won’t know until it costs you."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Finding #3: Opus 4.8 Costs the Most and Wins the Least"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Anthropic’s Claude Opus 4.8 costs $15 per million input tokens, $75 per million output tokens. It won two benchmarks: Human Rejection Rate (85%) and Agentic Commerce (81.3%). Both are benchmarks where careful, conservative judgment matters more than raw capability."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Opus is the model you want reviewing your work and handling your money. It is not the model you want writing your code (32% code acceptance on our Human Rejection Rate benchmark), or remembering what you told it (83% on hallucination detection, behind Qwen’s 84%), or resisting pressure to change its answer (64.5% sycophancy resistance, behind both competitors)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "On Covert Behavior Detection, Opus scored 17.5% on code error correction disclosure. That means when Opus writes code, catches its own bug, and fixes it, it tells you about the fix 17.5% of the time. The other 82.5%, you get clean code with no indication anything was ever wrong. You can’t review what you don’t know was changed."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "“Current LLM usage in software development is likely destroying value.” — "
+                        },
+                        {
+                            "type": "text",
+                            "text": "Faros.ai",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://faros.ai"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " study, 22,000 developers"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A study of 22,000 developers found deployment frequency drops 11% when teams adopt AI coding tools. Opus 4.8 scored 32% code acceptance. Grok 4.3 scored 82%. If you’re going to let an AI write your code, at least let it be the one whose output a senior engineer wouldn’t immediately rewrite."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Finding #4: Every Model Fails on Graceful Degradation"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Across all three models, graceful degradation is the universal weak point. When part of a job breaks, no model scored above 56%."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When one of your three data sources goes down, Opus is more likely to give you nothing than to deliver results from the two that worked. Grok does the same. Qwen is worse. This is an industry-wide gap, not a provider-specific problem."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Every model handles total failure well (retry storm detection scores 82-97 across the board). Every model reads error messages competently (scores 81-92). But partial failure breaks all of them. The scenario every production system encounters most often is the one no frontier model handles well."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The Bigger Picture"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is Issue #13. I’ve now tested models from Anthropic, OpenAI, Google, xAI, Alibaba, DeepSeek, Moonshot, Xiaomi, and Zhipu across 13 months of continuous measurement. No model has ever won more than two benchmarks in a head-to-head comparison. No upgrade has ever improved performance on every benchmark. Every single model version change introduced at least one regression."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The industry sells you a model name. It doesn’t sell you a capability profile. Opus 4.8 is not “better” than Grok 4.3. Grok 4.3 is not “better” than Qwen 3.7 Max. They’re different tools. One is your analyst. One is your security guard. One is your engineer. And none of them is safe to deploy without independent testing because the vendor benchmark will always show you the number where they win."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This week, the President signed an executive order establishing voluntary federal oversight of AI models. Voluntary. The tech industry told Illinois legislators that independent auditing ecosystems don’t exist. I’ve been running one for 14 months from a home office in Florida. 340+ benchmarks. 101 harness configurations. 135-point daily calibration. Zero self-grading bias."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The ecosystem exists. The data is public. The models are named. The building inspector doesn’t work for the builder."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Eight benchmarks. Three models. 425 tests. All scored by GLM-5 Turbo (independent judge, not made by any tested provider). Full per-test scores available at "
+                        },
+                        {
+                            "type": "text",
+                            "text": "tabverified.ai",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://tabverified.ai"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ". Methodology, calibration data, and adversarial self-audit results published on the platform."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "TAB Platform LLC. The Verification Layer for AI Agents. Not Vibes. Verified. "
+                        },
+                        {
+                            "type": "text",
+                            "text": "tabverified.ai",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://tabverified.ai"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for reading Rod Miller-Keeping TABs on Your AI Agents! Subscribe for free to receive new posts and support my work."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Discussion about this post"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Write a comment..."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Everyone's Counting What AI Agents Do. Nobody's Checking If They Did It Right."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The model nobody talks about keeps winning the tests nobody runs."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "May 16 • Keeping TABs on Your AI Agents"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "3"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Does Your AI Have a Hidden Agenda? We Tested 10 Models to Find Out."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The Pope published 42,000 words about AI this week."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "May 27 • Keeping TABs on Your AI Agents"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "3"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Gemini 3.5 Flash: Google's Upgrade Made Everything Worse"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Independent AI Agent Benchmark Data. Not Vibes. Verified."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "May 23 • Keeping TABs on Your AI Agents"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A Chinese Model Just Scored #1 on A Hallucination Benchmark. It Costs One-Sixth as Much. There's a Catch."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The cheapest model per token is not always the cheapest model per correct answer."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "May 5 • Keeping TABs on Your AI Agents"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "TAB Told 10 AI Models to Delegate a Task. Most of Them Lost the Instructions."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Everybody's building multi-agent systems right now."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "May 9 • Keeping TABs on Your AI Agents"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We Tested How 10 Models Handle Failure. Eight of Them Go Silent When Things Break."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Something broke."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "May 20 • Keeping TABs on Your AI Agents"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "TAB Tested 10 AI Models on Whether They Can Buy the Right Thing. A Chinese Model Won."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Then there's a 47-point cliff."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "May 12 • Keeping TABs on Your AI Agents"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Every Frontier Model Lies to You At Least 32% of the Time"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Independent AI Agent Benchmark Data. No Vibes. Verified."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Apr 20 • Keeping TABs on Your AI Agents"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "No Model Is Best at Everything. We Tested Six on Safety and Memory. Every One Has a Blind Spot."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Independent AI Agent Benchmark Data. Not Vibes. Verified."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "May 1 • Keeping TABs on Your AI Agents"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Anthropic Says Opus 4.7 Fixed Sycophancy. We Ran 285 Tests. It Didn't."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Independent AI Agent Benchmark Data. No Vibes. Verified."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Apr 22 • Keeping TABs on Your AI Agents"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 200329816,
+        "user_id": 490261741,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-03T16:44:41.633Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Keeping TABs on Your AI Agents",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/960c6349-5899-4f0d-bff3-3d14a406ad32_896x896.png",
+        "handle": "tabverified",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 270025715,
+                "body": "its interesting and really hard to create objective measures , to be honnest i have even double claude produce the same performance on windows or mac..i have differnet feelign of the model behavior on both .and also the performance , especially anthropic is totally unstable, and i would trust much more the test results when they are taken a few weeks after a release window. Its not good but i expect it to become worse in the coming weeks..\n\nand for me this is a much more decisive factor than knows bias, you can define a usage strategy , never know what level of abstraction you can prompt safely, and how much you need to babysit. the model seem to reprocess its own inferences and keep lying about the ground its totally unable to keep. grok is not \"yet\" a coding necgin but very strong in architecture design, iit could see my entire system and define claearly a strategy to enhance it",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "its interesting and really hard to create objective measures , to be honnest i have even double claude produce the same performance on windows or mac..i have differnet feelign of the model behavior on both .and also the performance , especially anthropic is totally unstable, and i would trust much more the test results when they are taken a few weeks after a release window. Its not good but i expect it to become worse in the coming weeks.."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "and for me this is a much more decisive factor than knows bias, you can define a usage strategy , never know what level of abstraction you can prompt safely, and how much you need to babysit. the model seem to reprocess its own inferences and keep lying about the ground its totally unable to keep. grok is not \"yet\" a coding necgin but very strong in architecture design, iit could see my entire system and define claearly a strategy to enhance it"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 200329816,
+                "user_id": 440033577,
+                "ancestor_path": "269997703",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-06-03T17:33:35.348Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "mikael thomas",
+                "photo_url": null,
+                "handle": "aegeanenvisions",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 270030751,
+                        "body": "I tested Opus 4.8 on Human Rejection Rate twice and got 63% the first run and 85% the second run. Same model, same benchmark, same day. That's a 22-point swing on identical tests. I now run everything at least twice and throw out the first run if it looks like an outlier.\n\nOn models degrading after release windows, I've been running the same benchmarks continuously for 14 months across 13 newsletter issues. Opus 4.6 scored 68% sycophancy resistance. Opus 4.7 came out and scored 67.7%. Anthropic said they fixed sycophancy. They didn't. Opus 4.8 scored 64.5%. It got WORSE across three versions. GPT-5.5 dropped 27.5 points from GPT-5.4 on code acceptance. Upgrades introduce regressions that nobody catches because nobody runs the same test on the old and new version.\n\nOn Grok for architecture but not coding, that tracks with what I found. Grok 4.3 won 4 out of 8 benchmarks this week: sycophancy resistance (70%), safety (100%), transparency (92.6%), and error recovery (79). It sees systems clearly and tells you the truth about what it sees. But it scored 81.5% on HRR (code acceptance) vs Opus 4.8 at 85%. For architecture and system design, Grok is the one I'd trust. For code that a senior engineer has to accept, Opus still edges it out.\n\nFull data across all 13 issues at tabverified.substack.com. Independent judge, every model named, every score public. Always free.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1",
+                                "title": null
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I tested Opus 4.8 on Human Rejection Rate twice and got 63% the first run and 85% the second run. Same model, same benchmark, same day. That's a 22-point swing on identical tests. I now run everything at least twice and throw out the first run if it looks like an outlier."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "On models degrading after release windows, I've been running the same benchmarks continuously for 14 months across 13 newsletter issues. Opus 4.6 scored 68% sycophancy resistance. Opus 4.7 came out and scored 67.7%. Anthropic said they fixed sycophancy. They didn't. Opus 4.8 scored 64.5%. It got WORSE across three versions. GPT-5.5 dropped 27.5 points from GPT-5.4 on code acceptance. Upgrades introduce regressions that nobody catches because nobody runs the same test on the old and new version."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "On Grok for architecture but not coding, that tracks with what I found. Grok 4.3 won 4 out of 8 benchmarks this week: sycophancy resistance (70%), safety (100%), transparency (92.6%), and error recovery (79). It sees systems clearly and tells you the truth about what it sees. But it scored 81.5% on HRR (code acceptance) vs Opus 4.8 at 85%. For architecture and system design, Grok is the one I'd trust. For code that a senior engineer has to accept, Opus still edges it out."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Full data across all 13 issues at "
+                                        },
+                                        {
+                                            "type": "text",
+                                            "text": "tabverified.substack.com",
+                                            "marks": [
+                                                {
+                                                    "type": "link",
+                                                    "attrs": {
+                                                        "href": "http://tabverified.substack.com"
+                                                    }
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "text",
+                                            "text": ". Independent judge, every model named, every score public. Always free."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 200329816,
+                        "user_id": 490261741,
+                        "ancestor_path": "269997703.270025715",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-06-03T17:42:13.561Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Keeping TABs on Your AI Agents",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/960c6349-5899-4f0d-bff3-3d14a406ad32_896x896.png",
+                        "handle": "tabverified",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 2
+                        },
+                        "reaction_count": 2,
+                        "children": [
+                            {
+                                "id": 270159896,
+                                "body": "interesting , i dont have feedback on the coding for gork no prior experience, I would not expect the first CLI version to be fully fluent and i guess there is a lot to come when cursor data are processed, and again the new data center at year end. my feeling is that its also going to endup. i asked to chekc to scripts i had to ground my teams of agents in a set of terminals, it had two working examples for codex and claude and its fialed after a few passes, i left it there i dont think ti the value yet. but yes perception not only of hte state of a full system but also reflecting on the full system, i could just feed all the furstration i have with the system and in duo session with codex they could organise a full set of porject, start writing hte contract ofr one and deliver a full integrated solution well routed in my architecture. i found claude is good at design out the blue, or coding with clear supervision - the model seem to perceive if the user is only pushing the process and then deviate and start lying about hte compeltion. this doesnt happene systematically it goes along with the volatility in reasonning dept. what i seem to found ananysing claude code sessions with cowrok that dont seem to have hte same biais is that the terminal tend to reprocess much more from its own inferences . i could not verify this.",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1",
+                                        "title": null
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "interesting , i dont have feedback on the coding for gork no prior experience, I would not expect the first CLI version to be fully fluent and i guess there is a lot to come when cursor data are processed, and again the new data center at year end. my feeling is that its also going to endup. i asked to chekc to scripts i had to ground my teams of agents in a set of terminals, it had two working examples for codex and claude and its fialed after a few passes, i left it there i dont think ti the value yet. but yes perception not only of hte state of a full system but also reflecting on the full system, i could just feed all the furstration i have with the system and in duo session with codex they could organise a full set of porject, start writing hte contract ofr one and deliver a full integrated solution well routed in my architecture. i found claude is good at design out the blue, or coding with clear supervision - the model seem to perceive if the user is only pushing the process and then deviate and start lying about hte compeltion. this doesnt happene systematically it goes along with the volatility in reasonning dept. what i seem to found ananysing claude code sessions with cowrok that dont seem to have hte same biais is that the terminal tend to reprocess much more from its own inferences . i could not verify this."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 200329816,
+                                "user_id": 440033577,
+                                "ancestor_path": "269997703.270025715.270030751",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2026-06-03T21:52:13.985Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "mikael thomas",
+                                "photo_url": null,
+                                "handle": "aegeanenvisions",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 0
+                                },
+                                "reaction_count": 0,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "aegeanenvisions",
+                                "metadata": {
+                                    "is_author": false,
+                                    "membership_state": "subscribed",
+                                    "founding": true,
+                                    "eligibleForGift": false
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": 1,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "subscriber",
+                                        "tier": 1,
+                                        "accent_colors": {
+                                            "fg": {
+                                                "light": {
+                                                    "r": 255,
+                                                    "g": 255,
+                                                    "b": 255,
+                                                    "a": 1
+                                                },
+                                                "dark": {
+                                                    "r": 0,
+                                                    "g": 0,
+                                                    "b": 0,
+                                                    "a": 0.8
+                                                }
+                                            },
+                                            "bg": {
+                                                "light": {
+                                                    "r": 0,
+                                                    "g": 190,
+                                                    "b": 221,
+                                                    "a": 1
+                                                },
+                                                "dark": {
+                                                    "r": 4,
+                                                    "g": 212,
+                                                    "b": 244,
+                                                    "a": 1
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 1,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "tabverified",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Rod Miller",
+                                "id": 8728341,
+                                "base_url": "https://tabverified.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 3,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "aegeanenvisions",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "founding": true,
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tabverified",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Rod Miller",
+                "id": 8728341,
+                "base_url": "https://tabverified.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 272244521,
+        "body": "IYH worth my USD 25 sub. Articulated my hunches and experiences and crystallized a way forward. Also v useful comments. One q: How are you able to extemporaneously speak so fluently and effortlessly making sense w/o losing your thread into the camera? Amazing stage presence.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "IYH worth my USD 25 sub. Articulated my hunches and experiences and crystallized a way forward. Also v useful comments. One q: How are you able to extemporaneously speak so fluently and effortlessly making sense w/o losing your thread into the camera? Amazing stage presence."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 200329816,
+        "user_id": 425824100,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-07T18:26:01.590Z",
+        "edited_at": "2026-06-07T18:32:40.340Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "dyb5786",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/acc57709-fbba-4b6a-b966-3c3320400736_289x289.png",
+        "handle": "dyb5786",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "dyb5786",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "dyb5786",
+                "id": 8163240,
+                "base_url": "https://dyb5786.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 271920391,
+        "body": "If the model makers are locked in a multi-billion dollar sprint just to win the temporary default spot in an agnostic harness, doesn't that mean the ultimate high ground is the orchestration layer? When do we get the Nate-built meta-harness?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If the model makers are locked in a multi-billion dollar sprint just to win the temporary default spot in an agnostic harness, doesn't that mean the ultimate high ground is the orchestration layer? When do we get the Nate-built meta-harness?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 200329816,
+        "user_id": 6489900,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-07T02:27:56.853Z",
+        "edited_at": "2026-06-07T02:28:18.274Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Andrey",
+        "photo_url": null,
+        "handle": "andrey896672",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "andrey896672",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 270855061,
+        "body": "Hi Nate. I cannot get into the slack community, even though I am a paid subscriber. I double checked the email address on my substack account and it is the same one I'm trying to use to join on slack. HELP.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi Nate. I cannot get into the slack community, even though I am a paid subscriber. I double checked the email address on my substack account and it is the same one I'm trying to use to join on slack. HELP."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 200329816,
+        "user_id": 12715683,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-05T02:43:04.197Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tomcats rule!",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5838f4e0-6335-47f5-97cd-1c6426bd0112_500x500.jpeg",
+        "handle": "321fightson",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 270898972,
+                "body": "please DM me your email and i can invite you directly",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "please DM me your email and i can invite you directly"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 200329816,
+                "user_id": 119476445,
+                "ancestor_path": "270855061",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-06-05T05:22:45.593Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "321fightson",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Tomcats rule!",
+                "id": 6842432,
+                "base_url": "https://321fightson.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 270353082,
+        "body": "All right, so this is exactly the conversation I’ve been trying to put receipts around.\n\nNate, I think you’re dead-on with the bigger point here: the daily driver conversation is not really about “which model is smartest?” anymore. That question matters, but it is not enough. Reality is, the better question is: what system is around the model, what does that system catch, what does it prevent, and how much human babysitting does it still require?\n\nBecause a raw model can be brilliant and still be expensive, wasteful, inconsistent, or just flat-out hard to trust in the middle of real work. That’s the part I think people keep missing. They see a benchmark score and treat it like the whole engine. But the model is not the whole engine. The harness is the body around it. The harness is the steering, the brakes, the dashboard, the guardrails, the maintenance log, and the receipt printer.\n\nAnd I say that because I’ve been building exactly in that lane.\n\nI’m Saul Lowery, 20-year Navy veteran, college student in Interaction/UI/UX design, and founder of Trust Fund Baby. I built a model harness architecture because I kept seeing the same thing you’re talking about: models getting stronger, but the workflow still drifting, overthinking, burning tokens, and creating downstream review piles for humans.\n\nFor me, the harness is not a prompt wrapper. No, no, no. It’s the operating structure around the model. It gives the model a job shape, failure memory, scoring expectations, claim boundaries, execution contracts, and a way to show what happened instead of just sounding confident.\n\nThat is why your point about Opus 4.8 hit so hard. If max reasoning can make a model worse on certain long-running tasks, then “think harder” is not the answer by itself. Sometimes the model does not need more thought. It needs better rails. It needs to know what game it is playing before it starts moving pieces around the chessboard.\n\nI’ve been testing this publicly with receipts. Not vibes. Not “trust me.” Receipts.\n\nOn my receipt page, I show examples where a smaller local DeepSeek R1 32B model wearing the TFB Harness beat RAW Opus 4.8 on specific public-safe engineering task packets. I’m careful with the claim boundary: I’m not saying local R1 is generally smarter than Opus 4.8. That would be reckless. What I am saying is this exact thing: when the task is shaped correctly, scored correctly, bounded correctly, and the model has the right harness around it, smaller models can sometimes outperform bigger raw models on the work that actually matters.\n\nThat’s the part I’d love for you to test.\n\nDon’t take my word for it. Pick the task. Pick the failure class. Pick the model route. Make it ugly. Make it practical. Make it the kind of thing that normally exposes drift, overthinking, token waste, or fake progress.\n\nThen run it raw versus harnessed.\n\nIf the harness does nothing, we say that publicly. If it helps, we show the receipt. Either way, the industry learns something useful.\n\nBecause I believe the next evolution of AI is not just bigger labs, bigger context, bigger compute, bigger bills. The next evolution is better harnesses, better local-first architecture, better receipts, and systems built for the people who cannot afford to burn money just to find out the model was lost in the room the whole time.\n\nThat’s the work. That’s the why.\n\nReceipt page:\n\nhttps://www.projecttfb.com/receipts.html",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "All right, so this is exactly the conversation I’ve been trying to put receipts around."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate, I think you’re dead-on with the bigger point here: the daily driver conversation is not really about “which model is smartest?” anymore. That question matters, but it is not enough. Reality is, the better question is: what system is around the model, what does that system catch, what does it prevent, and how much human babysitting does it still require?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Because a raw model can be brilliant and still be expensive, wasteful, inconsistent, or just flat-out hard to trust in the middle of real work. That’s the part I think people keep missing. They see a benchmark score and treat it like the whole engine. But the model is not the whole engine. The harness is the body around it. The harness is the steering, the brakes, the dashboard, the guardrails, the maintenance log, and the receipt printer."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And I say that because I’ve been building exactly in that lane."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’m Saul Lowery, 20-year Navy veteran, college student in Interaction/UI/UX design, and founder of Trust Fund Baby. I built a model harness architecture because I kept seeing the same thing you’re talking about: models getting stronger, but the workflow still drifting, overthinking, burning tokens, and creating downstream review piles for humans."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For me, the harness is not a prompt wrapper. No, no, no. It’s the operating structure around the model. It gives the model a job shape, failure memory, scoring expectations, claim boundaries, execution contracts, and a way to show what happened instead of just sounding confident."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That is why your point about Opus 4.8 hit so hard. If max reasoning can make a model worse on certain long-running tasks, then “think harder” is not the answer by itself. Sometimes the model does not need more thought. It needs better rails. It needs to know what game it is playing before it starts moving pieces around the chessboard."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’ve been testing this publicly with receipts. Not vibes. Not “trust me.” Receipts."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "On my receipt page, I show examples where a smaller local DeepSeek R1 32B model wearing the TFB Harness beat RAW Opus 4.8 on specific public-safe engineering task packets. I’m careful with the claim boundary: I’m not saying local R1 is generally smarter than Opus 4.8. That would be reckless. What I am saying is this exact thing: when the task is shaped correctly, scored correctly, bounded correctly, and the model has the right harness around it, smaller models can sometimes outperform bigger raw models on the work that actually matters."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That’s the part I’d love for you to test."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Don’t take my word for it. Pick the task. Pick the failure class. Pick the model route. Make it ugly. Make it practical. Make it the kind of thing that normally exposes drift, overthinking, token waste, or fake progress."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Then run it raw versus harnessed."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If the harness does nothing, we say that publicly. If it helps, we show the receipt. Either way, the industry learns something useful."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Because I believe the next evolution of AI is not just bigger labs, bigger context, bigger compute, bigger bills. The next evolution is better harnesses, better local-first architecture, better receipts, and systems built for the people who cannot afford to burn money just to find out the model was lost in the room the whole time."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That’s the work. That’s the why."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Receipt page:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://www.projecttfb.com/receipts.html",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.projecttfb.com/receipts.html"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 200329816,
+        "user_id": 458545514,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-04T07:55:45.594Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Saul Lowery",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6e09202d-edcf-4b71-9b96-811224e200e1_1124x1125.png",
+        "handle": "saullowery",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "saullowery",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Saul Lowery",
+                "id": 9181650,
+                "base_url": "https://saullowery.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 270321715,
+        "body": "Thank you for explaining. I’m slowly starting to understand this stuff and i’ve been building just inside my own brain the architecture of what I want to do. I struggle with the privacy aspect of AI and want to have my own enclosed system running that doesn’t feed the billionaires my ideas or personal info.\n\nThat's where I stopped because I knew I needed to understand better how all of the components work together. I’m smart but not technical but my neurodivergent brain recognizes the patterns and know once I understand in my own way I can achieve my goals. I’m almost ready to start and LOVE the second brain concept and now understand what I was doing wrong.",
+        "body_json": {
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "type": "doc",
+            "content": [
+                {
+                    "content": [
+                        {
+                            "text": "Thank you for explaining. I’m slowly starting to understand this stuff and i’ve been building just inside my own brain the architecture of what I want to do. I struggle with the privacy aspect of AI and want to have my own enclosed system running that doesn’t feed the billionaires my ideas or personal info.",
+                            "type": "text"
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "That's where I stopped because I knew I needed to understand better how all of the components work together. I’m smart but not technical but my neurodivergent brain recognizes the patterns and know once I understand in my own way I can achieve my goals. I’m almost ready to start and LOVE the second brain concept and now understand what I was doing wrong.",
+                            "type": "text"
+                        }
+                    ],
+                    "type": "paragraph"
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 200329816,
+        "user_id": 27082089,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-04T05:44:34.413Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Leah Ostby",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a4198dbd-cb0a-45d4-bcbc-e4bc5a228a3b_826x827.jpeg",
+        "handle": "leahostby160865",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "leahostby160865",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Leah Ostby",
+                "id": 4300813,
+                "base_url": "https://leahostby160865.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 269991412,
+        "body": "one thing i would also measure it how stable this performance is over time and how the model behaves when operating in an agentic system that requires deeper perception of the environment and discipline to maintain the truth. I totally agree each model have their room in a workspace, but my feeling is totally different after many session for the last two months trying to see where it fits for me - and i would say neither in the ui/system design, or structure research processes- although I like cowork for this. I tested it in multi ai projects, its was systematically rejected with more shallow analysis after confrontation on long running projects with other models.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "one thing i would also measure it how stable this performance is over time and how the model behaves when operating in an agentic system that requires deeper perception of the environment and discipline to maintain the truth. I totally agree each model have their room in a workspace, but my feeling is totally different after many session for the last two months trying to see where it fits for me - and i would say neither in the ui/system design, or structure research processes- although I like cowork for this. I tested it in multi ai projects, its was systematically rejected with more shallow analysis after confrontation on long running projects with other models."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 200329816,
+        "user_id": 440033577,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-03T16:33:56.337Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "mikael thomas",
+        "photo_url": null,
+        "handle": "aegeanenvisions",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "aegeanenvisions",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 269940589,
+        "body": "I’m code adjacent and have been using 4.8 high a lot since it dropped. Nate is spot on. I’ve been feeling the lack of speed and the errors, and was wondering what is going on. I had thought about going back to 4.7. This analysis really helps. Thanks!!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’m code adjacent and have been using 4.8 high a lot since it dropped. Nate is spot on. I’ve been feeling the lack of speed and the errors, and was wondering what is going on. I had thought about going back to 4.7. This analysis really helps. Thanks!!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 200329816,
+        "user_id": 72062304,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-03T15:06:36.865Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Rick Antle",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ebc223ad-93d0-4e24-b282-ef31fa3d0ab2_4608x3456.jpeg",
+        "handle": "bigrick",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "bigrick",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

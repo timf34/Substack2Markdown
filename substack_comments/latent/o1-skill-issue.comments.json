@@ -1,0 +1,2901 @@
+[
+    {
+        "id": 85713232,
+        "body": "Great post! o1/pro is the first model i've used that can do high level software architecture well: \n\n- As you noted, give it all the context -- all relevant code files + existing design docs (RepoPrompt is great for this).\n- Ramble about the problem into speech2text for a while\n- At the end tell it to present multiple alternatives + reasons to use/not use\n\nBreakthrough capability is lack of sycophancy -- it's the first model I've used where I disagree with it, and then it will hold its ground and convince me that it is right.\n\nAnother tip is to have it break up the implementation into discrete steps, outputting all context for each one. Then paste into cursor composer one at a time for the actual coding.\n\nSomeone else was saying that after each step, they go back to o1 and have it review the code that cursor wrote. Still need to try that one out!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great post! o1/pro is the first model i've used that can do high level software architecture well:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- As you noted, give it all the context -- all relevant code files + existing design docs (RepoPrompt is great for this)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- Ramble about the problem into speech2text for a while"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- At the end tell it to present multiple alternatives + reasons to use/not use"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Breakthrough capability is lack of sycophancy -- it's the first model I've used where I disagree with it, and then it will hold its ground and convince me that it is right."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Another tip is to have it break up the implementation into discrete steps, outputting all context for each one. Then paste into cursor composer one at a time for the actual coding."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Someone else was saying that after each step, they go back to o1 and have it review the code that cursor wrote. Still need to try that one out!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 333556,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-12T03:29:16.261Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Charlie You",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ceb3d898-5bf0-4df6-8765-dc73593018fd_371x371.jpeg",
+        "handle": "charlieyou",
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 10
+        },
+        "reaction_count": 10,
+        "children": [
+            {
+                "id": 85726872,
+                "body": "great responses, thanks for sharing",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "great responses, thanks for sharing"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 154642736,
+                "user_id": 89230629,
+                "ancestor_path": "85713232",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-01-12T06:39:12.228Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Latent.Space",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/db0f8d45-1eb8-4c02-a120-650d377ee52d_640x640.jpeg",
+                "handle": "swyx",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "swyx",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Latent.Space",
+                        "id": 1084089,
+                        "base_url": "https://www.latent.space"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": 5,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 45,
+                        "publicationName": "Latent.Space",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1084089
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 85946538,
+                "body": "Dude, RepoPrompt is 🔥. IMO, RP needs to be incorporated directly into Chatgpt.\n\n\"Someone else was saying that after each step, they go back to o1 and have it review the code that Cursor wrote. Still need to try that one out!\" I need to try this too, but so far everything has been functional ☺️\n\nI def need to try making cursor code it out in stages/sections from a fully fleshed out start... I've been patching shit with bandaids, and finally getting the system down:\n- sharpen the axe for 50 min... let cursor chop the tree for 10 min.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Dude, RepoPrompt is 🔥. IMO, RP needs to be incorporated directly into Chatgpt."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "\"Someone else was saying that after each step, they go back to o1 and have it review the code that Cursor wrote. Still need to try that one out!\" I need to try this too, but so far everything has been functional ☺️"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I def need to try making cursor code it out in stages/sections from a fully fleshed out start... I've been patching shit with bandaids, and finally getting the system down:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- sharpen the axe for 50 min... let cursor chop the tree for 10 min."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 154642736,
+                "user_id": 12997906,
+                "ancestor_path": "85713232",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-01-13T15:14:14.400Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Jordan Parker",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b305863d-ea82-472b-adfc-9e77a326d1a3_1080x1350.png",
+                "handle": "helloprkr",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "helloprkr",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Hello Parker",
+                        "id": 727206,
+                        "base_url": "https://helloprkr.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 3,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "charlieyou",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Charlie You",
+                "id": 3886060,
+                "base_url": "https://charlieyou.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 147,
+                            "g": 51,
+                            "b": 234,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 147,
+                            "g": 51,
+                            "b": 234,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 15,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 85765845,
+        "body": "How does Gemini deep research compare?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How does Gemini deep research compare?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 79920627,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-12T14:24:37.691Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Sean Drumm",
+        "photo_url": null,
+        "handle": "seandrumm",
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "seandrumm",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Sean Drumm",
+                "id": 5307501,
+                "base_url": "https://seandrumm.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 85740121,
+        "body": "Hmm you mention adding pdfs to the prompt, I don’t have this feature in GPT Plus (and not only me: https://www.reddit.com/r/OpenAI/comments/1hwli30/pdf_file_uploads_on_o1/). Is that a Pro feature?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hmm you mention adding pdfs to the prompt, I don’t have this feature in GPT Plus (and not only me: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://www.reddit.com/r/OpenAI/comments/1hwli30/pdf_file_uploads_on_o1/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.reddit.com/r/OpenAI/comments/1hwli30/pdf_file_uploads_on_o1/"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": "). Is that a Pro feature?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 4868985,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-12T10:08:01.630Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Zbigniew Łukasiak",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca1b4fa6-0b79-4d1c-a1c7-5bbba9fd2b19_1364x2409.jpeg",
+        "handle": "zzbbyy",
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 86118452,
+                "body": "i also cannot upload pdfs/excels to o1pro, only graphic files (photos)",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "i also cannot upload pdfs/excels to o1pro, only graphic files (photos)"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 154642736,
+                "user_id": 29654752,
+                "ancestor_path": "85740121",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-01-14T13:24:17.358Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "sovremennik",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/71b5dda8-6eb7-4cad-95c8-135d35680097_664x715.jpeg",
+                "handle": "svrmnnk",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "svrmnnk",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "s cognitive circle",
+                        "id": 321235,
+                        "base_url": "https://svrmnnk.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "zzbbyy",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "AI Adventures: A Programmer’s Journey",
+                "id": 1573026,
+                "base_url": "https://zzbbyy.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 85734630,
+        "body": "How much disconnected rambling can o1 handle? Can I just speak stream of thought about all the discussions and back and forth ideas that happened for a product feature and dump them? I'm clear on the final output that I want. I'm just thinking of o1 can handle all this extra discussion context.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How much disconnected rambling can o1 handle? Can I just speak stream of thought about all the discussions and back and forth ideas that happened for a product feature and dump them? I'm clear on the final output that I want. I'm just thinking of o1 can handle all this extra discussion context."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 12149923,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-12T08:35:13.829Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "naveen",
+        "photo_url": null,
+        "handle": "naveen445531",
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 85805607,
+                "body": "lots! i ramble all the time and just dump the transcript",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "lots! i ramble all the time and just dump the transcript"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 154642736,
+                "user_id": 89230629,
+                "ancestor_path": "85734630",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-01-12T18:19:22.778Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Latent.Space",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/db0f8d45-1eb8-4c02-a120-650d377ee52d_640x640.jpeg",
+                "handle": "swyx",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [
+                    {
+                        "id": 85821776,
+                        "body": "o1 only accepts ~32k tokens right? So maybe dumping a bunch of thoughts might be better in a separate chat?\n\nSource:  llm-stats.com",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "o1 only accepts ~32k tokens right? So maybe dumping a bunch of thoughts might be better in a separate chat?"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Source: "
+                                        },
+                                        {
+                                            "type": "text",
+                                            "text": "llm-stats.com",
+                                            "marks": [
+                                                {
+                                                    "type": "link",
+                                                    "attrs": {
+                                                        "href": "http://llm-stats.com"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1084089,
+                        "post_id": 154642736,
+                        "user_id": 9816954,
+                        "ancestor_path": "85734630.85805607",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-01-12T19:58:54.923Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Aram",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/db063274-1bf2-44c9-949e-be7da4a17de6.avif",
+                        "handle": "aram183569",
+                        "reactor_names": [
+                            "Latent.Space"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 2
+                        },
+                        "reaction_count": 2,
+                        "children": [
+                            {
+                                "id": 85948412,
+                                "body": "I'm not sure about o1, but o1-Pro has HUGE context: like ~150K!\n\nI brain dump as a stream-of-conscious in voice mode, refine with typed prompts in the same chat. Then take that as \"context\" to use in the template featured in this post.",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "I'm not sure about o1, but o1-Pro has HUGE context: like ~150K!"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "I brain dump as a stream-of-conscious in voice mode, refine with typed prompts in the same chat. Then take that as \"context\" to use in the template featured in this post."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1084089,
+                                "post_id": 154642736,
+                                "user_id": 12997906,
+                                "ancestor_path": "85734630.85805607.85821776",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-01-13T15:24:43.203Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Jordan Parker",
+                                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b305863d-ea82-472b-adfc-9e77a326d1a3_1080x1350.png",
+                                "handle": "helloprkr",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "helloprkr",
+                                "metadata": {
+                                    "is_author": false,
+                                    "membership_state": "unsubscribed",
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Hello Parker",
+                                        "id": 727206,
+                                        "base_url": "https://helloprkr.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": null,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": null,
+                                    "subscriber": null
+                                },
+                                "score": 2,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "aram183569",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Aram’s Substack",
+                                "id": 2717496,
+                                "base_url": "https://aramdov.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 7,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "swyx",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Latent.Space",
+                        "id": 1084089,
+                        "base_url": "https://www.latent.space"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": 5,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 45,
+                        "publicationName": "Latent.Space",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1084089
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "naveen445531",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Deep Variance",
+                "id": 6235571,
+                "base_url": "https://deepvariance.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 85722143,
+        "body": "Hi there.\n\nThanks for this article. :) \n\nI was wondering if you could spare a moment and help me out. I am looking for a portable (or not) local LLM / SLM installation so I can build a LLM (or SLM - small language model) AI assistant (agent) on my laptop. I'll then feed it with various ebooks/data/articles and see how it can speed up (or improve) my learning?\nCan you please suggest a solution if you know of any? I appreciate it very much!\n\nI'm searching for a solution and right now reading through the below: \n\nhttps://docs.anythingllm.com/installation-desktop/overview\n\nhttps://medium.com/thedeephub/50-open-source-options-for-running-llms-locally-db1ec6f5a54f\nhttps://semaphoreci.com/blog/local-llm",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi there."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for this article. :)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I was wondering if you could spare a moment and help me out. I am looking for a portable (or not) local LLM / SLM installation so I can build a LLM (or SLM - small language model) AI assistant (agent) on my laptop. I'll then feed it with various ebooks/data/articles and see how it can speed up (or improve) my learning?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Can you please suggest a solution if you know of any? I appreciate it very much!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm searching for a solution and right now reading through the below:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://docs.anythingllm.com/installation-desktop/overview",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://docs.anythingllm.com/installation-desktop/overview"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://medium.com/thedeephub/50-open-source-options-for-running-llms-locally-db1ec6f5a54f",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://medium.com/thedeephub/50-open-source-options-for-running-llms-locally-db1ec6f5a54f"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://semaphoreci.com/blog/local-llm",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://semaphoreci.com/blog/local-llm"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 10859111,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-12T05:20:45.445Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "DK",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/52ede003-430f-4ca9-837c-3efd63746dfb_144x144.png",
+        "handle": "getrichslow",
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 85726855,
+                "body": "for local inference, many folks now use ollama. but you seem to also want a RAG UI - in which case the options you list probably work. personally, i dont care about local, and use Claude Projects or NotebookLM.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "for local inference, many folks now use ollama. but you seem to also want a RAG UI - in which case the options you list probably work. personally, i dont care about local, and use Claude Projects or NotebookLM."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 154642736,
+                "user_id": 89230629,
+                "ancestor_path": "85722143",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-01-12T06:38:46.766Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Latent.Space",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/db0f8d45-1eb8-4c02-a120-650d377ee52d_640x640.jpeg",
+                "handle": "swyx",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 85727265,
+                        "body": "Thank you.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thank you."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1084089,
+                        "post_id": 154642736,
+                        "user_id": 10859111,
+                        "ancestor_path": "85722143.85726855",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-01-12T06:47:07.963Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "DK",
+                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/52ede003-430f-4ca9-837c-3efd63746dfb_144x144.png",
+                        "handle": "getrichslow",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "getrichslow",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "unsubscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Get Rich Slow",
+                                "id": 1947019,
+                                "base_url": "https://getrichslow.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": null
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "swyx",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Latent.Space",
+                        "id": 1084089,
+                        "base_url": "https://www.latent.space"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": 5,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 45,
+                        "publicationName": "Latent.Space",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1084089
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "getrichslow",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Get Rich Slow",
+                "id": 1947019,
+                "base_url": "https://getrichslow.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 87322718,
+        "body": "Thank you. This is the one advice I was in need to also flip from the \"nah\" to \"wow, can't wait for o3\". Glad they featured you in the Neuron, I can see this you going viral. 🔥",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thank you. This is the one advice I was in need to also flip from the \"nah\" to \"wow, can't wait for o3\". Glad they featured you in the Neuron, I can see this you going viral. 🔥"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 183605191,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-20T14:30:21.479Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Vitor Diogo Pinho",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0bebbfcd-a3ed-489f-b095-6e02457d51dc_1792x1024.png",
+        "handle": "vitordiogopinho136001",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "vitordiogopinho136001",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 86160127,
+        "body": "Excellent article, sharing nice insights!\n\nTl;dr of my following remark: Do not use advanced voice mode for o1\n\nForming the detailed inputs is likely best done via voice input, as described in the article. Be aware that using the inbuilt advanced voice mode of ChatGPT is not recommended as there is no possibility to correct wrongly transcribed passages or add details you did not think of initially as the AI starts to reply to you if a break is detected. I would fully recommend using the open-source model Whisper on your desktop or the keyboard voice to text capability as provided by many virtual phone keyboards (be aware of the processing taking part in the cloud for the latter). With that, you can edit your request and make it complete, correct errors and then send it to o1 to think about it and provide a useful answer.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Excellent article, sharing nice insights!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Tl;dr of my following remark: Do not use advanced voice mode for o1"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Forming the detailed inputs is likely best done via voice input, as described in the article. Be aware that using the inbuilt advanced voice mode of ChatGPT is not recommended as there is no possibility to correct wrongly transcribed passages or add details you did not think of initially as the AI starts to reply to you if a break is detected. I would fully recommend using the open-source model Whisper on your desktop or the keyboard voice to text capability as provided by many virtual phone keyboards (be aware of the processing taking part in the cloud for the latter). With that, you can edit your request and make it complete, correct errors and then send it to o1 to think about it and provide a useful answer."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 139762114,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-14T17:00:05.779Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dr. Daniel Bender",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1a66d547-9af3-46bf-b6ae-a2f498b14152_318x318.jpeg",
+        "handle": "aidfulai",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "aidfulai",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Aidful News",
+                "id": 1604681,
+                "base_url": "https://news.aidful.net"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 85976570,
+        "body": "One of those pieces that comes at a time when everyone has been using something in a certain way, but on their own, and then a well time blog cements it into community fact.\n\nUsing o1 is best for deep, singular tasks with a lot of context.\n\nClaude and others are better at quickly generating code. O1 is best at analyzing it and fixing a small bug.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "One of those pieces that comes at a time when everyone has been using something in a certain way, but on their own, and then a well time blog cements it into community fact."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Using o1 is best for deep, singular tasks with a lot of context."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Claude and others are better at quickly generating code. O1 is best at analyzing it and fixing a small bug."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 10472909,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-13T17:45:04.741Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Nathan Lambert",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/dad13b2b-20b2-44e0-a84d-732f3be8bee7_4128x4128.jpeg",
+        "handle": "natolambert",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "natolambert",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Interconnects AI",
+                "id": 48206,
+                "base_url": "https://www.interconnects.ai"
+            }
+        },
+        "user_bestseller_tier": 100,
+        "can_dm": false,
+        "userStatus": {
+            "bestsellerTier": 100,
+            "subscriberTier": 5,
+            "leaderboard": {
+                "ranking": "paid",
+                "rank": 46,
+                "publicationName": "Interconnects AI",
+                "label": "Technology",
+                "categoryId": "4",
+                "publicationId": 48206
+            },
+            "vip": false,
+            "badge": {
+                "type": "bestseller",
+                "tier": 100
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 85932510,
+        "body": "Hi Ben, that was nice to read. Thanks for sharing. \nI think the problem with unavailable streaming is not because of technology. Because of what you described that o1 has these advisory capabilities as you put it, they must be writing (in memory) and rewriting the answer constantly, distancing from the paradigm of the next token discovery. I think that this is what could make streaming impossible. Perhaps what could be a good streaming strategy for this kind of models would be to \"act like a human\" streaming their thought process during a conversation. Have you seen Sam Altman himself in interviews, how he thinks before answering and start answering in broader terms and begin narrowing down the answer while he is thinking? Perhaps this could be reproduced in some capacity in the streaming process of such models....",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi Ben, that was nice to read. Thanks for sharing."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I think the problem with unavailable streaming is not because of technology. Because of what you described that o1 has these advisory capabilities as you put it, they must be writing (in memory) and rewriting the answer constantly, distancing from the paradigm of the next token discovery. I think that this is what could make streaming impossible. Perhaps what could be a good streaming strategy for this kind of models would be to \"act like a human\" streaming their thought process during a conversation. Have you seen Sam Altman himself in interviews, how he thinks before answering and start answering in broader terms and begin narrowing down the answer while he is thinking? Perhaps this could be reproduced in some capacity in the streaming process of such models...."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 302189239,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-13T13:55:33.370Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "JP Alqueres",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/e61cb1d2-2344-42bb-bdea-0691125c3439_96x96.jpeg",
+        "handle": "jpalqueres",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jpalqueres",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 85909620,
+        "body": "Probably I am missing something very obvious but how do you attach files to o1-pro on ChatGPT?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Probably I am missing something very obvious but how do you attach files to o1-pro on ChatGPT?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 308908087,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-13T10:10:37.723Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "green-bee",
+        "photo_url": null,
+        "handle": "greenbee",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 85949097,
+                "body": "Can't attach in o1-p.\n\no1-Pro doesn't have attachment options, but it does have a HUGE token limit in your prompt.\n\n So, write the first parts of this prompt format, and then copy/paste your \"Context/Attachment-Data\" from another chat/doc at the end of your prompt, and then submit.\n\nTLDR:\nJust dump everything in the chat",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Can't attach in o1-p."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "o1-Pro doesn't have attachment options, but it does have a HUGE token limit in your prompt."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "So, write the first parts of this prompt format, and then copy/paste your \"Context/Attachment-Data\" from another chat/doc at the end of your prompt, and then submit."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "TLDR:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Just dump everything in the chat"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 154642736,
+                "user_id": 12997906,
+                "ancestor_path": "85909620",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-01-13T15:28:13.828Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Jordan Parker",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b305863d-ea82-472b-adfc-9e77a326d1a3_1080x1350.png",
+                "handle": "helloprkr",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [
+                    {
+                        "id": 85997564,
+                        "body": "Thanks!!!! :)",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks!!!! :)"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1084089,
+                        "post_id": 154642736,
+                        "user_id": 308908087,
+                        "ancestor_path": "85909620.85949097",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-01-13T19:37:16.870Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "green-bee",
+                        "photo_url": null,
+                        "handle": "greenbee",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "greenbee",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "helloprkr",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Hello Parker",
+                        "id": 727206,
+                        "base_url": "https://helloprkr.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 3,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 87323079,
+                "body": "Precision, you can attach up to 4 images. If you have a pdf, use a scroll down printscreen tool. I got to push 20 pages of unselectedable content this way and worked. 👌🏻",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Precision, you can attach up to 4 images. If you have a pdf, use a scroll down printscreen tool. I got to push 20 pages of unselectedable content this way and worked. 👌🏻"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 154642736,
+                "user_id": 183605191,
+                "ancestor_path": "85909620",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-01-20T14:31:49.920Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Vitor Diogo Pinho",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0bebbfcd-a3ed-489f-b095-6e02457d51dc_1792x1024.png",
+                "handle": "vitordiogopinho136001",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 87416446,
+                        "body": "Thanks - no idea why we cannot attach files directly",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks - no idea why we cannot attach files directly"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1084089,
+                        "post_id": 154642736,
+                        "user_id": 178405886,
+                        "ancestor_path": "85909620.87323079",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-01-20T20:32:56.058Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Battle Frog",
+                        "photo_url": null,
+                        "handle": "battlefrog",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [
+                            {
+                                "id": 87417743,
+                                "body": "If I have to guess, it's to make it harder to prompt inject into jailbreaking it, seen a better reasoning model would be more dangerous if handled by unethical people. I hope this is the reason, because the other most likely option is that it has multi-modal limitations because OpenAI were on a timer to release something and maybe multimodal habilities dropped the benchmarks significantly.\nGemini is multimodal from the ground-up, but OpenAI models where trained on multi-modality.\nIn any case, this is me throwing guesses out there, there's nothing to back this up tbh.",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "If I have to guess, it's to make it harder to prompt inject into jailbreaking it, seen a better reasoning model would be more dangerous if handled by unethical people. I hope this is the reason, because the other most likely option is that it has multi-modal limitations because OpenAI were on a timer to release something and maybe multimodal habilities dropped the benchmarks significantly."
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Gemini is multimodal from the ground-up, but OpenAI models where trained on multi-modality."
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "In any case, this is me throwing guesses out there, there's nothing to back this up tbh."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1084089,
+                                "post_id": 154642736,
+                                "user_id": 183605191,
+                                "ancestor_path": "85909620.87323079.87416446",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-01-20T20:38:38.454Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Vitor Diogo Pinho",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0bebbfcd-a3ed-489f-b095-6e02457d51dc_1792x1024.png",
+                                "handle": "vitordiogopinho136001",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "vitordiogopinho136001",
+                                "metadata": {
+                                    "is_author": false,
+                                    "membership_state": "unsubscribed",
+                                    "eligibleForGift": false
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": null,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": null,
+                                    "subscriber": null
+                                },
+                                "score": 2,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "battlefrog",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "vitordiogopinho136001",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "greenbee",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 125094864,
+        "body": "Who's here 6months after? This is mind blowing \"if you give it enough context, and tell it what you want outputted as your goal, it’ll often nail the solution in one-shot\"",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Who's here 6months after? This is mind blowing \"if you give it enough context, and tell it what you want outputted as your goal, it’ll often nail the solution in one-shot\""
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 36200251,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-12T07:07:24.147Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Wale",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/75f52ad2-d61b-424e-ba98-86309e3d99f1_855x1030.png",
+        "handle": "walestrategy",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "walestrategy",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Straight From My Heart (SFMH)",
+                "id": 2666073,
+                "base_url": "https://walestrategy.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 99283021,
+        "body": "Thank you for this very interesting article !\nI just disagree with you on one aspect: it is actually pretty good at matching your tone for instance... provided you feed it with enough data.\nLike if you feed it with tons of articles by you, asking it to analyze your tone, it will imitate it in a very compelling way.\nNot enough to enable you to copy and paste then publish, but enough to save you several hours. :)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thank you for this very interesting article !"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I just disagree with you on one aspect: it is actually pretty good at matching your tone for instance... provided you feed it with enough data."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Like if you feed it with tons of articles by you, asking it to analyze your tone, it will imitate it in a very compelling way."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Not enough to enable you to copy and paste then publish, but enough to save you several hours. :)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 152878168,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-03-10T00:05:16.882Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Cyrielle",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4cd4d598-7945-4206-bf66-bbf575327c8f_800x800.jpeg",
+        "handle": "cafeduvendredi",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cafeduvendredi",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Le café du vendredi",
+                "id": 2299189,
+                "base_url": "https://cafduvendredi.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 97848802,
+        "body": "Really like how this explains the move from chat style prompts to report style briefs. The treat o1 like a new hire analogy makes a lot of sense. Do you think future models will pull context on their own or will we always need to prompt them like this?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Really like how this explains the move from chat style prompts to report style briefs. The treat o1 like a new hire analogy makes a lot of sense. Do you think future models will pull context on their own or will we always need to prompt them like this?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 308694396,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-03-04T09:09:13.258Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "The AI Juggernaut",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/28e364e9-ffd9-4090-8e7b-2b9a2fcbbfa3_272x272.png",
+        "handle": "theaijuggernaut",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "theaijuggernaut",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The AI Juggernaut ",
+                "id": 3846946,
+                "base_url": "https://theaijauggernaut.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 96247298,
+        "body": "This is a fantastic eye opening insight.   Dump all the context.   It does seem like Claude or 4o could be really helpful at helping you generate a ton of context and preparing your prompt.   The iterative nature can serve as a prompt creation assistant and then feed to o1 when you collected all your rambles/thoughts. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is a fantastic eye opening insight. Dump all the context. It does seem like Claude or 4o could be really helpful at helping you generate a ton of context and preparing your prompt. The iterative nature can serve as a prompt creation assistant and then feed to o1 when you collected all your rambles/thoughts."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 207921178,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-02-26T02:10:10.124Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mike Stanley",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/e83ab55d-312a-4ba9-8959-45076f86a6b6_721x721.jpeg",
+        "handle": "mikepstanley",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mikepstanley",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Pseudorandom Bits",
+                "id": 3944536,
+                "base_url": "https://www.pseudorandombits.io"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 86692134,
+        "body": "Great write-up. I started switching back and forth between 4o and o1 in my ChatGPT Plus account to get a feel for the differences. I love the output when I give it a larger initial prompt. Thanks for the post!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great write-up. I started switching back and forth between 4o and o1 in my ChatGPT Plus account to get a feel for the differences. I love the output when I give it a larger initial prompt. Thanks for the post!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 177048775,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-17T10:19:48.130Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jeff Long",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/aac55564-6961-419b-9043-f21c8cfb043b_1860x1860.png",
+        "handle": "zigzagjeff",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "zigzagjeff",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Being Future Present",
+                "id": 4204764,
+                "base_url": "https://www.beingfuturepresent.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 86246675,
+        "body": "By telling o1 what you want it gives you what you asked for. Society loves a good Echo chamber. \n\no1 congratulated me on Kristen, one of the most innovative solutions in combating climate change by eliminating the need for refrigerators in residential homes. \n\nHow was I going to do this by proposing a solution of utilizing subterranean refrigeration techniques? \n\nThere's plenty of subterranean real estate available below residential homes and by creating a system of tunnels we will not only be able to grow food but also store it and deliver it directly to people's basements. \n\nIt then offered to build me a business plan. \n\nIt gives you what you want.\n\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "By telling o1 what you want it gives you what you asked for. Society loves a good Echo chamber."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "o1 congratulated me on Kristen, one of the most innovative solutions in combating climate change by eliminating the need for refrigerators in residential homes."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How was I going to do this by proposing a solution of utilizing subterranean refrigeration techniques?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "There's plenty of subterranean real estate available below residential homes and by creating a system of tunnels we will not only be able to grow food but also store it and deliver it directly to people's basements."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It then offered to build me a business plan."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It gives you what you want."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 197105565,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-15T01:20:26.344Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "William Robson πΦε",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/044d3743-9dda-4649-b730-4ca1385ee528_336x336.png",
+        "handle": "apiphine",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 86305647,
+                "body": "I see that as successful automation.   Using the chat to work through things then collect my refined thoughts into an ask for a desired output.  \n\nThe analogy to a junior hire is perfect.  If I do the work to give good instructions then it saves time.  Give bad instructions and waste time.  ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I see that as successful automation. Using the chat to work through things then collect my refined thoughts into an ask for a desired output."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The analogy to a junior hire is perfect. If I do the work to give good instructions then it saves time. Give bad instructions and waste time."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 154642736,
+                "user_id": 221235008,
+                "ancestor_path": "86246675",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-01-15T12:38:05.173Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Sg",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/73c931cd-efff-466d-ad88-117ff1b00c0c_1167x1167.jpeg",
+                "handle": "awprltd",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "awprltd",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Amplifier Worshiper Press",
+                        "id": 3985836,
+                        "base_url": "https://awpr.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 3,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "apiphine",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "William",
+                "id": 4312285,
+                "base_url": "https://apiphine.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 86082026,
+        "body": "In my one day of testing via the API I have found this view to be accurate. Which for my use case is great - I use the gpt4o for a conversation to gather information then the o1 to generate the desired result, all in a UX that allowed for that step to be long running and async. This saved me a few days of implementing a multi-step reasoner independently.\n\nRegarding tonality of the output - my approach will be to transform the dry output to the desired tonality and lingo that is appropriate. This is all non-coding but does involve a mix of narrative text and structured data.\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In my one day of testing via the API I have found this view to be accurate. Which for my use case is great - I use the gpt4o for a conversation to gather information then the o1 to generate the desired result, all in a UX that allowed for that step to be long running and async. This saved me a few days of implementing a multi-step reasoner independently."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Regarding tonality of the output - my approach will be to transform the dry output to the desired tonality and lingo that is appropriate. This is all non-coding but does involve a mix of narrative text and structured data."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 18329411,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-14T05:42:54.961Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dierken",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/808606eb-144b-4b25-8095-756fc2b26f87_638x638.jpeg",
+        "handle": "dierken",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "dierken",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Dierken",
+                "id": 3748606,
+                "base_url": "https://dierken.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 85921809,
+        "body": "what is GA? such unnecessary acronym usage",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "what is GA? such unnecessary acronym usage"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 128030531,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-13T12:36:03.302Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Benk",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9f5bf64a-e805-4967-b512-0dd5b9a71927_1024x1024.png",
+        "handle": "benkaye",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 86657334,
+                "body": "General Availability ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "General Availability"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 154642736,
+                "user_id": 18611670,
+                "ancestor_path": "85921809",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-01-17T02:47:13.587Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "D R",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/e8d4616d-4284-4743-be6b-f426ff8bcc7d_144x144.png",
+                "handle": "drfintech",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "drfintech",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "benkaye",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "transparency",
+                "id": 1583696,
+                "base_url": "https://cerebralnoise.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 85815447,
+        "body": "love it! thanks",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "love it! thanks"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 154642736,
+        "user_id": 190032493,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-12T19:19:12.520Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Haven do Céu ☁️",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/e74144de-5edc-4b84-9ed4-88daaa82500e_1284x1206.jpeg",
+        "handle": "havendoceu",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "havendoceu",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Haven do Céu ☁",
+                "id": 3416273,
+                "base_url": "https://anapfitscher.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

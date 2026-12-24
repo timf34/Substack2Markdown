@@ -1,0 +1,122 @@
+[
+    {
+        "id": 215525449,
+        "body": "Giving an agent full access is where theory meets consequences. I tried similar autonomy levels and quickly learned that boundary design matters more than raw intelligence. The safest pattern for me was progressive autonomy: start narrow, expand permissions only after repeated reliable runs, and require explicit escalation for irreversible actions. That approach kept momentum while preventing expensive mistakes. I wrote up the operational setup and what actually broke during overnight autonomous sessions: https://thoughts.jock.pl/p/my-ai-agent-works-night-shifts-builds The rollback strategy ended up being as important as the model choice.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Giving an agent full access is where theory meets consequences. I tried similar autonomy levels and quickly learned that boundary design matters more than raw intelligence. The safest pattern for me was progressive autonomy: start narrow, expand permissions only after repeated reliable runs, and require explicit escalation for irreversible actions. That approach kept momentum while preventing expensive mistakes. I wrote up the operational setup and what actually broke during overnight autonomous sessions: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://thoughts.jock.pl/p/my-ai-agent-works-night-shifts-builds",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://thoughts.jock.pl/p/my-ai-agent-works-night-shifts-builds"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " The rollback strategy ended up being as important as the model choice."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 186101461,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-16T23:52:44.554Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

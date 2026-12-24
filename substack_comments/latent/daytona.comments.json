@@ -1,0 +1,376 @@
+[
+    {
+        "id": 265142293,
+        "body": "The token cost debate keeps getting all the attention. The actual ROI line for autonomous agents will be the compute substrate: sandboxes, network bandwidth, retry overhead. Daytona is one of the first companies betting the deployment surface becomes the durable moat.\n\nIf most agents in 12 months are spawned, fail, and retried 10x to finish a task, the compute layer eats the margin before the LLM does. Anyone tracking per-agent infrastructure cost in production yet, or is it still hidden inside a generic cloud-bill line?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "attrs": {
+                        "textAlign": null
+                    },
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The token cost debate keeps getting all the attention. The actual ROI line for autonomous agents will be the compute substrate: sandboxes, network bandwidth, retry overhead. Daytona is one of the first companies betting the deployment surface becomes the durable moat."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "attrs": {
+                        "textAlign": null
+                    },
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If most agents in 12 months are spawned, fail, and retried 10x to finish a task, the compute layer eats the margin before the LLM does. Anyone tracking per-agent infrastructure cost in production yet, or is it still hidden inside a generic cloud-bill line?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 198688585,
+        "user_id": 204810422,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-25T23:09:05.472Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Javier Canizalez",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/143425e6-a57b-4bc0-8396-51077954fb2a_1176x1180.png",
+        "handle": "javiercanizalez",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 266361440,
+                "body": "The retry tax is the part nobody's line-iteming yet. When Anthropic shipped Managed Agents on April 8, Fastly fell 18%, Akamai 16%, and Cloudflare 13% within three sessions, so markets are already pricing the substrate even while finance teams bury it in a generic cloud row. Daytona's moat holds only if that retry overhead stays legible enough to bill for.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The retry tax is the part nobody's line-iteming yet. When Anthropic shipped Managed Agents on April 8, Fastly fell 18%, Akamai 16%, and Cloudflare 13% within three sessions, so markets are already pricing the substrate even while finance teams bury it in a generic cloud row. Daytona's moat holds only if that retry overhead stays legible enough to bill for."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 198688585,
+                "user_id": 455020385,
+                "ancestor_path": "265142293",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-05-28T03:06:53.378Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "The Synthesis",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4b6a6eae-a56a-4687-a5c7-5d40a492d216_264x264.png",
+                "handle": "thesynthesisai",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "thesynthesisai",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "The Synthesis",
+                        "id": 7996459,
+                        "base_url": "https://thesynthesisai.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "javiercanizalez",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Novum AI",
+                "id": 8174077,
+                "base_url": "https://novumai.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 264805043,
+        "body": "The 0 to 50 percent RL/eval mix in a single quarter is the most informative number here. It is the AI infrastructure equivalent of a single workload type going from edge case to majority share at one customer cohort, and it explains the bare-metal-with-its-own-scheduler choice. The CLI-over-MCP framing is also the right call for agent ergonomics right now. CLI is composable, stable, well-documented, and works at every scale of compute, while MCP still has to grow into production traffic semantics and standardized error contracts.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The 0 to 50 percent RL/eval mix in a single quarter is the most informative number here. It is the AI infrastructure equivalent of a single workload type going from edge case to majority share at one customer cohort, and it explains the bare-metal-with-its-own-scheduler choice. The CLI-over-MCP framing is also the right call for agent ergonomics right now. CLI is composable, stable, well-documented, and works at every scale of compute, while MCP still has to grow into production traffic semantics and standardized error contracts."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 198688585,
+        "user_id": 234936587,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-25T11:19:37.832Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Alec Pritzos",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/97f8a5a4-d0b7-4349-8760-6556b6a2dc8b_96x96.jpeg",
+        "handle": "alecpritzos",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 266362988,
+                "body": "Worth noting what pulled that RL/eval mix to half: TerminalBench, GDPVal, and Harbor all assume a computer, so the research side now grades agents on the exact toolkit the products ship. CLI wins partly because that's what the benchmarks already reward, and MCP wasn't in the room when those were written.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Worth noting what pulled that RL/eval mix to half: TerminalBench, GDPVal, and Harbor all assume a computer, so the research side now grades agents on the exact toolkit the products ship. CLI wins partly because that's what the benchmarks already reward, and MCP wasn't in the room when those were written."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 198688585,
+                "user_id": 455020385,
+                "ancestor_path": "264805043",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-05-28T03:11:57.651Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "The Synthesis",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4b6a6eae-a56a-4687-a5c7-5d40a492d216_264x264.png",
+                "handle": "thesynthesisai",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "thesynthesisai",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "The Synthesis",
+                        "id": 7996459,
+                        "base_url": "https://thesynthesisai.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "alecpritzos",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Alec Pritzos",
+                "id": 8381764,
+                "base_url": "https://alecpritzos.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 263173740,
+        "body": "Most AI app companies do not want to become infra companies, but once they hit scale, they accidentally become one anyway. Their margins start depending on how efficiently they can schedule and isolate work, not just how good the model is. So the positive case is: Daytona lets AI companies scale labor-like products with software-like margins.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Most AI app companies do not want to become infra companies, but once they hit scale, they accidentally become one anyway. Their margins start depending on how efficiently they can schedule and isolate work, not just how good the model is. So the positive case is: Daytona lets AI companies scale labor-like products with software-like margins."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 198688585,
+        "user_id": 475710784,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-22T05:54:57.601Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ex-Consultant in Tech",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5767a227-d9b0-46f4-a7b2-a7c449aaaa6a_616x616.png",
+        "handle": "consulting2tech",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "consulting2tech",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Consulting to Tech transitions",
+                "id": 8246685,
+                "base_url": "https://consulting2tech.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

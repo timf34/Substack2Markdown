@@ -1,0 +1,1275 @@
+[
+    {
+        "id": 136671764,
+        "body": "When I first saw the heading on YT, I thought - the agent baked cupcakes in 58 minutes! That's pretty good. \n\nNow, no agent is going to impress me until it can bake.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When I first saw the heading on YT, I thought - the agent baked cupcakes in 58 minutes! That's pretty good."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Now, no agent is going to impress me until it can bake."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 168615865,
+        "user_id": 157933686,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-18T22:18:09.231Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Eleanor Brown",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/49994564-03f3-43d8-9cdd-db81cc130826_3392x2544.jpeg",
+        "handle": "mission44",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 137280956,
+                "body": "no no we are not going to lose great british bake-off to the ai anytime soon",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "no no we are not going to lose great british bake-off to the ai anytime soon"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 168615865,
+                "user_id": 119476445,
+                "ancestor_path": "136671764",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-21T00:24:00.288Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mission44",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 9,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 136766288,
+        "body": "The main reason current AI agents struggle with basic tasks is that large language models aren’t true world models. They lack real situational awareness and long-term planning. As Yann LeCun has mentioned many times, this is a major bottleneck, especially for AI applied to robotics. Until agents combine language with practical reasoning and memory, they’ll remain stuck in “intern” mode, not genuine assistants. Aside from generating Excel reports and polished PowerPoint charts, these so-called AI agents won’t deliver real autonomy or meaningful productivity improvements yet. What we actually need are reliable agents that can simulate, predict, and handle real-world interruptions like a person, rather than just guessing the next step on a web page. I recommend trying Genspark or Flowith.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The main reason current AI agents struggle with basic tasks is that large language models aren’t true world models. They lack real situational awareness and long-term planning. As Yann LeCun has mentioned many times, this is a major bottleneck, especially for AI applied to robotics. Until agents combine language with practical reasoning and memory, they’ll remain stuck in “intern” mode, not genuine assistants. Aside from generating Excel reports and polished PowerPoint charts, these so-called AI agents won’t deliver real autonomy or meaningful productivity improvements yet. What we actually need are reliable agents that can simulate, predict, and handle real-world interruptions like a person, rather than just guessing the next step on a web page. I recommend trying Genspark or Flowith."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 168615865,
+        "user_id": 285389951,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-19T07:10:42.574Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "El Capitano",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+        "handle": "elcapitano0o",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 137280579,
+                "body": "I think it’s really interesting that we essentially get to live through a huge real-world test of LeCunian AI vs. Ilya AI and find out which is true very shortly",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I think it’s really interesting that we essentially get to live through a huge real-world test of LeCunian AI vs. Ilya AI and find out which is true very shortly"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 168615865,
+                "user_id": 119476445,
+                "ancestor_path": "136766288",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-21T00:22:18.948Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 137347344,
+                        "body": "We have to open some bets on Polymarket about many AI breakthroughs ",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "We have to open some bets on Polymarket about many AI breakthroughs"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 168615865,
+                        "user_id": 285389951,
+                        "ancestor_path": "136766288.137280579",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-07-21T07:28:04.729Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "El Capitano",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+                        "handle": "elcapitano0o",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [
+                            {
+                                "id": 137502148,
+                                "body": "we really should",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "we really should"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 168615865,
+                                "user_id": 119476445,
+                                "ancestor_path": "136766288.137280579.137347344",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-07-21T18:15:48.046Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Nate",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                                "handle": "natesnewsletter",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "natesnewsletter",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": null,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Nate’s Substack",
+                                        "id": 1373231,
+                                        "base_url": "https://natesnewsletter.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": 10000,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": 10000,
+                                    "subscriberTier": 1,
+                                    "leaderboard": {
+                                        "ranking": "paid",
+                                        "rank": 2,
+                                        "publicationName": "Nate’s Substack",
+                                        "label": "Technology",
+                                        "categoryId": "4",
+                                        "publicationId": 1373231
+                                    },
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 10000
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 10,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "elcapitano0o",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Otman Mechbal (El Capitano)",
+                                "id": 5057424,
+                                "base_url": "https://elcapitano0o.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": null,
+                        "score": 6,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "elcapitano0o",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Otman Mechbal (El Capitano)",
+                "id": 5057424,
+                "base_url": "https://elcapitano0o.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 136513051,
+        "body": "My ADHD senses are tingling. Is it just me, or have Nate's reviews been spicier lately? I'm here for it.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My ADHD senses are tingling. Is it just me, or have Nate's reviews been spicier lately? I'm here for it."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 168615865,
+        "user_id": 32792736,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-18T13:48:04.383Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kurt Goddard",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0a8afca4-13e0-4ae6-bbbe-34934574c362_4000x6000.jpeg",
+        "handle": "kurtgoddard",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 136535529,
+                "body": "Yes they’ve been a touch spicier lol",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "content": [
+                                {
+                                    "text": "Yes they’ve been a touch spicier lol",
+                                    "type": "text"
+                                }
+                            ],
+                            "type": "paragraph"
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 168615865,
+                "user_id": 119476445,
+                "ancestor_path": "136513051",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-18T14:53:46.362Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 5
+                },
+                "reaction_count": 5,
+                "children": [
+                    {
+                        "id": 136539683,
+                        "body": "I wonder if we are entering into a new phase of these companies trying out hype each other rather than under promise and over deliver. ",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I wonder if we are entering into a new phase of these companies trying out hype each other rather than under promise and over deliver. "
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 168615865,
+                        "user_id": 32792736,
+                        "ancestor_path": "136513051.136535529",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-07-18T15:05:10.345Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Kurt Goddard",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0a8afca4-13e0-4ae6-bbbe-34934574c362_4000x6000.jpeg",
+                        "handle": "kurtgoddard",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "kurtgoddard",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Kurt Goddard",
+                                "id": 4439272,
+                                "base_url": "https://kurtgoddard.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 2,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 30,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kurtgoddard",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Kurt Goddard",
+                "id": 4439272,
+                "base_url": "https://kurtgoddard.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 136501884,
+        "body": "Out of curiously did you give the agent good prompts? I’m surprised it didn’t give you more specifics and generic answers. Was it a generic prompt or did you apply proper prompting guidelines? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Out of curiously did you give the agent good prompts? I’m surprised it didn’t give you more specifics and generic answers. Was it a generic prompt or did you apply proper prompting guidelines?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 168615865,
+        "user_id": 330715468,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-18T13:12:18.660Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Iggy Pop",
+        "photo_url": null,
+        "handle": "iggypop1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 136535372,
+                "body": "I mean you literally see a bunch of the prompts in the article lol—they are pretty clear about what I was looking for ",
+                "body_json": {
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "text": "I mean you literally see a bunch of the prompts in the article lol—they are pretty clear about what I was looking for ",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "type": "doc"
+                },
+                "publication_id": 1373231,
+                "post_id": 168615865,
+                "user_id": 119476445,
+                "ancestor_path": "136501884",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-18T14:53:21.346Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 136597358,
+                        "body": "I noticed when working with agents they tend to not take the same effort as the smarter models that do it themselves. As if they have different system prompts. \n\nI find that doing the standard prompt format tends to work on the agent. So was just wondering if you did try the standard prompt outlines. ",
+                        "body_json": {
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "type": "doc",
+                            "content": [
+                                {
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I noticed when working with agents they tend to not take the same effort as the smarter models that do it themselves. As if they have different system prompts. "
+                                        }
+                                    ],
+                                    "type": "paragraph"
+                                },
+                                {
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I find that doing the standard prompt format tends to work on the agent. So was just wondering if you did try the standard prompt outlines. "
+                                        }
+                                    ],
+                                    "type": "paragraph"
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 168615865,
+                        "user_id": 330715468,
+                        "ancestor_path": "136501884.136535372",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-07-18T17:59:39.517Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Iggy Pop",
+                        "photo_url": null,
+                        "handle": "iggypop1",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [
+                            {
+                                "id": 137281709,
+                                "body": "I think it was a reasonably standard prompt. Been playing with it with more prompting techniques since and haven’t seen any shifts. Here’s the clip from the article",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "I think it was a reasonably standard prompt. Been playing with it with more prompting techniques since and haven’t seen any shifts. Here’s the clip from the article"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 168615865,
+                                "user_id": 119476445,
+                                "ancestor_path": "136501884.136535372.136597358",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-07-21T00:27:11.328Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Nate",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                                "handle": "natesnewsletter",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 0
+                                },
+                                "reaction_count": 0,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "natesnewsletter",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": null,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Nate’s Substack",
+                                        "id": 1373231,
+                                        "base_url": "https://natesnewsletter.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": 10000,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": 10000,
+                                    "subscriberTier": 1,
+                                    "leaderboard": {
+                                        "ranking": "paid",
+                                        "rank": 2,
+                                        "publicationName": "Nate’s Substack",
+                                        "label": "Technology",
+                                        "categoryId": "4",
+                                        "publicationId": 1373231
+                                    },
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 10000
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 5,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "iggypop1",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "founding": true,
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Iggy Pop",
+                                "id": 4988198,
+                                "base_url": "https://iggypop1.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    },
+                    {
+                        "id": 136596987,
+                        "body": "You know what your right I skipped what I thought was pictures but was focused on the first test. I don’t see a prompt when reading the article again. ",
+                        "body_json": {
+                            "type": "doc",
+                            "content": [
+                                {
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "You know what your right I skipped what I thought was pictures but was focused on the first test. I don’t see a prompt when reading the article again. "
+                                        }
+                                    ],
+                                    "type": "paragraph"
+                                }
+                            ],
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            }
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 168615865,
+                        "user_id": 330715468,
+                        "ancestor_path": "136501884.136535372",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-07-18T17:58:31.677Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Iggy Pop",
+                        "photo_url": null,
+                        "handle": "iggypop1",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "iggypop1",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "founding": true,
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Iggy Pop",
+                                "id": 4988198,
+                                "base_url": "https://iggypop1.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 2,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "iggypop1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Iggy Pop",
+                "id": 4988198,
+                "base_url": "https://iggypop1.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

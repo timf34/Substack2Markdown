@@ -1,0 +1,567 @@
+[
+    {
+        "id": 143935500,
+        "body": "Fascinating research!\n\nWe have been trying to get Claude Code subagents to work well on a big production codebase. So far we haven’t had much luck.\n\nMost of the time Claude doesn’t bother using a subagent even when the prompt is (IMO) pointing in that direction. When forced to, things get done much slower, and the final output is pretty similar in subjective quality. \n\nIt’s possible we are doing it wrong, but maybe we’re also observing the phenomenon you saw - since Claude wrote all our subagent config, it might just be saying “I already know all that stuff without needing to fork into separate agents”. \n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Fascinating research!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We have been trying to get Claude Code subagents to work well on a big production codebase. So far we haven’t had much luck."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Most of the time Claude doesn’t bother using a subagent even when the prompt is (IMO) pointing in that direction. When forced to, things get done much slower, and the final output is pretty similar in subjective quality."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It’s possible we are doing it wrong, but maybe we’re also observing the phenomenon you saw - since Claude wrote all our subagent config, it might just be saying “I already know all that stuff without needing to fork into separate agents”."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 170313464,
+        "user_id": 70115271,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-08-10T08:59:58.755Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Alex Ghiculescu",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1d5c3856-3577-4502-8748-578668425ab4_2419x2419.jpeg",
+        "handle": "ghiculescu",
+        "reactor_names": [
+            "Alessio Fanelli"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 144349529,
+                "body": "That makes sense; Claude Code recently added the ability to tag subagents with @ to force them to execute, so I think they are running into similar limitations internally.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "That makes sense; Claude Code recently added the ability to tag subagents with @ to force them to execute, so I think they are running into similar limitations internally."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 170313464,
+                "user_id": 3381444,
+                "ancestor_path": "143935500",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-08-11T16:22:06.668Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Alessio Fanelli",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ef686287-e8cb-4397-b1a3-ee45774394d6_1252x1154.jpeg",
+                "handle": "fanahova",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "fanahova",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "The Engineering Value Chain Revolution",
+                        "id": 240279,
+                        "base_url": "https://engineeringvaluechain.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ghiculescu",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Alex Ghiculescu's Newsletter",
+                "id": 1200144,
+                "base_url": "https://ghiculescu.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 9,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 145228042,
+        "body": "I feel every bit of this. I’ve attempted, poorly, to help agents maintain intent and context. Spoiler alert: it’s TOUGH. https://github.com/chavezabelino/aegis-framework",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I feel every bit of this. I’ve attempted, poorly, to help agents maintain intent and context. Spoiler alert: it’s TOUGH. "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.com/chavezabelino/aegis-framework",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/chavezabelino/aegis-framework"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 170313464,
+        "user_id": 34638322,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-08-14T01:57:56.195Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Nino Chavez",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/368fb58c-79ea-43ba-a699-94405a1cb53b_800x800.png",
+        "handle": "ninochavez",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 157851451,
+                "body": "Can you give more context on that repo? You've been using it?",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Can you give more context on that repo? You've been using it?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 170313464,
+                "user_id": 386121873,
+                "ancestor_path": "145228042",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-19T22:16:24.127Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "walter roman",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/37e903ed-fc30-4350-834f-fbb30f02f5f5_144x144.png",
+                "handle": "whroman",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 157872126,
+                        "body": "It's a framework I started to define/design to use on an initial application I was developing purely through coding agents. This was before I really knew what it took to have a reasonable experience using nothing but agents to code the web app. I've paused work on the framework to dive 100% into solo dev web app coding so I've learned a lot that will eventually make it back into the framework. At the same time, things like Spec Kit and Agent OS have gained popularity to push the spec-driven development approach. And Amazon just released Kiro IDE as well. \n\nTL;DR plan, review, design, review, code, review. ",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "It's a framework I started to define/design to use on an initial application I was developing purely through coding agents. This was before I really knew what it took to have a reasonable experience using nothing but agents to code the web app. I've paused work on the framework to dive 100% into solo dev web app coding so I've learned a lot that will eventually make it back into the framework. At the same time, things like Spec Kit and Agent OS have gained popularity to push the spec-driven development approach. And Amazon just released Kiro IDE as well."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "TL;DR plan, review, design, review, code, review."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1084089,
+                        "post_id": 170313464,
+                        "user_id": 34638322,
+                        "ancestor_path": "145228042.157851451",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-09-19T23:29:35.052Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Nino Chavez",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/368fb58c-79ea-43ba-a699-94405a1cb53b_800x800.png",
+                        "handle": "ninochavez",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "ninochavez",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "unsubscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Signal Dispatch",
+                                "id": 6653799,
+                                "base_url": "https://signaldispatch.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 2,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "whroman",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ninochavez",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Signal Dispatch",
+                "id": 6653799,
+                "base_url": "https://signaldispatch.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 152336429,
+        "body": "\"Engineering is driven by better algorithms, cleaner data, and more efficient memory usage: training-time self-improvement.\"\n\nCan you expand on cleaner data? Esp. given dead internet-esque forces",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"Engineering is driven by better algorithms, cleaner data, and more efficient memory usage: training-time self-improvement.\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Can you expand on cleaner data? Esp. given dead internet-esque forces"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 170313464,
+        "user_id": 358917334,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-04T13:43:38.433Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "DarkDangles",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d260a2ec-8e27-4189-9928-b83798f40054_144x144.png",
+        "handle": "darkdangles",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "darkdangles",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 144547221,
+        "body": "Great research .. please see my article where I referenced your work https://medium.com/@anandglider/current-ai-systems-are-trapped-in-an-eternal-present-424cd5d48682",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great research .. please see my article where I referenced your work "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://medium.com/@anandglider/current-ai-systems-are-trapped-in-an-eternal-present-424cd5d48682",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://medium.com/@anandglider/current-ai-systems-are-trapped-in-an-eternal-present-424cd5d48682"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 170313464,
+        "user_id": 33526058,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-08-12T04:17:48.425Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Anand Karasi",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ed313f83-2cbe-4141-8f77-db65d9528003_200x200.jpeg",
+        "handle": "aidrivenmarketing",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "aidrivenmarketing",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "AI Marketing",
+                "id": 329530,
+                "base_url": "https://aidrivenmarketing.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

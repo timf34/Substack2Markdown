@@ -1,0 +1,490 @@
+[
+    {
+        "id": 53588681,
+        "body": "Great deep dive. I especially like how you touched on user testing tips and the wireframing component library.\n\nI do disagree quite strongly with one point, though.\n\nStep 2 - Create the user flows\nStep 5 - Bring the team along\n\nI would advise bringing the some of the team after or as part of Step 2. If you're doing a Design Sprint, it will be most of your team collaborating on Step 2. That's not always possible, but even so it's a great time to get feedback on the design and technical side from one or two key members.\n\nThis would be the main designer and possibly the tech lead or most senior QA person working on the product. In B2B you might want to bring in someone from Customer Success.\n\nI agree you don't want to get too deep into edge cases and instead focus on the happy path, but sharing at this stage is valuable for a many reasons:\n\n1. It's the cheapest time to iterate. The next stages get more complex and cost more to redesign.\n2. If you're doing a good job as PM, your team should know your customers well and can quickly pick up on things or being great suggestions to the table. You're not infallible, you may make misjudgements or miss opportunities.\n3. It reinforces that this is a collaborative process. - it demonstrates to the designer that you're not trying to take away their design job\n- it demonstrates to others in the team that great ideas don't only come from the PM or design. E.g. developers or testers can have great insights into how other products have solved certain design problems using new technologies. Or anyone can say \"What about how this product does it?\"\n4. Technical research can begin. If there are aspects of your user journey that are already proven out from user research, understanding them in context will help the engineers get a headstart on researching this, which means when you start asking for sizing estimates they'll be more prepared to give an answer instead of feeling blindsided and extremely hesitant to commit to any estimate.\n\nIn summary, feedback at this stage can be very valuable, is cheap to incorporate, and has the potential to affect the user journey substantially. Inviting collaboration early gets key members of the team aligned with the core problem you're solving. The designer especially won't have replacement anxiety when they see your first wireframes because they came from a user journey they had a part in defining (something you touch on but don't fully avoid by asking the designer to design for a user journey they had no involvement in).\n\nFor me, getting the team involved at the UJ stage avoids a whole host of issues further down the line and builds a better product faster.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great deep dive. I especially like how you touched on user testing tips and the wireframing component library."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I do disagree quite strongly with one point, though."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Step 2 - Create the user flows"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Step 5 - Bring the team along"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I would advise bringing the some of the team after or as part of Step 2. If you're doing a Design Sprint, it will be most of your team collaborating on Step 2. That's not always possible, but even so it's a great time to get feedback on the design and technical side from one or two key members."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This would be the main designer and possibly the tech lead or most senior QA person working on the product. In B2B you might want to bring in someone from Customer Success."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I agree you don't want to get too deep into edge cases and instead focus on the happy path, but sharing at this stage is valuable for a many reasons:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1. It's the cheapest time to iterate. The next stages get more complex and cost more to redesign."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2. If you're doing a good job as PM, your team should know your customers well and can quickly pick up on things or being great suggestions to the table. You're not infallible, you may make misjudgements or miss opportunities."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "3. It reinforces that this is a collaborative process. - it demonstrates to the designer that you're not trying to take away their design job"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- it demonstrates to others in the team that great ideas don't only come from the PM or design. E.g. developers or testers can have great insights into how other products have solved certain design problems using new technologies. Or anyone can say \"What about how this product does it?\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "4. Technical research can begin. If there are aspects of your user journey that are already proven out from user research, understanding them in context will help the engineers get a headstart on researching this, which means when you start asking for sizing estimates they'll be more prepared to give an answer instead of feeling blindsided and extremely hesitant to commit to any estimate."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In summary, feedback at this stage can be very valuable, is cheap to incorporate, and has the potential to affect the user journey substantially. Inviting collaboration early gets key members of the team aligned with the core problem you're solving. The designer especially won't have replacement anxiety when they see your first wireframes because they came from a user journey they had a part in defining (something you touch on but don't fully avoid by asking the designer to design for a user journey they had no involvement in)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For me, getting the team involved at the UJ stage avoids a whole host of issues further down the line and builds a better product faster."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 454003,
+        "post_id": 143198429,
+        "user_id": 132183103,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-04-10T08:24:56.001Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Stephen Etheridge",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/01d3c280-1561-468e-8e44-69578dff7109_144x144.png",
+        "handle": "stephenetheridge665820",
+        "reactor_names": [
+            "Aakash Gupta"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 53599288,
+                "body": "This is a great point, and a miss on my part. Ideally we bring design and team in on Step 2. Fantastic points. Will edit the post. ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "This is a great point, and a miss on my part. Ideally we bring design and team in on Step 2. Fantastic points. Will edit the post."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 454003,
+                "post_id": 143198429,
+                "user_id": 4429439,
+                "ancestor_path": "53588681",
+                "type": "comment",
+                "deleted": false,
+                "date": "2024-04-10T12:55:52.681Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aakash Gupta",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/44d63f8b-bc3a-439a-9715-51eb54fd03bb_512x512.png",
+                "handle": "aakashgupta",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [
+                    {
+                        "id": 53619072,
+                        "body": "Awesome and thanks again for the great guide!",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Awesome and thanks again for the great guide!"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 454003,
+                        "post_id": 143198429,
+                        "user_id": 132183103,
+                        "ancestor_path": "53588681.53599288",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2024-04-10T16:40:52.145Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Stephen Etheridge",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/01d3c280-1561-468e-8e44-69578dff7109_144x144.png",
+                        "handle": "stephenetheridge665820",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "stephenetheridge665820",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 2,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "aakashgupta",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Product Growth",
+                        "id": 454003,
+                        "base_url": "https://www.news.aakashg.com"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": null,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 7,
+                        "publicationName": "Product Growth",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 454003
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "stephenetheridge665820",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 53572027,
+        "body": "I like the deep dives! They are practical and the examples are useful to see how it is done",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I like the deep dives! They are practical and the examples are useful to see how it is done"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 454003,
+        "post_id": 143198429,
+        "user_id": 56268678,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-04-10T00:24:01.841Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mark DeLew",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c7f3626f-f1ed-410c-bdf0-60b2bcd6e229_144x144.png",
+        "handle": "mdelew",
+        "reactor_names": [
+            "Aakash Gupta"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 53572612,
+                "body": "Super helpful feedback. Thanks Mark!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Super helpful feedback. Thanks Mark!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 454003,
+                "post_id": 143198429,
+                "user_id": 4429439,
+                "ancestor_path": "53572027",
+                "type": "comment",
+                "deleted": false,
+                "date": "2024-04-10T00:35:31.260Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aakash Gupta",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/44d63f8b-bc3a-439a-9715-51eb54fd03bb_512x512.png",
+                "handle": "aakashgupta",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "aakashgupta",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Product Growth",
+                        "id": 454003,
+                        "base_url": "https://www.news.aakashg.com"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": null,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 7,
+                        "publicationName": "Product Growth",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 454003
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mdelew",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

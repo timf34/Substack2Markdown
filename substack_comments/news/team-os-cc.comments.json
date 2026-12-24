@@ -1,0 +1,471 @@
+[
+    {
+        "id": 256063707,
+        "body": "The personal PM OS link is broken\n\nhttps://www.news.aakashg.com/p/i-spent-100s-of-hours-building-a",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The personal PM OS link is broken"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://www.news.aakashg.com/p/i-spent-100s-of-hours-building-a",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.news.aakashg.com/p/i-spent-100s-of-hours-building-a"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 454003,
+        "post_id": 196814801,
+        "user_id": 1241324,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-09T02:17:49.940Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dan Collison",
+        "photo_url": null,
+        "handle": "satisfieduser",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 256077595,
+                "body": "Thanks and sorry! https://www.news.aakashg.com/p/pm-os",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Thanks and sorry! "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "https://www.news.aakashg.com/p/pm-os",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://www.news.aakashg.com/p/pm-os"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 454003,
+                "post_id": 196814801,
+                "user_id": 4429439,
+                "ancestor_path": "256063707",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-05-09T03:07:48.890Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aakash Gupta",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/44d63f8b-bc3a-439a-9715-51eb54fd03bb_512x512.png",
+                "handle": "aakashgupta",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "aakashgupta",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Product Growth",
+                        "id": 454003,
+                        "base_url": "https://www.news.aakashg.com"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": null,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 7,
+                        "publicationName": "Product Growth",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 454003
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "satisfieduser",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Dan Collison",
+                "id": 4149913,
+                "base_url": "https://satisfieduser.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 257207374,
+        "body": "A few questions around practicality here (speaking from someone who is leading a startup shift to this kind of OS - we are in early days, just 7 employees):\n\n1. Given markdown files are AI-native, how do you get non-technical people to work better with markdown? Specifically if working on documents, how do these people edit markdown files? Of course you can edit them by chatting with AI, but I mean if they want to make small changes to the document, how do you suggest they do?\n\n2. Similar to your comment about Notion, is it ok for people to continue working in Google Docs and Slides for things and just have the Claude.md files point at those docs when needed to hit the MCP? What am I missing here? Do you lose out on something by allowing team members to continue working on Google Docs instead of building documents using .md files?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A few questions around practicality here (speaking from someone who is leading a startup shift to this kind of OS - we are in early days, just 7 employees):"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1. Given markdown files are AI-native, how do you get non-technical people to work better with markdown? Specifically if working on documents, how do these people edit markdown files? Of course you can edit them by chatting with AI, but I mean if they want to make small changes to the document, how do you suggest they do?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2. Similar to your comment about Notion, is it ok for people to continue working in Google Docs and Slides for things and just have the "
+                        },
+                        {
+                            "type": "text",
+                            "text": "Claude.md",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://claude.md"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " files point at those docs when needed to hit the MCP? What am I missing here? Do you lose out on something by allowing team members to continue working on Google Docs instead of building documents using .md files?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 454003,
+        "post_id": 196814801,
+        "user_id": 506566998,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-11T13:01:33.861Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Matias",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f56394ef-19d6-441f-a1bc-2906700df4d9_144x144.png",
+        "handle": "matias877636",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 257289506,
+                "body": "Great questions for the 7-person stage.\n\n1. Non-technical people editing markdown. Three options:\n\n- GitHub's web editor (click the pencil, edit, commit) for tiny edits. Hannah's strategy partner started here.\n\n- Obsidian or Typora if they want a WYSIWYG experience that saves as .md.\n\n- Just chat with Claude Code for anything substantive. Most people end up here for 80% of edits anyway.\n\n2. Google Docs via MCP. Real trade-off, not binary. The split that works:\n\nKeep in Docs: living collaborative documents, strategy workshops, slides, anything where collaboration matters more than structure.\n\nMove to markdown: snapshots and decisions. Customer call summaries, decision logs, metric definitions, approved PRDs. Anything written once and queried often.\n\nWhat you give up by keeping everything in Docs: token efficiency (a clean .md is 3-5x denser per token), progressive disclosure (the 3% context query depends on nested CLAUDE.md files routing Claude to the right doc), and the launch gate enforcement.\n\nAt 7 people, run hybrid. Revisit when you hit ~20, which is when unstructured Docs start showing up as Claude giving shallow answers.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Great questions for the 7-person stage."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "1. Non-technical people editing markdown. Three options:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- GitHub's web editor (click the pencil, edit, commit) for tiny edits. Hannah's strategy partner started here."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- Obsidian or Typora if they want a WYSIWYG experience that saves as .md."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- Just chat with Claude Code for anything substantive. Most people end up here for 80% of edits anyway."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "2. Google Docs via MCP. Real trade-off, not binary. The split that works:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Keep in Docs: living collaborative documents, strategy workshops, slides, anything where collaboration matters more than structure."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Move to markdown: snapshots and decisions. Customer call summaries, decision logs, metric definitions, approved PRDs. Anything written once and queried often."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "What you give up by keeping everything in Docs: token efficiency (a clean .md is 3-5x denser per token), progressive disclosure (the 3% context query depends on nested "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "CLAUDE.md",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://claude.md"
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " files routing Claude to the right doc), and the launch gate enforcement."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "At 7 people, run hybrid. Revisit when you hit ~20, which is when unstructured Docs start showing up as Claude giving shallow answers."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 454003,
+                "post_id": 196814801,
+                "user_id": 4429439,
+                "ancestor_path": "257207374",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-05-11T15:36:43.917Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aakash Gupta",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/44d63f8b-bc3a-439a-9715-51eb54fd03bb_512x512.png",
+                "handle": "aakashgupta",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "aakashgupta",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Product Growth",
+                        "id": 454003,
+                        "base_url": "https://www.news.aakashg.com"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": null,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 7,
+                        "publicationName": "Product Growth",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 454003
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "matias877636",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

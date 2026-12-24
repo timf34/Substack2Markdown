@@ -1,0 +1,344 @@
+[
+    {
+        "id": 9889044,
+        "body": "Imagine if even 10% of the items you covered today did pan out, it would mean some good steps forward.",
+        "body_json": null,
+        "publication_id": 10025,
+        "post_id": 79626382,
+        "user_id": 2695704,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-10-21T13:10:42.566Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mark Dykeman",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff2e67440-336b-4dba-a23a-920a082410ae_400x400.jpeg",
+        "handle": "markdykeman",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "markdykeman",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Mark Dykeman",
+                "id": 3661122,
+                "base_url": "https://markdykeman.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 9905309,
+        "body": "Yes, AI is super hot again now!\n\nAnd thankfully, our AI-powered writing (from curation to creation) got featured in his newsletter today ;)\nhttps://www.youtube.com/watch?v=blZQw9CM_D8\n\nAs Elad Gil posted yesterday, LLMs are really opening the door for startups: adoption speed, infrastructure (open source), and clear use cases with value.\nhttp://blog.eladgil.com/2022/10/ai-startup-vs-incumbent-value.html\n\nAt the same time, GPT-3 has room to improve as a model, and that's why we focus on \"curation\" as the fine-tuning dataset.\n\nAs OpenAI said before, GPT-3 is trained to predict the next word on a large dataset of Internet text, rather than to safely perform the language task that the user wants. In other words, these models aren’t aligned with their users.\nhttps://openai.com/blog/instruction-following/\n\nTo make their models safer, more helpful, and more aligned, they use an existing technique called reinforcement learning from human feedback (RLHF).\n\nThe resulting InstructGPT models are much better at following instructions than GPT-3. They also make up facts less often.\n\nSome of their previous research in this direction found that they can reduce harmful outputs by fine-tuning on a small \"curated dataset\" of human demonstrations.\n\nHere, I found an opportunity in Glasp where people (50%+ are writers) are curating important information for all.\n\nSince our community has more than 700k unique highlights so far, leveraging this high-quality curated dataset for fine-tuning could bring a better outcome for users, especially in AI-powered writing.\nhttps://twitter.com/_Glasp/status/1578118436453916672\n\nPlus, one of the upcoming issues that I see is that if everyone gets access to the same technologies, how could you differentiate yourself? Where and how will your identity be reflected in the output? Only in the prompt? Isn't it sad?\n\nSince \"what you collect says so much about who you are\" (thanks Ben Silbermann), by using the user's own curated information for the dataset, the output could reflect one's identity and taste well! This must be exciting!\n\nAlso, curated information can cover one of the weaknesses of the current models such as the old dataset issues because people are curating information constantly (+ info matters to them). It could fill the dataset freshness gap!\n\nThis is why I'm so excited to build an AI-powered writing system on top of curation. We focus on \"curation to creation\"\nHere's our demo on AI-powered writing with curation dataset:\nhttps://www.youtube.com/watch?v=blZQw9CM_D8\n\nHappy learning,\nKazuki",
+        "body_json": null,
+        "publication_id": 10025,
+        "post_id": 79626382,
+        "user_id": 11842163,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-10-22T00:06:24.664Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Glasp",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/898234dd-f926-4a73-bb2c-28feea77ec38_198x198.png",
+        "handle": "glasp",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 9908650,
+                "body": "It's cool to see how AI company supports writers to write the content! From curation to creation is the next big thing and approach. Thanks for sharing!",
+                "body_json": null,
+                "publication_id": 10025,
+                "post_id": 79626382,
+                "user_id": 21728402,
+                "ancestor_path": "9905309",
+                "type": "comment",
+                "deleted": false,
+                "date": "2022-10-22T03:43:07.482Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Kei Watanabe",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!LhoR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8fe5e2ca-6065-4bd2-9e76-efd997b3b77e_3024x4032.jpeg",
+                "handle": "keiwatanabe",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [
+                    {
+                        "id": 9911968,
+                        "body": "Totally! That's the future!",
+                        "body_json": null,
+                        "publication_id": 10025,
+                        "post_id": 79626382,
+                        "user_id": 11842163,
+                        "ancestor_path": "9905309.9908650",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2022-10-22T10:49:16.139Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Glasp",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/898234dd-f926-4a73-bb2c-28feea77ec38_198x198.png",
+                        "handle": "glasp",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "glasp",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 2,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "keiwatanabe",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Glasp Newsletter",
+                        "id": 397295,
+                        "base_url": "https://read.glasp.co"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 3,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "glasp",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 9889382,
+        "body": "This is a solid newsletter, but you have a massive blind spot on the COVID mRNA jabs. The only things they have been successful at are generating massive profits for Pfizer/Moderna and ruining trust in public health. <5% of eligible kids under 5 have gotten the jab and <5% of eligible adults have gotten the bivalent booster, which was only tested in 8 mice. European countries like Denmark are recommending against them for healthy young people due to side effects like myocarditis. Pfizer/CDC lied that these jabs would stop transmission and did not affect menstrual cycles or breast milk. This is regulatory capture and criminality that deserves investigation and punishment. Read Dr. Vinay Prasad, Alex Berenson, and el gato malo for more details. You should also know better than quoting Prof G - his company Section4 is imploding because he is too busy chasing clout on CNN+ ;) ",
+        "body_json": null,
+        "publication_id": 10025,
+        "post_id": 79626382,
+        "user_id": 64905469,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-10-21T13:23:11.687Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Yuri Bezmenov",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5367003c-62b6-4063-8045-362f175a7e2d_832x608.jpeg",
+        "handle": "yuribezmenov",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "yuribezmenov",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": " How To Subvert Subversion with Yuri Bezmenov",
+                "id": 617396,
+                "base_url": "https://yuribezmenov.substack.com"
+            }
+        },
+        "user_bestseller_tier": 100,
+        "can_dm": false,
+        "userStatus": {
+            "bestsellerTier": 100,
+            "subscriberTier": 10,
+            "leaderboard": {
+                "ranking": "paid",
+                "rank": 17,
+                "publicationName": " How To Subvert Subversion with Yuri Bezmenov",
+                "label": "Humor",
+                "categoryId": "49692",
+                "publicationId": 617396
+            },
+            "vip": false,
+            "badge": {
+                "type": "bestseller",
+                "tier": 100
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 10000834,
+        "body": "fusion!\n\nthanks for being another optimistic voice out here.  I continue to think its a choice and a positive life one at that.",
+        "body_json": null,
+        "publication_id": 10025,
+        "post_id": 79626382,
+        "user_id": 327469,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-10-26T13:33:51.891Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Paul Millerd",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a781ac52-7174-4fe3-a435-9b8aada1ddf6_4565x3013.jpeg",
+        "handle": "paulmillerd",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "paulmillerd",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Pathless by Paul Millerd",
+                "id": 3915,
+                "base_url": "https://newsletter.pathlesspath.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

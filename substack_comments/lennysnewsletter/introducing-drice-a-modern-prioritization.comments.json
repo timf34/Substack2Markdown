@@ -1,0 +1,305 @@
+[
+    {
+        "id": 43213601,
+        "body": "Thanks for sharing! This approach fails to account for two important considerations: impact of the feature/product on product or company strategy (how it benefits the company) and Cost of Delay. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for sharing! This approach fails to account for two important considerations: impact of the feature/product on product or company strategy (how it benefits the company) and Cost of Delay."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 137781029,
+        "user_id": 12319078,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-11-07T13:17:26.620Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Brad Gibbs",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/93b1c78e-6621-43d3-a453-eda51b21354b_1163x1163.png",
+        "handle": "bradgibbs172090",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 43250125,
+                "body": "Good callouts Brad!\n\nI think it's important to not over-rely on a prioritization framework for 100% of your team's work. An engineering team will always have some kind of infrastructure or strategic investments, bug fixes, tech debt, that need to get regardless the team's primary mission.  Trying to trade off \"ship the next experiment\" with \"fix the most pressing bug\" is a fool's errand. For those, it's better to have explicit quarterly rules like\n- We'll spent 10% of eng on Tech Debt \n- We have 1 eng full-time on-call dedicated to bugs, and if we're not hitting our bug SLA we will pull in more engineers as needed\n- We have Strategic Project X that comes from up high and needs to be done by date Y\n- All other available time can be spent on our team's main priorities (as set by the prioritization process).\n\nThis should account for:\n- Product/Company Strategy: if something is only helpful longer term, set it as a strategic priority at the start of the quarter.\n- Cost of Delay: if something is actively bleeding, triage it the way you triage bugs.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Good callouts Brad!"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I think it's important to not over-rely on a prioritization framework for 100% of your team's work. An engineering team will always have some kind of infrastructure or strategic investments, bug fixes, tech debt, that need to get regardless the team's primary mission. Trying to trade off \"ship the next experiment\" with \"fix the most pressing bug\" is a fool's errand. For those, it's better to have explicit quarterly rules like"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- We'll spent 10% of eng on Tech Debt"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- We have 1 eng full-time on-call dedicated to bugs, and if we're not hitting our bug SLA we will pull in more engineers as needed"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- We have Strategic Project X that comes from up high and needs to be done by date Y"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- All other available time can be spent on our team's main priorities (as set by the prioritization process)."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "This should account for:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- Product/Company Strategy: if something is only helpful longer term, set it as a strategic priority at the start of the quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- Cost of Delay: if something is actively bleeding, triage it the way you triage bugs."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 137781029,
+                "user_id": 10359214,
+                "ancestor_path": "43213601",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-11-07T23:21:45.283Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Alexey Komissarouk",
+                "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e7f8a47-e539-42e3-9bea-564cc772c263_144x144.png",
+                "handle": "alexeymk",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [
+                    {
+                        "id": 43256713,
+                        "body": "Thanks for the clarification! \nNot sure we're referring to the same Cost of Delay? I meant it in the Black Swan Farming sense, which I understand to include \"If we don't bring this feature to market in the next three months, we stand to lose X% of our market share.\" I'd include that kind of analysis on all new feature ideas, including those where we stand to be first movers, not just those that are actively bleeding.\n\nhttps://blackswanfarming.com/cost-of-delay/",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks for the clarification!"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Not sure we're referring to the same Cost of Delay? I meant it in the Black Swan Farming sense, which I understand to include \"If we don't bring this feature to market in the next three months, we stand to lose X% of our market share.\" I'd include that kind of analysis on all new feature ideas, including those where we stand to be first movers, not just those that are actively bleeding."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "https://blackswanfarming.com/cost-of-delay/",
+                                            "marks": [
+                                                {
+                                                    "type": "link",
+                                                    "attrs": {
+                                                        "href": "https://blackswanfarming.com/cost-of-delay/"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 10845,
+                        "post_id": 137781029,
+                        "user_id": 12319078,
+                        "ancestor_path": "43213601.43250125",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2023-11-08T01:51:28.032Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Brad Gibbs",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/93b1c78e-6621-43d3-a453-eda51b21354b_1163x1163.png",
+                        "handle": "bradgibbs172090",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "bradgibbs172090",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "alexeymk",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Alexey Komissarouk",
+                        "id": 4445610,
+                        "base_url": "https://alexeymk.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "bradgibbs172090",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

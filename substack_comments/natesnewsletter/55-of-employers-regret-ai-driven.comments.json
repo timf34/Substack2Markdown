@@ -1,0 +1,1121 @@
+[
+    {
+        "id": 231247189,
+        "body": "In my experience most organizations don't know how they work. Individuals know what their role is, and if you dig deep enough you can get an answer to a specific question, but nobody has the complete picture. Worse, nobody even knows how to get the complete picture; at best they can ask their subordinates to write down their job description and then they have a stack of descriptions without explanation how people work together.\n\nI have built several business applications and the most difficult part was figuring out what actually needed to be built because nobody could tell us engineers. We figured it out while we were developing the information system that had to support the business processes. And most times, when the system was built, we looked back in horror - the system we built would have been so much better if only we had known in advance what was needed.\n\nOr, a legacy system was already built, before anyone working there was hired. And a question on how the system was supposed to work got the answer: \"As it is working now.\" No tests, just code with some scattered evidence of previous civilizations trying (on SharePoint) to document whatever they understood. And comments in code that contradicted the code itself.\n\nA.I., therefore, is a blessing. With spec-driven development we are required to write specs first. And then the agents review the user stories, flag all inconsistencies and ambiguities, and then generate the code and the tests. We end up with a thorough spec (that can be queried using a chatbot) and a solid set of tests that act as guardrails for future development, next to a working application.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In my experience most organizations don't know how they work. Individuals know what their role is, and if you dig deep enough you can get an answer to a specific question, but nobody has the complete picture. Worse, nobody even knows how to get the complete picture; at best they can ask their subordinates to write down their job description and then they have a stack of descriptions without explanation how people work together."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have built several business applications and the most difficult part was figuring out what actually needed to be built because nobody could tell us engineers. We figured it out while we were developing the information system that had to support the business processes. And most times, when the system was built, we looked back in horror - the system we built would have been so much better if only we had known in advance what was needed."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Or, a legacy system was already built, before anyone working there was hired. And a question on how the system was supposed to work got the answer: \"As it is working now.\" No tests, just code with some scattered evidence of previous civilizations trying (on SharePoint) to document whatever they understood. And comments in code that contradicted the code itself."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A.I., therefore, is a blessing. With spec-driven development we are required to write specs first. And then the agents review the user stories, flag all inconsistencies and ambiguities, and then generate the code and the tests. We end up with a thorough spec (that can be queried using a chatbot) and a solid set of tests that act as guardrails for future development, next to a working application."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 191423666,
+        "user_id": 19664848,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-21T20:18:05.063Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Marc Schluper",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+        "handle": "marc97229",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 231786115,
+                "body": "I second this! Been there with software implementations and was astounded when one individual on client's team was proud to have spent 20 years in their role, but knew almost nothing beyond the daily scope of it. On the flip side, I was always on the team to even do the documentation they were assigned to do. So, you get it from both angles. AI can pick up on a good part of that, but the specifics about why will be missing.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I second this! Been there with software implementations and was astounded when one individual on client's team was proud to have spent 20 years in their role, but knew almost nothing beyond the daily scope of it. On the flip side, I was always on the team to even do the documentation they were assigned to do. So, you get it from both angles. AI can pick up on a good part of that, but the specifics about why will be missing."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 191423666,
+                "user_id": 370090190,
+                "ancestor_path": "231247189",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-23T00:16:57.696Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "The RAD Man",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c55e9118-44cd-4c8f-a681-74aad26c9e38_326x326.jpeg",
+                "handle": "theradman",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "theradman",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "The RAD Man",
+                        "id": 6360978,
+                        "base_url": "https://theradman.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "marc97229",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Marc Schluper",
+                "id": 7934609,
+                "base_url": "https://marc97229.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231264593,
+        "body": "Yes. Agents aren't there yet. AI still needs a human in the loop. They shouldn't be firing people. They should be training them. I wonder what would happen if, instead of firing people. They let them use AI to increase their productivity, increase profit, give them moderate raises and let them work 4 hour work days, or four day work weeks. That would give people more free time to spend their money.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Yes. Agents aren't there yet. AI still needs a human in the loop. They shouldn't be firing people. They should be training them. I wonder what would happen if, instead of firing people. They let them use AI to increase their productivity, increase profit, give them moderate raises and let them work 4 hour work days, or four day work weeks. That would give people more free time to spend their money."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 191423666,
+        "user_id": 221431881,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-21T21:02:26.015Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Entropy's Muse",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/59f48d18-ec2b-46d1-ba67-a289763000ae_1024x1024.jpeg",
+        "handle": "entropysmuse",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "entropysmuse",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Entropy's Muse ",
+                "id": 6079761,
+                "base_url": "https://entropysmuse.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231159313,
+        "body": "I *really* wish Nate would dedicate a video to advise CS and Data Science undergraduate students on what to focus on. Their universities are doing a bad job - they're wayyy behind.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I *really* wish Nate would dedicate a video to advise CS and Data Science undergraduate students on what to focus on. Their universities are doing a bad job - they're wayyy behind."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 191423666,
+        "user_id": 38632400,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-21T16:48:09.644Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mike Lanza",
+        "photo_url": null,
+        "handle": "mikelanza",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 231251315,
+                "body": "Advise *any* school at *any* level.\n\nIn the NY Times I can only find educators (in comments) lamenting about students using A.I. (which the educators consistently confuse with cheating). We are over 3 years into this revolution and they still reject the future.\n\nWe need curricula that help students learn to read and write. Read with thorough understanding and critical thinking, recognizing sloppiness and hand-waving and knowing how to improve texts. Write with clarity, unambiguously, concisely, with consistent and accurate use of terms.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Advise *any* school at *any* level."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "In the NY Times I can only find educators (in comments) lamenting about students using A.I. (which the educators consistently confuse with cheating). We are over 3 years into this revolution and they still reject the future."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "We need curricula that help students learn to read and write. Read with thorough understanding and critical thinking, recognizing sloppiness and hand-waving and knowing how to improve texts. Write with clarity, unambiguously, concisely, with consistent and accurate use of terms."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 191423666,
+                "user_id": 19664848,
+                "ancestor_path": "231159313",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-21T20:28:21.541Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Marc Schluper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+                "handle": "marc97229",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "marc97229",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Marc Schluper",
+                        "id": 7934609,
+                        "base_url": "https://marc97229.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 3,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mikelanza",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231571675,
+        "body": "I've personally seen humans erroneously drop database tables or the resource group for an enterprise Kafka cluster. The \"AI deleted my database\" isn't an agent problem. It is a principle of least privilege problem. What should have happened in that failure case is the AI comes back and says:\n\nI don't have privileges to finish cleanup. Please do the following:\n\n1. scp delete_database.sh prod_server:.\n\n2. ssh prod_server\n\n3. sudo ./delete_database.sh\n\nWTF?!?\n\nDon't run as root. Don't run the agent as root.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've personally seen humans erroneously drop database tables or the resource group for an enterprise Kafka cluster. The \"AI deleted my database\" isn't an agent problem. It is a principle of least privilege problem. What should have happened in that failure case is the AI comes back and says:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I don't have privileges to finish cleanup. Please do the following:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1. scp delete_database.sh prod_server:."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2. ssh prod_server"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "3. sudo ./delete_database.sh"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "WTF?!?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Don't run as root. Don't run the agent as root."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 191423666,
+        "user_id": 147967885,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-22T15:44:53.012Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jess",
+        "photo_url": "https://substack.com/img/avatars/logged-out.png",
+        "handle": "laphroaig",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "laphroaig",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231415352,
+        "body": "Hey Nate — your latest video on the agent memory wall describes exactly what we've been building. Open-source memory coprocessor for AI agents, built because we hit every wall you talked about. The thesis is here: https://github.com/GuyMannDude/sparc-thesis\n\n— Guy, Project Sparks",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hey Nate — your latest video on the agent memory wall describes exactly what we've been building. Open-source memory coprocessor for AI agents, built because we hit every wall you talked about. The thesis is here: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.com/GuyMannDude/sparc-thesis",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/GuyMannDude/sparc-thesis"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "— Guy, Project Sparks"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 191423666,
+        "user_id": 241719816,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-22T06:05:07.168Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Guy",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d4847a4f-d35f-45a3-bf05-441b4bd0fb90_540x960.jpeg",
+        "handle": "guitarmanndude",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "guitarmanndude",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Guy",
+                "id": 8711065,
+                "base_url": "https://guitarmanndude.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231411203,
+        "body": "This is so insanely important. It is my job as a friend of my friends to share this valuable conversation",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is so insanely important. It is my job as a friend of my friends to share this valuable conversation"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 191423666,
+        "user_id": 141363778,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-22T05:37:38.893Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David Art",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/94133c30-7bbf-4d16-8f4b-244e25310f96_2316x3088.jpeg",
+        "handle": "realdavidart",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "realdavidart",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "David Art",
+                "id": 8279131,
+                "base_url": "https://realdavidart.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231171449,
+        "body": "Good video",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Good video"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 191423666,
+        "user_id": 163775018,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-21T17:17:14.173Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/49cbfdf4-a22f-45ad-83f7-61628411e07c_1200x1200.jpeg",
+        "handle": "detransporter",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "detransporter",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231136152,
+        "body": "when I was a journalist, playing “high-stakes telephone” was likely to get you fired",
+        "body_json": {
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "when I was a journalist, playing “high-stakes telephone” was likely to get you fired"
+                        }
+                    ]
+                }
+            ],
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 191423666,
+        "user_id": 4172838,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-21T15:55:10.005Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Aaron Barnhart",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ffda502b-37ee-4add-b40b-fc417387a726_2009x2541.jpeg",
+        "handle": "aaronbarn",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "aaronbarn",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "The Diane Project",
+                "id": 2411412,
+                "base_url": "https://www.thedianeproject.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 231108043,
+        "body": "The trap is holding a post mortem is rare. Why? Organizations have a second identity and that is the role of a fireman. Teams run from one fire to the next. This is why knowledgement is tough.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The trap is holding a post mortem is rare. Why? Organizations have a second identity and that is the role of a fireman. Teams run from one fire to the next. This is why knowledgement is tough."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 191423666,
+        "user_id": 33115124,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-21T14:50:04.089Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Victor Cuevas",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7bbb2431-fa7a-4e4e-9ec5-11993e814d90_200x200.jpeg",
+        "handle": "theknowledgejar",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "theknowledgejar",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

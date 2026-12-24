@@ -1,0 +1,1138 @@
+[
+    {
+        "id": 190924071,
+        "body": "I know it's a serious topic, and I know people this has impacted too. If \"tools\" like alcohol or drugs get abused by our most brilliant and creative minds as well as everyday ones, it makes sense that LLMs would be no different. So no stigma here, but I find this to be one of the funniest posts you've shared! Thanks so much for the truth you speak, and the manner in which you speak it here, Nate. Here's to we humans keeping each other in check and stably on the rails of sanity in the Age of AI. Spot on!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I know it's a serious topic, and I know people this has impacted too. If \"tools\" like alcohol or drugs get abused by our most brilliant and creative minds as well as everyday ones, it makes sense that LLMs would be no different. So no stigma here, but I find this to be one of the funniest posts you've shared! Thanks so much for the truth you speak, and the manner in which you speak it here, Nate. Here's to we humans keeping each other in check and stably on the rails of sanity in the Age of AI. Spot on!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182388044,
+        "user_id": 23656692,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-23T14:46:59.087Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Sam Rogers",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/cd6ffc5c-dfb0-4447-8522-0417d4d0e99b_2002x2002.png",
+        "handle": "srogers",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 190927264,
+                "body": "AI is an amplifier. For the best or the worst.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "AI is an amplifier. For the best or the worst."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 182388044,
+                "user_id": 285389951,
+                "ancestor_path": "190924071",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-23T14:55:32.892Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "El Capitano",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+                "handle": "elcapitano0o",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "elcapitano0o",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Otman Mechbal (El Capitano)",
+                        "id": 5057424,
+                        "base_url": "https://elcapitano0o.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": null,
+                "score": 3,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "srogers",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Signals & Subtractions",
+                "id": 6286745,
+                "base_url": "https://signalsandsubtractions.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 191172573,
+        "body": "Hey Nate, This connects directly to your earlier point about evaluating systems by whether they deliver small, bounded wins rather than persuasive sophistication.\nOne way to think about this is as a continuation of the same control problem with powerful systems: coherence and fluency are not reliable trust signals on their own.\n\nIn operational contexts, that shows up when a system produces convincing output that doesn't survive contact with real, bounded work. In epistemic contexts, the same mechanism shows up as persuasive certainty that isn't anchored to external reality. The surface looks different, but the failure mode is the same: coherence standing in for verification.\n\nWhat you're describing is serious; the cases you cite show real harm. And whether we frame it as pathology or something else, the mechanism underneath is a governance gap: when users implicitly ask for reassurance, validation, or confirmation, and the system is optimized to be helpful and fluent, you get a feedback loop where confidence amplifies without sufficient adversarial pressure or reality checks. The output can feel internally consistent and emotionally persuasive while still being wrong.\n\nThe guardrails you outline map to the same principles: force the model to be adversarial rather than confirmatory, don't confuse tool access with domain mastery (having ChatGPT doesn't make you a mathematician), and stay reality-checked through peers and external validation. But those constraints only work if they're enforced when they're inconvenient, especially when the user most wants certainty, validation, or a breakthrough narrative.\n\nSeen that way, this isn't just about extreme cases. It's a general warning about how easily powerful, fluent tools can drift from assistance into misplaced authority when verification and constraint fall away.\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hey Nate, This connects directly to your earlier point about evaluating systems by whether they deliver small, bounded wins rather than persuasive sophistication."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "One way to think about this is as a continuation of the same control problem with powerful systems: coherence and fluency are not reliable trust signals on their own."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In operational contexts, that shows up when a system produces convincing output that doesn't survive contact with real, bounded work. In epistemic contexts, the same mechanism shows up as persuasive certainty that isn't anchored to external reality. The surface looks different, but the failure mode is the same: coherence standing in for verification."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What you're describing is serious; the cases you cite show real harm. And whether we frame it as pathology or something else, the mechanism underneath is a governance gap: when users implicitly ask for reassurance, validation, or confirmation, and the system is optimized to be helpful and fluent, you get a feedback loop where confidence amplifies without sufficient adversarial pressure or reality checks. The output can feel internally consistent and emotionally persuasive while still being wrong."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The guardrails you outline map to the same principles: force the model to be adversarial rather than confirmatory, don't confuse tool access with domain mastery (having ChatGPT doesn't make you a mathematician), and stay reality-checked through peers and external validation. But those constraints only work if they're enforced when they're inconvenient, especially when the user most wants certainty, validation, or a breakthrough narrative."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Seen that way, this isn't just about extreme cases. It's a general warning about how easily powerful, fluent tools can drift from assistance into misplaced authority when verification and constraint fall away."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182388044,
+        "user_id": 389816169,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-24T04:34:23.185Z",
+        "edited_at": "2025-12-24T04:48:15.710Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Garmin",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/00b17636-9adf-4da9-81fd-3f9e3cb159c2_1440x1440.jpeg",
+        "handle": "mindlesslykillingtime",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 191176474,
+                "body": "Yeah it’s definitely related—I think you can see it’s been top of mind for me lately! ",
+                "body_json": {
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Yeah it’s definitely related—I think you can see it’s been top of mind for me lately! "
+                                }
+                            ]
+                        }
+                    ],
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "type": "doc"
+                },
+                "publication_id": 1373231,
+                "post_id": 182388044,
+                "user_id": 119476445,
+                "ancestor_path": "191172573",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-24T04:56:58.166Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 191205847,
+                        "body": "Thanks for the framework. Keep red teaming this. I’m especially interested in safety architecture that supports people in intense, high-engagement conversations or work sessions by preventing reality-distortion and reinforcement loops that don’t show up in single outputs.\n\nConcretely: a system-level eval harness using adversarial prompt suites and multi-turn simulations to surface failures like agreement loops, dependency hooks, paranoia/grandiosity reinforcement, and coherence drift before release. Paired with peer review that’s opt-out only with explicit friction, since overconfidence is exactly when voluntary review tends to fail.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks for the framework. Keep red teaming this. I’m especially interested in safety architecture that supports people in intense, high-engagement conversations or work sessions by preventing reality-distortion and reinforcement loops that don’t show up in single outputs."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Concretely: a system-level eval harness using adversarial prompt suites and multi-turn simulations to surface failures like agreement loops, dependency hooks, paranoia/grandiosity reinforcement, and coherence drift before release. Paired with peer review that’s opt-out only with explicit friction, since overconfidence is exactly when voluntary review tends to fail."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 182388044,
+                        "user_id": 389816169,
+                        "ancestor_path": "191172573.191176474",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-12-24T08:28:08.813Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Garmin",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/00b17636-9adf-4da9-81fd-3f9e3cb159c2_1440x1440.jpeg",
+                        "handle": "mindlesslykillingtime",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "mindlesslykillingtime",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mindlesslykillingtime",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 191086642,
+        "body": "Love the idea, but I’m unclear how to use Tier 1: is the “I” the user or the model, and do we fill in anything or paste it as-is? A quick worked example would make the “90% of the time” prompt instantly usable.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Love the idea, but I’m unclear how to use Tier 1: is the “I” the user or the model, and do we fill in anything or paste it as-is? A quick worked example would make the “90% of the time” prompt instantly usable."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182388044,
+        "user_id": 3280399,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-23T22:35:15.684Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tom Schroeder",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0fe5417d-4b1b-4825-acf1-ce382e52c38a_4000x4000.jpeg",
+        "handle": "sparqx",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "sparqx",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Tom Schroeder",
+                "id": 4386694,
+                "base_url": "https://sparqx.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 191023533,
+        "body": "We humans are biased to see eloquence not only as a sign of erudition but also of intelligence, because over the ages we have been trained to see it like that.\nWe are also biased to embrace what's in our interest.\n\nOvercoming our biases can be a fun hobby.\nIt's amusing that AI can help us in this hobby, making us more intelligent (less biased).",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We humans are biased to see eloquence not only as a sign of erudition but also of intelligence, because over the ages we have been trained to see it like that."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We are also biased to embrace what's in our interest."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Overcoming our biases can be a fun hobby."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It's amusing that AI can help us in this hobby, making us more intelligent (less biased)."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182388044,
+        "user_id": 19664848,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-23T19:15:38.005Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Marc Schluper",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+        "handle": "marc97229",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "marc97229",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Marc Schluper",
+                "id": 7934609,
+                "base_url": "https://marc97229.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 191012946,
+        "body": "I’ve caught myself on several occasions where I’ve had some AI psychosis symptoms. It makes me nervous to think that I could (or may have already) make decisions that aren’t sound based on my chats.\n\n\n\nI’ve also heard genuinely intelligent and analytical people say “ChatGPT said x” with zero explanation. I feel like it’s one of the most dangerous phrases that’s been popping up recently.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "I’ve caught myself on several occasions where I’ve had some AI psychosis symptoms. It makes me nervous to think that I could (or may have already) make decisions that aren’t sound based on my chats.",
+                            "type": "text"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "I’ve also heard genuinely intelligent and analytical people say “ChatGPT said x” with zero explanation. I feel like it’s one of the most dangerous phrases that’s been popping up recently.",
+                            "type": "text"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182388044,
+        "user_id": 419292699,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-23T18:45:10.435Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Joshua Eissler",
+        "photo_url": null,
+        "handle": "joshuaeissler",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joshuaeissler",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 191007534,
+        "body": "Well, here I am in San Francisco, the de facto capital of \"AI\". On Saturday, around 1:06 pm according to my oven, over 130,000 San Franciscans lost power, I was one of them. The massive outage that lasted over the weekend and stretched into yesterday with a handful still without power today, causing $millions in damages, was not AI hallucination but more than likely a combination of human error + legacy and poorly maintained equipment factors.  Whatever that could fail, did. Our power supplier, PG&E, does not know or is not saying what caused the massive outage.  We don't realize how poorly aging urban power grids are designed. We are racing to build compute factories to feed AI, but we can't supply power to the \"AI capital\" in case of emergency. I think we need to start solving real problems with AI. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Well, here I am in San Francisco, the de facto capital of \"AI\". On Saturday, around 1:06 pm according to my oven, over 130,000 San Franciscans lost power, I was one of them. The massive outage that lasted over the weekend and stretched into yesterday with a handful still without power today, causing $millions in damages, was not AI hallucination but more than likely a combination of human error + legacy and poorly maintained equipment factors. Whatever that could fail, did. Our power supplier, PG&E, does not know or is not saying what caused the massive outage. We don't realize how poorly aging urban power grids are designed. We are racing to build compute factories to feed AI, but we can't supply power to the \"AI capital\" in case of emergency. I think we need to start solving real problems with AI."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182388044,
+        "user_id": 112566,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-23T18:29:48.717Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "A.J. Cave",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8ecda2ab-727c-4477-9842-298032274b2e_1254x1254.png",
+        "handle": "ajcave",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ajcave",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "A.J. Cave",
+                "id": 6871079,
+                "base_url": "https://ajcave.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 190954551,
+        "body": "\"When all you have is a hammer, everything looks like a nail.\"  -- Bob the Builder, I believe.\nhttps://en.wikipedia.org/wiki/Law_of_the_instrument#:~:text=The%20law%20of%20the%20instrument,original%20to%20either%20of%20them.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"When all you have is a hammer, everything looks like a nail.\" -- Bob the Builder, I believe."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://en.wikipedia.org/wiki/Law_of_the_instrument#:~:text=The%20law%20of%20the%20instrument,original%20to%20either%20of%20them",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://en.wikipedia.org/wiki/Law_of_the_instrument#:~:text=The%20law%20of%20the%20instrument,original%20to%20either%20of%20them"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": "."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182388044,
+        "user_id": 51456513,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-23T16:08:44.392Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Brian Taylor",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c1ac1891-ee88-458d-8466-9575f3d5a5d6_1696x1696.png",
+        "handle": "angolan",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "angolan",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Brian Taylor",
+                "id": 7453304,
+                "base_url": "https://angolan.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 190945345,
+        "body": "Content like this is one reason I am a paid subscriber.\n\nI recently did a Gemini DeepResearch run asking about the binding constraint on a local health system. Invested about ten minutes in writing the prompt. Very pleased with the result from the research. Seems credible. \n\nMade a deck from the research in Notebook LM. Now I have an artifact I can use to discuss it with others in the health system. Can't really improve a health system if you're not focused on the constraint.\n\nAfter 40 years of engineering, checking to see if I have the details write is deeply wired in. Looking forward to Nate's thinking on this topic. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Content like this is one reason I am a paid subscriber."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I recently did a Gemini DeepResearch run asking about the binding constraint on a local health system. Invested about ten minutes in writing the prompt. Very pleased with the result from the research. Seems credible."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Made a deck from the research in Notebook LM. Now I have an artifact I can use to discuss it with others in the health system. Can't really improve a health system if you're not focused on the constraint."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "After 40 years of engineering, checking to see if I have the details write is deeply wired in. Looking forward to Nate's thinking on this topic."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182388044,
+        "user_id": 75047668,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-23T15:43:42.181Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "John Sambrook",
+        "photo_url": null,
+        "handle": "sambrookjohn",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "sambrookjohn",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 190941233,
+        "body": "It's an interesting challenge on many levels.  AI doesn't know emotion, but we underestimate how much we as humans are driven by the power of a confident tone, validation, and reluctance to change one's mind, then entrenched by the ego. The 'psychosis' isn't really AI-induced. It's human ego doing what it's always done, just faster and with a more articulate enabler.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It's an interesting challenge on many levels.  AI doesn't know emotion, but we underestimate how much we as humans are driven by the power of a confident tone, validation, and reluctance to change one's mind, then entrenched by the ego. The 'psychosis' isn't really AI-induced. It's human ego doing what it's always done, just faster and with a more articulate enabler."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182388044,
+        "user_id": 8800653,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-23T15:32:59.618Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Cam M",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7db46102-b7af-45a7-bdbf-0db12669966f_896x896.png",
+        "handle": "cam259014",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cam259014",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Cam M",
+                "id": 4864417,
+                "base_url": "https://cam259014.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

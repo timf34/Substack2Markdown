@@ -1,0 +1,309 @@
+[
+    {
+        "id": 107703001,
+        "body": "The parts of Kevin’s interview I’d love to explore further are eval-driven development, ensemble orchestration, and fine-tuning workflows. He framed these as foundational patterns for building AI-native products—core not just for measuring performance, but for shaping product direction itself.\n\nI’m eager to learn how others are approaching this in practice. What’s working well—and where are you seeing the most friction?\n\nA few specific areas I’d love to hear more about include:\n\n• Evals — How are you defining and maintaining them? Are they treated like specs, tests, or dashboards? Who owns them—PM, eng, research?\n• Ensembles — Are you routing tasks across multiple models (e.g., fast vs. smart vs. fine-tuned)? How are you orchestrating and evaluating those dynamics?\n• Fine-tuning — When do you choose to fine-tune vs. prompt or RAG? What does your workflow look like—tools, processes, teams?\n\nI’m also curious what others see as a best-in-class stack for supporting this kind of workflow. What tools or practices have been most useful across:\n\n• Prompt/model observability (e.g. PromptLayer, LangSmith)\n• Eval automation (OpenAI Evals, Ragas, Trulens)\n• Scoring (model-graded, rubric-based, or tied to product KPIs)\n• Workflow and orchestration (Who owns what? How do you keep everything aligned?)\n\nExcited to hear how others are tackling this. What parts of your stack feel solid, and where are the remaining gaps?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The parts of Kevin’s interview I’d love to explore further are eval-driven development, ensemble orchestration, and fine-tuning workflows. He framed these as foundational patterns for building AI-native products—core not just for measuring performance, but for shaping product direction itself."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’m eager to learn how others are approaching this in practice. What’s working well—and where are you seeing the most friction?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A few specific areas I’d love to hear more about include:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "• Evals — How are you defining and maintaining them? Are they treated like specs, tests, or dashboards? Who owns them—PM, eng, research?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "• Ensembles — Are you routing tasks across multiple models (e.g., fast vs. smart vs. fine-tuned)? How are you orchestrating and evaluating those dynamics?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "• Fine-tuning — When do you choose to fine-tune vs. prompt or RAG? What does your workflow look like—tools, processes, teams?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’m also curious what others see as a best-in-class stack for supporting this kind of workflow. What tools or practices have been most useful across:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "• Prompt/model observability (e.g. PromptLayer, LangSmith)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "• Eval automation (OpenAI Evals, Ragas, Trulens)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "• Scoring (model-graded, rubric-based, or tied to product KPIs)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "• Workflow and orchestration (Who owns what? How do you keep everything aligned?)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Excited to hear how others are tackling this. What parts of your stack feel solid, and where are the remaining gaps?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160459836,
+        "user_id": 20907314,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-10T18:39:12.494Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mark Weeks",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b1974c0-49d6-4ee7-a48c-2e0cf445a054_1160x1160.jpeg",
+        "handle": "markweeks",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "markweeks",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Multilogue",
+                "id": 1923601,
+                "base_url": "https://www.multilogue.io"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 108380327,
+        "body": "Great conversation. Thanks for sharing. The bit that resonated with me the most was how companies are just like models. Some people are high latency, some people are more expensive, some are fine-tuned, others less so! I have said something like this for the last 2 years but this was a great distillation! ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great conversation. Thanks for sharing. The bit that resonated with me the most was how companies are just like models. Some people are high latency, some people are more expensive, some are fine-tuned, others less so! I have said something like this for the last 2 years but this was a great distillation!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160459836,
+        "user_id": 65216939,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-13T09:34:27.426Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Colin Brown",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7fac2dd2-0173-450f-b347-8a2d5ad620ea_800x800.jpeg",
+        "handle": "capabilitybrown",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "capabilitybrown",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Category Leaders",
+                "id": 1301008,
+                "base_url": "https://capabilitybrown.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

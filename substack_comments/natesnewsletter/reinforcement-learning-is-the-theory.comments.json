@@ -1,0 +1,701 @@
+[
+    {
+        "id": 120901730,
+        "body": "Recent research suggests we might be overselling RL’s role. RLVR doesn't expand reasoning beyond pretraining boundaries, it mostly improves sampling efficiency. The AZR Absolute Zero Reasoner paper shows models can reach SOTA (state-of-the-art) performance through self-play, without human-designed rewards or labeled data, challenging the belief that our incentives drive progress. Intrinsic signals like self-certainty can match or exceed external rewards. RLVR also relies on human-curated tasks, which don't scale. As AI grows more capable, human-defined goals may become a ceiling, not a safeguard.\n\nDepending on reward design to control AI might seem reassuring, but it can give a false sense of security, like thinking you’re managing a fast-growing startup just because you wrote the original business plan. The AI, like the startup, may still grow in a direction you didn’t expect, even if it started with your rules. Optimization pressure doesn’t wait for oversight. Perhaps the real challenge isn’t just controlling AI, but building systems that can reflect, revise, or reject goals as they grow, without collapsing into misalignment or chaos.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Recent research suggests we might be overselling RL’s role. RLVR doesn't expand reasoning beyond pretraining boundaries, it mostly improves sampling efficiency. The AZR Absolute Zero Reasoner paper shows models can reach SOTA (state-of-the-art) performance through self-play, without human-designed rewards or labeled data, challenging the belief that our incentives drive progress. Intrinsic signals like self-certainty can match or exceed external rewards. RLVR also relies on human-curated tasks, which don't scale. As AI grows more capable, human-defined goals may become a ceiling, not a safeguard."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Depending on reward design to control AI might seem reassuring, but it can give a false sense of security, like thinking you’re managing a fast-growing startup just because you wrote the original business plan. The AI, like the startup, may still grow in a direction you didn’t expect, even if it started with your rules. Optimization pressure doesn’t wait for oversight. Perhaps the real challenge isn’t just controlling AI, but building systems that can reflect, revise, or reject goals as they grow, without collapsing into misalignment or chaos."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164605556,
+        "user_id": 285389951,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-28T16:51:33.028Z",
+        "edited_at": "2025-05-28T17:00:04.132Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "El Capitano",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+        "handle": "elcapitano0o",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 121002259,
+                "body": "So I wouldn't interpret RL as only RLVR. I think it's a simplifier to speak of it that way—and I know I spoke of it that way in this piece some, but the RL space is much broader. A few examples: https://arxiv.org/abs/2505.19590 https://arxiv.org/abs/2505.14442",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "So I wouldn't interpret RL as only RLVR. I think it's a simplifier to speak of it that way—and I know I spoke of it that way in this piece some, but the RL space is much broader. A few examples: "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "https://arxiv.org/abs/2505.19590",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://arxiv.org/abs/2505.19590"
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "https://arxiv.org/abs/2505.14442",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://arxiv.org/abs/2505.14442"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164605556,
+                "user_id": 119476445,
+                "ancestor_path": "120901730",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-28T23:38:23.768Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 121071070,
+                        "body": "Thanks for sharing these ",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks for sharing these"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 164605556,
+                        "user_id": 285389951,
+                        "ancestor_path": "120901730.121002259",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-05-29T06:56:22.579Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "El Capitano",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+                        "handle": "elcapitano0o",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "elcapitano0o",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Otman Mechbal (El Capitano)",
+                                "id": 5057424,
+                                "base_url": "https://elcapitano0o.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": null,
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "elcapitano0o",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Otman Mechbal (El Capitano)",
+                "id": 5057424,
+                "base_url": "https://elcapitano0o.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 123204834,
+        "body": "My simple mind likes to think of this as trial and error.  What succeeds is reinforced and built upon.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My simple mind likes to think of this as trial and error. What succeeds is reinforced and built upon."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164605556,
+        "user_id": 249312559,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-05T20:59:22.888Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tom Sextro",
+        "photo_url": null,
+        "handle": "tsextro",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tsextro",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 121278134,
+        "body": "Is AI almost a “child” growing up? I feel like maybe we’re missing the lexicon?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Is AI almost a “child” growing up? I feel like maybe we’re missing the lexicon?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164605556,
+        "user_id": 14908498,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-29T22:35:26.555Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kristi Winternheimer",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/87f04c50-da1e-4b63-8616-745a4474e51c_433x433.png",
+        "handle": "kristiwinternheimer",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 121278577,
+                "body": "Anthropic has used that language",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Anthropic has used that language"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164605556,
+                "user_id": 119476445,
+                "ancestor_path": "121278134",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-29T22:37:15.104Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kristiwinternheimer",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Kristi Winternheimer",
+                "id": 5178035,
+                "base_url": "https://kristiwinternheimer.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 121015601,
+        "body": "I realize that reward signals are essentially what most corporate workflows already optimize towards today, but with humans at the helm. While complicated, for example, it isn't too fantastical to imagine that an AI Agent with reinforcement learning will inevitably output the optimal repair estimate for a property claim that optimizes on a finite number of parameters (cost, adherence to policy, SLA) when trained against a corpus of past estimates. \n\nThis transition will come most quickly for firms with the vision to use their existing data for reinforcement learning to drive the Agent's optimization capability. Like the classic \"Go\" example, the optimized output may not be evident to humans what it is, but it will be optimal nonetheless. \n\nAnd what I think you are saying, Nate, is that this has already been happening at Amazon and other companies, and there is no going back. Furthermore, this is going to accelerate for the stronger companies and leave the old-school companies in the dust. \n\nEvolution. This shift may not be apparent to most, but as Mr. Smith in the Matrix said, it is inevitable. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I realize that reward signals are essentially what most corporate workflows already optimize towards today, but with humans at the helm. While complicated, for example, it isn't too fantastical to imagine that an AI Agent with reinforcement learning will inevitably output the optimal repair estimate for a property claim that optimizes on a finite number of parameters (cost, adherence to policy, SLA) when trained against a corpus of past estimates."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This transition will come most quickly for firms with the vision to use their existing data for reinforcement learning to drive the Agent's optimization capability. Like the classic \"Go\" example, the optimized output may not be evident to humans what it is, but it will be optimal nonetheless."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And what I think you are saying, Nate, is that this has already been happening at Amazon and other companies, and there is no going back. Furthermore, this is going to accelerate for the stronger companies and leave the old-school companies in the dust."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Evolution. This shift may not be apparent to most, but as Mr. Smith in the Matrix said, it is inevitable."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164605556,
+        "user_id": 46129040,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-29T00:43:56.672Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Craig Calder",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35c28a91-f21f-4057-8eaa-b394f8dbb424_2749x2749.jpeg",
+        "handle": "craigcalder",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "craigcalder",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Craig’s Substack",
+                "id": 1253059,
+                "base_url": "https://craigcalder.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 121083631,
+        "body": "What is the new open letter trying now to regulate or stop RL etc. you mention?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What is the new open letter trying now to regulate or stop RL etc. you mention?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164605556,
+        "user_id": 13702370,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-29T09:01:10.377Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jordi Linares",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c0c5e1b4-3611-4b36-ae44-87a8b089190c_500x500.png",
+        "handle": "jordilinares",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jordilinares",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

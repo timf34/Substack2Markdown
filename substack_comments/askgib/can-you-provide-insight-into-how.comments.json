@@ -1,0 +1,229 @@
+[
+    {
+        "id": 3978131,
+        "body": "Great story! Thanks for sharing. I once had an experience of getting data (user interview + survey) that told us not to proceed with an initiative. CEO wanted to launch it anyway. He was right. The feature was a success. People's discourse is often very different from action. We, humans, are quite irrational indeed.",
+        "body_json": null,
+        "publication_id": 239151,
+        "post_id": 32837358,
+        "user_id": 434705,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2021-12-12T16:02:21.527Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Bruna Rasmussen",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/90d5d829-7756-4d69-bc69-63a39ed3cbb0_745x745.png",
+        "handle": "atalho",
+        "reactor_names": [
+            "Gibson Biddle"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 4007861,
+                "body": "exactly!",
+                "body_json": null,
+                "publication_id": 239151,
+                "post_id": 32837358,
+                "user_id": 1925031,
+                "ancestor_path": "3978131",
+                "type": "comment",
+                "deleted": false,
+                "date": "2021-12-14T19:43:49.286Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Gibson Biddle",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bdbc7168-222b-4074-99ea-75e31bdf38fa_512x512.jpeg",
+                "handle": "gibsonbiddle",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "gibsonbiddle",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Gibson Biddle's \"Ask Gib\" Product Newsletter",
+                        "id": 239151,
+                        "base_url": "https://askgib.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "atalho",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "atalho.xyz",
+                "id": 1791,
+                "base_url": "https://atalho.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 4023138,
+        "body": "Hey Gib, this was a great read. Surely learnt a lesson or two about data discovery. I have two questions, and would love for you to answer them. One, how did we establish merchandising metric as the proxy for retention? Did we have correlation data to support this? Second, what were the levers that contributed to the YoY growth of the merchandising metric till 2008, given the hypothesis Movie finding tools improve retention was proved wrong. I look forward to hearing from you :)",
+        "body_json": null,
+        "publication_id": 239151,
+        "post_id": 32837358,
+        "user_id": 21933751,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2021-12-15T19:34:57.996Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Keshub Mathur",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5ae75392-245c-4b9b-8541-afaedf41d0b9_144x144.png",
+        "handle": "keshubmathur",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 5353194,
+                "body": "Hi: 1. How establish the merch metric as proxy for retention? The idea was that we should make it easy for folks to find movies they love. During DVD era, that meant making it easy to find movies members could add to their movie list.  We looked at lots of potential proxy metrics (for retention) but landed on % of members who add at least 6 DVDs to their movie list in the course of a month. We made it easier to add movies to their list and, over time, retention improved. But I don't think we ever set up an AB test to prove it improved retention -- we took it on faith. 2. The things that improved the % > 6 titles in movie list were things like, \"Back of Box\" which was a pop-up layer that gave a summary of the title before they clicked on it. We also got better at merchandising best choice titles on the homepage. Also, we substantially improved search.",
+                "body_json": null,
+                "publication_id": 239151,
+                "post_id": 32837358,
+                "user_id": 1925031,
+                "ancestor_path": "4023138",
+                "type": "comment",
+                "deleted": false,
+                "date": "2022-03-03T02:06:51.457Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Gibson Biddle",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bdbc7168-222b-4074-99ea-75e31bdf38fa_512x512.jpeg",
+                "handle": "gibsonbiddle",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "gibsonbiddle",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Gibson Biddle's \"Ask Gib\" Product Newsletter",
+                        "id": 239151,
+                        "base_url": "https://askgib.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "keshubmathur",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

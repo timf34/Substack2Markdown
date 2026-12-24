@@ -1,0 +1,294 @@
+[
+    {
+        "id": 257810230,
+        "body": "The physics framing for taste is the part that stuck with me. I keep seeing builders treat model selection as a benchmark question when in practice it is closer to a feel question, which is hard to defend in a postmortem but usually right. Lupsasca's point about iteration speed mattering more than raw correctness early on lines up with what I see when I switch from Opus to a cheaper model for prototyping. The cheap model is wrong more often but the loop is fast enough that I catch it.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The physics framing for taste is the part that stuck with me. I keep seeing builders treat model selection as a benchmark question when in practice it is closer to a feel question, which is hard to defend in a postmortem but usually right. Lupsasca's point about iteration speed mattering more than raw correctness early on lines up with what I see when I switch from Opus to a cheaper model for prototyping. The cheap model is wrong more often but the loop is fast enough that I catch it."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 196292432,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-12T14:20:20.237Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 257253450,
+        "body": "The 30-minute paper reproduction is the unlock and the warning at the same time. The jagged-frontier story is real but actually jagged: people writing email get a modest gain while a Breakthrough Prize physicist gets step-change ones. Standard benchmark suites cannot capture this kind of long-tail capability without overstating it to the median user and understating it to the research user.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The 30-minute paper reproduction is the unlock and the warning at the same time. The jagged-frontier story is real but actually jagged: people writing email get a modest gain while a Breakthrough Prize physicist gets step-change ones. Standard benchmark suites cannot capture this kind of long-tail capability without overstating it to the median user and understating it to the research user."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 196292432,
+        "user_id": 234936587,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-11T14:30:13.616Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Alec Pritzos",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/97f8a5a4-d0b7-4349-8760-6556b6a2dc8b_96x96.jpeg",
+        "handle": "alecpritzos",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "alecpritzos",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Alec Pritzos",
+                "id": 8381764,
+                "base_url": "https://alecpritzos.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 257175656,
+        "body": "The Lupsasca episode is the cleanest case study yet of why theoretical physics is the early winner of agentic research — verification is symbolic, so the prover-verifier gap is tiny. FrontierMath and Putnam have been the fastest-improving GPT-5.x benchmarks for exactly this reason. The corollary nobody is pricing yet: the next leg of capex makes sense for domains where the loss function is checkable in closed form. Most of biology and ML interp don't qualify. Quantum gravity and pure math do.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The Lupsasca episode is the cleanest case study yet of why theoretical physics is the early winner of agentic research — verification is symbolic, so the prover-verifier gap is tiny. FrontierMath and Putnam have been the fastest-improving GPT-5.x benchmarks for exactly this reason. The corollary nobody is pricing yet: the next leg of capex makes sense for domains where the loss function is checkable in closed form. Most of biology and ML interp don't qualify. Quantum gravity and pure math do."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 196292432,
+        "user_id": 408547381,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-11T11:48:56.440Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "The CryptoJitt Brief",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1cd611dd-39b6-4985-8092-44ac18152d94_256x256.png",
+        "handle": "cryptojitt",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cryptojitt",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The CryptoJitt Brief",
+                "id": 8477992,
+                "base_url": "https://cryptojitt.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 256565486,
+        "body": "The real scarce skill may become less “can I personally grind through every derivation?” and more “do I have enough taste to ask the right question, enough domain depth to recognize a nontrivial move, and enough paranoia to know when the model is producing beautiful nonsense?”",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The real scarce skill may become less “can I personally grind through every derivation?” and more “do I have enough taste to ask the right question, enough domain depth to recognize a nontrivial move, and enough paranoia to know when the model is producing beautiful nonsense?”"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 196292432,
+        "user_id": 475710784,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-10T03:25:03.378Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ex-Consultant in Tech",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5767a227-d9b0-46f4-a7b2-a7c449aaaa6a_616x616.png",
+        "handle": "consulting2tech",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "consulting2tech",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Consulting to Tech transitions",
+                "id": 8246685,
+                "base_url": "https://consulting2tech.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

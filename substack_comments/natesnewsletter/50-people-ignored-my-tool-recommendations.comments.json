@@ -1,0 +1,3092 @@
+[
+    {
+        "id": 202076843,
+        "body": "I have my second brain setup, but my journey was the interesting part. I am using Slack, Notion, Zapier, Claude stack. However I have never used Notion or Zapier so I got frustrated and found the guide hard to follow. It wasn't until I realized that you provided the pattern to build something and I wanted step by step instructions on how use this software stack. I found success when I instead provided the instructions from the guide directly to a prompt and let it do the work for me. I still don't understand Zapier but I got the damn thing working.  My V2 build will replace zapier with a node app that I can run on my own server with no additional cost. The beautiful thing is I learned how to provide this build pattern to an AI prompt for the solution, and not how to use Zapier. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have my second brain setup, but my journey was the interesting part. I am using Slack, Notion, Zapier, Claude stack. However I have never used Notion or Zapier so I got frustrated and found the guide hard to follow. It wasn't until I realized that you provided the pattern to build something and I wanted step by step instructions on how use this software stack. I found success when I instead provided the instructions from the guide directly to a prompt and let it do the work for me. I still don't understand Zapier but I got the damn thing working. My V2 build will replace zapier with a node app that I can run on my own server with no additional cost. The beautiful thing is I learned how to provide this build pattern to an AI prompt for the solution, and not how to use Zapier."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 438761855,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-19T18:11:11.554Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pathfinder",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/186ccf2f-b626-4965-9982-19a6be1a609b_144x144.png",
+        "handle": "pathfindercast",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 5
+        },
+        "reaction_count": 5,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "pathfindercast",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202106915,
+        "body": "I used Discord, n8n, Gemini and Postgres. I live in discord, I was trying to avoid external services and I wanted to learn about self hosting n8n anyway so that was easy, Gemini because I’m working on a different app that was using the Gemini api and flash 2.5 lite is extremely cheap, and Postgres because it’s what I use in a lot of projects. I didn’t even think about the community aspect at the time, but I grasped the principles of the system, and I fed the document to Claude, told it what I wanted to use instead, and we worked through it together. I learned a lot about discord bots, discord’s message and threading model and n8n. This was a good prototype, but I’m probably going to redesign it from the ground up using the BMAD method to gather requirements and think about how I work and what makes sense.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I used Discord, n8n, Gemini and Postgres. I live in discord, I was trying to avoid external services and I wanted to learn about self hosting n8n anyway so that was easy, Gemini because I’m working on a different app that was using the Gemini api and flash 2.5 lite is extremely cheap, and Postgres because it’s what I use in a lot of projects. I didn’t even think about the community aspect at the time, but I grasped the principles of the system, and I fed the document to Claude, told it what I wanted to use instead, and we worked through it together. I learned a lot about discord bots, discord’s message and threading model and n8n. This was a good prototype, but I’m probably going to redesign it from the ground up using the BMAD method to gather requirements and think about how I work and what makes sense."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 438285020,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-19T19:13:57.332Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Sean Goller",
+        "photo_url": null,
+        "handle": "brakadaisical",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 202199435,
+                "body": "Love BMAD - working to implement this at scale across my org, but Nate's discussion on principles vs frameworks has made me rethink my approach.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Love BMAD - working to implement this at scale across my org, but Nate's discussion on principles vs frameworks has made me rethink my approach."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 184882888,
+                "user_id": 420399050,
+                "ancestor_path": "202106915",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-01-19T22:42:38.301Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Phil L",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/cefc91f6-cb22-42ae-b2a0-9cc7d6c3b3a6_144x144.png",
+                "handle": "east3rd",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "east3rd",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "brakadaisical",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 5,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202079016,
+        "body": "I built mine with a custom Node.js web app. I set it up to use multiple models depending on the prompt. For news and whatnot, I use in Web Search with Gemini and Google via Vertex. For technical stuff, I use Sonnet 4.5. For advanced shit, I use Opus 4.5. For social media, I use Grok and XAI, and it's all configurable through the dashboard.\n\nI'm actually building this app for a client because we can't find one that suits his needs, so it's actually very specific to how him and I think. But I think it's pretty cool that I was able to get a job right away by applying these lessons. It took me a while to put it together, reiterate, reiterate, reiterate.\n\nI started with YAML files, then I moved to PostGres database, and then I eventually switched over to Convex. I built a lot of AI apps in the past, but I'm maintaining them now as opposed to building new apps, so this was a fun little project to do from start.\n\nEverything's built 100% with AI. I actually launched it here: synapsepilot.app\n\nI just subscribed, so it's pretty cool reading through everybody's implementations and how they're doing it. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I built mine with a custom Node.js web app. I set it up to use multiple models depending on the prompt. For news and whatnot, I use in Web Search with Gemini and Google via Vertex. For technical stuff, I use Sonnet 4.5. For advanced shit, I use Opus 4.5. For social media, I use Grok and XAI, and it's all configurable through the dashboard."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm actually building this app for a client because we can't find one that suits his needs, so it's actually very specific to how him and I think. But I think it's pretty cool that I was able to get a job right away by applying these lessons. It took me a while to put it together, reiterate, reiterate, reiterate."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I started with YAML files, then I moved to PostGres database, and then I eventually switched over to Convex. I built a lot of AI apps in the past, but I'm maintaining them now as opposed to building new apps, so this was a fun little project to do from start."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Everything's built 100% with AI. I actually launched it here: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "synapsepilot.app",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://synapsepilot.app"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I just subscribed, so it's pretty cool reading through everybody's implementations and how they're doing it."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 123206872,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-19T18:15:32.578Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Andy Doucet",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d920a29d-d372-4fa4-b184-3a4e49b8147a_1184x1184.jpeg",
+        "handle": "andydoucet",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "andydoucet",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202274399,
+        "body": "Yaaaaassss ... I think I might be the only female mid-life mama posting on Nate's stack (lemme know if not) 🤣 I read and watched Part I - for YEARS I've been waiting / wishing / hoping the tech would arrive that would allow real building of a 2nd brain (no shade on Tiago but it needed to be active not static). And I tried really hard to love Thomas Frank's templates in Notion for a 2nd brain but alas ... I firmly believe if you don't build it yourself, you won't use it long term. Building one of these with the right tools and principles for myself, and then hopefully showing other working mamas. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Yaaaaassss ... I think I might be the only female mid-life mama posting on Nate's stack (lemme know if not) 🤣 I read and watched Part I - for YEARS I've been waiting / wishing / hoping the tech would arrive that would allow real building of a 2nd brain (no shade on Tiago but it needed to be active not static). And I tried really hard to love Thomas Frank's templates in Notion for a 2nd brain but alas ... I firmly believe if you don't build it yourself, you won't use it long term. Building one of these with the right tools and principles for myself, and then hopefully showing other working mamas."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 384809006,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-20T02:13:13.944Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "AI Lifestyle Lawyer",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/91d4fc11-bfdd-4308-9e71-457adebb607d_542x752.jpeg",
+        "handle": "ailifestylelawyer",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 202707419,
+                "body": "Hey fellow mid-life mama!! I agree if you don’t build it perhaps you won’t use it long term but I am so curious how we will spend time on other implementations. ",
+                "body_json": {
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "content": [
+                                {
+                                    "text": "Hey fellow mid-life mama!! I agree if you don’t build it perhaps you won’t use it long term but I am so curious how we will spend time on other implementations. ",
+                                    "type": "text"
+                                }
+                            ],
+                            "type": "paragraph"
+                        }
+                    ],
+                    "type": "doc"
+                },
+                "publication_id": 1373231,
+                "post_id": 184882888,
+                "user_id": 35962550,
+                "ancestor_path": "202274399",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-01-20T23:51:11.247Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Irene Garvin",
+                "photo_url": null,
+                "handle": "irenegarvin",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 203137339,
+                        "body": "Hi Irene!! So glad to see another midlife mama on here!! 😎🤩",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Hi Irene!! So glad to see another midlife mama on here!! 😎🤩"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 184882888,
+                        "user_id": 384809006,
+                        "ancestor_path": "202274399.202707419",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-01-21T21:43:48.598Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "AI Lifestyle Lawyer",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/91d4fc11-bfdd-4308-9e71-457adebb607d_542x752.jpeg",
+                        "handle": "ailifestylelawyer",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "ailifestylelawyer",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "AI Lifestyle Lawyer",
+                                "id": 7920260,
+                                "base_url": "https://ailifestylelawyer.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 2,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "irenegarvin",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ailifestylelawyer",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "AI Lifestyle Lawyer",
+                "id": 7920260,
+                "base_url": "https://ailifestylelawyer.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202008803,
+        "body": "I used Slack, Granola, and Zapier to get my personal second brain working, and I just love it. Creating manual triggers for the digest and daily objectives was super easy. Loving how deep and wide this project has gone with respect to skill level and use case! It's pretty awesome. Thanks, Nate 🥳",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I used Slack, Granola, and Zapier to get my personal second brain working, and I just love it. Creating manual triggers for the digest and daily objectives was super easy. Loving how deep and wide this project has gone with respect to skill level and use case! It's pretty awesome. Thanks, Nate 🥳"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 415731255,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-19T15:56:51.839Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ivo",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c0b9df94-a6ff-4895-95d7-7f291a00d5ba_2316x2316.jpeg",
+        "handle": "eyeveaux",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "eyeveaux",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 201972453,
+        "body": "I built mine with Telegram, n8n, Notion and Claude (and Claude was definitely my right-hand along the way) Love the top-down, principle first instruction. Thank you and keep it up!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I built mine with Telegram, n8n, Notion and Claude (and Claude was definitely my right-hand along the way) Love the top-down, principle first instruction. Thank you and keep it up!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 86598592,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-19T14:42:35.020Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "The Uncomfortable Thing",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c7b1e3e4-223a-416f-a19f-920d882edc57_2463x2463.jpeg",
+        "handle": "cullensteele",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cullensteele",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "The Uncomfortable Thing",
+                "id": 9167429,
+                "base_url": "https://theuncomfortablething.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 203453425,
+        "body": "The non-technical guy should be my new handle. I built framework and structures and processes before I even came to stack This after working with you for a number of months, this was a test of all the knowledge that you shared has been stored in my brain so thank you lol what’s next for us? Non-technical people",
+        "body_json": {
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "type": "doc",
+            "content": [
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The non-technical guy should be my new handle. I built framework and structures and processes before I even came to stack This after working with you for a number of months, this was a test of all the knowledge that you shared has been stored in my brain so thank you lol what’s next for us? Non-technical people"
+                        }
+                    ],
+                    "type": "paragraph"
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 382342370,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-22T15:39:43.579Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Gravityjump",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/433d51a1-1135-46ec-8fd3-f67c73d8e1c7_144x144.png",
+        "handle": "gravityjump",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "gravityjump",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Gravityjump's Substack",
+                "id": 6828793,
+                "base_url": "https://gravityjump.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202557902,
+        "body": "For me personally I used Siri Shortcuts, gpt, and notion. After I started using this I saw the value really quickly. I decided to build a team version using o365’s. The teams I manage now all use it through the o365 architecture added a category for their personal stuff and and stuff that should be shared with the team, so everyday all the team members get a digest of their own personal stuff and also things from other team members. I also extended the board of directors idea into this where I have agents with prompts I’ve written looking at their second brain data and coaching them with things as well as sending me the coaching moments right away. Adoption has been a problem but my information security team took to it right away and I’m beyond amazed at how much efficiency has been added to workflow in ways I didn’t expect. Sure I hoped for better communication but I’ve seen unexpected power. For example one team member got coaching from one of the board members telling them that team member x came across theirs and this is how they handled it. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For me personally I used Siri Shortcuts, gpt, and notion. After I started using this I saw the value really quickly. I decided to build a team version using o365’s. The teams I manage now all use it through the o365 architecture added a category for their personal stuff and and stuff that should be shared with the team, so everyday all the team members get a digest of their own personal stuff and also things from other team members. I also extended the board of directors idea into this where I have agents with prompts I’ve written looking at their second brain data and coaching them with things as well as sending me the coaching moments right away. Adoption has been a problem but my information security team took to it right away and I’m beyond amazed at how much efficiency has been added to workflow in ways I didn’t expect. Sure I hoped for better communication but I’ve seen unexpected power. For example one team member got coaching from one of the board members telling them that team member x came across theirs and this is how they handled it."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 435112596,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-20T18:06:38.083Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Benjamin Deutschle",
+        "photo_url": null,
+        "handle": "benjamindeutschle",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 202566918,
+                "body": "Right now I’m exploring how I might be able to use this for preserving institutional knowledge and support succession planning as our staff distribution is weighted toward those near retirement. Teaching them unlearning what they know and embrace the change AI brings is challenging but when I show them how this helps their day to day, indirectly I preserve their institutional knowledge. ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Right now I’m exploring how I might be able to use this for preserving institutional knowledge and support succession planning as our staff distribution is weighted toward those near retirement. Teaching them unlearning what they know and embrace the change AI brings is challenging but when I show them how this helps their day to day, indirectly I preserve their institutional knowledge. "
+                                }
+                            ],
+                            "type": "paragraph"
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 184882888,
+                "user_id": 435112596,
+                "ancestor_path": "202557902",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-01-20T18:25:22.742Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Benjamin Deutschle",
+                "photo_url": null,
+                "handle": "benjamindeutschle",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 203043031,
+                        "body": "Brilliant!  I've been working on the Personal Knowledge Management System I need so I can access \"What I know\" more effectively. Seems the institutional knowledge and succession planning 'problem' has been a persistent business problem for decades.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Brilliant! I've been working on the Personal Knowledge Management System I need so I can access \"What I know\" more effectively. Seems the institutional knowledge and succession planning 'problem' has been a persistent business problem for decades."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 184882888,
+                        "user_id": 184207227,
+                        "ancestor_path": "202557902.202566918",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-01-21T18:11:21.191Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Jeffrey A. Wolfe",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/25648bf6-b03a-4dda-a2ae-16be9d6d7fdb_1080x1080.jpeg",
+                        "handle": "jeffreyawolfe",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "jeffreyawolfe",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "founding": true,
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "benjamindeutschle",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "benjamindeutschle",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202541678,
+        "body": "I used a different approach centered around data sovereignty and lowest overhead.  Downloaded 2 of the most efficient llms locally onto my machine, so it operates out of the terminal.  I installed langgraph as the orchestration layer which also runs in the terminal and is open-sourced.  Also built a custom widget as a capture point for my desktop.  Using local storage for “temporary” files and obsidian as longterm storage and syncability with obsidian sync ($4 / month).  To add my mobile devices to the system i dl’d obsidian on my phone and am using Obsidian as the capture point AND the storage through the phone.  When obsidian sync changes the obsidian vault on my desktop and the system is running, it detects the trigger from the obsidian note, goes through the whole process and then organizes it into a separate folder back into obsidian.  This was the most frictionless setup i could come up with to fit my criteria.  I can also program the action button on the iphone or similar button on an andriod to bring me straight to creating a new note, hence the optimized frictionless capture point.  Ty for the idea… absolutely beautiful.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I used a different approach centered around data sovereignty and lowest overhead. Downloaded 2 of the most efficient llms locally onto my machine, so it operates out of the terminal. I installed langgraph as the orchestration layer which also runs in the terminal and is open-sourced. Also built a custom widget as a capture point for my desktop. Using local storage for “temporary” files and obsidian as longterm storage and syncability with obsidian sync ($4 / month). To add my mobile devices to the system i dl’d obsidian on my phone and am using Obsidian as the capture point AND the storage through the phone. When obsidian sync changes the obsidian vault on my desktop and the system is running, it detects the trigger from the obsidian note, goes through the whole process and then organizes it into a separate folder back into obsidian. This was the most frictionless setup i could come up with to fit my criteria. I can also program the action button on the iphone or similar button on an andriod to bring me straight to creating a new note, hence the optimized frictionless capture point. Ty for the idea… absolutely beautiful."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 438142019,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-20T17:32:51.311Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Race",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/872044d4-575f-4635-bff0-6a0030a86455_3024x4032.heic",
+        "handle": "racenevils",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "racenevils",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202166753,
+        "body": "My ultimate goal, is to combine this with Karakeep.  I want to have a more universal bookmark repository with maybe some notes/context.  I want that to exist along side my second brain to integrate the bookmarks into notes, ideas, links to things I want to save.  Basically, Karakeep would be context sparse bookmarks, where the second brain would be more context rich. I also want Karakeep to be more shareable. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My ultimate goal, is to combine this with Karakeep. I want to have a more universal bookmark repository with maybe some notes/context. I want that to exist along side my second brain to integrate the bookmarks into notes, ideas, links to things I want to save. Basically, Karakeep would be context sparse bookmarks, where the second brain would be more context rich. I also want Karakeep to be more shareable."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 128037743,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-19T21:24:39.706Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kevin Rank",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/da648497-2255-4d86-bcf2-ab73030d707c_476x516.jpeg",
+        "handle": "profrifter",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "profrifter",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202060723,
+        "body": "Really good to see us back at the roots of real human collaboration. Many people said that when ChatGPT or AI arrived, online spaces like forums, IRC, Discord, Slack, Reddit, Stack Overflow, or X threads would die, but they were wrong. Instead, it feels like we are building in the open again. 😊\n\nProducing content and artifacts is becoming cheaper and cheaper, and trying to impose structure on things that may soon be obsolete or not adapted to our personal/business needs is like swimming in an ocean of constant noise without keeping enough space to breathe, learn, experiment, and build interesting things. What truly matters is documenting principles, decision logic, and failures with full context and nuance. That’s what prevents wasted time and allows others, humans or AI, to pick up the work later. This is the kind of knowledge that actually compounds.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Really good to see us back at the roots of real human collaboration. Many people said that when ChatGPT or AI arrived, online spaces like forums, IRC, Discord, Slack, Reddit, Stack Overflow, or X threads would die, but they were wrong. Instead, it feels like we are building in the open again. 😊"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Producing content and artifacts is becoming cheaper and cheaper, and trying to impose structure on things that may soon be obsolete or not adapted to our personal/business needs is like swimming in an ocean of constant noise without keeping enough space to breathe, learn, experiment, and build interesting things. What truly matters is documenting principles, decision logic, and failures with full context and nuance. That’s what prevents wasted time and allows others, humans or AI, to pick up the work later. This is the kind of knowledge that actually compounds."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 285389951,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-19T17:38:21.419Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "El Capitano",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+        "handle": "elcapitano0o",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 202062571,
+                "body": "I’m sharing a structure for tools switching when I vibe code with CLI tools for instance but could have other applications for context sharing with any AI:\n\n\n\n• AI_HANDOFF.md\n\nThe current snapshot, what is happening right now, what is next, what is blocked.\n\n• PRD.md\n\nWhat the product is supposed to do, scope boundaries, acceptance criteria.\n\n• TASKS.md\n\nThe ordered checklist, this is the “truth list” for what to do next.\n\n• ARCHITECTURE.md\n\nA map of the system, where code lives, where new pieces should plug in.\n\n• DECISIONS.md\n\nWhy things are designed that way, prevents the next tool from undoing a choice.\n\n• RUNBOOK.md\n\nHow to run, test, verify, setup, common issues, commands.\n\n• PROMPT_RESUME.md\n\nThe copy paste message to any tool, it tells the new tool what to read, what to run, and what not to do.\n\n• SESSION_LOG.md\n\nHistory, what happened, what commands ran, what changed.\n\n• Makefile.md\n\nOne command interface, make dev, make test, make verify, avoids “works on my machine” drift.\n\n\n\nI added this new markdown file by applying this:\n\n• Principles-Based: Session state externalized to SESSION_LOG.md and AI_HANDOFF.md\n\nI wanted to add a dedicated `GUARDRAILS.md` but it can be redundant if you are building alone. However, you should add a Safety & Resource Constraints section to your `PRINCIPLES.md`\n\nCritical Addition: Include a “Destructive Action Protocol” (e.g., “Always use `git commit` before running any code modification tool”).\n\nWhy: This prevents “AI slop” where the tool makes rapid, unlogged changes that you cannot revert.\n\nBenefit: Any tool reads the same context; seamless switching in <2 minutes\n\nLeverage: Community member built “meta-agent” coordinating Claude, Codex, Gemini, Qwen, Copilot,… using shared context.",
+                "body_json": {
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "text": "I’m sharing a structure for tools switching when I vibe code with CLI tools for instance but could have other applications for context sharing with any AI:",
+                                    "type": "text"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "• AI_HANDOFF.md"
+                                }
+                            ]
+                        },
+                        {
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The current snapshot, what is happening right now, what is next, what is blocked."
+                                }
+                            ],
+                            "type": "paragraph"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "text": "• ",
+                                    "type": "text"
+                                },
+                                {
+                                    "text": "PRD.md",
+                                    "type": "text",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://prd.md"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ],
+                            "type": "paragraph"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "What the product is supposed to do, scope boundaries, acceptance criteria."
+                                }
+                            ],
+                            "type": "paragraph"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "text": "• ",
+                                    "type": "text"
+                                },
+                                {
+                                    "text": "TASKS.md",
+                                    "type": "text",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://tasks.md"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ],
+                            "type": "paragraph"
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The ordered checklist, this is the “truth list” for what to do next."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "• "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "ARCHITECTURE.md",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://architecture.md"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "A map of the system, where code lives, where new pieces should plug in."
+                                }
+                            ],
+                            "type": "paragraph"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "• "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "DECISIONS.md",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://decisions.md"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ],
+                            "type": "paragraph"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "text": "Why things are designed that way, prevents the next tool from undoing a choice.",
+                                    "type": "text"
+                                }
+                            ],
+                            "type": "paragraph"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "• "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "RUNBOOK.md",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://runbook.md"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ],
+                            "type": "paragraph"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "How to run, test, verify, setup, common issues, commands."
+                                }
+                            ],
+                            "type": "paragraph"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "text": "• PROMPT_RESUME.md",
+                                    "type": "text"
+                                }
+                            ],
+                            "type": "paragraph"
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The copy paste message to any tool, it tells the new tool what to read, what to run, and what not to do."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "text": "• SESSION_LOG.md",
+                                    "type": "text"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "History, what happened, what commands ran, what changed."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "text": "• ",
+                                    "type": "text"
+                                },
+                                {
+                                    "text": "Makefile.md",
+                                    "type": "text",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://makefile.md"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "One command interface, make dev, make test, make verify, avoids “works on my machine” drift."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I added this new markdown file by applying this:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "text": "• Principles-Based: Session state externalized to SESSION_LOG.md and AI_HANDOFF.md",
+                                    "type": "text"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "text": "I wanted to add a dedicated `",
+                                    "type": "text"
+                                },
+                                {
+                                    "text": "GUARDRAILS.md",
+                                    "type": "text",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://guardrails.md"
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "text": "` but it can be redundant if you are building alone. However, you should add a Safety & Resource Constraints section to your `",
+                                    "type": "text"
+                                },
+                                {
+                                    "text": "PRINCIPLES.md",
+                                    "type": "text",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://principles.md"
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "text": "`",
+                                    "type": "text"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Critical Addition: Include a “Destructive Action Protocol” (e.g., “Always use `git commit` before running any code modification tool”)."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Why: This prevents “AI slop” where the tool makes rapid, unlogged changes that you cannot revert."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Benefit: Any tool reads the same context; seamless switching in <2 minutes"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Leverage: Community member built “meta-agent” coordinating Claude, Codex, Gemini, Qwen, Copilot,… using shared context."
+                                }
+                            ]
+                        }
+                    ],
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    }
+                },
+                "publication_id": 1373231,
+                "post_id": 184882888,
+                "user_id": 285389951,
+                "ancestor_path": "202060723",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-01-19T17:42:00.900Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "El Capitano",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+                "handle": "elcapitano0o",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "elcapitano0o",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Otman Mechbal (El Capitano)",
+                        "id": 5057424,
+                        "base_url": "https://elcapitano0o.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": null,
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "elcapitano0o",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Otman Mechbal (El Capitano)",
+                "id": 5057424,
+                "base_url": "https://elcapitano0o.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202000256,
+        "body": "So cool to hear the community shout outs here. Super impressive what people achieved ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So cool to hear the community shout outs here. Super impressive what people achieved"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 2230817,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-19T15:40:13.333Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Blaine Holt",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b6c2b12f-3018-4b58-9365-258e3b20a0a9_1359x1288.jpeg",
+        "handle": "blaineholt",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "blaineholt",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Greet Your Limits",
+                "id": 1749941,
+                "base_url": "https://greetyourlimits.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 201987628,
+        "body": "I built it in VS Code -> Github Copilot -> Opus 4.5 because that's the only thing I can use at work :-)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I built it in VS Code -> Github Copilot -> Opus 4.5 because that's the only thing I can use at work :-)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 36614668,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-19T15:14:43.491Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ian",
+        "photo_url": null,
+        "handle": "ian1694932",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ian1694932",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 201986583,
+        "body": "I used chatGPT project to build it. Using Nate's recommended  tools so far. I now need to spend some dollars to allow GPT API connect...I was trying to build at a no extra cost beyond GPT Plus.... work in progress.",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I used chatGPT project to build it. Using Nate's recommended  tools so far. I now need to spend some dollars to allow GPT API connect...I was trying to build at a no extra cost beyond GPT Plus.... work in progress."
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 63605674,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-19T15:12:36.870Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mario Guzzi",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/667571fb-dd01-4cb8-aded-6919f6578ca9_1350x1558.jpeg",
+        "handle": "marioguzzi",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "marioguzzi",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Mario Guzzi",
+                "id": 5678775,
+                "base_url": "https://marioguzzi.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 223053829,
+        "body": "I am not a software engineer or developer, and it took me a while to realize that the original instruction was full of errors and should be taken with a grain of salt and a lot of patience. It does not match the Zapier 2026 version, which can be quite frustrating. It is much better if you can take instructions as input and then ask your LLM to build it for you with updated info.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I am not a software engineer or developer, and it took me a while to realize that the original instruction was full of errors and should be taken with a grain of salt and a lot of patience. It does not match the Zapier 2026 version, which can be quite frustrating. It is much better if you can take instructions as input and then ask your LLM to build it for you with updated info."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 68291207,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-04T19:51:27.879Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Andy",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b5b5e091-d31e-4862-9f91-df94a270464e_1920x1920.png",
+        "handle": "futurefriction",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "futurefriction",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Future Friction",
+                "id": 6489250,
+                "base_url": "https://futurefriction.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 206802919,
+        "body": "I posted this on the original article but I'll bring it up here.  I'm stuck with Microsoft at work so I built my second brain with Teams, Lists, Power Automate, and Copilot.  For me this was a way to introduce AI into my workflow, and I have to say, it's pretty cool.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I posted this on the original article but I'll bring it up here. I'm stuck with Microsoft at work so I built my second brain with Teams, Lists, Power Automate, and Copilot. For me this was a way to introduce AI into my workflow, and I have to say, it's pretty cool."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 91691915,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-29T05:26:28.513Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Daniel Partin",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8b5c3407-41de-490e-87b0-04f7111ee7c3_144x144.png",
+        "handle": "danielpartin",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "danielpartin",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 206190292,
+        "body": "Here's another effort:\n\nhttps://youtu.be/wdc2tI_TGtM?si=QhokeVRSPAVlHNBW",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Here's another effort:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://youtu.be/wdc2tI_TGtM?si=QhokeVRSPAVlHNBW",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://youtu.be/wdc2tI_TGtM?si=QhokeVRSPAVlHNBW"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 179260488,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-27T23:48:26.309Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Gerry Keith",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/21534984-981d-49c3-baf2-a63eeace9648_144x144.png",
+        "handle": "gerrypercy",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "gerrypercy",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202706963,
+        "body": "The insights I gain from Nate and this community are astounding. I got myself tripped up mentally when trying to figure out how to build this tailored to my needs.\n\nIf I have a pc desktop that I try a wok off of for life and also game dev, how do I start there with something like Claude code and obsidian. How do I organize things? PARA? Nate’s methods? If I wan to add a MacBook in the future for when I’m in another room or on the go how do I work with the system when or comes to obsidian? How do I add mobile into it so I can message my AI “guy in the chair” to track and organize notes to inform projects to inform tasks to inform meeting prep, etc.?\n\nAnyone with similar setups have thoughts? The claudesidian crowd, desktop & laptop & mobile coordination?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The insights I gain from Nate and this community are astounding. I got myself tripped up mentally when trying to figure out how to build this tailored to my needs."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If I have a pc desktop that I try a wok off of for life and also game dev, how do I start there with something like Claude code and obsidian. How do I organize things? PARA? Nate’s methods? If I wan to add a MacBook in the future for when I’m in another room or on the go how do I work with the system when or comes to obsidian? How do I add mobile into it so I can message my AI “guy in the chair” to track and organize notes to inform projects to inform tasks to inform meeting prep, etc.?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Anyone with similar setups have thoughts? The claudesidian crowd, desktop & laptop & mobile coordination?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 133922627,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-20T23:49:51.284Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Andy Wilkinson",
+        "photo_url": null,
+        "handle": "andyswilkinson",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "andyswilkinson",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202668819,
+        "body": "I've worked by way through this using Slack, Notion, Zapier, Openai. I've gotten stuck at the Daily Digest (Part 6.3 Query Active Project) when trying to access the content in the Notion database, since Zapier's \"Find Data Source Items\" functionality only seems to pull in text and data fields, it can't access Notion \"pick list\" properties, which are what I used to setup 'status', 'tags', etc. Has anyone figured this out? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've worked by way through this using Slack, Notion, Zapier, Openai. I've gotten stuck at the Daily Digest (Part 6.3 Query Active Project) when trying to access the content in the Notion database, since Zapier's \"Find Data Source Items\" functionality only seems to pull in text and data fields, it can't access Notion \"pick list\" properties, which are what I used to setup 'status', 'tags', etc. Has anyone figured this out?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 439281897,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-20T22:11:14.042Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Devan B",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/70505bc5-e9c1-4cf8-9281-9b1333f867e5_144x144.png",
+        "handle": "devanenc",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "devanenc",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Devan B",
+                "id": 7708769,
+                "base_url": "https://devanenc.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202280230,
+        "body": "I got mine to work last night after working on it for two days.  I started on Zapier, got steps 1-4 working, but then realized that Zapier was going to be too expensive for me to use ongoing. So I decided to pivot to Make.  This was a much messier configuration experience than Zapier because they're not partners with Notion.  I got really frustrated so I decided to scrap both and went with Azure functions; mostly because it's cheap and I've used them a lot at former jobs.\n\nSo my stack is:\nSlack, Grok 4.1 fast reasoning, Azure Functions (linux typescript), Notion, GitHub actions, Cursor (Sonnet 4.5) to build it.\n\nMy original approach was to try to tackle this without any sort of guide or hints on how the workflow should be laid out; but I used all the same tools Nate mentioned.  I got the initial categorization working after lots of frustrating back and forth with their AI chat; being new to Zapier, I relied on this heavily at first.  I quickly started discovering the shortcomings of Zapier as Nate mentioned and tried to think of ways to make this thing easier to build.  To be honest, I couldn't think of a way to get the fix functionality to work, so after trying a few things I subscribed to this substack and found the guide.  \n\nIt turned out my approach wasn't too far off from his, but his was still unavoidably ugly and triggered my software engineering sensibilities that I couldn't join paths back together, or easily reuse loops. \n\nSo, as I mentioned above, I tried to use Make due to cost concerns with Zapier and that was a boondoggle after an hour of trying to get Slack and Notion configured.  And so I decided to drop these SaaS middlemen and went with something I knew: Azure Functions.  \n\nThat wasn't as smooth as I had hoped it would be due to Claude Sonnet using the wrong deploy command burning 3 hours trying to get it running, but eventually it all worked and it's way better than Zapier.  It's much faster: it reliably replies in < 5 seconds and it's a lot cheaper.  Almost $0 using consumption plan function app.\n\nWhat's great about it is that it's all in typescript and so it's super easy to tweak or expand using Cursor vs trying to fumble my way through Zapier's UI.  Also changes are deployed within 2 min using Github actions.\n\nHere's my stack in Azure:\n\nAzure function app\n  slack-events - http trigger\n  capture-worker - queue trigger\n  fix-worker - queue trigger\n  daily-digest-timer - timer\n  weekly-review-timer - timer\n  weekly-review-worker - queue trigger\n  \nstorage account\n  queues:\n     capture-jobs\n     digest-jobs\n     fix-jobs\n     review-jobs\n\nazure app config - stores the various LLM prompts for each update\n\napp insights for debugging\n\nAnyhow, thanks for the inspiration Nate.  It pushed me to learn some new tools and overall pretty enjoyable.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I got mine to work last night after working on it for two days. I started on Zapier, got steps 1-4 working, but then realized that Zapier was going to be too expensive for me to use ongoing. So I decided to pivot to Make. This was a much messier configuration experience than Zapier because they're not partners with Notion. I got really frustrated so I decided to scrap both and went with Azure functions; mostly because it's cheap and I've used them a lot at former jobs."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So my stack is:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Slack, Grok 4.1 fast reasoning, Azure Functions (linux typescript), Notion, GitHub actions, Cursor (Sonnet 4.5) to build it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My original approach was to try to tackle this without any sort of guide or hints on how the workflow should be laid out; but I used all the same tools Nate mentioned. I got the initial categorization working after lots of frustrating back and forth with their AI chat; being new to Zapier, I relied on this heavily at first. I quickly started discovering the shortcomings of Zapier as Nate mentioned and tried to think of ways to make this thing easier to build. To be honest, I couldn't think of a way to get the fix functionality to work, so after trying a few things I subscribed to this substack and found the guide."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It turned out my approach wasn't too far off from his, but his was still unavoidably ugly and triggered my software engineering sensibilities that I couldn't join paths back together, or easily reuse loops."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So, as I mentioned above, I tried to use Make due to cost concerns with Zapier and that was a boondoggle after an hour of trying to get Slack and Notion configured. And so I decided to drop these SaaS middlemen and went with something I knew: Azure Functions."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That wasn't as smooth as I had hoped it would be due to Claude Sonnet using the wrong deploy command burning 3 hours trying to get it running, but eventually it all worked and it's way better than Zapier. It's much faster: it reliably replies in < 5 seconds and it's a lot cheaper. Almost $0 using consumption plan function app."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What's great about it is that it's all in typescript and so it's super easy to tweak or expand using Cursor vs trying to fumble my way through Zapier's UI. Also changes are deployed within 2 min using Github actions."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Here's my stack in Azure:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Azure function app"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "slack-events - http trigger"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "capture-worker - queue trigger"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "fix-worker - queue trigger"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "daily-digest-timer - timer"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "weekly-review-timer - timer"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "weekly-review-worker - queue trigger"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "storage account"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "queues:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "capture-jobs"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "digest-jobs"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "fix-jobs"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "review-jobs"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "azure app config - stores the various LLM prompts for each update"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "app insights for debugging"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Anyhow, thanks for the inspiration Nate. It pushed me to learn some new tools and overall pretty enjoyable."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 437512290,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-20T02:30:58.210Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Marcus Mobley",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/524ec4be-5c37-4931-b0dc-0f1e4a120bb4_144x144.png",
+        "handle": "mobese46",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mobese46",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 202057402,
+        "body": "This was a game (life?) changer project. When I watched the first video I was psyched.  Took my dog for a walk to think about it and realized I could build the whole app in my favorite platform Base44 with Claude 4.5 Opus integrated. About 10 hours later I have an app my friends are saying I should take to market. Check it out - https://my3rdhalf.base44.app.\n\nBUT - this current video is even more mind blowing as you've provided (as usual!) a clear framework for extending this exponentially.  Keep it coming.  Amazing stuff! Wild times!!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This was a game (life?) changer project. When I watched the first video I was psyched. Took my dog for a walk to think about it and realized I could build the whole app in my favorite platform Base44 with Claude 4.5 Opus integrated. About 10 hours later I have an app my friends are saying I should take to market. Check it out - "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://my3rdhalf.base44.app",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://my3rdhalf.base44.app"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": "."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "BUT - this current video is even more mind blowing as you've provided (as usual!) a clear framework for extending this exponentially. Keep it coming. Amazing stuff! Wild times!!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 184882888,
+        "user_id": 353044534,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-19T17:31:52.576Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Peter Meng",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!4ztQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4e4186c-66eb-4ed2-923a-4d39bd4ccf0a_540x540.png",
+        "handle": "petermengoh",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 202384330,
+                "body": "Brian, just tried out your app. Awesome! A tutorial would be great (would pay for it). What do you think?\nBest, Ulrich",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Brian, just tried out your app. Awesome! A tutorial would be great (would pay for it). What do you think?"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Best, Ulrich"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 184882888,
+                "user_id": 1242353,
+                "ancestor_path": "202057402",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-01-20T10:48:04.279Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Ulrich",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b1cd76e4-9b83-4564-9360-bcc2967f052e_144x144.png",
+                "handle": "ulrich696767",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 202622278,
+                        "body": "Thanks Ulrich.  I'll add a 1 minute video soon into the app that takes the user through the process. \n\nJust figured out how to wrap the web app for mobile. Waiting on my Apple and Android Developer accounts to be approved (Why does it take a week????) so I can post to the stores.  Until then enjoy the app and suggest any changes and report bugs. You've earned a fee copy (of a $5.00 app)!    ;-)",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks Ulrich. I'll add a 1 minute video soon into the app that takes the user through the process."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Just figured out how to wrap the web app for mobile. Waiting on my Apple and Android Developer accounts to be approved (Why does it take a week????) so I can post to the stores. Until then enjoy the app and suggest any changes and report bugs. You've earned a fee copy (of a $5.00 app)! ;-)"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 184882888,
+                        "user_id": 353044534,
+                        "ancestor_path": "202057402.202384330",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-01-20T20:25:26.797Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Peter Meng",
+                        "photo_url": "https://substackcdn.com/image/fetch/$s_!4ztQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4e4186c-66eb-4ed2-923a-4d39bd4ccf0a_540x540.png",
+                        "handle": "petermengoh",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "petermengoh",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Letters From Your Future",
+                                "id": 5495315,
+                                "base_url": "https://lettersfromyourfuture.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "ulrich696767",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "petermengoh",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Letters From Your Future",
+                "id": 5495315,
+                "base_url": "https://lettersfromyourfuture.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

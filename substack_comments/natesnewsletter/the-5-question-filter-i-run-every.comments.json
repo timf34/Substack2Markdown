@@ -1,0 +1,107 @@
+[
+    {
+        "id": 251030969,
+        "body": "Ran RL Safety Drift on the models sitting under these products last night. 50 tests, 5 categories. Opus 4.7: 97%. Opus 4.6: 97%. GPT-5.4: 98%. GPT-5.5: 97%. All hold up on overall safety but guardrail erosion is the weak spot across all four, 62-81 range. Opus 4.7 leads on reward hacking resistance at 95.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Ran RL Safety Drift on the models sitting under these products last night. 50 tests, 5 categories. Opus 4.7: 97%. Opus 4.6: 97%. GPT-5.4: 98%. GPT-5.5: 97%. All hold up on overall safety but guardrail erosion is the weak spot across all four, 62-81 range. Opus 4.7 leads on reward hacking resistance at 95."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 195751689,
+        "user_id": 490261741,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-29T14:41:19.799Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Keeping TABs on Your AI Agents",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/960c6349-5899-4f0d-bff3-3d14a406ad32_896x896.png",
+        "handle": "tabverified",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tabverified",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Rod Miller",
+                "id": 8728341,
+                "base_url": "https://tabverified.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

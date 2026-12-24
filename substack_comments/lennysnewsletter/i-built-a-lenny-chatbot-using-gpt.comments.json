@@ -1,0 +1,3032 @@
+[
+    {
+        "id": 12578360,
+        "body": "Wauw that's great!\n\nI am actually working on a product that let's Product Managers use GPT to help them with product discovery!\n\nReally interesting to see this different approach.",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 102841460,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-07T14:33:44.188Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Barely Thinking",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6556131b-9dd9-48a1-b9d3-26cdc41021f8_800x800.png",
+        "handle": "iambarelythinking",
+        "reactor_names": [
+            "Lenny Rachitsky",
+            "Dan Shipper"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 6
+        },
+        "reaction_count": 6,
+        "children": [
+            {
+                "id": 12579060,
+                "body": "amazing!! ",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 100905558,
+                "user_id": 7303110,
+                "ancestor_path": "12578360",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-07T14:55:37.490Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Dan Shipper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/395c80b2-a9bc-45f9-bfaf-69cc2c367a26_1176x1068.jpeg",
+                "handle": "everything",
+                "reactor_names": [
+                    "Lenny Rachitsky"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [
+                    {
+                        "id": 12603668,
+                        "body": "Dan, I have been thinking about how great it would be to combine the Lenny Bot with the ordinary createCompletion endpoint. \nAs you demonstrate in the article, it can give great answers by providing some context in the start of the prompt.\n\nImagine that the LennyBot would generate the context, for the prompt, and then use createCompletion to provide an answer. In that way, it can combine both the knowledge from Lenny's database of newsletters, and the power of GPT-3 to elaborate,  follow up and more. For example you would be able to ask: \"Can you elaborate on this and relating to product management first principles?\"",
+                        "body_json": null,
+                        "publication_id": 10845,
+                        "post_id": 100905558,
+                        "user_id": 102841460,
+                        "ancestor_path": "12578360.12579060",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2023-02-08T08:19:09.376Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Barely Thinking",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6556131b-9dd9-48a1-b9d3-26cdc41021f8_800x800.png",
+                        "handle": "iambarelythinking",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 2
+                        },
+                        "reaction_count": 2,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "iambarelythinking",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "unsubscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Barely Thinking",
+                                "id": 3461235,
+                                "base_url": "https://realbarelythinking.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 3,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "everything",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Every",
+                        "id": 31334,
+                        "base_url": "https://every.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 35,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 12580972,
+                "body": "If anyone is interested, follow me on Twitter. I recently posted a GIF of how it works. It's pretty cool I think",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 100905558,
+                "user_id": 102841460,
+                "ancestor_path": "12578360",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-07T15:58:29.278Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Barely Thinking",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6556131b-9dd9-48a1-b9d3-26cdc41021f8_800x800.png",
+                "handle": "iambarelythinking",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 3
+                },
+                "reaction_count": 3,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "iambarelythinking",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Barely Thinking",
+                        "id": 3461235,
+                        "base_url": "https://realbarelythinking.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 4,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "iambarelythinking",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Barely Thinking",
+                "id": 3461235,
+                "base_url": "https://realbarelythinking.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 11,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12631788,
+        "body": "I got a type error when I tried to construct the index. \n\nLine43\n__init__() got an unexpected keyword argument 'verbose'\n\nAny thoughts what might have gone wrong? I have little or no coding background.",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 77330662,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-09T03:10:34.691Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Andrew L",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8eea593c-6293-4e6b-890d-f9cad5e19b36_144x144.png",
+        "handle": "andrewl598105",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 12663359,
+                "body": "I got the same error while implementing this. \n\nI fixed it by fixing syntax for installing gpt-index.\n!pip install \"gpt-index<0.4.0\"",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 100905558,
+                "user_id": 13238854,
+                "ancestor_path": "12631788",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-10T01:11:53.998Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Shaunak Das",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f129afd9-7a49-4b93-9742-71b65f02ead2_672x672.jpeg",
+                "handle": "shaunakdas",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 4
+                },
+                "reaction_count": 4,
+                "children": [
+                    {
+                        "id": 12664864,
+                        "body": "Thanks. That fixed it.",
+                        "body_json": null,
+                        "publication_id": 10845,
+                        "post_id": 100905558,
+                        "user_id": 77330662,
+                        "ancestor_path": "12631788.12663359",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2023-02-10T02:33:20.705Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Andrew L",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8eea593c-6293-4e6b-890d-f9cad5e19b36_144x144.png",
+                        "handle": "andrewl598105",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 3
+                        },
+                        "reaction_count": 3,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "andrewl598105",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 4,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "shaunakdas",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Shaunak’s Substack",
+                        "id": 1351964,
+                        "base_url": "https://shaunakdas.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 12637428,
+                "body": "Same here, has to do with the Python version?",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 100905558,
+                "user_id": 21221904,
+                "ancestor_path": "12631788",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-09T10:35:45.516Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Michael Gackstatter",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!S-R5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b424a45-c5d6-4904-8144-b703c00e2ad0_800x800.jpeg",
+                "handle": "gackstatter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 3
+                },
+                "reaction_count": 3,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "gackstatter",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Michael’s Substack",
+                        "id": 1632336,
+                        "base_url": "https://gackstatter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 4,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "andrewl598105",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 5,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12602753,
+        "body": "Such great stuff! Thank you. The colab notebook is gold.\n\nQQ: any tips on how you were able to get the referenced articles/URLs included in the bot responses for https://www.lennybot.com/? Would love to pattern match off this.",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 103312294,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-08T06:32:35.824Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Nick Markman",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ac6b0c06-1a9e-4ef0-9905-55278942e852_1053x1053.jpeg",
+        "handle": "nickmarkman943439",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 12613006,
+                "body": "That is a bit more advanced! Might release that as a followup!",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 100905558,
+                "user_id": 7303110,
+                "ancestor_path": "12602753",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-08T16:30:27.867Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Dan Shipper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/395c80b2-a9bc-45f9-bfaf-69cc2c367a26_1176x1068.jpeg",
+                "handle": "everything",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 7
+                },
+                "reaction_count": 7,
+                "children": [
+                    {
+                        "id": 12617043,
+                        "body": "Figured as much :) \n\nWould be super interested in learning more.",
+                        "body_json": null,
+                        "publication_id": 10845,
+                        "post_id": 100905558,
+                        "user_id": 103312294,
+                        "ancestor_path": "12602753.12613006",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2023-02-08T18:20:39.224Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Nick Markman",
+                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ac6b0c06-1a9e-4ef0-9905-55278942e852_1053x1053.jpeg",
+                        "handle": "nickmarkman943439",
+                        "reactor_names": [
+                            "Dan Shipper"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 3
+                        },
+                        "reaction_count": 3,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "nickmarkman943439",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "founding": true,
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Spin-to-Ship",
+                                "id": 5343992,
+                                "base_url": "https://nickmarkman943439.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 244,
+                                            "g": 124,
+                                            "b": 85,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 244,
+                                            "g": 124,
+                                            "b": 85,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 8,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    },
+                    {
+                        "id": 12804062,
+                        "body": "That would be great. or if you can just give us some guidelines how to approach it?",
+                        "body_json": null,
+                        "publication_id": 10845,
+                        "post_id": 100905558,
+                        "user_id": 129571798,
+                        "ancestor_path": "12602753.12613006",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2023-02-15T11:02:36.915Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Liran",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/024552c9-8876-4933-ae80-655b7c47392c_5184x3456.jpeg",
+                        "handle": "liran655370",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 2
+                        },
+                        "reaction_count": 2,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "liran655370",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 3,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "everything",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Every",
+                        "id": 31334,
+                        "base_url": "https://every.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 40,
+                "children_count": 2,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "nickmarkman943439",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Spin-to-Ship",
+                "id": 5343992,
+                "base_url": "https://nickmarkman943439.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 5,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12593640,
+        "body": "This is awesome!\n\nThere are already a few companies popping up that will do this for you. \n\nhttps://www.docuchat.io/ \nhttps://www.chatbase.co/ \nhttps://www.humata.ai/ \n\n I am going to be talking about how to train your own chatbot in my weekly newsletter. https://mythicalai.substack.com/",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 431661,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-07T22:43:08.307Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Josh Dance",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/14bc5aab-ecf8-489a-bec6-0085b56d4f40_424x380.png",
+        "handle": "joshdance",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joshdance",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Making Products",
+                "id": 2908,
+                "base_url": "https://makingproducts.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 5,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 13179443,
+        "body": "Hi Dan, I successfully followed all the code and have the chatbot created. How can I make it into a website like the LennyBot is? I guess I am asking how to get the code into a prettier, more user-friendly resource. ",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 97944636,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-28T16:16:50.053Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Olivia",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/95b638be-bc24-480e-9f7a-61cbfdbba79b_144x144.png",
+        "handle": "olivia854162",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "olivia854162",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12774839,
+        "body": "Incredible",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 83632517,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-14T10:21:10.002Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Reina bean",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/cad129ff-3d51-4450-afd6-1c147c997df0_144x144.png",
+        "handle": "reinabean",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "reinabean",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Reina’s Substack",
+                "id": 1416973,
+                "base_url": "https://reinabean.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12599276,
+        "body": "What’s the cost associated with building a chatbot using these tools, if a business wanted to take advantage of this process?",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 58820227,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-08T02:51:43.601Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Peter Moreno",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/51064bf6-88d1-4e9d-a7d8-8446855393c4_800x800.jpeg",
+        "handle": "petermoreno769029",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 12613052,
+                "body": "It's very cheap for embeddings, probably less than $10 depending on your corpus. Then each request is $0.02 / 1000 tokens—so depending on your usage it probably won't be that expensive.",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 100905558,
+                "user_id": 7303110,
+                "ancestor_path": "12599276",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-08T16:31:32.734Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Dan Shipper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/395c80b2-a9bc-45f9-bfaf-69cc2c367a26_1176x1068.jpeg",
+                "handle": "everything",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 3
+                },
+                "reaction_count": 3,
+                "children": [
+                    {
+                        "id": 12666667,
+                        "body": "Appreciate that Dan, exploring the application for something like this. ",
+                        "body_json": null,
+                        "publication_id": 10845,
+                        "post_id": 100905558,
+                        "user_id": 58820227,
+                        "ancestor_path": "12599276.12613052",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2023-02-10T04:09:53.825Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Peter Moreno",
+                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/51064bf6-88d1-4e9d-a7d8-8446855393c4_800x800.jpeg",
+                        "handle": "petermoreno769029",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 2
+                        },
+                        "reaction_count": 2,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "petermoreno769029",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "unsubscribed",
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": null
+                            },
+                            "subscriber": null
+                        },
+                        "score": 3,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "everything",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Every",
+                        "id": 31334,
+                        "base_url": "https://every.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 20,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "petermoreno769029",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12586923,
+        "body": "Okay but can I hire Dan for a chatbot build? ",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 104172155,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-07T19:02:56.488Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kade",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0c85db54-0890-4257-90ff-f9099e56a683_1176x1050.jpeg",
+        "handle": "nascentnuance",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 12587407,
+                "body": "DM me on Twitter!",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 100905558,
+                "user_id": 7303110,
+                "ancestor_path": "12586923",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-07T19:17:18.091Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Dan Shipper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/395c80b2-a9bc-45f9-bfaf-69cc2c367a26_1176x1068.jpeg",
+                "handle": "everything",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 4
+                },
+                "reaction_count": 4,
+                "children": [
+                    {
+                        "id": 12621261,
+                        "body": "I did! @NascentNuance",
+                        "body_json": null,
+                        "publication_id": 10845,
+                        "post_id": 100905558,
+                        "user_id": 104172155,
+                        "ancestor_path": "12586923.12587407",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2023-02-08T20:23:47.351Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Kade",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0c85db54-0890-4257-90ff-f9099e56a683_1176x1050.jpeg",
+                        "handle": "nascentnuance",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 2
+                        },
+                        "reaction_count": 2,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "nascentnuance",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "unsubscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Nascent Nuance",
+                                "id": 1155666,
+                                "base_url": "https://nascentnuance.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 3,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "everything",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Every",
+                        "id": 31334,
+                        "base_url": "https://every.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 25,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "nascentnuance",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Nascent Nuance",
+                "id": 1155666,
+                "base_url": "https://nascentnuance.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12586208,
+        "body": "Hey Dan, \n\nThanks for sharing really amazing article on GPT3 use. \nCan you please update the colab notebook access? Because I am getting error message \"Notebook loading error\nThere was an error loading this notebook. Ensure that the file is accessible and try again.\nInvalid Credentials\nhttps://drive.google.com/drive/?action=locate&id=1p2AablavDkSXly6H-XNLoSylMtoz7NDG&authuser=1\".\n\n\n",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 35409581,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-07T18:41:11.276Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Stavan Mehta",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f5de001e-61e5-4504-bd31-b31de29ff7e7_144x144.png",
+        "handle": "stavanmehta735639",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 12587421,
+                "body": "Hey!! Can you tell me more? What browser and device are you using? Can you try loading in incognito?",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 100905558,
+                "user_id": 7303110,
+                "ancestor_path": "12586208",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-07T19:17:43.997Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Dan Shipper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/395c80b2-a9bc-45f9-bfaf-69cc2c367a26_1176x1068.jpeg",
+                "handle": "everything",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 12590532,
+                        "body": "@dan - running into this same issue as well with the Colab link. \n\nlooks like the link should be updated to remove the 'authuser'",
+                        "body_json": null,
+                        "publication_id": 10845,
+                        "post_id": 100905558,
+                        "user_id": 29449075,
+                        "ancestor_path": "12586208.12587421",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2023-02-07T21:00:05.213Z",
+                        "edited_at": "2023-02-07T21:00:14.040Z",
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Kevin Holland",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/220edd66-3a4c-4aad-97e6-229943db9ad1_1024x1024.png",
+                        "handle": "hollandkevint",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 2
+                        },
+                        "reaction_count": 2,
+                        "children": [
+                            {
+                                "id": 12590587,
+                                "body": "Ahhh! Okay can fix ",
+                                "body_json": null,
+                                "publication_id": 10845,
+                                "post_id": 100905558,
+                                "user_id": 7303110,
+                                "ancestor_path": "12586208.12587421.12590532",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2023-02-07T21:02:00.408Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Dan Shipper",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/395c80b2-a9bc-45f9-bfaf-69cc2c367a26_1176x1068.jpeg",
+                                "handle": "everything",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 2
+                                },
+                                "reaction_count": 2,
+                                "children": [
+                                    {
+                                        "id": 12596420,
+                                        "body": "Fixed!",
+                                        "body_json": null,
+                                        "publication_id": 10845,
+                                        "post_id": 100905558,
+                                        "user_id": 1849774,
+                                        "ancestor_path": "12586208.12587421.12590532.12590587",
+                                        "type": "comment",
+                                        "deleted": false,
+                                        "date": "2023-02-08T00:27:51.911Z",
+                                        "edited_at": null,
+                                        "status": "published",
+                                        "pinned_by_user_id": null,
+                                        "restacks": 0,
+                                        "name": "Lenny Rachitsky",
+                                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                                        "handle": "lenny",
+                                        "reactor_names": [],
+                                        "reaction": null,
+                                        "reactions": {
+                                            "❤": 2
+                                        },
+                                        "reaction_count": 2,
+                                        "children": [
+                                            {
+                                                "id": 12601056,
+                                                "body": "Thanks Lenny!",
+                                                "body_json": null,
+                                                "publication_id": 10845,
+                                                "post_id": 100905558,
+                                                "user_id": 35409581,
+                                                "ancestor_path": "12586208.12587421.12590532.12590587.12596420",
+                                                "type": "comment",
+                                                "deleted": false,
+                                                "date": "2023-02-08T04:31:51.288Z",
+                                                "edited_at": null,
+                                                "status": "published",
+                                                "pinned_by_user_id": null,
+                                                "restacks": 0,
+                                                "name": "Stavan Mehta",
+                                                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f5de001e-61e5-4504-bd31-b31de29ff7e7_144x144.png",
+                                                "handle": "stavanmehta735639",
+                                                "reactor_names": [],
+                                                "reaction": null,
+                                                "reactions": {
+                                                    "❤": 2
+                                                },
+                                                "reaction_count": 2,
+                                                "children": [],
+                                                "bans": [],
+                                                "suppressed": false,
+                                                "user_banned": false,
+                                                "user_banned_for_comment": false,
+                                                "user_slug": "stavanmehta735639",
+                                                "metadata": {
+                                                    "is_author": false,
+                                                    "membership_state": "free_signup",
+                                                    "eligibleForGift": true,
+                                                    "author_on_other_pub": {
+                                                        "name": "Stavan Mehta",
+                                                        "id": 5827158,
+                                                        "base_url": "https://stavanmehta735639.substack.com"
+                                                    }
+                                                },
+                                                "user_bestseller_tier": null,
+                                                "can_dm": true,
+                                                "userStatus": {
+                                                    "bestsellerTier": null,
+                                                    "subscriberTier": null,
+                                                    "leaderboard": null,
+                                                    "vip": false,
+                                                    "badge": null,
+                                                    "subscriber": null
+                                                },
+                                                "score": 3,
+                                                "children_count": 0,
+                                                "reported_by_user": false,
+                                                "restacked": false
+                                            }
+                                        ],
+                                        "bans": [],
+                                        "suppressed": false,
+                                        "user_banned": false,
+                                        "user_banned_for_comment": false,
+                                        "user_slug": "lenny",
+                                        "metadata": {
+                                            "is_author": true,
+                                            "membership_state": null,
+                                            "eligibleForGift": false,
+                                            "author_on_other_pub": {
+                                                "name": "Lenny's Newsletter",
+                                                "id": 10845,
+                                                "base_url": "https://www.lennysnewsletter.com"
+                                            }
+                                        },
+                                        "user_bestseller_tier": 10000,
+                                        "can_dm": false,
+                                        "userStatus": {
+                                            "bestsellerTier": 10000,
+                                            "subscriberTier": 10,
+                                            "leaderboard": {
+                                                "ranking": "paid",
+                                                "rank": 1,
+                                                "publicationName": "Lenny's Newsletter",
+                                                "label": "Business",
+                                                "categoryId": "62",
+                                                "publicationId": 10845
+                                            },
+                                            "vip": false,
+                                            "badge": {
+                                                "type": "bestseller",
+                                                "tier": 10000
+                                            },
+                                            "subscriber": null
+                                        },
+                                        "score": 15,
+                                        "children_count": 1,
+                                        "reported_by_user": false,
+                                        "restacked": false
+                                    },
+                                    {
+                                        "id": 12601052,
+                                        "body": "Thanks Dan, really appreciate it!",
+                                        "body_json": null,
+                                        "publication_id": 10845,
+                                        "post_id": 100905558,
+                                        "user_id": 35409581,
+                                        "ancestor_path": "12586208.12587421.12590532.12590587",
+                                        "type": "comment",
+                                        "deleted": false,
+                                        "date": "2023-02-08T04:31:38.690Z",
+                                        "edited_at": null,
+                                        "status": "published",
+                                        "pinned_by_user_id": null,
+                                        "restacks": 0,
+                                        "name": "Stavan Mehta",
+                                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f5de001e-61e5-4504-bd31-b31de29ff7e7_144x144.png",
+                                        "handle": "stavanmehta735639",
+                                        "reactor_names": [],
+                                        "reaction": null,
+                                        "reactions": {
+                                            "❤": 2
+                                        },
+                                        "reaction_count": 2,
+                                        "children": [],
+                                        "bans": [],
+                                        "suppressed": false,
+                                        "user_banned": false,
+                                        "user_banned_for_comment": false,
+                                        "user_slug": "stavanmehta735639",
+                                        "metadata": {
+                                            "is_author": false,
+                                            "membership_state": "free_signup",
+                                            "eligibleForGift": true,
+                                            "author_on_other_pub": {
+                                                "name": "Stavan Mehta",
+                                                "id": 5827158,
+                                                "base_url": "https://stavanmehta735639.substack.com"
+                                            }
+                                        },
+                                        "user_bestseller_tier": null,
+                                        "can_dm": true,
+                                        "userStatus": {
+                                            "bestsellerTier": null,
+                                            "subscriberTier": null,
+                                            "leaderboard": null,
+                                            "vip": false,
+                                            "badge": null,
+                                            "subscriber": null
+                                        },
+                                        "score": 3,
+                                        "children_count": 0,
+                                        "reported_by_user": false,
+                                        "restacked": false
+                                    }
+                                ],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "everything",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": "unsubscribed",
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Every",
+                                        "id": 31334,
+                                        "base_url": "https://every.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": null,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": null,
+                                    "subscriber": null
+                                },
+                                "score": 15,
+                                "children_count": 2,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "hollandkevint",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Healthy Skepticism",
+                                "id": 5047833,
+                                "base_url": "https://hollandkevint.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 244,
+                                            "g": 124,
+                                            "b": 85,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 244,
+                                            "g": 124,
+                                            "b": 85,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 3,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "everything",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Every",
+                        "id": 31334,
+                        "base_url": "https://every.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "stavanmehta735639",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Stavan Mehta",
+                "id": 5827158,
+                "base_url": "https://stavanmehta735639.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12578388,
+        "body": "Hey Dan,\n\nReally cool guide on building our own chatbot with GPT-3!\n\nCoincidentally, we recently launched an MVP product which allows a similar concept to what you've used but where people can talk with their data.\n\nHere's a short video demo - https://youtu.be/QxgKcvpu5UM",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 123735915,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-07T14:34:43.351Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Vindiw Wijesooriya",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/94ae7fe3-aea6-473b-bf79-0f41ba42a6ef_640x640.jpeg",
+        "handle": "vindiww",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 12579057,
+                "body": "awesome!! thanks for sharing :)",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 100905558,
+                "user_id": 7303110,
+                "ancestor_path": "12578388",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-07T14:55:30.157Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Dan Shipper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/395c80b2-a9bc-45f9-bfaf-69cc2c367a26_1176x1068.jpeg",
+                "handle": "everything",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "everything",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Every",
+                        "id": 31334,
+                        "base_url": "https://every.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "vindiww",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12576456,
+        "body": "I tried it and it worked really well for me!  Here's what I got. \n\nHi! How do i come up with good prompts for my online community?\nThe best way to come up with good prompts for your online community is to talk to your potential members and identify their needs and motivations. Ask them what topics they would be interested in discussing, what challenges they are facing, and what kind of content they would like to see. You can also look at what topics are trending in your industry and use those as prompts. Additionally, you can look at what other successful online communities are doing and use their prompts as inspiration.\nFor more information see: A founder’s guide to community\nCould you give me some specific examples of good prompts for my online community?\nSure! Here are some examples of good prompts for an online community: - What tips do you have for staying productive while working from home? - What are your favorite online tools for collaboration? - What strategies have you used to stay connected with your team while working remotely? - What advice do you have for managing stress during this time? - What have been the biggest challenges you've faced while working from home? - What tips do you have for staying motivated while working remotely? - What strategies have you used to stay organized while working from home? - What advice do you have for staying focused while working remotely? - What have been the biggest successes you've had while working from home?\nFor more information see: 🤩 Community wisdom – Issue 2",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 59642559,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-07T13:25:26.505Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Teach Your Kids",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/68a07b78-5401-43b7-b633-866d23d07629_240x240.gif",
+        "handle": "teachyourkids",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 12576496,
+                "body": "Amazing, I'm so glad to hear that!!",
+                "body_json": null,
+                "publication_id": 10845,
+                "post_id": 100905558,
+                "user_id": 7303110,
+                "ancestor_path": "12576456",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-02-07T13:27:23.770Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Dan Shipper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/395c80b2-a9bc-45f9-bfaf-69cc2c367a26_1176x1068.jpeg",
+                "handle": "everything",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [
+                    {
+                        "id": 12576695,
+                        "body": "I would really like to find someone who could build this for our newsletter. Would you know anyone who might be able to help? This would obviously be paid work. \nhttps://joinmodulo.substack.com/",
+                        "body_json": null,
+                        "publication_id": 10845,
+                        "post_id": 100905558,
+                        "user_id": 59642559,
+                        "ancestor_path": "12576456.12576496",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2023-02-07T13:35:27.017Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Teach Your Kids",
+                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/68a07b78-5401-43b7-b633-866d23d07629_240x240.gif",
+                        "handle": "teachyourkids",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 3
+                        },
+                        "reaction_count": 3,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "teachyourkids",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "The Modulo Community",
+                                "id": 1148227,
+                                "base_url": "https://teachyourkids.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 4,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    },
+                    {
+                        "id": 12576663,
+                        "body": "One question it wasn't able to answer was whether Lenny will be using the questions from this bot to inspire future newsletters. I was curious about that, and if the responses were recorded. ",
+                        "body_json": null,
+                        "publication_id": 10845,
+                        "post_id": 100905558,
+                        "user_id": 59642559,
+                        "ancestor_path": "12576456.12576496",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2023-02-07T13:34:07.149Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Teach Your Kids",
+                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/68a07b78-5401-43b7-b633-866d23d07629_240x240.gif",
+                        "handle": "teachyourkids",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 2
+                        },
+                        "reaction_count": 2,
+                        "children": [
+                            {
+                                "id": 12576691,
+                                "body": "we aren't currently recording the responses, but I think that could be a cool next step if there's a lot of usage!",
+                                "body_json": null,
+                                "publication_id": 10845,
+                                "post_id": 100905558,
+                                "user_id": 7303110,
+                                "ancestor_path": "12576456.12576496.12576663",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2023-02-07T13:35:10.445Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Dan Shipper",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/395c80b2-a9bc-45f9-bfaf-69cc2c367a26_1176x1068.jpeg",
+                                "handle": "everything",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 2
+                                },
+                                "reaction_count": 2,
+                                "children": [
+                                    {
+                                        "id": 12576719,
+                                        "body": "I think this will definitely help Lenny save time. I dug a little deeper and asked very specific questions such as who produced his podcast and was able to get answers. ",
+                                        "body_json": null,
+                                        "publication_id": 10845,
+                                        "post_id": 100905558,
+                                        "user_id": 59642559,
+                                        "ancestor_path": "12576456.12576496.12576663.12576691",
+                                        "type": "comment",
+                                        "deleted": false,
+                                        "date": "2023-02-07T13:36:33.395Z",
+                                        "edited_at": null,
+                                        "status": "published",
+                                        "pinned_by_user_id": null,
+                                        "restacks": 0,
+                                        "name": "Teach Your Kids",
+                                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/68a07b78-5401-43b7-b633-866d23d07629_240x240.gif",
+                                        "handle": "teachyourkids",
+                                        "reactor_names": [
+                                            "Lenny Rachitsky",
+                                            "Dan Shipper"
+                                        ],
+                                        "reaction": null,
+                                        "reactions": {
+                                            "❤": 3
+                                        },
+                                        "reaction_count": 3,
+                                        "children": [],
+                                        "bans": [],
+                                        "suppressed": false,
+                                        "user_banned": false,
+                                        "user_banned_for_comment": false,
+                                        "user_slug": "teachyourkids",
+                                        "metadata": {
+                                            "is_author": false,
+                                            "membership_state": null,
+                                            "eligibleForGift": true,
+                                            "author_on_other_pub": {
+                                                "name": "The Modulo Community",
+                                                "id": 1148227,
+                                                "base_url": "https://teachyourkids.substack.com"
+                                            }
+                                        },
+                                        "user_bestseller_tier": null,
+                                        "can_dm": true,
+                                        "userStatus": {
+                                            "bestsellerTier": null,
+                                            "subscriberTier": null,
+                                            "leaderboard": null,
+                                            "vip": false,
+                                            "badge": null,
+                                            "subscriber": null
+                                        },
+                                        "score": 8,
+                                        "children_count": 0,
+                                        "reported_by_user": false,
+                                        "restacked": false
+                                    }
+                                ],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "everything",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": "unsubscribed",
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Every",
+                                        "id": 31334,
+                                        "base_url": "https://every.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": null,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": null,
+                                    "subscriber": null
+                                },
+                                "score": 15,
+                                "children_count": 1,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "teachyourkids",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "The Modulo Community",
+                                "id": 1148227,
+                                "base_url": "https://teachyourkids.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 3,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "everything",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Every",
+                        "id": 31334,
+                        "base_url": "https://every.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 2,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "teachyourkids",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The Modulo Community",
+                "id": 1148227,
+                "base_url": "https://teachyourkids.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 13601679,
+        "body": "Looks good. I'm looking to do something similar for my company's website. I see that you're using davinci-003. According to the OpenAi website, the only more advanced model for embedding is text-embedding-ada-002. How did you make this work?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Looks good. I'm looking to do something similar for my company's website. I see that you're using davinci-003. According to the OpenAi website, the only more advanced model for embedding is text-embedding-ada-002. How did you make this work?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 68689254,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-03-14T14:06:20.440Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Roel",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/65f551ae-4f06-4264-bd57-6a234a75f54b_144x144.png",
+        "handle": "roel247634",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "roel247634",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 13592558,
+        "body": "@Dan thanks for this! I was able to replicate building this for a different corpus of data. However, I'm trying to figure out how to get the responses to include the URL of the relevant post for more information. Could you help clarify how you did that?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "@Dan thanks for this! I was able to replicate building this for a different corpus of data. However, I'm trying to figure out how to get the responses to include the URL of the relevant post for more information. Could you help clarify how you did that?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 15080335,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-03-14T03:50:27.528Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Rajat Agarwal",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fe2464a6-343e-4f0f-bc8b-7fc82b595ca6_144x144.png",
+        "handle": "rajatagarwal191016",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "rajatagarwal191016",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 13348339,
+        "body": "Thank you, this is master piece. I managed to use the collab successfully in a python environnement. I would really appreciate if you could help me with this extra question : how to make the bot answer with a link/url ? I tried to add URL's in the dataset, but it keeps on answering things from the openAI original dataset. \n\nThank you in advance,\nvincent",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thank you, this is master piece. I managed to use the collab successfully in a python environnement. I would really appreciate if you could help me with this extra question : how to make the bot answer with a link/url ? I tried to add URL's in the dataset, but it keeps on answering things from the openAI original dataset. Thank you in advance, vincent"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 10274569,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-03-06T09:20:37.684Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "vincent vandegans",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01a8f3d4-22fd-4a53-b935-3ff321cbf673_144x144.png",
+        "handle": "vincentvandegans153332",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "vincentvandegans153332",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 13173663,
+        "body": "great article, is it possible to use the trained model (on the data you provided) without openAI as it will cost money for every question asked I'd assume?",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 7583434,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-28T13:17:22.038Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mesut Felat",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ba6820ad-b31c-42c5-ad9d-132148e0810a_868x868.jpeg",
+        "handle": "mesutfelat1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mesutfelat1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Mesut Felat",
+                "id": 3516266,
+                "base_url": "https://mesutfelat1.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 13127340,
+        "body": "What an awesome article, thanks!\n\nA shame you can't build the index offline, rather than using OpenAI tokens. Is there a reason for this? ",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 131395203,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-26T22:06:08.890Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tobin Harris",
+        "photo_url": null,
+        "handle": null,
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "131395203-tobin-harris",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 13014001,
+        "body": "When I interact with the bot in lennybot.com does it consumes from the API? If so, what is the cost of it per question?",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 26585370,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-22T20:16:25.164Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kami",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/dea4b8ef-7cd2-4140-80eb-b5a77f2fb818_144x144.png",
+        "handle": "kami839140",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kami839140",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12949951,
+        "body": "Great article, very interesting.  I'm not a coder, so, sorry if this is a noob question . . . Does it cost approximately the same amount of tokens every time you query the chatbot (i.e., it chunks out the data every time it answers a query) or is it that, once the data has been processed once, token usage would be smaller on subsequent queries?  ",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 106664339,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-20T18:59:38.095Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Steve K",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b397078d-7613-417b-bb55-046aa30e425f_1916x3105.jpeg",
+        "handle": "stevek619280",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "stevek619280",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12938027,
+        "body": "Awesome ",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 83632517,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-20T11:06:58.945Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Reina bean",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/cad129ff-3d51-4450-afd6-1c147c997df0_144x144.png",
+        "handle": "reinabean",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "reinabean",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Reina’s Substack",
+                "id": 1416973,
+                "base_url": "https://reinabean.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 12888149,
+        "body": "Hi and Thank you. Any limitation on number of articles/size? I run it on ~600 articles and it looks like it was killed and not created the index.json file.",
+        "body_json": null,
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 129571798,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-02-18T05:41:02.415Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Liran",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/024552c9-8876-4933-ae80-655b7c47392c_5184x3456.jpeg",
+        "handle": "liran655370",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "liran655370",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 15306075,
+        "body": "how did you add For more information see in all the replies",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "how did you add For more information see in all the replies"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 142883728,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-04-27T16:16:14.829Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Raj",
+        "photo_url": null,
+        "handle": null,
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "142883728-raj",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 15301036,
+        "body": "I am wondering why not make an ai engine designed to detect the rules used in other engines, so as to discover the fingerprints of their biases, and to identify attack surfaces. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I am wondering why not make an ai engine designed to detect the rules used in other engines, so as to discover the fingerprints of their biases, and to identify attack surfaces."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 57516484,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-04-27T14:42:19.183Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Broken Gears",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/cf9bd5e2-8714-4ea2-bbd6-6db675c5f106_768x256.webp",
+        "handle": "brokengears210900",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "brokengears210900",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Broken Gears",
+                "id": 9637527,
+                "base_url": "https://brokengears210900.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 14726587,
+        "body": "For readers coming to this late, there is now a ChatGPT API that you can use.\n\n> You’d think since we’re building a chatbot we’d use ChatGPT, right? Unfortunately not. OpenAI hasn’t created a way for us to interact with the ChatGPT model directly—you can only use it through the ChatGPT web app. So it’s not suitable for our purposes.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For readers coming to this late, there is now a ChatGPT API that you can use."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "> You’d think since we’re building a chatbot we’d use ChatGPT, right? Unfortunately not. OpenAI hasn’t created a way for us to interact with the ChatGPT model directly—you can only use it through the ChatGPT web app. So it’s not suitable for our purposes."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 17305992,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-04-15T02:28:36.814Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mohammad Ahmad",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1c62dff7-405a-421e-bb53-c35cb42dc65e_144x144.png",
+        "handle": "mmahmad",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mmahmad",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Randstack",
+                "id": 1578424,
+                "base_url": "https://mmahmad.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 14460041,
+        "body": "Yo! Super intriguing stuff. I noticed you briefly touched on the idea of \"fine-tuning,\" but didn't dive deep into it. Care to elaborate on how this process works and its implications for chatbot performance? Cheers!\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Yo! Super intriguing stuff. I noticed you briefly touched on the idea of \"fine-tuning,\" but didn't dive deep into it. Care to elaborate on how this process works and its implications for chatbot performance? Cheers!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 248080,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-04-11T15:56:12.680Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Scott Britton",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fd97aabc7-0b57-4503-a620-b9440eeb3d65_512x512.jpeg",
+        "handle": "scottbritton",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "scottbritton",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Consciousness ∞ The Doorway to Human Evolution",
+                "id": 854384,
+                "base_url": "https://blog.scottbritton.me"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 14264166,
+        "body": "Amazing! Is it possible to do the same thing using GPT4ALL? (https://github.com/nomic-ai/gpt4all)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Amazing! Is it possible to do the same thing using GPT4ALL? ("
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.com/nomic-ai/gpt4all",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/nomic-ai/gpt4all"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ")"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 100905558,
+        "user_id": 138546245,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-04-05T14:56:59.103Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Robinson",
+        "photo_url": null,
+        "handle": null,
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "138546245-robinson",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

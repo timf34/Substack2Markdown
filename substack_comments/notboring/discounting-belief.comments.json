@@ -1,0 +1,478 @@
+[
+    {
+        "id": 10459595,
+        "body": "A few thoughts:\n\n\"\"Discount rate\" is a financial term for the rate that investors expect to receive from an investment, or the company’s cost to borrow money.\"\n\nBorrow costs would be pre-tax and after-tax cost of debt. This gets factored into WACC if you're discounting at the enterprise level. If you're discounting equity, you're going to use CoE. Of course, you can use a hurdle rate as your discount rate, which would be the required return.\n\n\"Discount rates and Belief Rates are inversely related: higher interest rates, lower belief in the future. As far as I know, there’s no formula that ties the two, but you can feel it in the sentiment shift ever since the Fed started raising rates.\"\n\n'Belief Rate' can be factored in to the discount rate as a synthetic additive to the CoE beyond beta. Higher uncertainty (lower belief) can simply be expressed as a higher discount rate.\n\n\"ETH, and crypto more broadly, is even more sensitive to discount rates than the Nasdaq because its future value is so far out and speculative. \"\n\nAnything with a higher discount rate is going to be more greatly affected the further you discount. However, I'd very much argue ETH and crypto broadly are more sensitive almost entirely because of how speculative they are. When assessing, say, an equity that is 100% US-based, in USD, there is no country equity risk premium (CERP) or additional default spread (DS) to weigh into the CoE. When calculating the discount rate for say, a junior minor that primarily operates in certain African countries that are experiencing political unrest and unstable currencies, you'd certainly factor those considerations. Crypto is no different. ",
+        "body_json": null,
+        "publication_id": 10025,
+        "post_id": 84358326,
+        "user_id": 90856422,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-11-14T14:21:48.209Z",
+        "edited_at": "2022-11-14T14:22:58.264Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Devin LaSarre",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9c6192fd-8695-483c-b188-f7be01fa0abd_400x400.png",
+        "handle": "devinlasarre",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "devinlasarre",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Invariant",
+                "id": 882020,
+                "base_url": "https://invariant.substack.com"
+            }
+        },
+        "user_bestseller_tier": 100,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": 100,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "bestseller",
+                "tier": 100
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 10474241,
+        "body": "A very interesting article Packy. I suggest Belief = Trust (definitionally trust is a 'firm belief in the reliability, truth, or ability of someone or something') so if it's possible to measure the latter at micro and macro levels that would be a valuable input to the DCF model",
+        "body_json": null,
+        "publication_id": 10025,
+        "post_id": 84358326,
+        "user_id": 5473955,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-11-15T00:47:37.791Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ray Mc",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dcf2915b-77ce-4ab9-8180-13887e9fac2d_500x500.jpeg",
+        "handle": "raymc361849",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "raymc361849",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 10465254,
+        "body": "Nice breakdown on the levers for discount Ted cash flow analysis. Here’s why DCF models are whack and nonsensical https://www.mostlymetrics.com/p/the-death-of-the-dcf-model",
+        "body_json": null,
+        "publication_id": 10025,
+        "post_id": 84358326,
+        "user_id": 21711732,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-11-14T17:54:04.657Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "CJ Gustafson",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!QPRT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F269d10f8-6358-4cee-b68e-989ff5389de2_1080x1080.jpeg",
+        "handle": "cjgustafson",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cjgustafson",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Looking for Leverage",
+                "id": 4618981,
+                "base_url": "https://lookingforleverage.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 10459568,
+        "body": "If you don't see the sucker, you're the sucker. Will be posting on an unreported angle of the FTX saga tomorrow. ",
+        "body_json": null,
+        "publication_id": 10025,
+        "post_id": 84358326,
+        "user_id": 64905469,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-11-14T14:20:15.564Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Yuri Bezmenov",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5367003c-62b6-4063-8045-362f175a7e2d_832x608.jpeg",
+        "handle": "yuribezmenov",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "yuribezmenov",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": " How To Subvert Subversion with Yuri Bezmenov",
+                "id": 617396,
+                "base_url": "https://yuribezmenov.substack.com"
+            }
+        },
+        "user_bestseller_tier": 100,
+        "can_dm": false,
+        "userStatus": {
+            "bestsellerTier": 100,
+            "subscriberTier": 10,
+            "leaderboard": {
+                "ranking": "paid",
+                "rank": 17,
+                "publicationName": " How To Subvert Subversion with Yuri Bezmenov",
+                "label": "Humor",
+                "categoryId": "49692",
+                "publicationId": 617396
+            },
+            "vip": false,
+            "badge": {
+                "type": "bestseller",
+                "tier": 100
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 251563334,
+        "body": "Great perspective on how markets don’t just discount cash flows, but also “belief” itself — especially in more speculative environments where expectations drive value as much as fundamentals . In a way, it’s similar to gambling dynamics: people aren’t just reacting to odds, but to confidence, narratives, and momentum. That’s why platforms like Win feel familiar to some investors — both spaces blend probability with psychology, where belief can matter as much as math. And sometimes it is better just to play casino https://win.casino/ and forget about all your problems",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great perspective on how markets don’t just discount cash flows, but also “belief” itself — especially in more speculative environments where expectations drive value as much as fundamentals . In a way, it’s similar to gambling dynamics: people aren’t just reacting to odds, but to confidence, narratives, and momentum. That’s why platforms like Win feel familiar to some investors — both spaces blend probability with psychology, where belief can matter as much as math. And sometimes it is better just to play casino "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://win.casino/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://win.casino/"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " and forget about all your problems"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 84358326,
+        "user_id": 47188114,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-30T14:19:04.926Z",
+        "edited_at": "2026-04-30T16:17:13.746Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Makry Mark",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/99f539d1-b33f-419b-9389-9b82fe86e752_924x924.png",
+        "handle": "paydaysay",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "paydaysay",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 10767787,
+        "body": "great piece. specifically enjoyed and appreciated the breakdown of what a discount rate is. you made it very palatable and intuitive. ",
+        "body_json": null,
+        "publication_id": 10025,
+        "post_id": 84358326,
+        "user_id": 58161093,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-11-28T15:13:04.929Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Andrew Wilkins",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/983fd620-6666-4c20-b44c-bbb698f6c480_800x800.jpeg",
+        "handle": "compstep",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "compstep",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Compstep ",
+                "id": 593170,
+                "base_url": "https://compstep.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 10728672,
+        "body": "now i understand that belief rate is a product of vibe & conviction, as a whole it becomes a larger belief system that is a great input to DCF, discount rates are subject to a central authority (Fed, mostly) whereas belief rate is an individualistic at its core, though once more people resonate with that idea, the underlying concept / business / tech becomes more valued. \n\nmicro believes are so interesting to study (ETH, Meta, snap, etc) but rest assured, this is the best phase to build something lasting, relevant. \n\nlet's get to work ",
+        "body_json": null,
+        "publication_id": 10025,
+        "post_id": 84358326,
+        "user_id": 46634955,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-11-26T10:15:01.125Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "grace",
+        "photo_url": null,
+        "handle": "grace228795",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "grace228795",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 10462064,
+        "body": "Did you mention the other belief? That the US dollar will have purchasing power in line with discounted inflation?\nThe role of Western finance, the US dollar in world trade including oil and the overall financial and economic power the West - over the world in general is also at least somewhat belief based.\nA sea change in this belief is going to add external negative impact to Western balance sheets just as the previous Washington consensus status quo lent external positive impacts.\nHow much? We will find out. But a significant reduction in say, the $15T+ Eurodollar market would be an indicator.",
+        "body_json": null,
+        "publication_id": 10025,
+        "post_id": 84358326,
+        "user_id": 9298332,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2022-11-14T15:59:11.811Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "c1ue",
+        "photo_url": null,
+        "handle": "c1ue",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "c1ue",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

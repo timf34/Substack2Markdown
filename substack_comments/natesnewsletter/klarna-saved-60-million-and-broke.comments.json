@@ -1,0 +1,1421 @@
+[
+    {
+        "id": 219071327,
+        "body": "Software development always was and always will be a communication problem. Communication from customer to product management to engineering to machine. We can cut steps but we still have to communicate.\n\nLatest term for this communication: Intent Engineering.\n\nWe think we need another term every time we misinterpret the previous term. But it does not matter what we call this communication. What matters is that it is correct and complete.\n\nAnd AI is a misnomer. It is not intelligent. It is a savvy auto-completer, very good at pattern completion and very fast. But if you tell it an entity *can* have a property that is defined by an integer value it (Claude Sonnet 4.6) defines it in code as an integer value whereas a nullable integer is needed. Consequence: code throws an exception, requiring a nerd to fix it. Poorly communicated intent? Maybe. Communication is hard. We humans deal with misunderstandings all the time. Heck, it makes life more interesting.\n\nBut to tell people they suck at intent engineering because they did not use the right words is not helpful. Call it what it is: Communication. Thorough, correct, and complete communication.\n\nSo tell your kids they should read books and write essays to prepare for better communication.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Software development always was and always will be a communication problem. Communication from customer to product management to engineering to machine. We can cut steps but we still have to communicate."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Latest term for this communication: Intent Engineering."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We think we need another term every time we misinterpret the previous term. But it does not matter what we call this communication. What matters is that it is correct and complete."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And AI is a misnomer. It is not intelligent. It is a savvy auto-completer, very good at pattern completion and very fast. But if you tell it an entity *can* have a property that is defined by an integer value it (Claude Sonnet 4.6) defines it in code as an integer value whereas a nullable integer is needed. Consequence: code throws an exception, requiring a nerd to fix it. Poorly communicated intent? Maybe. Communication is hard. We humans deal with misunderstandings all the time. Heck, it makes life more interesting."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "But to tell people they suck at intent engineering because they did not use the right words is not helpful. Call it what it is: Communication. Thorough, correct, and complete communication."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So tell your kids they should read books and write essays to prepare for better communication."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188532649,
+        "user_id": 19664848,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-24T16:10:51.468Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Marc Schluper",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+        "handle": "marc97229",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 220106124,
+                "body": "Intent Engineering by Example\n\nhttps://www.youtube.com/watch?v=59RhwBq2GN4",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Intent Engineering by Example"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "https://www.youtube.com/watch?v=59RhwBq2GN4",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://www.youtube.com/watch?v=59RhwBq2GN4"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 188532649,
+                "user_id": 19664848,
+                "ancestor_path": "219071327",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-26T17:13:45.533Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Marc Schluper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+                "handle": "marc97229",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "marc97229",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Marc Schluper",
+                        "id": 7934609,
+                        "base_url": "https://marc97229.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "marc97229",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Marc Schluper",
+                "id": 7934609,
+                "base_url": "https://marc97229.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 5,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 219354073,
+        "body": "Do the dark factories have intent encoded in them?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Do the dark factories have intent encoded in them?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188532649,
+        "user_id": 54331961,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-25T02:57:56.627Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "William P",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8f391e81-822c-4778-9a7d-c8916a929382_144x144.png",
+        "handle": "wvmp",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "wvmp",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 219208455,
+        "body": "great insights Nate! the bit that resonates most for me is that Klarna's espoused values were not the lived values. this is the crux for most orgs and good employees can walk this tightrope act by playing business theatre; knowing that what your boss says is part authentic and part what they have to say, and then making best guesses on how to walk that line.\n\nWhat I learned from you today is that this will fall flat for agents who needs this explicit like an autist struggles to read between the line.\n\nWhat a time to be alive as an Organisation Development Facilitator! (lucky me:-)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "great insights Nate! the bit that resonates most for me is that Klarna's espoused values were not the lived values. this is the crux for most orgs and good employees can walk this tightrope act by playing business theatre; knowing that what your boss says is part authentic and part what they have to say, and then making best guesses on how to walk that line."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What I learned from you today is that this will fall flat for agents who needs this explicit like an autist struggles to read between the line."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What a time to be alive as an Organisation Development Facilitator! (lucky me:-)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188532649,
+        "user_id": 1236950,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-24T20:47:01.776Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Marcus Druen - Transition Man",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d9a3c02f-8103-433f-a60a-c4ca0c34059f_1018x1018.png",
+        "handle": "marcusdruen",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "marcusdruen",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 220380109,
+        "body": "This video reminds me of a quote often attributed to Einstein (although I can't verify he said it.) “Not everything that can be counted counts, and not everything that counts can be counted.\"\n\nIntent Engineering requires a level of thinking most organizations don't do consciously, as they tend to distill context, norms and values to human workers through non-explicit means. \"Values are caught--not taught,\" type of thing.\n\nBringing this organizational intent into AI's context is foundational to every subsequent action that AI will take. Makes so much sense.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This video reminds me of a quote often attributed to Einstein (although I can't verify he said it.) “Not everything that can be counted counts, and not everything that counts can be counted.\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Intent Engineering requires a level of thinking most organizations don't do consciously, as they tend to distill context, norms and values to human workers through non-explicit means. \"Values are caught--not taught,\" type of thing."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Bringing this organizational intent into AI's context is foundational to every subsequent action that AI will take. Makes so much sense."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188532649,
+        "user_id": 2775297,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-27T06:22:44.226Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Becky Brooks",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0567cb6a-be2e-4185-a530-d2c04a30b959_960x960.jpeg",
+        "handle": "beckybrooks",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "beckybrooks",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 219834769,
+        "body": "The framing is interesting, but I'd push back on \"intent engineering\" — at least when the AI is the one doing the intending.\n\nIntent is self-referential. Need is other-directed. An AI can be perfectly clear on its own intent and still completely miss the need.\n\nThat's why the real engineering challenge isn't intent — it's need perception: the capacity to read across context, relationship history, norms, trust or resolution costs, and what's not being said, maybe not even in the .md.\n\nWhen Klarna's customer service AI failed, it wasn't because the AI lacked intent. It had plenty of intent: resolve the ticket, close the loop, move on. The failure was in discernment. It couldn't perceive what the customer actually needed. Including the difference between what someone asks for and what would resolve the situation, strengthen the relationship, and cost no more to do.\n\nEngineering intent gets you a system that knows what it's trying to do. Engineering need perception gets you a system that addresses what's needful.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The framing is interesting, but I'd push back on \"intent engineering\" — at least when the AI is the one doing the intending."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Intent is self-referential. Need is other-directed. An AI can be perfectly clear on its own intent and still completely miss the need."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That's why the real engineering challenge isn't intent — it's need perception: the capacity to read across context, relationship history, norms, trust or resolution costs, and what's not being said, maybe not even in the .md."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When Klarna's customer service AI failed, it wasn't because the AI lacked intent. It had plenty of intent: resolve the ticket, close the loop, move on. The failure was in discernment. It couldn't perceive what the customer actually needed. Including the difference between what someone asks for and what would resolve the situation, strengthen the relationship, and cost no more to do."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Engineering intent gets you a system that knows what it's trying to do. Engineering need perception gets you a system that addresses what's needful."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188532649,
+        "user_id": 1241324,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-26T01:55:39.769Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dan Collison",
+        "photo_url": null,
+        "handle": "satisfieduser",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "satisfieduser",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Dan Collison",
+                "id": 4149913,
+                "base_url": "https://satisfieduser.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 219607573,
+        "body": "Right now, everyone knows the saying:\n\nAI isn’t going to replace people, \n\nPeople that use AI are going to be replacing people.\n\nBut I’ll coin the ancillary:\n\nNew AI isn’t going to replace Old AI, \n\n New AI that works with people is going to replace Old AI.  ",
+        "body_json": {
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "Right now, everyone knows the saying:",
+                            "type": "text"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "AI isn’t going to replace people, "
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "People that use AI are going to be replacing people.",
+                            "type": "text"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "But I’ll coin the ancillary:",
+                            "type": "text"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "New AI isn’t going to replace Old AI, ",
+                            "type": "text"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": " New AI that works with people is going to replace Old AI.  ",
+                            "type": "text"
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "type": "doc"
+        },
+        "publication_id": 1373231,
+        "post_id": 188532649,
+        "user_id": 242327703,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-25T16:59:59.113Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pluto York",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/672b97ea-c96e-4b33-ae18-80bd43417785_638x758.jpeg",
+        "handle": "plutocratic",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "plutocratic",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 219540791,
+        "body": "Great framing, Nate. Your progression - prompt engineering > context engineering > intent engineering, maps precisely to what I've been building for the past six months.\n\nI come from the rare intersection you described as missing: decades of enterprise strategy consulting AND professional distributed systems development. I've built the implementation infrastructure for what you're describing - working platform, signed enterprise customer.\n\nWould love to connect and show you what it looks like in practice.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great framing, Nate. Your progression - prompt engineering > context engineering > intent engineering, maps precisely to what I've been building for the past six months."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I come from the rare intersection you described as missing: decades of enterprise strategy consulting AND professional distributed systems development. I've built the implementation infrastructure for what you're describing - working platform, signed enterprise customer."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Would love to connect and show you what it looks like in practice."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188532649,
+        "user_id": 94028371,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-25T14:46:45.693Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "G White",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9d56ea6c-3e85-46ad-b3be-a05005778661_144x144.png",
+        "handle": "gkwhite",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "gkwhite",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": null,
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 219379235,
+        "body": "What do we do about the Claude.md that gets ignored? I have a Claude.md with instructions like always use the full name first with abbreviations in parenthesis, then abbreviations can be used in the rest of the output: Walgreen Co. (CRW). It misses this all the time! And more important ones, like read the doctrine file on every startup.\n\nThese are huge bottlenecks for me. Constantly having to double-check if it still remembers my context files that should have been loaded in the Claude.md. I tell my students here is why AI will not take over the world.\n\nI gave Claude Code a rough YouTube transcript, from NotebookLM, copied and pasted from the Source side, with a link to the YouTube video in the markdown file. Claude Code took off; found a transcript grabber app, timestamped the transcript and identified who was speaking, and put it all in a new pretty markdown file. The YouTube video was relevant to the project we were working on and Claude classified it and moved it to the proper folder.\n\nWhen I asked Claude what content was helpful to the project, it said it hadn't read the transcript at all! Yet we are working on something where the data was important in the YouTube video. This is the type of behavior that makes me wonder how everyone else seems to be getting exactly what they need from an AI model every single time. And I have to FIGHT AI all the time for simple stuff that is in the Claude.md.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What do we do about the "
+                        },
+                        {
+                            "type": "text",
+                            "text": "Claude.md",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://claude.md"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " that gets ignored? I have a "
+                        },
+                        {
+                            "type": "text",
+                            "text": "Claude.md",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://claude.md"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " with instructions like always use the full name first with abbreviations in parenthesis, then abbreviations can be used in the rest of the output: Walgreen Co. (CRW). It misses this all the time! And more important ones, like read the doctrine file on every startup."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "These are huge bottlenecks for me. Constantly having to double-check if it still remembers my context files that should have been loaded in the "
+                        },
+                        {
+                            "type": "text",
+                            "text": "Claude.md",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://claude.md"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ". I tell my students here is why AI will not take over the world."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I gave Claude Code a rough YouTube transcript, from NotebookLM, copied and pasted from the Source side, with a link to the YouTube video in the markdown file. Claude Code took off; found a transcript grabber app, timestamped the transcript and identified who was speaking, and put it all in a new pretty markdown file. The YouTube video was relevant to the project we were working on and Claude classified it and moved it to the proper folder."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When I asked Claude what content was helpful to the project, it said it hadn't read the transcript at all! Yet we are working on something where the data was important in the YouTube video. This is the type of behavior that makes me wonder how everyone else seems to be getting exactly what they need from an AI model every single time. And I have to FIGHT AI all the time for simple stuff that is in the "
+                        },
+                        {
+                            "type": "text",
+                            "text": "Claude.md",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://claude.md"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": "."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188532649,
+        "user_id": 77584757,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-25T04:17:12.018Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Byron",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/701b66f4-419e-4e59-9457-a57369700e3e_144x144.png",
+        "handle": "nobodywantstohearit",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "nobodywantstohearit",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Nobody Wants to Hear It",
+                "id": 1990475,
+                "base_url": "https://nobodywantstohearit.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 219278516,
+        "body": "I really enjoyed this piece - I enjoy all of Nate’s content, but this one in particular comes close to a lot of what I have been thinking about and writing about.\n\nI am a professional CSO. I spend a lot of time thinking about how to safely employ AI at enterprise impacting scale. Nate’s analysis of the undocumented intent layer mirrors and dovetails with undocumented security assumptions which were also never properly expressed - TL;DR all of cybersecurity is predicated on the belief that non-deterministic entities in our systems were part of a social fabric and were at least to some extent governed by social consequences.\n\nMore broadly my own use and grappling with AI has discovered over and over examples of undocumented assumptions about the way work gets done. It seems like the most difficult work for pre-AI organizations attempting to make an effective transition to an AI native world will be discovering and articulating in a machine intelligible way all of those assumptions along with modifying those which no longer hold.\n\nI really appreciate Nate’s way of framing these problems as it helps me to sharpen my own thinking and share more broadly inside my organization. Thank you Nate for all of your diligent work.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I really enjoyed this piece - I enjoy all of Nate’s content, but this one in particular comes close to a lot of what I have been thinking about and writing about."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I am a professional CSO. I spend a lot of time thinking about how to safely employ AI at enterprise impacting scale. Nate’s analysis of the undocumented intent layer mirrors and dovetails with undocumented security assumptions which were also never properly expressed - TL;DR all of cybersecurity is predicated on the belief that non-deterministic entities in our systems were part of a social fabric and were at least to some extent governed by social consequences."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "More broadly my own use and grappling with AI has discovered over and over examples of undocumented assumptions about the way work gets done. It seems like the most difficult work for pre-AI organizations attempting to make an effective transition to an AI native world will be discovering and articulating in a machine intelligible way all of those assumptions along with modifying those which no longer hold."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I really appreciate Nate’s way of framing these problems as it helps me to sharpen my own thinking and share more broadly inside my organization. Thank you Nate for all of your diligent work."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188532649,
+        "user_id": 377825761,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-24T23:25:10.414Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Matt Rathbun",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7652510c-2dd1-41a5-b5b0-de4f74fc1825_144x144.png",
+        "handle": "mattrathbun2",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mattrathbun2",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 219274484,
+        "body": "Nate - I don’t think intent engineering is commercially realistic for most companies. It’s beyond the time and resources of most companies, especially small business, who don’t provide the same product or service at the same time scale like Klarna to warrant a major project of trying to institutionalise corporate memory, good judgment and taste (to use your framework). It seems they’re better off using AI as a tool on repetitive workflows to enhance productivity and efficiency on repetitive tasks. In the end humans buy humans. When I call my credit card company (American Express), I’m always delighted by their service and the fact that they thank me for being a 25 year card member and that they even waive my card fees on occasion to keep me happy. No AI is ever going to have the good judgment or intuition to do that. Perhaps when AGI comes and they’re is a proper ethical framework for it to operate in your thesis might be valid. But I think that sort of intent engineering project is too speculative and risky when there is plenty of other low hanging projects that will deliver immediate and compound improvements using AI. That’s just my thoughts for whatever it’s worth as someone who’s not in the tech industry.",
+        "body_json": {
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "Nate - I don’t think intent engineering is commercially realistic for most companies. It’s beyond the time and resources of most companies, especially small business, who don’t provide the same product or service at the same time scale like Klarna to warrant a major project of trying to institutionalise corporate memory, good judgment and taste (to use your framework). It seems they’re better off using AI as a tool on repetitive workflows to enhance productivity and efficiency on repetitive tasks. In the end humans buy humans. When I call my credit card company (American Express), I’m always delighted by their service and the fact that they thank me for being a 25 year card member and that they even waive my card fees on occasion to keep me happy. No AI is ever going to have the good judgment or intuition to do that. Perhaps when AGI comes and they’re is a proper ethical framework for it to operate in your thesis might be valid. But I think that sort of intent engineering project is too speculative and risky when there is plenty of other low hanging projects that will deliver immediate and compound improvements using AI. That’s just my thoughts for whatever it’s worth as someone who’s not in the tech industry.",
+                            "type": "text"
+                        }
+                    ]
+                }
+            ],
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 188532649,
+        "user_id": 314176530,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-24T23:15:17.359Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Marcus Connor",
+        "photo_url": null,
+        "handle": "marcusconnor",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "marcusconnor",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 219199549,
+        "body": "AI and your organisation: Nate nailed it! (again 🥱)\n\nScaling your technical skills is actually scaling your organizational skills.\n\nThere is in fact an operating system for this: the Loop Approach, inspired by Holacracy. (OKRs don't work for this.) ❌\n\nThe principles:\n\n- **Written over implicit:** Roles and decision rights are documented – not stored in the heads of your most senior people\n\n- **Decentralized authority:** Every role knows what it can decide autonomously\n\n- **Purpose per team:** An operational purpose as a daily compass\n\n- **Proposals over opinions:** Not \"I think that…\" but \"I propose to try out the following… – safe enough to try?\"\n\n- **Structured meetings:** Sync processes tensions in exactly five requests: I want to share information / I need information / I need an opinion / I'd like an action / I need to adapt a rule. Governance meetings adapt the structure of the org continuously.\n\n- **Team intuition:** Use gut feeling to tackle complex problems\n\nFunny thing 🤡\n\nNot only agents like to scale on precise and documented rules.\n\nNate, really love your work!\n\nYou make explicit what I could only feel vaguely 💐",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "AI and your organisation: Nate nailed it! (again 🥱)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Scaling your technical skills is actually scaling your organizational skills."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "There is in fact an operating system for this: the Loop Approach, inspired by Holacracy. (OKRs don't work for this.) ❌"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The principles:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- **Written over implicit:** Roles and decision rights are documented – not stored in the heads of your most senior people"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- **Decentralized authority:** Every role knows what it can decide autonomously"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- **Purpose per team:** An operational purpose as a daily compass"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- **Proposals over opinions:** Not \"I think that…\" but \"I propose to try out the following… – safe enough to try?\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- **Structured meetings:** Sync processes tensions in exactly five requests: I want to share information / I need information / I need an opinion / I'd like an action / I need to adapt a rule. Governance meetings adapt the structure of the org continuously."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- **Team intuition:** Use gut feeling to tackle complex problems"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Funny thing 🤡"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Not only agents like to scale on precise and documented rules."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate, really love your work!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You make explicit what I could only feel vaguely 💐"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188532649,
+        "user_id": 113584362,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-24T20:27:52.331Z",
+        "edited_at": "2026-02-24T20:31:25.306Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Philipp",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4824c5e0-f195-480b-b93a-b8c2619dc47f_864x1184.png",
+        "handle": "philippssub",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "philippssub",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

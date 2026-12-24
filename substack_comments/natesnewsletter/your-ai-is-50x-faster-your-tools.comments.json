@@ -1,0 +1,1210 @@
+[
+    {
+        "id": 244455476,
+        "body": "Nate — a question I've been turning over, prompted by three things landing in the same week: your \"50x faster / tools can't keep up\" piece, Karpathy's LLM Wiki tweet and gist, and the ripgrep-over-vectors pattern now default in Claude Code, Cursor, Codex, and Aider.\n\nThey seem to be gesturing at a version of the same thing from different angles. Your argument is that the bottleneck has moved from the model to the tools around it. The ripgrep conversation suggests embeddings may be one of those tools now feeling the strain — a pre-computed snapshot of one model's semantic judgment, frozen at ingest, that doesn't automatically get smarter when the model does. Karpathy's wiki pattern goes a step further: let the LLM author durable markdown cross-references at ingest, grep at query time, skip the vector layer.\n\nThe throughline I'm seeing: defer interpretation to the moment of use, because that's when the current (smartest) model is present to do the interpreting.\n\nSo the question I'm sitting with — and I'm asking it as an OB user who values what you've built — is whether the Supabase + pgvector spine is the right center of gravity for where we are now, or whether a more markdown-canonical, agent-maintained, grep-retrieved shape might be worth considering for some workflows.\n\nGenuinely curious whether others here have been turning this over.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate — a question I've been turning over, prompted by three things landing in the same week: your \"50x faster / tools can't keep up\" piece, Karpathy's LLM Wiki tweet and gist, and the ripgrep-over-vectors pattern now default in Claude Code, Cursor, Codex, and Aider."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "They seem to be gesturing at a version of the same thing from different angles. Your argument is that the bottleneck has moved from the model to the tools around it. The ripgrep conversation suggests embeddings may be one of those tools now feeling the strain — a pre-computed snapshot of one model's semantic judgment, frozen at ingest, that doesn't automatically get smarter when the model does. Karpathy's wiki pattern goes a step further: let the LLM author durable markdown cross-references at ingest, grep at query time, skip the vector layer."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The throughline I'm seeing: defer interpretation to the moment of use, because that's when the current (smartest) model is present to do the interpreting."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So the question I'm sitting with — and I'm asking it as an OB user who values what you've built — is whether the Supabase + pgvector spine is the right center of gravity for where we are now, or whether a more markdown-canonical, agent-maintained, grep-retrieved shape might be worth considering for some workflows."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Genuinely curious whether others here have been turning this over."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194346053,
+        "user_id": 1241324,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-16T16:50:55.635Z",
+        "edited_at": "2026-04-16T20:25:05.718Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dan Collison",
+        "photo_url": null,
+        "handle": "satisfieduser",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 245005008,
+                "body": "The exact workflow I think will evolve over time. My setup is similar to yours, effectively using a dedicated DB. And while I think most will do the MD path (its easier) I feel I can do more with the setup we have.\n\nThe DB helps for larger data needs, or more complicated extractions. While the instruction set is there for MD files, if you need preprocessing to get to where you want to go, a DB setup is handy for that. But I agree with Karpathy's premise, that's only for certain larger data sets and use cases.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The exact workflow I think will evolve over time. My setup is similar to yours, effectively using a dedicated DB. And while I think most will do the MD path (its easier) I feel I can do more with the setup we have."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The DB helps for larger data needs, or more complicated extractions. While the instruction set is there for MD files, if you need preprocessing to get to where you want to go, a DB setup is handy for that. But I agree with Karpathy's premise, that's only for certain larger data sets and use cases."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 194346053,
+                "user_id": 167857150,
+                "ancestor_path": "244455476",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-04-17T17:29:42.394Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Seth Watson",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/67293c20-ef2b-41c4-847f-e3c131d1d11b_6960x4640.jpeg",
+                "handle": "sslaboratory",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "sslaboratory",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "founding": true,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Cyber Wellness For Parents",
+                        "id": 2033137,
+                        "base_url": "https://cyberwellness.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 5,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 5,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "satisfieduser",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Dan Collison",
+                "id": 4149913,
+                "base_url": "https://satisfieduser.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 5,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 246386345,
+        "body": "this is so good. so we are building ai receiptionist and i noticed that we started getting 5 rings before it picked up and i am like why? we are doing search before agent picks up if that number is in crm to indentify the status of the call and its api of that crm that is not optimized for it... then last week Nate comes in with this video and i am like nailed it!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "this is so good. so we are building ai receiptionist and i noticed that we started getting 5 rings before it picked up and i am like why? we are doing search before agent picks up if that number is in crm to indentify the status of the call and its api of that crm that is not optimized for it... then last week Nate comes in with this video and i am like nailed it!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194346053,
+        "user_id": 259137939,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-20T16:10:59.656Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Zulfiya Forsythe",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/877a5ad2-eee0-448f-a5e3-92b49d6a2e45_2316x2316.jpeg",
+        "handle": "omadlibosz",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "omadlibosz",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 246006037,
+        "body": "I understand the premise I know Nate has spoken about this before. However, I believe he also mentioned in the past, although not in this lecture, which are the companies that will be building this agentic web and tools. Basically, I’m curious to know which companies will likely be the backbone of this agentic architecture so that I can learn from them and possibly even invest in them.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I understand the premise I know Nate has spoken about this before. However, I believe he also mentioned in the past, although not in this lecture, which are the companies that will be building this agentic web and tools. Basically, I’m curious to know which companies will likely be the backbone of this agentic architecture so that I can learn from them and possibly even invest in them."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194346053,
+        "user_id": 458573331,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-19T20:34:23.459Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dan",
+        "photo_url": null,
+        "handle": "danrudy",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "danrudy",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 245001324,
+        "body": "This hit close to home. I've been building the solution to the exact problem you're describing for the last few months.\n\nI run a small AI consultancy and while building solutions for clients, I've watched my \"AI capital\" scatter across each client and my own infrastructure. So, inspired by one of your talks, I built my own memory layer. A simple persistent knowledge system that sits between me and whatever AI model or tool I'm using, connected by MCP. It stores context, learns my writing voice, and one of the best things is that I can have multiple Claude and ChatGPT windows up and they all share the same memory in real-time.\n\nDoing this, I landed on the same place you did, memory is at least as important as models. But I took it one step further. The moat isn't memory itself. It's the operating layer. The workflows, feedback loops, and governance that connect AI to your actual work. That layer is where institutional knowledge compounds. And as you say, most people are letting platforms own it by default.\n\nI've been running this with local LLMs, my own storage, and an open architecture where I can swap any model without losing what the system knows about how I work. It's not a product pitch. It's a proof of concept that \"Bring Your Own Context\" is already possible with tools that exist today.\n\nWould love to compare notes with you or anyone exploring this direction. I wrote about the operating layer concept here: https://www.linkedin.com/posts/seth-s-watson_what-sits-between-your-ai-model-and-your-activity-7450922943007641600-apgO",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This hit close to home. I've been building the solution to the exact problem you're describing for the last few months."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I run a small AI consultancy and while building solutions for clients, I've watched my \"AI capital\" scatter across each client and my own infrastructure. So, inspired by one of your talks, I built my own memory layer. A simple persistent knowledge system that sits between me and whatever AI model or tool I'm using, connected by MCP. It stores context, learns my writing voice, and one of the best things is that I can have multiple Claude and ChatGPT windows up and they all share the same memory in real-time."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Doing this, I landed on the same place you did, memory is at least as important as models. But I took it one step further. The moat isn't memory itself. It's the operating layer. The workflows, feedback loops, and governance that connect AI to your actual work. That layer is where institutional knowledge compounds. And as you say, most people are letting platforms own it by default."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've been running this with local LLMs, my own storage, and an open architecture where I can swap any model without losing what the system knows about how I work. It's not a product pitch. It's a proof of concept that \"Bring Your Own Context\" is already possible with tools that exist today."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Would love to compare notes with you or anyone exploring this direction. I wrote about the operating layer concept here: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://www.linkedin.com/posts/seth-s-watson_what-sits-between-your-ai-model-and-your-activity-7450922943007641600-apgO",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.linkedin.com/posts/seth-s-watson_what-sits-between-your-ai-model-and-your-activity-7450922943007641600-apgO"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194346053,
+        "user_id": 167857150,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-17T17:22:08.553Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Seth Watson",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/67293c20-ef2b-41c4-847f-e3c131d1d11b_6960x4640.jpeg",
+        "handle": "sslaboratory",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "sslaboratory",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Cyber Wellness For Parents",
+                "id": 2033137,
+                "base_url": "https://cyberwellness.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 244741521,
+        "body": "Maybe this would also complément well with a video on what are the next gen UIs. This is something I’m really struggling to see through yet. \n\njuste à note also on kv cash, I have added this simply to my in session agents but it gives Claude a layer that you can manage between hard context memory in Postgress and the session managed memory where you csn easily get the agent to load it’s research or reviews or épisodes that you don’t want to necessarily keep. This is simple and works super well.\n\nand depending on your set up, you csn then run system agent scripts to collect experience level content and reingest this cleanly, with the right abstraction level in the system.",
+        "body_json": {
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "content": [
+                        {
+                            "text": "Maybe this would also complément well with a video on what are the next gen UIs. This is something I’m really struggling to see through yet. ",
+                            "type": "text"
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "juste à note also on kv cash, I have added this simply to my in session agents but it gives Claude a layer that you can manage between hard context memory in Postgress and the session managed memory where you csn easily get the agent to load it’s research or reviews or épisodes that you don’t want to necessarily keep. This is simple and works super well.",
+                            "type": "text"
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "and depending on your set up, you csn then run system agent scripts to collect experience level content and reingest this cleanly, with the right abstraction level in the system."
+                        }
+                    ],
+                    "type": "paragraph"
+                }
+            ],
+            "type": "doc"
+        },
+        "publication_id": 1373231,
+        "post_id": 194346053,
+        "user_id": 440033577,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-17T04:56:36.934Z",
+        "edited_at": "2026-04-17T05:33:24.696Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "mikael thomas",
+        "photo_url": null,
+        "handle": "aegeanenvisions",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "aegeanenvisions",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 244582860,
+        "body": "I've been thinking about this lately myself and have come to the conclusion that it's inevitable. The only questions left are the transports and the protocols to use. Well, probably more than that, but you know what I mean.\n\nI deliberately asked the AI on a website yesterday whether it was set up to answer questions from other agents, and it said yes. The future is coming.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've been thinking about this lately myself and have come to the conclusion that it's inevitable. The only questions left are the transports and the protocols to use. Well, probably more than that, but you know what I mean."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I deliberately asked the AI on a website yesterday whether it was set up to answer questions from other agents, and it said yes. The future is coming."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194346053,
+        "user_id": 13652740,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-16T21:06:23.549Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Nige",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!6pN1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e714276-131c-43d4-b465-665d1095d978_2895x2895.jpeg",
+        "handle": "nige0x1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "nige0x1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 244540845,
+        "body": "This was helpful to to think through how to design a learning plan to maximize the skills that will be most valuable as the professional landscape changes.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This was helpful to to think through how to design a learning plan to maximize the skills that will be most valuable as the professional landscape changes."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194346053,
+        "user_id": 142710420,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-16T19:37:47.033Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Erin Saunders",
+        "photo_url": null,
+        "handle": "erinsaunders1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "erinsaunders1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 244455251,
+        "body": "Very interesting. Hoping to try out some of the prompts this week.\n\nSaying that pagination is exclusively for humans is not true though, same for rate limiting. I think claims like that take away from the premise which is actually insightful",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Very interesting. Hoping to try out some of the prompts this week."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Saying that pagination is exclusively for humans is not true though, same for rate limiting. I think claims like that take away from the premise which is actually insightful"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194346053,
+        "user_id": 97814319,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-16T16:50:29.818Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ale Salas M",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f88d5e4e-4d48-480e-a045-0a1117008d28_144x144.png",
+        "handle": "kriegerd",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kriegerd",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 244438563,
+        "body": "One of your best videos!\n\nThere is gold here.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "One of your best videos!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "There is gold here."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194346053,
+        "user_id": 435715085,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-16T16:19:57.798Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jamie Hinojosa",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/626fcdb5-308c-4206-85c9-d5926d3cfca0_1175x1177.png",
+        "handle": "jamudio",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jamudio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 244419226,
+        "body": "Totally agree. There was a vision of a machine-readable web back in the days that RSS came out. The advertising-driven revenue model crushed it. We can fairly easily build an agent-interaction web, but it changes the revenue model to... what?\n\nWithin an enterprise there is already an API ecosystem, that is usually cataloged by an ActiveDirectory or LDAP infrastructure. Individual systems are not monetized against other systems (although sometimes there is \"funny money\" accounting.) These interfaces are usually documented with a REST API doc like swagger. Do you think this works? Is there a layer above this that we need?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Totally agree. There was a vision of a machine-readable web back in the days that RSS came out. The advertising-driven revenue model crushed it. We can fairly easily build an agent-interaction web, but it changes the revenue model to... what?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Within an enterprise there is already an API ecosystem, that is usually cataloged by an ActiveDirectory or LDAP infrastructure. Individual systems are not monetized against other systems (although sometimes there is \"funny money\" accounting.) These interfaces are usually documented with a REST API doc like swagger. Do you think this works? Is there a layer above this that we need?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194346053,
+        "user_id": 14728708,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-16T15:44:10.669Z",
+        "edited_at": "2026-04-16T16:04:03.511Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Vineel Shah",
+        "photo_url": null,
+        "handle": "vineelshah971348",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "vineelshah971348",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Vineel Shah",
+                "id": 8697880,
+                "base_url": "https://vineelshah971348.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

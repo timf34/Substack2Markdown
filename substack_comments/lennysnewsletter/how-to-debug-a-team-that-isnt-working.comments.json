@@ -1,0 +1,1161 @@
+[
+    {
+        "id": 222526105,
+        "body": "Something I noticed after restructuring how I give AI agents instructions - most bad output problems are structural, not model problems.\n\nSame idea as the Waterline Model: I blamed the LLM for weeks before realizing the context setup was the bottleneck. Clear goals, explicit constraints, defined failure modes in the system prompt fixed 80% of what I was calling unreliable AI.\n\nThe diagnosis layer matters. Snorkel before you scuba applies to agent debugging the same way it applies to team debugging.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Something I noticed after restructuring how I give AI agents instructions - most bad output problems are structural, not model problems."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Same idea as the Waterline Model: I blamed the LLM for weeks before realizing the context setup was the bottleneck. Clear goals, explicit constraints, defined failure modes in the system prompt fixed 80% of what I was calling unreliable AI."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The diagnosis layer matters. Snorkel before you scuba applies to agent debugging the same way it applies to team debugging."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 187984548,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-03T19:20:37.783Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [
+            "Lenny Rachitsky",
+            "Molly Graham"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 7
+        },
+        "reaction_count": 7,
+        "children": [
+            {
+                "id": 222552177,
+                "body": "So true! Great take.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "So true! Great take."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 187984548,
+                "user_id": 1849774,
+                "ancestor_path": "222526105",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-03T20:15:48.515Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [
+                    "Molly Graham"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [
+                    {
+                        "id": 222553799,
+                        "body": "Thanks Lenny! Great article :) I am always inspired! ",
+                        "body_json": {
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "type": "doc",
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "text": "Thanks Lenny! Great article :) I am always inspired! ",
+                                            "type": "text"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 10845,
+                        "post_id": 187984548,
+                        "user_id": 112329355,
+                        "ancestor_path": "222526105.222552177",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-03-03T20:19:21.320Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Pawel Jozefiak",
+                        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+                        "handle": "joozio",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [
+                            {
+                                "id": 222574563,
+                                "body": "Molly 👏👏👏👏👏",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Molly 👏👏👏👏👏"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 10845,
+                                "post_id": 187984548,
+                                "user_id": 1849774,
+                                "ancestor_path": "222526105.222552177.222553799",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2026-03-03T21:02:37.120Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Lenny Rachitsky",
+                                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                                "handle": "lenny",
+                                "reactor_names": [
+                                    "Molly Graham"
+                                ],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 2
+                                },
+                                "reaction_count": 2,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "lenny",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": null,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Lenny's Newsletter",
+                                        "id": 10845,
+                                        "base_url": "https://www.lennysnewsletter.com"
+                                    }
+                                },
+                                "user_bestseller_tier": 10000,
+                                "can_dm": false,
+                                "userStatus": {
+                                    "bestsellerTier": 10000,
+                                    "subscriberTier": 10,
+                                    "leaderboard": {
+                                        "ranking": "paid",
+                                        "rank": 1,
+                                        "publicationName": "Lenny's Newsletter",
+                                        "label": "Business",
+                                        "categoryId": "62",
+                                        "publicationId": 10845
+                                    },
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 10000
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 35,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "joozio",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Digital Thoughts",
+                                "id": 1540552,
+                                "base_url": "https://thoughts.jock.pl"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 5,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 5,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 244,
+                                            "g": 124,
+                                            "b": 85,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 244,
+                                            "g": 124,
+                                            "b": 85,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 35,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 12,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 223514396,
+        "body": "Lenny Rachitsky and Molly Graham, this is a rare combo: a great publisher edit and a framework that actually survives contact with a messy Tuesday.\n\nMolly’s Waterline Model does the thing most leadership advice avoids. It gives you an order of operations that prevents the easiest misdiagnosis. Start with structure and dynamics before you go spelunking for personality problems. “Snorkel before you scuba” is memorable for a reason.\n\nThe best part is the dynamics section. If decisions get reversed and leaders swoop in late, the team slowing down is not a character flaw. It is rational self-protection. Fix the system signals, and behavior changes fast.\n\nIf more managers used this, we would see fewer “we need to swap the team” reactions and more “we need to design the environment” accountability. Which is a much less fun story, but a much better outcome.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Lenny Rachitsky and Molly Graham, this is a rare combo: a great publisher edit and a framework that actually survives contact with a messy Tuesday."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Molly’s Waterline Model does the thing most leadership advice avoids. It gives you an order of operations that prevents the easiest misdiagnosis. Start with structure and dynamics before you go spelunking for personality problems. “Snorkel before you scuba” is memorable for a reason."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The best part is the dynamics section. If decisions get reversed and leaders swoop in late, the team slowing down is not a character flaw. It is rational self-protection. Fix the system signals, and behavior changes fast."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If more managers used this, we would see fewer “we need to swap the team” reactions and more “we need to design the environment” accountability. Which is a much less fun story, but a much better outcome."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 187984548,
+        "user_id": 271052216,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-05T18:20:13.620Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mark S. Carroll",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/eb79ab1c-f533-4d43-8193-488455ab762c_325x325.png",
+        "handle": "markscarroll",
+        "reactor_names": [
+            "Lenny Rachitsky",
+            "Molly Graham"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "markscarroll",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Empathy Engine",
+                "id": 3485339,
+                "base_url": "https://substack.mark-carroll.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 9,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 225323643,
+        "body": "Thank you Molly for this great article! And Lenny for making it accessible to so many of us.\n\nLooking back, I can map this framework to almost every difficult team situation I've been part of - missed goals, collaboration that just wouldn't click, the same issues resurfacing again and again.\n\nWhat struck me most is that I recognized my own instinctive approach in these steps. I was doing some version of this - but intuitively, messily, inconsistently. What this framework does beautifully is replace gut feel with a clear, structured sequence. Same destination, but now there's an actual map.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thank you Molly for this great article! And Lenny for making it accessible to so many of us."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Looking back, I can map this framework to almost every difficult team situation I've been part of - missed goals, collaboration that just wouldn't click, the same issues resurfacing again and again."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What struck me most is that I recognized my own instinctive approach in these steps. I was doing some version of this - but intuitively, messily, inconsistently. What this framework does beautifully is replace gut feel with a clear, structured sequence. Same destination, but now there's an actual map."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 187984548,
+        "user_id": 1219884,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-09T16:48:32.605Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Alice Averina",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6ab89c9f-629f-4fdd-bb78-7771c2aa2c62_1024x1024.jpeg",
+        "handle": "aliceaverina",
+        "reactor_names": [
+            "Molly Graham"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "aliceaverina",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222903646,
+        "body": "This post is truly articulate @Molly Graham. Your writing must come from thousands of real, lived experiences. Deep gratitude for compressing and sharing all those battle scars.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This post is truly articulate @Molly Graham. Your writing must come from thousands of real, lived experiences. Deep gratitude for compressing and sharing all those battle scars."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 187984548,
+        "user_id": 29225900,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-04T14:50:22.130Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Sam",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fe7e6b1a-a6d2-4121-b990-0fc5fea9878f_1090x1090.jpeg",
+        "handle": "samgreenwoodcoaching",
+        "reactor_names": [
+            "Lenny Rachitsky",
+            "Molly Graham"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "samgreenwoodcoaching",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 255440955,
+        "body": "This is such a remarkable piece! Being exposed to the Waterline model at 22 is such a gift and blessing! I only got to learn about it as part of an Organizational Coaching program and it has proven powerful in diagnosing organizations!\n\nThank you for sharing this Molly and Lenny!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is such a remarkable piece! Being exposed to the Waterline model at 22 is such a gift and blessing! I only got to learn about it as part of an Organizational Coaching program and it has proven powerful in diagnosing organizations!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thank you for sharing this Molly and Lenny!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 187984548,
+        "user_id": 15850834,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-07T23:04:40.233Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David Jorj",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f7f2fdb3-9e20-40a5-85ec-8122017681ac_840x1009.jpeg",
+        "handle": "davidjorj",
+        "reactor_names": [
+            "Molly Graham"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "davidjorj",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Wisdom of Systems",
+                "id": 2861135,
+                "base_url": "https://qatalyst.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 223858417,
+        "body": "Hi Lenny team — quick question.\n\nI’ve previously redeemed some Product Pass offers successfully (Manus and Perplexity). However, newly generated promo codes for ChatPRD and Wispr are showing as invalid at checkout.\n\nI also tried reaching out via support@ and hello@, but both emails seem to be unreachable from Gmail.\n\nIs there currently an issue with the redemption system for these tools?\n\nThanks!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi Lenny team — quick question."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’ve previously redeemed some Product Pass offers successfully (Manus and Perplexity). However, newly generated promo codes for ChatPRD and Wispr are showing as invalid at checkout."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I also tried reaching out via support@ and hello@, but both emails seem to be unreachable from Gmail."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Is there currently an issue with the redemption system for these tools?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 187984548,
+        "user_id": 450013516,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-06T12:44:21.609Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tracy Tang",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/af8bf53b-e48b-4ccf-9f82-38bade195508_144x144.png",
+        "handle": "tracytang823810",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 224000118,
+                "body": "Email us! Not sure what you mean by unreachable, but try lenny@lennyrachitsky.com. Also support@lennyrachitsky.com should work.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Email us! Not sure what you mean by unreachable, but try lenny@lennyrachitsky.com. Also support@lennyrachitsky.com should work."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 187984548,
+                "user_id": 1849774,
+                "ancestor_path": "223858417",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-06T17:46:17.855Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 224282447,
+                        "body": "Thanks! I’ve just sent an email to both addresses.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks! I’ve just sent an email to both addresses."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 10845,
+                        "post_id": 187984548,
+                        "user_id": 450013516,
+                        "ancestor_path": "223858417.224000118",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-03-07T08:52:15.973Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Tracy Tang",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/af8bf53b-e48b-4ccf-9f82-38bade195508_144x144.png",
+                        "handle": "tracytang823810",
+                        "reactor_names": [
+                            "Lenny Rachitsky"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "tracytang823810",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 244,
+                                            "g": 124,
+                                            "b": 85,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 244,
+                                            "g": 124,
+                                            "b": 85,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tracytang823810",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

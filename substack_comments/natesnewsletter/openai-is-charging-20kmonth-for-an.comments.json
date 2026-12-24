@@ -1,0 +1,1097 @@
+[
+    {
+        "id": 217297286,
+        "body": "Agree with others that this great info for the times we're in! Any chance you'd be able to do a deeper dive on the Orchestrator, Systems Builder, and Domain Translator roles? Meaning some concrete examples of tools/techniques each would use? I'm thinking of something like what you did with the second brain template (slack/notion/zapier). Thank you Nate! You're awesome.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Agree with others that this great info for the times we're in! Any chance you'd be able to do a deeper dive on the Orchestrator, Systems Builder, and Domain Translator roles? Meaning some concrete examples of tools/techniques each would use? I'm thinking of something like what you did with the second brain template (slack/notion/zapier). Thank you Nate! You're awesome."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188436740,
+        "user_id": 370094664,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-20T18:00:04.239Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jason Rothfuss",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/2921cd19-3e83-4826-8db1-61f4c91f201c_961x961.jpeg",
+        "handle": "jasonrothfuss",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 9
+        },
+        "reaction_count": 9,
+        "children": [
+            {
+                "id": 217315454,
+                "body": "this is a good idea",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "this is a good idea"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 188436740,
+                "user_id": 119476445,
+                "ancestor_path": "217297286",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-20T18:38:02.237Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 9
+                },
+                "reaction_count": 9,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 50,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jasonrothfuss",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 10,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 217243683,
+        "body": "As this inflection point passes, I’m most interested in how this gets deployed across a business in practical terms.\n\nThe focus on outcomes and impact is critical. In many legacy, non-tech businesses, leaders see point solutions, but they cannot yet envision what “better” looks like in this new paradigm. I’m not sure the backlog of projects you mentioned is apparent to many.  \n\nI love the three career tracks.\n\nWhat does a practical deployment model look like for a legacy business that understands the tools exist but lacks the mental model to redesign work around them?  A - that is the opportunity!  Great post.  ",
+        "body_json": {
+            "content": [
+                {
+                    "content": [
+                        {
+                            "text": "As this inflection point passes, I’m most interested in how this gets deployed across a business in practical terms.",
+                            "type": "text"
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The focus on outcomes and impact is critical. In many legacy, non-tech businesses, leaders see point solutions, but they cannot yet envision what “better” looks like in this new paradigm. I’m not sure the backlog of projects you mentioned is apparent to many.  "
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I love the three career tracks."
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "What does a practical deployment model look like for a legacy business that understands the tools exist but lacks the mental model to redesign work around them?  A - that is the opportunity!  Great post.  ",
+                            "type": "text"
+                        }
+                    ]
+                }
+            ],
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 188436740,
+        "user_id": 54277435,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-20T16:13:37.457Z",
+        "edited_at": "2026-02-20T16:30:02.116Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Joao Hamlin",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9cb73097-f607-406f-a46f-3b388e94d313_144x144.png",
+        "handle": "toblue33",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 217280513,
+                "body": "I've been bringing the org along and it is hard.   I am taking a Harvard 2.5 week course that I signed up as a joke to take with my friend and it is really good in getting your skills into business language.   ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I've been bringing the org along and it is hard. I am taking a Harvard 2.5 week course that I signed up as a joke to take with my friend and it is really good in getting your skills into business language."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 188436740,
+                "user_id": 115678157,
+                "ancestor_path": "217243683",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-20T17:25:26.735Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Dwayne",
+                "photo_url": null,
+                "handle": "dwayneholmes",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "dwayneholmes",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Dwayne",
+                        "id": 7955818,
+                        "base_url": "https://dwayneholmes.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "toblue33",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 217203030,
+        "body": "This is so timely for the projects I’m working on. My domain expertise has presented opportunities to use what I’m building for my company into something I can offer to others and I’ve already found interest. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is so timely for the projects I’m working on. My domain expertise has presented opportunities to use what I’m building for my company into something I can offer to others and I’ve already found interest."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188436740,
+        "user_id": 310145299,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-20T14:52:43.118Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Zondre Watson",
+        "photo_url": null,
+        "handle": "zondrewatson",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "zondrewatson",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 217490764,
+        "body": "Excellent post Nate - as the construction management specialist, planner and scheduler your observations certainly resonated.\n\nCurrently utilising NotebookLM to assist in different aspects of the knowledge role from project familiarisation, overall planning and schedule assurance. Gemini to being the data together for report writing. Also using antigravity to help develop an application that draws from the industry standard Oracle Primavera P6 dataset, integrating with the NotebookLM knowledge and functionality to then deploy in a VPS environment with openclaw operating effectively as the operating system. Openclaw then manages the consulting business across the business development, business operations / finance as well as managing the knowledge work that will come out of the antigravity platform. Early days but can see a pathway evolving.",
+        "body_json": {
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Excellent post Nate - as the construction management specialist, planner and scheduler your observations certainly resonated."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Currently utilising NotebookLM to assist in different aspects of the knowledge role from project familiarisation, overall planning and schedule assurance. Gemini to being the data together for report writing. Also using antigravity to help develop an application that draws from the industry standard Oracle Primavera P6 dataset, integrating with the NotebookLM knowledge and functionality to then deploy in a VPS environment with openclaw operating effectively as the operating system. Openclaw then manages the consulting business across the business development, business operations / finance as well as managing the knowledge work that will come out of the antigravity platform. Early days but can see a pathway evolving."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188436740,
+        "user_id": 466812,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-21T01:58:41.872Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "whatscritical",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/209e71ca-e156-442b-a9e9-0b7aba6fd7cd_354x285.png",
+        "handle": "whatscritical",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "whatscritical",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Understanding What's Critical",
+                "id": 656731,
+                "base_url": "https://whatscritical.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 217279399,
+        "body": "I recruited my friend to work with me at a large F10 company because I told him there will be people in the enterprise making 1M/yr.  I said that over 1yr ago and this confirms all my work in pivoting HARD to AI.  I've been consumed by this for 3yrs and it has been on my mind since 2016 after Google I/O.   This is POWERFUL and true.  I pushed to work with AMD on AIMs, their competitor to NVIDIA NIMs.  I'm falling into category 2.   I started this journey by listening to IndyDevDan...this was an amazing bet\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I recruited my friend to work with me at a large F10 company because I told him there will be people in the enterprise making 1M/yr. I said that over 1yr ago and this confirms all my work in pivoting HARD to AI. I've been consumed by this for 3yrs and it has been on my mind since 2016 after Google I/O. This is POWERFUL and true. I pushed to work with AMD on AIMs, their competitor to NVIDIA NIMs. I'm falling into category 2. I started this journey by listening to IndyDevDan...this was an amazing bet"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188436740,
+        "user_id": 115678157,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-20T17:23:13.210Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dwayne",
+        "photo_url": null,
+        "handle": "dwayneholmes",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "dwayneholmes",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Dwayne",
+                "id": 7955818,
+                "base_url": "https://dwayneholmes.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 217568589,
+        "body": "After the post about the factories, I am starting my first ever \"branding\" process. I have a target to aim for. However, on the related LinkedIn post\n\nhttps://www.linkedin.com/posts/natebjones_going-independent-is-increasingly-a-rational-activity-7430704790696812544-POJ-\n\nthere is a discussion about distribution in the comments. That is a huge issue. I am about to go over your March 2025 video discussing it but there is no corresponding prompt kit 😅. I did see there is an executive briefing on distribution though. Will there be some coverage here for this subscription level?\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "After the post about the factories, I am starting my first ever \"branding\" process. I have a target to aim for. However, on the related LinkedIn post"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://www.linkedin.com/posts/natebjones_going-independent-is-increasingly-a-rational-activity-7430704790696812544-POJ-",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.linkedin.com/posts/natebjones_going-independent-is-increasingly-a-rational-activity-7430704790696812544-POJ-"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "there is a discussion about distribution in the comments. That is a huge issue. I am about to go over your March 2025 video discussing it but there is no corresponding prompt kit 😅. I did see there is an executive briefing on distribution though. Will there be some coverage here for this subscription level?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188436740,
+        "user_id": 118806868,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-21T08:07:54.101Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Michael Wills",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5b9a21d5-9b08-40c9-a1d4-75ea93f29776_144x144.png",
+        "handle": "madcode",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 217570798,
+                "body": "Just saw the March 2025 video. Distribution is harder now than it was before. 😅",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Just saw the March 2025 video. Distribution is harder now than it was before. 😅"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 188436740,
+                "user_id": 118806868,
+                "ancestor_path": "217568589",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-21T08:21:51.609Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Michael Wills",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5b9a21d5-9b08-40c9-a1d4-75ea93f29776_144x144.png",
+                "handle": "madcode",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "madcode",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "madcode",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 217267366,
+        "body": "I love your content. New here - do you have transcripts of your videos/podcasts? There are lots of 'highlightable nuggets' that I like to use as prompts for my AI to run logic experiments across my product roadmaps. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I love your content. New here - do you have transcripts of your videos/podcasts? There are lots of 'highlightable nuggets' that I like to use as prompts for my AI to run logic experiments across my product roadmaps."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188436740,
+        "user_id": 125694820,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-20T16:59:46.525Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jonathan Daniels",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7d65d7f5-4a56-40ca-a2ed-4eec57e9b1d2_96x96.png",
+        "handle": "danielsxfn",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 217269537,
+                "body": "Update - I found the transcript button - but a printout in markdown or plaintext would be preferred so I could stripe the timestamps and scrolling. Please advise when possible - thanks again!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Update - I found the transcript button - but a printout in markdown or plaintext would be preferred so I could stripe the timestamps and scrolling. Please advise when possible - thanks again!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 188436740,
+                "user_id": 125694820,
+                "ancestor_path": "217267366",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-20T17:03:57.234Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Jonathan Daniels",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7d65d7f5-4a56-40ca-a2ed-4eec57e9b1d2_96x96.png",
+                "handle": "danielsxfn",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "danielsxfn",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "danielsxfn",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

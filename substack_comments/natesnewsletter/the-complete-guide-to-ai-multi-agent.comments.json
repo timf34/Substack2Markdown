@@ -1,0 +1,786 @@
+[
+    {
+        "id": 151682762,
+        "body": "I have no experience with coding at all. Back in April, I used Manus to do the following: \n- create a Python program to go into my Readwise account\n- grab five hundred articles\n- convert them to .txt format\n- download them to my laptop.\n\nI asked Gemini to write a prompt for Manus to complete this process. Gemini included an API file from Readwise in the prompt. While creating the program, Manus recognized the API file was not the latest version and went and got the correct version on its own.\n\nWhen I tried running the code, as Manus instructed, I had some error messages. I just pasted the entire error message into Manus, and it told me what files I needed to install. I did and the program ran successfully.\n\nIt took about thirty minutes for the five hundred files to be downloaded. It would have taken me hours to do this manually. I loaded the files into NotebookLM for analysis.\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have no experience with coding at all. Back in April, I used Manus to do the following:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- create a Python program to go into my Readwise account"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- grab five hundred articles"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- convert them to .txt format"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- download them to my laptop."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I asked Gemini to write a prompt for Manus to complete this process. Gemini included an API file from Readwise in the prompt. While creating the program, Manus recognized the API file was not the latest version and went and got the correct version on its own."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When I tried running the code, as Manus instructed, I had some error messages. I just pasted the entire error message into Manus, and it told me what files I needed to install. I did and the program ran successfully."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It took about thirty minutes for the five hundred files to be downloaded. It would have taken me hours to do this manually. I loaded the files into NotebookLM for analysis."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 172519740,
+        "user_id": 77584757,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-02T16:26:11.657Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 1,
+        "name": "Byron",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/701b66f4-419e-4e59-9457-a57369700e3e_144x144.png",
+        "handle": "nobodywantstohearit",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 151768901,
+                "body": "Love this example Byron!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Love this example Byron!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 172519740,
+                "user_id": 119476445,
+                "ancestor_path": "151682762",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-02T20:49:05.217Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "nobodywantstohearit",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Nobody Wants to Hear It",
+                "id": 1990475,
+                "base_url": "https://nobodywantstohearit.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 8,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 152380452,
+        "body": "I appreciated how you highlighted the fundamental challenges relating to AI, and by association, agents: \"I think that organizations need some predictability to purchase, and delivering that predictability with a technology like AI is actually quite challenging.\"",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I appreciated how you highlighted the fundamental challenges relating to AI, and by association, agents: \"I think that organizations need some predictability to purchase, and delivering that predictability with a technology like AI is actually quite challenging.\""
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 172519740,
+        "user_id": 46129040,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-04T15:44:12.302Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Craig Calder",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35c28a91-f21f-4057-8eaa-b394f8dbb424_2749x2749.jpeg",
+        "handle": "craigcalder",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "craigcalder",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Craig’s Substack",
+                "id": 1253059,
+                "base_url": "https://craigcalder.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 152259529,
+        "body": "Where is ‘this’ recommendation coming from ?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Where is ‘this’ recommendation coming from ?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 172519740,
+        "user_id": 2695457,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-04T07:07:11.423Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kevin Pettit",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6ceb8a2b-2a59-4e09-ba39-854f665bae90_748x748.jpeg",
+        "handle": "kevinpettit196578",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kevinpettit196578",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 152259379,
+        "body": "I have used Manus for 4 months (march to June ),spent $3,000 on tokens, and it was a procession of failure after failure , I am shocked you are recommending it Nate … I am a new subscriber to your Substack ,based on your article on Memory , which was very interesting , but in the light of this recommendation for Manus by you and my own personal experience of using it , I am now skeptical of your opinion . When I cancelled the monthly subscription ($200),they proceeded to strip the balance of my credits from my account (18,000 of them -value approx $220), the customer service is as poor as I have experienced , where is ethics recommendation coming from ? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have used Manus for 4 months (march to June ),spent $3,000 on tokens, and it was a procession of failure after failure , I am shocked you are recommending it Nate … I am a new subscriber to your Substack ,based on your article on Memory , which was very interesting , but in the light of this recommendation for Manus by you and my own personal experience of using it , I am now skeptical of your opinion . When I cancelled the monthly subscription ($200),they proceeded to strip the balance of my credits from my account (18,000 of them -value approx $220), the customer service is as poor as I have experienced , where is ethics recommendation coming from ?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 172519740,
+        "user_id": 2695457,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-04T07:05:57.042Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kevin Pettit",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6ceb8a2b-2a59-4e09-ba39-854f665bae90_748x748.jpeg",
+        "handle": "kevinpettit196578",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kevinpettit196578",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 151715685,
+        "body": "My observation was that you compared Mantis with pre-Artificial intelligence like we were in 2021. You can take that both ways if Mantis was like this in 2021 there are some pretty cool features. The second way is how Mantis compares to the existing technology because nobody is writing a report by hiring a consulting firm without First going to OpenAI, Claude, Gemini or what have you to give them a preview of what Artificial intelligence might think about the same report. Did I miss something here?\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My observation was that you compared Mantis with pre-Artificial intelligence like we were in 2021. You can take that both ways if Mantis was like this in 2021 there are some pretty cool features. The second way is how Mantis compares to the existing technology because nobody is writing a report by hiring a consulting firm without First going to OpenAI, Claude, Gemini or what have you to give them a preview of what Artificial intelligence might think about the same report. Did I miss something here?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 172519740,
+        "user_id": 75811397,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-09-02T18:01:23.514Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Arthur Prichard",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7bdd6238-dedd-4b73-b30a-ca6eba99da20_144x144.png",
+        "handle": "wdgann",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 151768777,
+                "body": "Did you mean Manus? Not quite clear what you're asking here.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Did you mean Manus? Not quite clear what you're asking here."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 172519740,
+                "user_id": 119476445,
+                "ancestor_path": "151715685",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-02T20:48:42.021Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 151834987,
+                "body": "Yes, sorry for the misspelling. you compared manus to non AI solutions (more than once you referenced consultants), if I understood you correctly, my curiosity is how does manus compare to current market solutions including AI as we know it today. I have not used manus, so I don’t know. Seems it can have 50 agents working at once, then coordinate its response with all the agents. How do the above AI products (openAI, Claude, Gemini, etc. ) get to an answer given the same prompt? \n\nBy the way, your choice of topics(generally speaking), and comments are really top tier 😀 keep up the good work!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Yes, sorry for the misspelling. you compared manus to non AI solutions (more than once you referenced consultants), if I understood you correctly, my curiosity is how does manus compare to current market solutions including AI as we know it today. I have not used manus, so I don’t know. Seems it can have 50 agents working at once, then coordinate its response with all the agents. How do the above AI products (openAI, Claude, Gemini, etc. ) get to an answer given the same prompt?"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "By the way, your choice of topics(generally speaking), and comments are really top tier 😀 keep up the good work!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 172519740,
+                "user_id": 75811397,
+                "ancestor_path": "151715685",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-03T00:43:13.641Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Arthur Prichard",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7bdd6238-dedd-4b73-b30a-ca6eba99da20_144x144.png",
+                "handle": "wdgann",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "wdgann",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "wdgann",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

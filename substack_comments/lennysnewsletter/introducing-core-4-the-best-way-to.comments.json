@@ -1,0 +1,393 @@
+[
+    {
+        "id": 86263388,
+        "body": "Can I freely quote and share this framework and survey example? It’s the first time I actually want to try such a framework on my own team to see where we stand, until now I loved them from a far 😅\n\nMy audience is engineering managers, so I think they’ll find it valuable, but I was not sure which parts are proprietary to DX and shared only with Lenny’s reader, and which are 100% public. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Can I freely quote and share this framework and survey example? It’s the first time I actually want to try such a framework on my own team to see where we stand, until now I loved them from a far 😅"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My audience is engineering managers, so I think they’ll find it valuable, but I was not sure which parts are proprietary to DX and shared only with Lenny’s reader, and which are 100% public."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 154423038,
+        "user_id": 121956618,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-15T03:32:53.137Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Anton Zaides",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/e37a1acd-c9a1-4968-b60d-907005004d84_1728x1728.jpeg",
+        "handle": "antonzaides",
+        "reactor_names": [
+            "Laura Tacho"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 86379783,
+                "body": "Absolutely, have at it!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Absolutely, have at it!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 154423038,
+                "user_id": 1849774,
+                "ancestor_path": "86263388",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-01-15T18:56:16.566Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "antonzaides",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Manager.dev",
+                "id": 1804629,
+                "base_url": "https://zaidesanton.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 87873722,
+        "body": "How do I measure the Quality? Is it safe to say that 0-5 being 0.5 and 6-10 being 1.5?\nHow has it been calculated in benchmark results?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How do I measure the Quality? Is it safe to say that 0-5 being 0.5 and 6-10 being 1.5?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How has it been calculated in benchmark results?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 154423038,
+        "user_id": 3529373,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-22T17:35:40.864Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Samit",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/dcb35c3d-3471-47e8-9baa-b9532f2b991c_144x144.png",
+        "handle": "samit616630",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 88165715,
+                "body": "Use the same methodology as the PR thoroughput question.\n\nTake the median value of the response bucket:\n\n0-5 -> 2.5\n6-10 -> 8\n11-15 -> 13\n16-20 -> 18\nAnd for 21%+ use 21\n\nAnd then calculate a mean average of responses.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Use the same methodology as the PR thoroughput question."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Take the median value of the response bucket:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "0-5 -> 2.5"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "6-10 -> 8"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "11-15 -> 13"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "16-20 -> 18"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "And for 21%+ use 21"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "And then calculate a mean average of responses."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 154423038,
+                "user_id": 42541526,
+                "ancestor_path": "87873722",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-01-23T20:17:12.873Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Laura Tacho",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0fcc6dcd-ca24-4132-ad73-8fbd14f528e1_3240x3240.jpeg",
+                "handle": "lauratacho",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lauratacho",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Refactoring",
+                        "id": 64099,
+                        "base_url": "https://refactoring.fm"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "samit616630",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Samit’s Substack",
+                "id": 5694426,
+                "base_url": "https://samitcbh.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

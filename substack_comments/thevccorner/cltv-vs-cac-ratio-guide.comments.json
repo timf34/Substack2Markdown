@@ -1,0 +1,141 @@
+[
+    {
+        "id": 138071299,
+        "body": "This is fantastic, thanks for all the work! Question on ARPU - we have a blended SaaS pricing model (per seat / month + consumption) can we just divide revenue by number of customers to get ARPU?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is fantastic, thanks for all the work! Question on ARPU - we have a blended SaaS pricing model (per seat / month + consumption) can we just divide revenue by number of customers to get ARPU?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 2125183,
+        "post_id": 168953677,
+        "user_id": 260772212,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-23T12:17:32.686Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Nick Armstrong",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/493bf76f-0ce1-408d-9e69-00292333474e_144x144.png",
+        "handle": "founderstory0",
+        "reactor_names": [
+            "Ruben Dominguez"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 138498039,
+                "body": "You have to decide if you're calc per seat or per account (who is the \"U\"). In B2B SaaS usually it's the account. Then divide by exactly this. Remember to divide annual contracts by no of months and allocate evenly (unless the contract says something else)",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "You have to decide if you're calc per seat or per account (who is the \"U\"). In B2B SaaS usually it's the account. Then divide by exactly this. Remember to divide annual contracts by no of months and allocate evenly (unless the contract says something else)"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 2125183,
+                "post_id": 168953677,
+                "user_id": 257197739,
+                "ancestor_path": "138071299",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-24T16:18:59.764Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Xccffff",
+                "photo_url": null,
+                "handle": "xccffff",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "xccffff",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "unsubscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "founderstory0",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

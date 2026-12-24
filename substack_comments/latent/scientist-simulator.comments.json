@@ -1,0 +1,1050 @@
+[
+    {
+        "id": 212665882,
+        "body": "This is a superb read. I appreciate the ‘scientist’ vs ‘simulator’ breakdown.\n\nOne Q: where do you feel we stand when it comes to open, accessible data underpinning AI approaches? In the piece I note you say both “The accessibility of data in other domains is a largely solved problem.” (Outside of biology), but later you say “The big labs are focused on intelligence—reasoning, long context, tool use. Domain-specific simulation and data collection are massive undertakings that lie outside their core competencies and business models.”",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is a superb read. I appreciate the ‘scientist’ vs ‘simulator’ breakdown."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "One Q: where do you feel we stand when it comes to open, accessible data underpinning AI approaches? In the piece I note you say both “The accessibility of data in other domains is a largely solved problem.” (Outside of biology), but later you say “The big labs are focused on intelligence—reasoning, long context, tool use. Domain-specific simulation and data collection are massive undertakings that lie outside their core competencies and business models.”"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 187321493,
+        "user_id": 5362242,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-10T16:55:01.992Z",
+        "edited_at": "2026-02-10T17:31:31.649Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Paull Young",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4e3b62e5-5ed1-4e0e-a6fe-4bd190df01cf_144x144.png",
+        "handle": "paullyoung939643",
+        "reactor_names": [
+            "Latent.Space",
+            "Melissa"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 212849017,
+                "body": "thanks for your thoughtful comment!\n\nto clarify, in that first reference, i was referring solely to accessibility of data in *science* domains, excluding biology (like weather modeling, materials sciences). i'd say the field of ai as a whole is still significantly data bottlenecked, across domains both within language (industry-specific knowledge, high quality chain-of-thought) and outside of language (world models, video models)\n\nthe big labs have historically passed off large-scale data collection to other players, like scale and mercor. it's unclear who the equivalent players will be for scientific data, and in biology in particular, where the existing data is fragmented across institutions, generated with inconsistent protocols, often proprietary, etc.\n\nin general, as ai has progressed, we've seen a progression from using public data to relying more on private data collection and curation efforts--first llms were trained on commoncrawl, wikipedia, etc, and alphafold on pdb (public protein crystallography datatset). nowadays, all the big labs have massive efforts to collect proprietary data, isomorphic generates their data through private partnerships with pharma. in fact, private data collection efforts can often become a company's moat (ie noetik). i'm more optimistic that the scientific community will promote open datasets more than their corporate counterparts, but i think the incentive structures favoring private data are quite strong",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "thanks for your thoughtful comment!"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "to clarify, in that first reference, i was referring solely to accessibility of data in *science* domains, excluding biology (like weather modeling, materials sciences). i'd say the field of ai as a whole is still significantly data bottlenecked, across domains both within language (industry-specific knowledge, high quality chain-of-thought) and outside of language (world models, video models)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "the big labs have historically passed off large-scale data collection to other players, like scale and mercor. it's unclear who the equivalent players will be for scientific data, and in biology in particular, where the existing data is fragmented across institutions, generated with inconsistent protocols, often proprietary, etc."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "in general, as ai has progressed, we've seen a progression from using public data to relying more on private data collection and curation efforts--first llms were trained on commoncrawl, wikipedia, etc, and alphafold on pdb (public protein crystallography datatset). nowadays, all the big labs have massive efforts to collect proprietary data, isomorphic generates their data through private partnerships with pharma. in fact, private data collection efforts can often become a company's moat (ie noetik). i'm more optimistic that the scientific community will promote open datasets more than their corporate counterparts, but i think the incentive structures favoring private data are quite strong"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 187321493,
+                "user_id": 236043945,
+                "ancestor_path": "212665882",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-10T23:56:51.962Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Melissa",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!PUCU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F006f5097-7707-49d6-be0c-8a829797c65b_468x468.png",
+                "handle": "melissaxdu",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "melissaxdu",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "bearably light",
+                        "id": 3057397,
+                        "base_url": "https://bearablylight.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "paullyoung939643",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Paull Young",
+                "id": 8017646,
+                "base_url": "https://paullyoung939643.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 8,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 212631445,
+        "body": "Training AI to help with science when simulators aren't available was exactly the motivation of https://arxiv.org/abs/2512.23707 :)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Training AI to help with science when simulators aren't available was exactly the motivation of "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://arxiv.org/abs/2512.23707",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://arxiv.org/abs/2512.23707"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " :)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 187321493,
+        "user_id": 40878767,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-10T15:45:12.101Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Shashwat Goel",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/003a2c4e-ea3d-415f-8142-66e5b7827c68_96x96.jpeg",
+        "handle": "shashwatgoel",
+        "reactor_names": [
+            "Latent.Space",
+            "Melissa"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "shashwatgoel",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Shashwat’s Substack",
+                "id": 5160874,
+                "base_url": "https://shash42.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 8,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 214105612,
+        "body": "Fantastic. I’ve just written about AI-Powered Knowledge Engines that facilitate scientists using a range of AI tools in research. https://zenodo.org/records/18463304 \nWell stated!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Fantastic. I’ve just written about AI-Powered Knowledge Engines that facilitate scientists using a range of AI tools in research. "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://zenodo.org/records/18463304",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://zenodo.org/records/18463304"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Well stated!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 187321493,
+        "user_id": 723476,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-13T17:44:45.605Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Gary Welz",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/752b6d28-81f1-4b66-a1b3-7edbf989dfda_3088x2316.jpeg",
+        "handle": "garywelz",
+        "reactor_names": [
+            "Melissa"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "garywelz",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Gary Welz",
+                "id": 5185794,
+                "base_url": "https://garywelz.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 147,
+                            "g": 51,
+                            "b": 234,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 147,
+                            "g": 51,
+                            "b": 234,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 215700892,
+        "body": "The scientist/simulator split is the clearest framework I've seen for understanding why LLMs keep failing at tasks we expect them to handle. I hit this exact wall building an AI agent for autonomous research: it synthesized beautifully but couldn't predict outcomes in dynamic environments — it had no internal simulator, just word patterns. \n\nThe biology example lands hard. 130,000+ protein interaction types can't be reasoned away. This same gap shows up in agentic coding: Claude Code writes elegant code but misses emergent system behavior. The simulators are the missing layer and nobody is talking about that enough.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The scientist/simulator split is the clearest framework I've seen for understanding why LLMs keep failing at tasks we expect them to handle. I hit this exact wall building an AI agent for autonomous research: it synthesized beautifully but couldn't predict outcomes in dynamic environments — it had no internal simulator, just word patterns."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The biology example lands hard. 130,000+ protein interaction types can't be reasoned away. This same gap shows up in agentic coding: Claude Code writes elegant code but misses emergent system behavior. The simulators are the missing layer and nobody is talking about that enough."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 187321493,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-17T12:10:14.981Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [
+            "Melissa"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 215598939,
+        "body": "Awesome",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Awesome"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 187321493,
+        "user_id": 30074816,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-17T03:41:37.130Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Piyush",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9746b8b9-100b-4f73-8a52-73e5274fbdb7_96x96.png",
+        "handle": "piyushastrocat",
+        "reactor_names": [
+            "Melissa"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "piyushastrocat",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Piyush",
+                "id": 6054862,
+                "base_url": "https://piyushastrocat.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 213440497,
+        "body": "Given the ungodly amount of capex on AI right now, domain-specific models/toolings definitely deserve more attention. I guess one explanation could be that the labs believe building new domain specific AI will be trivial once we have LLMs that rival the best researchers and terawatts of compute.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Given the ungodly amount of capex on AI right now, domain-specific models/toolings definitely deserve more attention. I guess one explanation could be that the labs believe building new domain specific AI will be trivial once we have LLMs that rival the best researchers and terawatts of compute."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 187321493,
+        "user_id": 56242382,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-12T07:52:04.352Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jacky Li",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/31f99b3e-f221-4bf2-b9e0-6b2074282788_891x891.png",
+        "handle": "jli02",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 214205380,
+                "body": "very sympathetic to this argument and tried to address it somewhat in the article:\n> GPT-7 may very well have the cognitive capabilities to design digital twins that simulate human biology, but it will have been enabled by many other players already advancing the algorithms behind effective simulators and building automated data infrastructure. In the same way that ML for world models, voice, and image generation were pushed forward by ElevenLabs, Midjourney, and WorldLabs, among others, we should expect ML for science to be pushed forward by a plurality of efforts.\n\n\"trivial\" here still requires training data that takes years to generate, physical infrastructure that doesn't exist yet, etc (not necessarily just reasoning and terawatts of compute). domain-specific AI certainly won't be hard forever, but it has long lead times that don't compress with better reasoning, so treating it as a downstream consequence of agi adds years to the timeline. ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "very sympathetic to this argument and tried to address it somewhat in the article:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "> GPT-7 may very well have the cognitive capabilities to design digital twins that simulate human biology, but it will have been enabled by many other players already advancing the algorithms behind effective simulators and building automated data infrastructure. In the same way that ML for world models, voice, and image generation were pushed forward by ElevenLabs, Midjourney, and WorldLabs, among others, we should expect ML for science to be pushed forward by a plurality of efforts."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "\"trivial\" here still requires training data that takes years to generate, physical infrastructure that doesn't exist yet, etc (not necessarily just reasoning and terawatts of compute). domain-specific AI certainly won't be hard forever, but it has long lead times that don't compress with better reasoning, so treating it as a downstream consequence of agi adds years to the timeline."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 187321493,
+                "user_id": 236043945,
+                "ancestor_path": "213440497",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-13T21:42:07.257Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Melissa",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!PUCU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F006f5097-7707-49d6-be0c-8a829797c65b_468x468.png",
+                "handle": "melissaxdu",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "melissaxdu",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "bearably light",
+                        "id": 3057397,
+                        "base_url": "https://bearablylight.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jli02",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Overnight",
+                "id": 4985613,
+                "base_url": "https://overnightai.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 212872026,
+        "body": "Thanks for sharing! How do you feel about Anthropic's recent collaborations with many academic institutes, and OpenAI's collaborations with various biotechs? While you mentioned big labsaremore focused on intelligence itself, these recent trends seem to indicate their interests in the messy sciences as well?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for sharing! How do you feel about Anthropic's recent collaborations with many academic institutes, and OpenAI's collaborations with various biotechs? While you mentioned big labsaremore focused on intelligence itself, these recent trends seem to indicate their interests in the messy sciences as well?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 187321493,
+        "user_id": 133004890,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-11T01:03:06.261Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jasper",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/64019491-4c63-43b3-91bd-2f510b66c891_144x144.png",
+        "handle": "yepeng",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 212882183,
+                "body": "as far as i can tell, the efforts of the big labs have largely been oriented around incorporating *language models* into scientific workflows\n\nit's incredibly important work! but a central piece of the argument here is that ai for science also requires training domain-specific foundation models, which the big labs aren't uniquely positioned for. the best protein folding models, weather prediction models, material simulation models, etc all exist outside of openai and anthropic (though, as aforementioned, many of them emerge from domain-targeted teams within deepmind). even if we consider the landscape outside of science, the races to train the best voice models, world models, etc are still ongoing (think elevenlabs, worldlabs).\n\nthat said, if the big labs become inspired to train protein folding models or dna language models or climate models, that's a win for the field",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "as far as i can tell, the efforts of the big labs have largely been oriented around incorporating *language models* into scientific workflows"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "it's incredibly important work! but a central piece of the argument here is that ai for science also requires training domain-specific foundation models, which the big labs aren't uniquely positioned for. the best protein folding models, weather prediction models, material simulation models, etc all exist outside of openai and anthropic (though, as aforementioned, many of them emerge from domain-targeted teams within deepmind). even if we consider the landscape outside of science, the races to train the best voice models, world models, etc are still ongoing (think elevenlabs, worldlabs)."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "that said, if the big labs become inspired to train protein folding models or dna language models or climate models, that's a win for the field"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 187321493,
+                "user_id": 236043945,
+                "ancestor_path": "212872026",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-11T01:34:12.487Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Melissa",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!PUCU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F006f5097-7707-49d6-be0c-8a829797c65b_468x468.png",
+                "handle": "melissaxdu",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "melissaxdu",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "bearably light",
+                        "id": 3057397,
+                        "base_url": "https://bearablylight.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "yepeng",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Yepeng’s Substack",
+                "id": 1674016,
+                "base_url": "https://yepeng.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 212719456,
+        "body": "> Through scale alone, the models have grown from naive stochastic parrots into entities we credit with agency and emotional depth.\nthis is not true! there was much more than mere scaling",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "> Through scale alone, the models have grown from naive stochastic parrots into entities we credit with agency and emotional depth."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "this is not true! there was much more than mere scaling"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 187321493,
+        "user_id": 408471926,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-10T18:47:56.616Z",
+        "edited_at": "2026-02-10T18:49:24.002Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tim Kostolansky",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b93cc8f0-4062-431e-9b50-e47f05d61197_192x192.jpeg",
+        "handle": "thkostolansky",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 212852649,
+                "body": "very true! \"scale alone\" is an oversimplification. data curation, post-training algorithmic improvements (ie rlhf), inference-time compute, tooling / scaffolding were all critical as well. was mostly trying to gesture at the broader arc of how quickly our perception of these systems shifted",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "very true! \"scale alone\" is an oversimplification. data curation, post-training algorithmic improvements (ie rlhf), inference-time compute, tooling / scaffolding were all critical as well. was mostly trying to gesture at the broader arc of how quickly our perception of these systems shifted"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 187321493,
+                "user_id": 236043945,
+                "ancestor_path": "212719456",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-11T00:07:10.097Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Melissa",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!PUCU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F006f5097-7707-49d6-be0c-8a829797c65b_468x468.png",
+                "handle": "melissaxdu",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "melissaxdu",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "bearably light",
+                        "id": 3057397,
+                        "base_url": "https://bearablylight.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "thkostolansky",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Tim Kostolansky",
+                "id": 7914003,
+                "base_url": "https://thkostolansky.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

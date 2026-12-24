@@ -1,0 +1,332 @@
+[
+    {
+        "id": 17163933,
+        "body": "Fantastic piece. To add from my experience at Booking.com , even when things aren't expected to move metrics like a bug fix, companies often run a no-harm experiment to ensure metrics don't drop because bug fixes in one system might impact other flows unknowingly. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Fantastic piece. To add from my experience at "
+                        },
+                        {
+                            "type": "text",
+                            "text": "Booking.com",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://booking.com"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " , even when things aren't expected to move metrics like a bug fix, companies often run a no-harm experiment to ensure metrics don't drop because bug fixes in one system might impact other flows unknowingly."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 454003,
+        "post_id": 126162003,
+        "user_id": 18104096,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-06-10T22:17:12.850Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Bandan Singh",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4c65da47-6b03-45b5-9a10-153032f13d68_900x900.png",
+        "handle": "productify",
+        "reactor_names": [
+            "Aakash Gupta"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 17167944,
+                "body": "Ah no-harm experiments are a great category! Thanks for mentioning. ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Ah no-harm experiments are a great category! Thanks for mentioning."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 454003,
+                "post_id": 126162003,
+                "user_id": 4429439,
+                "ancestor_path": "17163933",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-06-11T01:11:51.831Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aakash Gupta",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/44d63f8b-bc3a-439a-9715-51eb54fd03bb_512x512.png",
+                "handle": "aakashgupta",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "aakashgupta",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Product Growth",
+                        "id": 454003,
+                        "base_url": "https://www.news.aakashg.com"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": null,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 7,
+                        "publicationName": "Product Growth",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 454003
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "productify",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Productify by Bandan",
+                "id": 454297,
+                "base_url": "https://productify.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 17260661,
+        "body": "Hey Aakash. Can you check the experiment calculator example of the home page layout change. You mention monthly visitors being 10k and use that as the input per day. The actual per day traffic would be ~330 and thus the experiment would take ~11 months and not 11 days which defeats the point you were trying to convey.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hey Aakash. Can you check the experiment calculator example of the home page layout change. You mention monthly visitors being 10k and use that as the input per day. The actual per day traffic would be ~330 and thus the experiment would take ~11 months and not 11 days which defeats the point you were trying to convey."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 454003,
+        "post_id": 126162003,
+        "user_id": 4261268,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-06-13T13:52:36.319Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Maneesh Dhabria",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bf5129ec-ec3b-4072-905e-a07a1cb3ff6f_354x354.jpeg",
+        "handle": "maneeshd",
+        "reactor_names": [
+            "Aakash Gupta"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 17310302,
+                "body": "Thanks Maneesh! Editing. ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Thanks Maneesh! Editing."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 454003,
+                "post_id": 126162003,
+                "user_id": 4429439,
+                "ancestor_path": "17260661",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-06-14T17:06:01.402Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aakash Gupta",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/44d63f8b-bc3a-439a-9715-51eb54fd03bb_512x512.png",
+                "handle": "aakashgupta",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "aakashgupta",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Product Growth",
+                        "id": 454003,
+                        "base_url": "https://www.news.aakashg.com"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": null,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 7,
+                        "publicationName": "Product Growth",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 454003
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "maneeshd",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Net Practice for Product Management",
+                "id": 1529702,
+                "base_url": "https://netpractice.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

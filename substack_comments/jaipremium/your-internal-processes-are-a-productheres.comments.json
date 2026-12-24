@@ -1,0 +1,493 @@
+[
+    {
+        "id": 184839760,
+        "body": "Here is an example of output I got, to be refined, but definitely a good starting point...\n---\nYOUR PRODUCT CONCEPT\n\nYour Product: The Trusted Domain Factory Method\n\nWhat It Does:\nA step-by-step system to turn messy, legacy bank data into governed domain data products, moving from business requirements to deployable code (DDL/dbt/schemas) with automated checks and consistent standards.\n\nYour Investment:\nYou spent 30+ years in large, regulated environments (Nike, BIL, etc.) refining how to:\n\nframe domains and subject areas in a bank,\n\ntranslate real regulatory/analytics needs into stable logical models,\n\nenforce governance with code instead of meetings, and\n\ngenerate physical models and schemas that actually go into production.\n\nAlong the way, you learned—by painful trial and error—to avoid being tool-led, to lock in naming/key conventions early, to stop treating each project as a one-off, and to embed governance in scripts and CI rather than slide decks.\n\nThe Value:\nBuyers aren’t paying for 90 minutes.\nThey’re paying to skip a decade of dead ends: replatforming chaos, broken PK/FK strategies, duplicated “customer” entities, unreadable lineage, and regulator/audit friction.\nThey get a concrete, reusable factory for domain data products instead of another vague “data mesh” presentation.\n\nStarting Price Tier:\n\nGiven that you confidently framed this as something a competitor would pay $10K for:\n\n$5K–$15K for a half-day intensive (remote or on-site)\n\nDeliverable: a tailored “Trusted Domain Factory Blueprint” for one or two of their critical domains/use cases, plus an implementation checklist.\n\nFrom that, you can down-sell or productize:\n\n$2K–$5K — recorded workshop or small-group cohort implementing Phase 1.\n\n$500–$2K — a digital “Trusted Domain Factory Starter Kit” (Mermaid templates, naming conventions, key patterns, checklists, maybe a stripped-down version of your checker rules).\n\nYour Next Step:\nRecord yourself once walking through:\n\nYour bank domain map.\n\nA full example: requirement → logical model → validated → generated assets.\n\nThe “top 10 mistakes to avoid” you’ve seen in banks.\n\nThat single recording becomes the seed: slice it into modules for a workshop/course, and use it as the core asset you build offers around.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Here is an example of output I got, to be refined, but definitely a good starting point..."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "---"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "YOUR PRODUCT CONCEPT"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your Product: The Trusted Domain Factory Method"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What It Does:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A step-by-step system to turn messy, legacy bank data into governed domain data products, moving from business requirements to deployable code (DDL/dbt/schemas) with automated checks and consistent standards."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your Investment:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You spent 30+ years in large, regulated environments (Nike, BIL, etc.) refining how to:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "frame domains and subject areas in a bank,"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "translate real regulatory/analytics needs into stable logical models,"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "enforce governance with code instead of meetings, and"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "generate physical models and schemas that actually go into production."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Along the way, you learned—by painful trial and error—to avoid being tool-led, to lock in naming/key conventions early, to stop treating each project as a one-off, and to embed governance in scripts and CI rather than slide decks."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The Value:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Buyers aren’t paying for 90 minutes."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "They’re paying to skip a decade of dead ends: replatforming chaos, broken PK/FK strategies, duplicated “customer” entities, unreadable lineage, and regulator/audit friction."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "They get a concrete, reusable factory for domain data products instead of another vague “data mesh” presentation."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Starting Price Tier:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Given that you confidently framed this as something a competitor would pay $10K for:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "$5K–$15K for a half-day intensive (remote or on-site)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Deliverable: a tailored “Trusted Domain Factory Blueprint” for one or two of their critical domains/use cases, plus an implementation checklist."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "From that, you can down-sell or productize:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "$2K–$5K — recorded workshop or small-group cohort implementing Phase 1."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "$500–$2K — a digital “Trusted Domain Factory Starter Kit” (Mermaid templates, naming conventions, key patterns, checklists, maybe a stripped-down version of your checker rules)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your Next Step:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Record yourself once walking through:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your bank domain map."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A full example: requirement → logical model → validated → generated assets."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The “top 10 mistakes to avoid” you’ve seen in banks."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That single recording becomes the seed: slice it into modules for a workshop/course, and use it as the core asset you build offers around."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 4089458,
+        "post_id": 180450361,
+        "user_id": 320864159,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-06T13:21:15.272Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Frederic",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7daf4e17-6371-4dd3-9d9a-2b98ed2a4492_144x144.png",
+        "handle": "fredericdm",
+        "reactor_names": [
+            "Max Bernstein"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "fredericdm",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Frederic",
+                "id": 6516642,
+                "base_url": "https://fredericdm.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 184839035,
+        "body": "All the prompts so far are useful. I just need more time to work with them. So... a similar prompt focused on time management would definitely help ;-)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "All the prompts so far are useful. I just need more time to work with them. So... a similar prompt focused on time management would definitely help ;-)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 4089458,
+        "post_id": 180450361,
+        "user_id": 320864159,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-06T13:18:11.516Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Frederic",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7daf4e17-6371-4dd3-9d9a-2b98ed2a4492_144x144.png",
+        "handle": "fredericdm",
+        "reactor_names": [
+            "Max Bernstein"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 187616514,
+                "body": "haha I hear you on that!  \n\nWill make a note.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "haha I hear you on that!"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Will make a note."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 4089458,
+                "post_id": 180450361,
+                "user_id": 7880191,
+                "ancestor_path": "184839035",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-14T07:47:08.797Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Max Bernstein",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!1BSr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8002e13d-d86c-461d-933c-706faaf3b287_1024x1024.png",
+                "handle": "maxbernstein3",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "maxbernstein3",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Cognitive Fingerprint™ ",
+                        "id": 3426942,
+                        "base_url": "https://www.signalovernoise.ai"
+                    }
+                },
+                "user_bestseller_tier": 100,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 100,
+                    "subscriberTier": 5,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 100
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "fredericdm",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Frederic",
+                "id": 6516642,
+                "base_url": "https://fredericdm.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

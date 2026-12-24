@@ -1,0 +1,173 @@
+[
+    {
+        "id": 240168014,
+        "body": "Action-conditioned reasoning over long horizons is the part I keep bumping into with my own agent setup, just at much smaller scale. Mine runs cron jobs across 16 products and the compounding state from one run to the next is what makes or breaks a week. (For my setup it's flat markdown files, not a learned world model, but the consequence-tracking problem rhymes.)\n\nWrote up the harness and the nine mistakes I made getting persistent memory to actually compound: https://thoughts.jock.pl/p/how-to-build-your-first-ai-agent-beginners-guide-2026 Still figuring out how to test whether context updates actually improve behavior or just bloat the window.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Action-conditioned reasoning over long horizons is the part I keep bumping into with my own agent setup, just at much smaller scale. Mine runs cron jobs across 16 products and the compounding state from one run to the next is what makes or breaks a week. (For my setup it's flat markdown files, not a learned world model, but the consequence-tracking problem rhymes.)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Wrote up the harness and the nine mistakes I made getting persistent memory to actually compound: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://thoughts.jock.pl/p/how-to-build-your-first-ai-agent-beginners-guide-2026",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://thoughts.jock.pl/p/how-to-build-your-first-ai-agent-beginners-guide-2026"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " Still figuring out how to test whether context updates actually improve behavior or just bloat the window."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 192967759,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-08T14:22:03.287Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 237497470,
+        "body": "👏👏👏",
+        "body_json": {
+            "content": [
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "👏👏👏"
+                        }
+                    ],
+                    "type": "paragraph"
+                }
+            ],
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1084089,
+        "post_id": 192967759,
+        "user_id": 181457970,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-03T05:39:32.870Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "tech_kody",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/2793b9e0-99a6-4d31-8a44-5d385c665e8e_800x800.png",
+        "handle": "techkody",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "techkody",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "tech_kody",
+                "id": 8657392,
+                "base_url": "https://techkody.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

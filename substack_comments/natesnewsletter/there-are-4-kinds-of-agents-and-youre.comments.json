@@ -1,0 +1,723 @@
+[
+    {
+        "id": 233140607,
+        "body": "This was exactly the explanation I needed to hear this week. I took almost 2 hours to watch and take notes. BEST TIME SPENT this WEEK! thank you so much for your ALWAYS valuable insights and explanations.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This was exactly the explanation I needed to hear this week. I took almost 2 hours to watch and take notes. BEST TIME SPENT this WEEK! thank you so much for your ALWAYS valuable insights and explanations."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192023736,
+        "user_id": 283722738,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-25T16:25:08.380Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Stephanie McNutt",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/e9c772bc-9112-46ef-bdfc-b46a707133f6_144x144.png",
+        "handle": "empowercare",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "empowercare",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 234107071,
+        "body": "This is the cleanest framing I've seen on the agent taxonomy problem. The one-question test works because it forces you to name the verification mechanism before you pick the tool...\n\nOne thing I keep thinking about is your four species are organised by where verification happens, but there's an implicit assumption underneath all four that the verification itself is trustworthy. StrongDM's holdout scenarios validate whether code works, but nobody can independently prove the scenario set wasn't modified between runs. Lutke's 120 experiments optimised against a benchmark, but there's no tamper-evident chain showing which experiments were discarded and why. DocuSign's handoff contracts are trust-me, not prove-it. Even coding harnesses have no receipted record of what the agent considered and rejected before the human saw the output.\n\nThe pattern across all four: functional verification \"did it work?\" without evidentiary verification \"can you prove what happened?\". Right now, that's fine because most teams trust their own pipelines. But the moment you need to show a regulator, an auditor, or even a different team why an agent made a specific decision with specific context at a specific point in time, you hit a wall none of the four architectures currently address.\n\nFeels like there's a layer underneath your taxonomy that nobody's built yet.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is the cleanest framing I've seen on the agent taxonomy problem. The one-question test works because it forces you to name the verification mechanism before you pick the tool..."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "One thing I keep thinking about is your four species are organised by where verification happens, but there's an implicit assumption underneath all four that the verification itself is trustworthy. StrongDM's holdout scenarios validate whether code works, but nobody can independently prove the scenario set wasn't modified between runs. Lutke's 120 experiments optimised against a benchmark, but there's no tamper-evident chain showing which experiments were discarded and why. DocuSign's handoff contracts are trust-me, not prove-it. Even coding harnesses have no receipted record of what the agent considered and rejected before the human saw the output."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The pattern across all four: functional verification \"did it work?\" without evidentiary verification \"can you prove what happened?\". Right now, that's fine because most teams trust their own pipelines. But the moment you need to show a regulator, an auditor, or even a different team why an agent made a specific decision with specific context at a specific point in time, you hit a wall none of the four architectures currently address."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Feels like there's a layer underneath your taxonomy that nobody's built yet."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192023736,
+        "user_id": 484170146,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-27T13:29:21.571Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Myles Bryning",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1bd56f0b-ec47-45c1-b6fe-fc89dba5f616_468x468.jpeg",
+        "handle": "mylesbryning",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mylesbryning",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "CueCrux",
+                "id": 8435579,
+                "base_url": "https://mylesbryning.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 236796612,
+        "body": "Nate I looooove your video animations. What tool or software are you using for those please?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate I looooove your video animations. What tool or software are you using for those please?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192023736,
+        "user_id": 15798684,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-01T20:51:19.057Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Matt",
+        "photo_url": null,
+        "handle": "dj2ball",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "dj2ball",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 234065413,
+        "body": "Great content as always and really helpful to guide discussions after getting a vague \"I read [a title saying] agents are awesome, go do\".\n\nFYI, at 23:54 the specialized roles animation bugged out.\n\nCheers.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great content as always and really helpful to guide discussions after getting a vague \"I read [a title saying] agents are awesome, go do\"."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "FYI, at 23:54 the specialized roles animation bugged out."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Cheers."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192023736,
+        "user_id": 452485527,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-27T11:47:59.830Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Julien Renaut",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7df29a50-0fa3-470b-a08c-02aa5d494831_96x96.png",
+        "handle": "jrenaut",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jrenaut",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Julien Renaut",
+                "id": 8322280,
+                "base_url": "https://jrenaut.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 233331546,
+        "body": "I have a set of on going optimization tasks I have running in concert with all my targeted agent rates/code. It's simply cost. When I began I was largely concerned about the token cost/context extension for my commercial LLM accounts. Lately I find myself equally focused on my locals.\n\nSeems like the market for ye old bang for the buck optimization is ripe. Not just getting great artifacts/results, but doing so without losing your shirt.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have a set of on going optimization tasks I have running in concert with all my targeted agent rates/code. It's simply cost. When I began I was largely concerned about the token cost/context extension for my commercial LLM accounts. Lately I find myself equally focused on my locals."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Seems like the market for ye old bang for the buck optimization is ripe. Not just getting great artifacts/results, but doing so without losing your shirt."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192023736,
+        "user_id": 322371122,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-25T22:57:29.105Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Lux et Artis",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/11d1453c-cd76-4577-abb8-00c5990886db_144x144.png",
+        "handle": "luxetartisai",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "luxetartisai",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Lux et Artis",
+                "id": 4278499,
+                "base_url": "https://luxetartisai.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": null,
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 233111270,
+        "body": "This is a really nice taxonomy. I’ve been trying to wrap my mind around what an agent is in different contexts. And this breaks it out very nicely. I’m very curious about the dark factory category. There are groups like the one you mention who *aspire* to dark factory but do we think any of them are actually close??",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is a really nice taxonomy. I’ve been trying to wrap my mind around what an agent is in different contexts. And this breaks it out very nicely. I’m very curious about the dark factory category. There are groups like the one you mention who *aspire* to dark factory but do we think any of them are actually close??"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192023736,
+        "user_id": 330595112,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-25T15:30:19.893Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ben the Psychologist",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!74QB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f7beec1-6620-48a0-94ec-9e337edcb4ff_516x516.jpeg",
+        "handle": "benthepsychologist",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "benthepsychologist",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Ben the Psychologist",
+                "id": 7081700,
+                "base_url": "https://benthepsychologist.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 233042670,
+        "body": "The forklift vs. bicycle analogy makes a lot of sense to me. I've seen this exact confusion play out firsthand talking to friends and colleagues: teams spinning up multi-agent orchestration frameworks for problems that just needed a single coding harness with good test coverage (if that).\n\nThe mismatch isn't just inefficient, it actively erodes trust in the approach when it inevitably underdelivers.\n\nCurious whether you think the \"one-question diagnostic\" holds up when the problem itself is ambiguous i.e., when you're still figuring out the shape of the task, not just which tool fits it.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The forklift vs. bicycle analogy makes a lot of sense to me. I've seen this exact confusion play out firsthand talking to friends and colleagues: teams spinning up multi-agent orchestration frameworks for problems that just needed a single coding harness with good test coverage (if that)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The mismatch isn't just inefficient, it actively erodes trust in the approach when it inevitably underdelivers."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Curious whether you think the \"one-question diagnostic\" holds up when the problem itself is ambiguous i.e., when you're still figuring out the shape of the task, not just which tool fits it."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192023736,
+        "user_id": 803879,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-25T13:18:05.582Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mitchell Kosowski",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8277a897-41f2-40f2-aeb3-30c6a8bed25d_400x400.jpeg",
+        "handle": "mitchellkosowski",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mitchellkosowski",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Signal vs Noise: Tech Insights",
+                "id": 5712527,
+                "base_url": "https://signalvsnoisetechinsights.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

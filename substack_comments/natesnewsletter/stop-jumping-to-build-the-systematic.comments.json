@@ -1,0 +1,514 @@
+[
+    {
+        "id": 86315649,
+        "body": "I decided to use your prompts to help guide me in my building of a news service (yes, we need better news!).\nI have worked my way through the first prompt and that alone provided me with some great insights into how simple my first MVP could actually be built.\nNow I have two pages of structured requirements where I previously had a bundle of thoughts and I'm ready to go on. Thanks for sharing!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I decided to use your prompts to help guide me in my building of a news service (yes, we need better news!)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have worked my way through the first prompt and that alone provided me with some great insights into how simple my first MVP could actually be built."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Now I have two pages of structured requirements where I previously had a bundle of thoughts and I'm ready to go on. Thanks for sharing!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 154863522,
+        "user_id": 258811212,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-15T13:42:04.247Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mikkel Frimer-Rasmussen",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4563dbfe-e0e8-494f-bb5d-5491e3a03234_1594x1594.jpeg",
+        "handle": "mikkelfrimerrasmussen",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 86330329,
+                "body": "so glad it helped Mikkel! Looking forward to seeing what you build",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "so glad it helped Mikkel! Looking forward to seeing what you build"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 154863522,
+                "user_id": 119476445,
+                "ancestor_path": "86315649",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-01-15T14:59:37.862Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 88299275,
+                        "body": "The first version with automatic curation and sorted by relevance https://frimer-rasmussen.dk/OctaNews/Newsletter/index.html",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "The first version with automatic curation and sorted by relevance "
+                                        },
+                                        {
+                                            "type": "text",
+                                            "text": "https://frimer-rasmussen.dk/OctaNews/Newsletter/index.html",
+                                            "marks": [
+                                                {
+                                                    "type": "link",
+                                                    "attrs": {
+                                                        "href": "https://frimer-rasmussen.dk/OctaNews/Newsletter/index.html"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 154863522,
+                        "user_id": 258811212,
+                        "ancestor_path": "86315649.86330329",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-01-24T12:48:36.381Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Mikkel Frimer-Rasmussen",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4563dbfe-e0e8-494f-bb5d-5491e3a03234_1594x1594.jpeg",
+                        "handle": "mikkelfrimerrasmussen",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "mikkelfrimerrasmussen",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "unsubscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Mikkel Frimer-Rasmussen",
+                                "id": 3745536,
+                                "base_url": "https://mikkelfrimerrasmussen.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    },
+                    {
+                        "id": 86489999,
+                        "body": "I'm curating the absolute first version of the newsletter right now (manually). I hope to launch later today when I figure out how to use React. \nv0 has designed a clear and simple interface based on my spec. This will evolve over many iterations.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I'm curating the absolute first version of the newsletter right now (manually). I hope to launch later today when I figure out how to use React."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "v0 has designed a clear and simple interface based on my spec. This will evolve over many iterations."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 154863522,
+                        "user_id": 258811212,
+                        "ancestor_path": "86315649.86330329",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-01-16T09:01:20.064Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Mikkel Frimer-Rasmussen",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4563dbfe-e0e8-494f-bb5d-5491e3a03234_1594x1594.jpeg",
+                        "handle": "mikkelfrimerrasmussen",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [
+                            {
+                                "id": 88316924,
+                                "body": "I had a look and I love it! I'd have to get Claude to help me translate it though lol",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "I had a look and I love it! I'd have to get Claude to help me translate it though lol"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 154863522,
+                                "user_id": 119476445,
+                                "ancestor_path": "86315649.86330329.86489999",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-01-24T14:18:27.038Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Nate",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                                "handle": "natesnewsletter",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "natesnewsletter",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": null,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Nate’s Substack",
+                                        "id": 1373231,
+                                        "base_url": "https://natesnewsletter.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": 10000,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": 10000,
+                                    "subscriberTier": 1,
+                                    "leaderboard": {
+                                        "ranking": "paid",
+                                        "rank": 2,
+                                        "publicationName": "Nate’s Substack",
+                                        "label": "Technology",
+                                        "categoryId": "4",
+                                        "publicationId": 1373231
+                                    },
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 10000
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 10,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "mikkelfrimerrasmussen",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "unsubscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Mikkel Frimer-Rasmussen",
+                                "id": 3745536,
+                                "base_url": "https://mikkelfrimerrasmussen.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 2,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mikkelfrimerrasmussen",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Mikkel Frimer-Rasmussen",
+                "id": 3745536,
+                "base_url": "https://mikkelfrimerrasmussen.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 88456499,
+        "body": "Cool! Thanks for taking a look at it.\nEventually English will be an option, but we need more Danish content on the internet (subgoal 28 or something 😁). Perhaps your browser can translate into English?\nNext week is about more sources, clustering and perhaps more in-depth explanations by credible sources.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Cool! Thanks for taking a look at it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Eventually English will be an option, but we need more Danish content on the internet (subgoal 28 or something 😁). Perhaps your browser can translate into English?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Next week is about more sources, clustering and perhaps more in-depth explanations by credible sources."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 154863522,
+        "user_id": 258811212,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-01-25T00:13:38.249Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mikkel Frimer-Rasmussen",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4563dbfe-e0e8-494f-bb5d-5491e3a03234_1594x1594.jpeg",
+        "handle": "mikkelfrimerrasmussen",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mikkelfrimerrasmussen",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Mikkel Frimer-Rasmussen",
+                "id": 3745536,
+                "base_url": "https://mikkelfrimerrasmussen.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

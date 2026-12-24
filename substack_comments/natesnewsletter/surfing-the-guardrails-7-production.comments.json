@@ -1,0 +1,600 @@
+[
+    {
+        "id": 121367805,
+        "body": "Awesome article Nate. Sitting on a terrace in Barcelona getting some Ai intel ahead of the F1 race… ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Awesome article Nate. Sitting on a terrace in Barcelona getting some Ai intel ahead of the F1 race…"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164682010,
+        "user_id": 325186065,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-30T08:33:02.363Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "(Michael) Sean Young",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/86be659e-e6df-4f85-a203-a3828c38ce6d_683x683.jpeg",
+        "handle": "mseanyoung",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mseanyoung",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 122497844,
+        "body": "It's interesting what you write about giving examples about what not to do. Have you tested it out? I find when I am using negative examples with 4o and 4o-mini at least, the results are worse than if I use only positive examples. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It's interesting what you write about giving examples about what not to do. Have you tested it out? I find when I am using negative examples with 4o and 4o-mini at least, the results are worse than if I use only positive examples."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164682010,
+        "user_id": 306565570,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-03T14:03:59.053Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kaja Kvernbakken",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6ebcf2ae-64df-4c86-8b24-9755736e8e9c_826x827.jpeg",
+        "handle": "kajakvernbakken",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 122502808,
+                "body": "I have found mileage varies a lot by prompt structure. Where it gets put. What the header is. Whether there are positives. How you describe what to avoid in the example, etc ",
+                "body_json": {
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "type": "doc",
+                    "content": [
+                        {
+                            "content": [
+                                {
+                                    "text": "I have found mileage varies a lot by prompt structure. Where it gets put. What the header is. Whether there are positives. How you describe what to avoid in the example, etc ",
+                                    "type": "text"
+                                }
+                            ],
+                            "type": "paragraph"
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164682010,
+                "user_id": 119476445,
+                "ancestor_path": "122497844",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-06-03T14:21:58.257Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kajakvernbakken",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Hei kjære med Kaja Kvernbakken",
+                "id": 5035104,
+                "base_url": "https://kajakvernbakken.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 121372450,
+        "body": "Love this: Think in systems: Move from \"prompt as command\" to \"prompt as configuration\"",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Love this: Think in systems: Move from \"prompt as command\" to \"prompt as configuration\""
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164682010,
+        "user_id": 6917639,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-30T09:20:58.756Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Benji",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/732be899-b455-4fe4-b197-054519f2cbb6_144x144.png",
+        "handle": "bjbenji",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "bjbenji",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 121313951,
+        "body": "This is exactly the kind of breakdown I was looking for with an {ALLEGED} system prompt! Also a link to the offending article is great. Thank you Nate. It seems you’re becoming my AI fairy (my wish = your command)\n\nI’m now applying these principles in custom instructions and some creative ways to trigger certain rules in your wake words technique. \n\nFrom this analysis, what is the most important upgrade to your custom instruction approach?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is exactly the kind of breakdown I was looking for with an {ALLEGED} system prompt! Also a link to the offending article is great. Thank you Nate. It seems you’re becoming my AI fairy (my wish = your command)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’m now applying these principles in custom instructions and some creative ways to trigger certain rules in your wake words technique."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "From this analysis, what is the most important upgrade to your custom instruction approach?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164682010,
+        "user_id": 137829437,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-30T01:26:07.568Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mike Monday",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/cbc70d4b-20e0-47a9-bd5f-ae703f9a8c7e_1922x1922.png",
+        "handle": "mikemonday",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 121330607,
+                "body": "haha glad you enjoyed it! personally my top takeaway is around ambiguity handling. I'm flipping the switch hard into thinking \"can I make this a policy\" and that's been a really instructive questions when specifying with a prompt.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "haha glad you enjoyed it! personally my top takeaway is around ambiguity handling. I'm flipping the switch hard into thinking \"can I make this a policy\" and that's been a really instructive questions when specifying with a prompt."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164682010,
+                "user_id": 119476445,
+                "ancestor_path": "121313951",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-30T02:59:06.897Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mikemonday",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "The Monday Stack",
+                "id": 3843796,
+                "base_url": "https://mikemonday.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 121159535,
+        "body": "A cup of coffee and putting my geek hat on and geeking out in the morning! Thanskl Nate! ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A cup of coffee and putting my geek hat on and geeking out in the morning! Thanskl Nate!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164682010,
+        "user_id": 268687149,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-29T15:06:52.871Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 1,
+        "name": "Kathy  Utley",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/436a1c46-b5d5-4d85-bbe8-aebc4d3049b5_720x720.jpeg",
+        "handle": "kathy4u",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kathy4u",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The Utley Post ",
+                "id": 4437654,
+                "base_url": "https://kathy4u.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": null,
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

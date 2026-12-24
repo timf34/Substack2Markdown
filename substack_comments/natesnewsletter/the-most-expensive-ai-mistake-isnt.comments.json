@@ -1,0 +1,1197 @@
+[
+    {
+        "id": 225768213,
+        "body": "This framework resonated hard — I've been building exactly this loop for the last few days, and your framing of \"nos\" as the real skill crystallized something I couldn't articulate.\n\nWe're running a system called ISC (Ideal State Criteria) that captures rejections and refinements as structured criteria in real-time — not just \"this sucks\" but the specific constraint it violated and what the anti-criterion should be. Similar to your MCP capture, but the criteria feed downstream into two things:\n\n1. An overnight optimization loop (inspired by Karpathy's autoresearch pattern) that iterates against accumulated criteria — ~100 experiments per night, automatically. Your rejection today becomes tomorrow's optimization target.\n\n2. A local model (70B, Apple Silicon) that encodes preferences into actual model weights overnight via MEMIT + LoRA consolidation. Not context-stuffing — weight-level learning. The model literally gets better at knowing what you'll say no to.\n\nThe piece that connected for me: your point about rejection being a credence good — you can't fully evaluate AI output quality even after the fact. We're building trust infrastructure (Vouch — economic staking for AI agents) around the same insight. The \"taste bar\" you're describing is the human half of the verification problem. The economic incentive layer is the structural half.\n\nThe capture-to-improvement pipeline is the thing nobody's talking about and everybody needs.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This framework resonated hard — I've been building exactly this loop for the last few days, and your framing of \"nos\" as the real skill crystallized something I couldn't articulate."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We're running a system called ISC (Ideal State Criteria) that captures rejections and refinements as structured criteria in real-time — not just \"this sucks\" but the specific constraint it violated and what the anti-criterion should be. Similar to your MCP capture, but the criteria feed downstream into two things:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1. An overnight optimization loop (inspired by Karpathy's autoresearch pattern) that iterates against accumulated criteria — ~100 experiments per night, automatically. Your rejection today becomes tomorrow's optimization target."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2. A local model (70B, Apple Silicon) that encodes preferences into actual model weights overnight via MEMIT + LoRA consolidation. Not context-stuffing — weight-level learning. The model literally gets better at knowing what you'll say no to."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The piece that connected for me: your point about rejection being a credence good — you can't fully evaluate AI output quality even after the fact. We're building trust infrastructure (Vouch — economic staking for AI agents) around the same insight. The \"taste bar\" you're describing is the human half of the verification problem. The economic incentive layer is the structural half."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The capture-to-improvement pipeline is the thing nobody's talking about and everybody needs."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190322675,
+        "user_id": 475638439,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-10T15:01:43.289Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Alan_Carroll",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7ce1e7e5-b495-4a74-8fe7-7436f502c4dd_144x144.png",
+        "handle": "percivallabs",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 8
+        },
+        "reaction_count": 8,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "percivallabs",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Alan_Carroll",
+                "id": 8281506,
+                "base_url": "https://percivallabs.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 9,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 225757016,
+        "body": "\"... and nobody has built the infrastructure to fix it\"\n\nNot quite!\n\nIn the context of spec-driven development I have seen Claude Sonnet generate lame tests. I responded by pointing this out and succeeded (with sustained effort) to make it generate relevant tests. Then I asked: What prompt should I have used initially for you to get it first time right? It gave me the prompt that did. It's now part of my instructions on how it should generate tests.\n\nSee [Spec-Driven Development - Improving Generated Tests] (https://www.youtube.com/watch?v=hnmNEdsOCp0)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"... and nobody has built the infrastructure to fix it\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Not quite!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In the context of spec-driven development I have seen Claude Sonnet generate lame tests. I responded by pointing this out and succeeded (with sustained effort) to make it generate relevant tests. Then I asked: What prompt should I have used initially for you to get it first time right? It gave me the prompt that did. It's now part of my instructions on how it should generate tests."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "See [Spec-Driven Development - Improving Generated Tests] ("
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://www.youtube.com/watch?v=hnmNEdsOCp0",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.youtube.com/watch?v=hnmNEdsOCp0"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ")"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190322675,
+        "user_id": 19664848,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-10T14:39:05.648Z",
+        "edited_at": "2026-03-10T15:54:29.707Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Marc Schluper",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+        "handle": "marc97229",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "marc97229",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Marc Schluper",
+                "id": 7934609,
+                "base_url": "https://marc97229.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 5,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 225872121,
+        "body": "Do you automatically log your No data in your Open Brain?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Do you automatically log your No data in your Open Brain?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190322675,
+        "user_id": 402438395,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-10T18:29:33.499Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Fredster42",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/08e5ae76-2e6b-4c3b-825e-49a18b6be2b4_2048x2048.png",
+        "handle": "fredster42",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "fredster42",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 226015446,
+        "body": "Saying ‘no’ was always the most important job a PM had. Encoding that decision through error analysis and identity failure modes is critical for teams working with AI and building Evals. Nate’s highlighting of this is great and for those interested in this space I’d also recommend Hamel and Shreya’s work on this here: https://hamel.dev/blog/posts/evals-faq/?ck_subscriber_id=3951150869&utm_source=convertkit&utm_medium=email&utm_campaign=Flashcard%20#q-why-is-error-analysis-so-important-in-llm-evals-and-how-is-it-performed",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Saying ‘no’ was always the most important job a PM had. Encoding that decision through error analysis and identity failure modes is critical for teams working with AI and building Evals. Nate’s highlighting of this is great and for those interested in this space I’d also recommend Hamel and Shreya’s work on this here: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://hamel.dev/blog/posts/evals-faq/?ck_subscriber_id=3951150869&utm_source=convertkit&utm_medium=email&utm_campaign=Flashcard%20#q-why-is-error-analysis-so-important-in-llm-evals-and-how-is-it-performed",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://hamel.dev/blog/posts/evals-faq/?ck_subscriber_id=3951150869&utm_source=convertkit&utm_medium=email&utm_campaign=Flashcard%20#q-why-is-error-analysis-so-important-in-llm-evals-and-how-is-it-performed"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190322675,
+        "user_id": 289262622,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-11T00:05:02.110Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ben",
+        "photo_url": null,
+        "handle": "ben1868185",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ben1868185",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 225999764,
+        "body": "\"The constraint is more valuable than the output that triggered it, because the constraint is the only part of the process that compounds.\" ... that hits hard.\n\nI've been building a verification methodology for AI outputs – four sequential gates that catch alignment drift, smoothed tension, frame absorption, and editorial import. Your Recognition/Articulation/Encoding framework names something my methodology handles at the individual level but doesn't solve organizationally: what happens to the rejection after someone catches it.\n\nMy feedback loop section lands on \"you're building a library – not of answers, but of ways of asking.\" That's a personal library. Your piece asks the harder question: how does that library become institutional? How does the partner's rejection about proprietary insight become a filter that runs against every future deliverable without requiring her attention again?\n\nTwo things I'd push back on, or sharpen:\n\nYour Recognition dimension is about detecting that something is wrong. But there's a failure mode where nothing looks wrong — the AI silently replaced your frame. The output is internally coherent, the logic follows, and you absorbed a lens you didn't choose. That's harder to catch than a wrong claim, and it doesn't fit neatly into \"recognition.\" It requires a different kind of check.\n\nAnd the re-prompt decision matters more than your piece suggests. Clarity failures deserve iteration. Judgment failures deserve abandonment. Treating both the same is where most people waste time.\n\nThe seed corn section should keep everyone up at night. If we're cutting the pipeline that develops recognition, the verification frontier contracts — and we won't notice because the output keeps looking better.\n\nRelated: I built out the sequential verification methodology here → https://whybeforewhat.substack.com/p/the-four-gates-a-verification-methodology",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"The constraint is more valuable than the output that triggered it, because the constraint is the only part of the process that compounds.\" ... that hits hard."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've been building a verification methodology for AI outputs – four sequential gates that catch alignment drift, smoothed tension, frame absorption, and editorial import. Your Recognition/Articulation/Encoding framework names something my methodology handles at the individual level but doesn't solve organizationally: what happens to the rejection after someone catches it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My feedback loop section lands on \"you're building a library – not of answers, but of ways of asking.\" That's a personal library. Your piece asks the harder question: how does that library become institutional? How does the partner's rejection about proprietary insight become a filter that runs against every future deliverable without requiring her attention again?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Two things I'd push back on, or sharpen:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your Recognition dimension is about detecting that something is wrong. But there's a failure mode where nothing looks wrong — the AI silently replaced your frame. The output is internally coherent, the logic follows, and you absorbed a lens you didn't choose. That's harder to catch than a wrong claim, and it doesn't fit neatly into \"recognition.\" It requires a different kind of check."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And the re-prompt decision matters more than your piece suggests. Clarity failures deserve iteration. Judgment failures deserve abandonment. Treating both the same is where most people waste time."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The seed corn section should keep everyone up at night. If we're cutting the pipeline that develops recognition, the verification frontier contracts — and we won't notice because the output keeps looking better."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Related: I built out the sequential verification methodology here → "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://whybeforewhat.substack.com/p/the-four-gates-a-verification-methodology",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://whybeforewhat.substack.com/p/the-four-gates-a-verification-methodology"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190322675,
+        "user_id": 148040702,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-10T23:21:03.459Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jan Szczepanski",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3a2dadfe-8762-4be7-9648-0e3f74d4d6ad_1024x1024.jpeg",
+        "handle": "janszczepanski",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "janszczepanski",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Why Before What - AI Strategy",
+                "id": 7997703,
+                "base_url": "https://whybeforewhat.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 226284493,
+        "body": "Every video you create puts into words what I have been thinking about for months.  The uneasy feeling of how AI is being used, the excitement of a problem solved is just more context that forms another problem to uncover and ultimately solve.  \n\nThis particular “encode your taste” idea is exactly what is needed in the work place.  Imagine a system that objectively looks at the output of your work highlighting the good and bad of the work in the eyes (taste) of your manager.  Scale that to that manger’s manager.  The criteria of good and bad evolving every day to match the business context derived from the goals set by the leadership.  Even those leadership goals can be sniff tested. \n\nIn real life, this type of human management where brutal honesty is needed is, in my opinion, non-existent. Even suggesting this type of system would likely be rejected by most.  \n\nMy takeaway.. just like AI is getting better by adopting human organizational structures, we humans need to get comfortable with being told that your work sucks and you need to redo it.  It might be easier to handle if it came from a machine instead of your manager.. that works both ways because in my experience, managers rarely express objectively their thoughts. \n\nNate, this work is “excellent”! ",
+        "body_json": {
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Every video you create puts into words what I have been thinking about for months.  The uneasy feeling of how AI is being used, the excitement of a problem solved is just more context that forms another problem to uncover and ultimately solve.  "
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "This particular “encode your taste” idea is exactly what is needed in the work place.  Imagine a system that objectively looks at the output of your work highlighting the good and bad of the work in the eyes (taste) of your manager.  Scale that to that manger’s manager.  The criteria of good and bad evolving every day to match the business context derived from the goals set by the leadership.  Even those leadership goals can be sniff tested. ",
+                            "type": "text"
+                        }
+                    ]
+                },
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In real life, this type of human management where brutal honesty is needed is, in my opinion, non-existent. Even suggesting this type of system would likely be rejected by most.  "
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "My takeaway.. just like AI is getting better by adopting human organizational structures, we humans need to get comfortable with being told that your work sucks and you need to redo it.  It might be easier to handle if it came from a machine instead of your manager.. that works both ways because in my experience, managers rarely express objectively their thoughts. ",
+                            "type": "text"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate, this work is “excellent”! "
+                        }
+                    ]
+                }
+            ],
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 190322675,
+        "user_id": 450082326,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-11T15:33:05.220Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ben Lavigne",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1def92e2-b564-424a-b637-30e9a0ecac11_144x144.png",
+        "handle": "benlavigne",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "benlavigne",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 226144819,
+        "body": "Really interesting stuff @Nate... I've been neck deep in AI dev for the past 2 months (after 20 years as a full-stack developer). The possibilities are endless.\n\nAfter watching this video this morning I decided to see what I could hack together as a prototype MCP for exactly this.... I call it \"Whetstone\".\n\nA whetstone is a flat stone used to sharpen blades. The blade does the cutting, but without the stone it dulls. The sharpener's skill is knowing the right angle and pressure — judgment that can't be automated, only practiced.\n\nWhetstone MCP applies this metaphor to AI-assisted development. The AI is the blade. Your judgment is the stone. Every time you reject AI output and explain why, you're sharpening the edge. Whetstone captures those moments and turns them into durable, queryable constraints — so the blade stays sharp across conversations, projects, and teams.\n\nI've published it to npmjs here: https://www.npmjs.com/package/@frontier-collective/whetstone-mcp\n\nMore than happy for people to fork and PR... Hasn't been tested extensively yet but I've started using it for a very large project I'm working on.\n\nThanks again for your posts. I have learnt a lot from them :)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Really interesting stuff @Nate... I've been neck deep in AI dev for the past 2 months (after 20 years as a full-stack developer). The possibilities are endless."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "After watching this video this morning I decided to see what I could hack together as a prototype MCP for exactly this.... I call it \"Whetstone\"."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A whetstone is a flat stone used to sharpen blades. The blade does the cutting, but without the stone it dulls. The sharpener's skill is knowing the right angle and pressure — judgment that can't be automated, only practiced."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Whetstone MCP applies this metaphor to AI-assisted development. The AI is the blade. Your judgment is the stone. Every time you reject AI output and explain why, you're sharpening the edge. Whetstone captures those moments and turns them into durable, queryable constraints — so the blade stays sharp across conversations, projects, and teams."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've published it to npmjs here: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://www.npmjs.com/package/@frontier-collective/whetstone-mcp",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.npmjs.com/package/@frontier-collective/whetstone-mcp"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "More than happy for people to fork and PR... Hasn't been tested extensively yet but I've started using it for a very large project I'm working on."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks again for your posts. I have learnt a lot from them :)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190322675,
+        "user_id": 193608716,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-11T08:52:16.931Z",
+        "edited_at": "2026-03-11T08:53:35.974Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "SatsAndSovereignty",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9a152ee7-70f4-4523-9edd-6365f031ed40_1024x1024.png",
+        "handle": "satsandsovereignty",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "satsandsovereignty",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "SatsAndSovereignty",
+                "id": 6801609,
+                "base_url": "https://satsandsovereignty.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 226052446,
+        "body": "Nice! I just ran the initial prompts from the Companion Prompt Kit thru Claude (Pro) - my daily AI drive and got some really good stuff back. I just wish I could persuade my sales manager to use AI a lot more so i can get a much clearer sense of his taste. :-)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nice! I just ran the initial prompts from the Companion Prompt Kit thru Claude (Pro) - my daily AI drive and got some really good stuff back. I just wish I could persuade my sales manager to use AI a lot more so i can get a much clearer sense of his taste. :-)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190322675,
+        "user_id": 12715683,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-11T01:51:08.028Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tomcats rule!",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5838f4e0-6335-47f5-97cd-1c6426bd0112_500x500.jpeg",
+        "handle": "321fightson",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "321fightson",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Tomcats rule!",
+                "id": 6842432,
+                "base_url": "https://321fightson.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 225926010,
+        "body": "Reminds me a lot of some older ideas like \"Closed Loop\" and \"Lessons Learnt\" :)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Reminds me a lot of some older ideas like \"Closed Loop\" and \"Lessons Learnt\" :)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190322675,
+        "user_id": 39698506,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-10T20:26:58.756Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Boyard Engels",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b987533c-5980-4b20-ac5b-4b73376de984_96x96.jpeg",
+        "handle": "boyarde",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "boyarde",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 225775493,
+        "body": "Been working this via essentially performance evals. And since we keep everything in a graph it travels with agents and is auto injected back into prompts as things not to do in future. We are also experimenting with modeling it all after a table top RPG so we can use boid inspired attractions to form parties and guilds for agent teams. Throw in some proper context management and a model registry to avoid the one size fits all problem and it works pretty well so far.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Been working this via essentially performance evals. And since we keep everything in a graph it travels with agents and is auto injected back into prompts as things not to do in future. We are also experimenting with modeling it all after a table top RPG so we can use boid inspired attractions to form parties and guilds for agent teams. Throw in some proper context management and a model registry to avoid the one size fits all problem and it works pretty well so far."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190322675,
+        "user_id": 170141261,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-10T15:16:42.395Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Coby Leuschke",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fcc7a73a-abec-4f8c-bea2-4dac593cf3eb_144x144.png",
+        "handle": "spd13",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "spd13",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

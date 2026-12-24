@@ -1,0 +1,1439 @@
+[
+    {
+        "id": 236769926,
+        "body": "Claude is training us in how to train it on training us.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Claude is training us in how to train it on training us."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192633786,
+        "user_id": 1782688,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-01T19:55:19.415Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Michael",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9c0a4be8-9504-441f-8f55-7ba79e9b9ff9_160x160.jpeg",
+        "handle": "clarkmakes",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "clarkmakes",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Modern Midlifers",
+                "id": 2650402,
+                "base_url": "https://modernmidlifers.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 246719669,
+        "body": "This really sharpened my thinking — especially as someone running Open Brain on a paid Supabase tier for a small business.\n\nWhen I mapped your four audit points onto a memory system like OB1, the distinction that emerged is: the bitter lesson should simplify orchestration, not ontology.\n\nI can absolutely see prompt scaffolding, rigid templates, and over-scripted retrieval logic getting thinner as models improve. But memory systems are different from one-shot agent workflows because bad captures compound over time. A sloppy prompt gives you one bad output; a sloppy memory contract degrades every future retrieval.\n\nSo the version I’m taking away is: keep a few hard invariants (atomic entries, self-contained context, no secrets), and relax the soft ritual around them as models improve.\n\nThe feature question I’d most want your take on is metadata versioning in the Edge Function: storing the raw note alongside extracted fields, extractor model/version, and extraction timestamp. That way, when a Mythos-class model arrives, users can reprocess their corpus and compare before/after retrieval quality instead of just hoping new captures are better.\n\nWould love to hear whether that’s on your radar.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This really sharpened my thinking — especially as someone running Open Brain on a paid Supabase tier for a small business."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When I mapped your four audit points onto a memory system like OB1, the distinction that emerged is: the bitter lesson should simplify orchestration, not ontology."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I can absolutely see prompt scaffolding, rigid templates, and over-scripted retrieval logic getting thinner as models improve. But memory systems are different from one-shot agent workflows because bad captures compound over time. A sloppy prompt gives you one bad output; a sloppy memory contract degrades every future retrieval."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So the version I’m taking away is: keep a few hard invariants (atomic entries, self-contained context, no secrets), and relax the soft ritual around them as models improve."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The feature question I’d most want your take on is metadata versioning in the Edge Function: storing the raw note alongside extracted fields, extractor model/version, and extraction timestamp. That way, when a Mythos-class model arrives, users can reprocess their corpus and compare before/after retrieval quality instead of just hoping new captures are better."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Would love to hear whether that’s on your radar."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192633786,
+        "user_id": 46310073,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-21T06:58:00.184Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Charles Phillips",
+        "photo_url": null,
+        "handle": "charlesphillips840540",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "charlesphillips840540",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 239181268,
+        "body": "Really enjoyed listening to this episode, Nate. I ended up building a Goldilocks prompt a while back that you inspired in an episode about being certain that our prompting was not wasteful. So the message felt familiar. Mythos is coming.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Really enjoyed listening to this episode, Nate. I ended up building a Goldilocks prompt a while back that you inspired in an episode about being certain that our prompting was not wasteful. So the message felt familiar. Mythos is coming."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192633786,
+        "user_id": 144889389,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-06T18:17:19.832Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Cam",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/82756f35-cfba-471c-ab40-b3f08e6af118_1783x1783.png",
+        "handle": "cam1404560",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cam1404560",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 237666031,
+        "body": "This one hit close to home. I've been building a sovereign AI system on consumer hardware for 11 months — 8 nodes, council-based governance, thermal memory, autonomous task execution. When I went through your 12 primitives, I realized we'd arrived at the same patterns independently, just from operational pressure.\n\nTool registry — we have a skill inventory with RL-based selection per task. Permission system — constitutional constraints ratified through a governance council, scoped sudo via FreeIPA across nodes. Session persistence — 96,000+ temperature-scored memories that survive everything. Workflow state — separate task queue with checkpoint/rollback, distinct from conversation. Token budgets — multi-model consultation ring, right-sized GPU allocation. Verification — an adversarial specialist whose only job is to find what the other six missed.\n\nWe didn't know these were the 12 primitives. We just kept solving the problems that showed up in production and the plumbing emerged. Your framework gives names to what we built by feel.\n\nThe \"80% plumbing\" line is the one I'd put on a wall. That's the whole lesson.\n\nYour point about velocity vs discipline also landed — we just implemented change cooldowns this week (12-hour minor, 24-hour major) after stacking too many changes in one day and realizing we couldn't trace bugs through the change surface. Same instinct Anthropic is learning the hard way.\n\nganuda.us/api/health if you want to see the plumbing breathe.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This one hit close to home. I've been building a sovereign AI system on consumer hardware for 11 months — 8 nodes, council-based governance, thermal memory, autonomous task execution. When I went through your 12 primitives, I realized we'd arrived at the same patterns independently, just from operational pressure."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Tool registry — we have a skill inventory with RL-based selection per task. Permission system — constitutional constraints ratified through a governance council, scoped sudo via FreeIPA across nodes. Session persistence — 96,000+ temperature-scored memories that survive everything. Workflow state — separate task queue with checkpoint/rollback, distinct from conversation. Token budgets — multi-model consultation ring, right-sized GPU allocation. Verification — an adversarial specialist whose only job is to find what the other six missed."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We didn't know these were the 12 primitives. We just kept solving the problems that showed up in production and the plumbing emerged. Your framework gives names to what we built by feel."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The \"80% plumbing\" line is the one I'd put on a wall. That's the whole lesson."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your point about velocity vs discipline also landed — we just implemented change cooldowns this week (12-hour minor, 24-hour major) after stacking too many changes in one day and realizing we couldn't trace bugs through the change surface. Same instinct Anthropic is learning the hard way."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "ganuda.us/api/health",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://ganuda.us/api/health"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " if you want to see the plumbing breathe."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192633786,
+        "user_id": 396174216,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-03T15:02:48.083Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Darrell Reading",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!lzqy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0596783e-b46c-4864-a5e8-edd8f3450e3a_1024x1024.png",
+        "handle": "derpatodiablo",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "derpatodiablo",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Darrell Reading",
+                "id": 8354801,
+                "base_url": "https://derpatodiablo.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 236907622,
+        "body": "Apparently….April Fools!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Apparently….April Fools!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192633786,
+        "user_id": 4939201,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-02T01:26:41.743Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Will Macdonald",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4ab22fb9-640b-43db-a7b9-12ea9f985e7c_3024x3024.png",
+        "handle": "wkmacdonald",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "wkmacdonald",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Will Macdonald",
+                "id": 7162026,
+                "base_url": "https://wkmacdonald.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 236776028,
+        "body": "The simplification argument is spot on. Most of what we've bolted onto these models is compensating for limitations that are shrinking fast. Strip the procedural scaffolding, specify outcomes, get out of the way. Agreed.\n\nBut there's an assumption underneath this worth stress-testing: that a smarter model filling its own context window is a net win. We've been benchmarking exactly this with MemoryCrux. When you context-stuff a strong model past 2M tokens, it doesn't just plateau. It actively degrades. Sonnet dropped from 44% to 28% on coverage tasks when we packed the window versus giving it structured retrieval tools that let it pull what it needed. The tool-armed runs held at 96-100% across the same tasks.\n\nThe bitter lesson points one way for scaffolding. It points the opposite way for memory architecture. Bigger window, smarter model, more trust in self-directed retrieval... and the model confidently synthesises from the wrong evidence because everything looks relevant at that scale. The failure mode isn't \"the model can't find it.\" It's \"the model found something, it looked right, and nobody can prove otherwise.\"\n\nThat's the gap in the Mythos-ready checklist. Simplify the process, absolutely. But strip the checkpoints without replacing them with something independently verifiable → you're building systems that are faster, more capable, and harder to defend when an auditor asks what evidence the model actually relied on. The process we're deleting was also the paper trail.\n\nThe art of prompting might be about what you leave out. The art of building trustworthy systems is knowing what you can't.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The simplification argument is spot on. Most of what we've bolted onto these models is compensating for limitations that are shrinking fast. Strip the procedural scaffolding, specify outcomes, get out of the way. Agreed."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "But there's an assumption underneath this worth stress-testing: that a smarter model filling its own context window is a net win. We've been benchmarking exactly this with MemoryCrux. When you context-stuff a strong model past 2M tokens, it doesn't just plateau. It actively degrades. Sonnet dropped from 44% to 28% on coverage tasks when we packed the window versus giving it structured retrieval tools that let it pull what it needed. The tool-armed runs held at 96-100% across the same tasks."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The bitter lesson points one way for scaffolding. It points the opposite way for memory architecture. Bigger window, smarter model, more trust in self-directed retrieval... and the model confidently synthesises from the wrong evidence because everything looks relevant at that scale. The failure mode isn't \"the model can't find it.\" It's \"the model found something, it looked right, and nobody can prove otherwise.\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That's the gap in the Mythos-ready checklist. Simplify the process, absolutely. But strip the checkpoints without replacing them with something independently verifiable → you're building systems that are faster, more capable, and harder to defend when an auditor asks what evidence the model actually relied on. The process we're deleting was also the paper trail."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The art of prompting might be about what you leave out. The art of building trustworthy systems is knowing what you can't."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192633786,
+        "user_id": 484170146,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-01T20:08:03.295Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Myles Bryning",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1bd56f0b-ec47-45c1-b6fe-fc89dba5f616_468x468.jpeg",
+        "handle": "mylesbryning",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mylesbryning",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "CueCrux",
+                "id": 8435579,
+                "base_url": "https://mylesbryning.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 236769216,
+        "body": "Said it once, if I've said it a quatrillion times: pattern pre-cognition beats pattern recognition. But afterwards. Or before then. Dammit. Nevermind.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Said it once, if I've said it a quatrillion times: pattern pre-cognition beats pattern recognition. But afterwards. Or before then. Dammit. Nevermind."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192633786,
+        "user_id": 1782688,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-01T19:53:53.109Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Michael",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9c0a4be8-9504-441f-8f55-7ba79e9b9ff9_160x160.jpeg",
+        "handle": "clarkmakes",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "clarkmakes",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Modern Midlifers",
+                "id": 2650402,
+                "base_url": "https://modernmidlifers.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 236725139,
+        "body": "IM TIRED OF THIS GRANDPA",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "IM TIRED OF THIS GRANDPA"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192633786,
+        "user_id": 36319948,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-01T18:24:30.900Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Charles",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5028f9fc-b0aa-4739-ac06-a0e5b40b1d89_1184x1184.jpeg",
+        "handle": "istheway2",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "istheway2",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Charles",
+                "id": 5505385,
+                "base_url": "https://istheway2.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 236687192,
+        "body": "Have you looked in to Jgravelle’s JCodeMunch and JDocMunch?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Have you looked in to Jgravelle’s JCodeMunch and JDocMunch?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192633786,
+        "user_id": 469021915,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-01T17:11:22.433Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Vit",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a82aaffb-6bed-486e-a59f-f5f58125faa3_1200x1200.png",
+        "handle": "vit1541598",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "vit1541598",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 236660038,
+        "body": "Do you have any insight on how can we use the leaked Claude-code?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Do you have any insight on how can we use the leaked Claude-code?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192633786,
+        "user_id": 429725992,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-01T16:21:11.976Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Renata Baldissara-Kunnela",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c556a0fe-4cd1-44df-b1cf-7f017e621ccd_607x607.jpeg",
+        "handle": "renatabaldissarakunnela",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "renatabaldissarakunnela",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Renata Baldissara-Kunnela",
+                "id": 9370703,
+                "base_url": "https://renatabaldissarakunnela.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 236611896,
+        "body": "Totally agree with it, since two months I’m only trying to understand the potential of the tools that comes every week and test them with the most minimslistic approach, use them enough to understand where we are going and be ready to appropriate the next when it comes out. Build just enough to keep testing but aware that anything is obsolete by design at the moment, and wait for this to stop, and I guess it will, when the human part will become again critical. And just this is already a job that take me nearly 15 hours of focused coding every day….. and I’m behind.. still",
+        "body_json": {
+            "content": [
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Totally agree with it, since two months I’m only trying to understand the potential of the tools that comes every week and test them with the most minimslistic approach, use them enough to understand where we are going and be ready to appropriate the next when it comes out. Build just enough to keep testing but aware that anything is obsolete by design at the moment, and wait for this to stop, and I guess it will, when the human part will become again critical. And just this is already a job that take me nearly 15 hours of focused coding every day….. and I’m behind.. still"
+                        }
+                    ],
+                    "type": "paragraph"
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "type": "doc"
+        },
+        "publication_id": 1373231,
+        "post_id": 192633786,
+        "user_id": 440033577,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-01T14:53:18.933Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "mikael thomas",
+        "photo_url": null,
+        "handle": "aegeanenvisions",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "aegeanenvisions",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 236597775,
+        "body": "We will see right now I see this as something they have no planned release only to a closed small group due to cost.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We will see right now I see this as something they have no planned release only to a closed small group due to cost."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192633786,
+        "user_id": 296102365,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-01T14:27:45.553Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Derrick",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a39844e3-678a-4ef8-bb45-a28e803ce3a3_144x144.png",
+        "handle": "derrick154382",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "derrick154382",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "The Experienced Guide",
+                "id": 7743203,
+                "base_url": "https://derrickweil.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 236577989,
+        "body": "Letting go is ok as long as intent is well understand at ground zero",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Letting go is ok as long as intent is well understand at ground zero"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192633786,
+        "user_id": 33115124,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-01T13:50:07.655Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Victor Cuevas",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7bbb2431-fa7a-4e4e-9ec5-11993e814d90_200x200.jpeg",
+        "handle": "theknowledgejar",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "theknowledgejar",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

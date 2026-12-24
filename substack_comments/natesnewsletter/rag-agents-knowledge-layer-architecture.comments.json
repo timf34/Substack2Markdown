@@ -1,0 +1,591 @@
+[
+    {
+        "id": 258422131,
+        "body": "Working with A.I. I arrive at the same conclusion over and over again.\n\nThe bots are not limited. If they appear to be limited it is because we humans withhold information or give them sloppy input.\n\nRAG can work perfectly using vector databases if only we humans could curate the data we vectorize. It's \"garbage in, garbage out\" again. I have implemented semantic search on technical papers. I got more reliable results when I first curated the data: Instead of chunking the technical paper I asked A.I. to extract key takeaways, and then I vectorized those. These vectors became coherent pieces of knowledge. Using these instead of paragraphs made dense, poorly written technical papers more accessible.\n\nTo illustrate this differently, if someone wants to know whether they should wear a helmet on a motor cycle it is highly inefficient and unreliable to find pieces of text related to helmets and motor cycles (and accidents?), stitch them together, and then ask a bot for advice. It is far better to create a curated, coherent version of the available knowledge (in this case, a law) and make this easily accessible.\n\nWe humans prefer to read technical papers rather than the raw data that led to the paper. So rather than giving bots (when asked for advice) access to messy sources of information (like Slack) and keep our fingers crossed that they can make the best of this incoherent input, we need to curate the data first. I get good results with spec-driven development writing software because in coding we already are trained to curate vague user requirements and feed A.I. refined information in the form of user stories with SMART acceptance criteria.\n\nhttps://www.youtube.com/watch?v=Nap37uJI5B0",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Working with A.I. I arrive at the same conclusion over and over again."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The bots are not limited. If they appear to be limited it is because we humans withhold information or give them sloppy input."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "RAG can work perfectly using vector databases if only we humans could curate the data we vectorize. It's \"garbage in, garbage out\" again. I have implemented semantic search on technical papers. I got more reliable results when I first curated the data: Instead of chunking the technical paper I asked A.I. to extract key takeaways, and then I vectorized those. These vectors became coherent pieces of knowledge. Using these instead of paragraphs made dense, poorly written technical papers more accessible."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "To illustrate this differently, if someone wants to know whether they should wear a helmet on a motor cycle it is highly inefficient and unreliable to find pieces of text related to helmets and motor cycles (and accidents?), stitch them together, and then ask a bot for advice. It is far better to create a curated, coherent version of the available knowledge (in this case, a law) and make this easily accessible."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We humans prefer to read technical papers rather than the raw data that led to the paper. So rather than giving bots (when asked for advice) access to messy sources of information (like Slack) and keep our fingers crossed that they can make the best of this incoherent input, we need to curate the data first. I get good results with spec-driven development writing software because in coding we already are trained to curate vague user requirements and feed A.I. refined information in the form of user stories with SMART acceptance criteria."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://www.youtube.com/watch?v=Nap37uJI5B0",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.youtube.com/watch?v=Nap37uJI5B0"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 197424499,
+        "user_id": 19664848,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-13T15:42:10.463Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Marc Schluper",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+        "handle": "marc97229",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 258448375,
+                "body": "Let's face it.\n\nThe bots are not coming. They are already here.\n\nThe bots are not going to outperform us. They already do.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Let's face it."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The bots are not coming. They are already here."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The bots are not going to outperform us. They already do."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 197424499,
+                "user_id": 19664848,
+                "ancestor_path": "258422131",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-05-13T16:28:30.634Z",
+                "edited_at": "2026-05-13T16:28:56.839Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Marc Schluper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+                "handle": "marc97229",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "marc97229",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Marc Schluper",
+                        "id": 7934609,
+                        "base_url": "https://marc97229.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "marc97229",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Marc Schluper",
+                "id": 7934609,
+                "base_url": "https://marc97229.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 258653708,
+        "body": "Hey I just found you yesterday and spent the day researching and building an Open Brain on supabase. Then I saw this today, and I'm wondering how they interface. Obviously I asked Claude and I'm learning as I go, but wondering your thoughts on the compatibility of everything you're building with Open Brain and this extra set of layers? Any specific tips/smoketests/things to look out for?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hey I just found you yesterday and spent the day researching and building an Open Brain on supabase. Then I saw this today, and I'm wondering how they interface. Obviously I asked Claude and I'm learning as I go, but wondering your thoughts on the compatibility of everything you're building with Open Brain and this extra set of layers? Any specific tips/smoketests/things to look out for?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 197424499,
+        "user_id": 4953701,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-13T23:35:26.666Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dr. Greg Bottaro",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5561b489-f592-46f3-910c-24f2827838ab_720x720.jpeg",
+        "handle": "drgreg",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "drgreg",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Process Notes",
+                "id": 7749638,
+                "base_url": "https://catholicpsych.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 259053757,
+        "body": "Actually sap does have a chatbot Joule",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Actually sap does have a chatbot Joule"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 197424499,
+        "user_id": 33115124,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-14T17:49:43.327Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Victor Cuevas",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7bbb2431-fa7a-4e4e-9ec5-11993e814d90_200x200.jpeg",
+        "handle": "theknowledgejar",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "theknowledgejar",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 258374001,
+        "body": "If you’re interested in seeing an actual business wired up the most I’ve seen executing almost exactly what your past 3 substacks have been building around.\n\nI’m going to tune it up with all the prompts and info you shared first, but I’d love for you to tell me if it’s decent. Crap. Or just go explore.\n\nIt’s running live in a marine construction business and a gtm launch for the agentic workflows that I’ll be deploying for other service based businesses with custom onboarding but with the core prebuilt infrastructure that’s working and has been working with real results and full KPI tracking for a couple weeks now…4 employees, 8 agents and bunch more. Would love to DM you infrastructure docs. @Nate",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If you’re interested in seeing an actual business wired up the most I’ve seen executing almost exactly what your past 3 substacks have been building around."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’m going to tune it up with all the prompts and info you shared first, but I’d love for you to tell me if it’s decent. Crap. Or just go explore."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It’s running live in a marine construction business and a gtm launch for the agentic workflows that I’ll be deploying for other service based businesses with custom onboarding but with the core prebuilt infrastructure that’s working and has been working with real results and full KPI tracking for a couple weeks now…4 employees, 8 agents and bunch more. Would love to DM you infrastructure docs. "
+                        },
+                        {
+                            "type": "substack_mention",
+                            "attrs": {
+                                "label": "Nate",
+                                "mentionType": "user",
+                                "id": 119476445
+                            }
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 197424499,
+        "user_id": 349494417,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-13T14:16:24.995Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Nate Menkin",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9135432b-980c-45f7-aab4-fc6efeb5393a_144x144.png",
+        "handle": "atxlakescapes",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "atxlakescapes",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Building InsightEngine",
+                "id": 7900009,
+                "base_url": "https://natemenkin.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

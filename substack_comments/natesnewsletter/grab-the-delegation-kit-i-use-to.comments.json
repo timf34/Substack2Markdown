@@ -1,0 +1,1242 @@
+[
+    {
+        "id": 194301526,
+        "body": "I love your daily posts. After reading this one, I thought you might enjoy the work I've done towards solving this problem. It's still not for the faint at heart, but uses claude code in your IDE.  I created a bootstrapper to make it easy to setup and shared publicly.  It is a conversational task management and journaling system for Claude Code. Talk naturally about your day, and Claude organizes everything into tasks and journal entries. The best use case is, right before a meeting, I can say \"tell me what I've done this week\" or \"tell me where I left off on this project, and what's left to be done\".  I highly recommend using Wispr Flow with this. Also works great with \"Add this to my reading list\".\n\n\nYou can check it out here.  https://github.com/JDWorkdog/daily-grind-bootstrapper. This was part of a larger \"second brain\" claude code project I've been evolving, but I split them into two for sharing.  Here's the second half if interested.  https://github.com/JDWorkdog/ai-craftsman that I intend to grow out with various prompts (many that I've learned from you).",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I love your daily posts. After reading this one, I thought you might enjoy the work I've done towards solving this problem. It's still not for the faint at heart, but uses claude code in your IDE. I created a bootstrapper to make it easy to setup and shared publicly. It is a conversational task management and journaling system for Claude Code. Talk naturally about your day, and Claude organizes everything into tasks and journal entries. The best use case is, right before a meeting, I can say \"tell me what I've done this week\" or \"tell me where I left off on this project, and what's left to be done\". I highly recommend using Wispr Flow with this. Also works great with \"Add this to my reading list\"."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You can check it out here. "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.com/JDWorkdog/daily-grind-bootstrapper",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/JDWorkdog/daily-grind-bootstrapper"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ". This was part of a larger \"second brain\" claude code project I've been evolving, but I split them into two for sharing. Here's the second half if interested. "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.com/JDWorkdog/ai-craftsman",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/JDWorkdog/ai-craftsman"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " that I intend to grow out with various prompts (many that I've learned from you)."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182658516,
+        "user_id": 139696281,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-02T15:20:44.114Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Workdog",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/e40deb80-9769-4b33-bc23-78a257a70c88_1750x1570.png",
+        "handle": "workdog2",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "workdog2",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Workdog’s Substack",
+                "id": 5443766,
+                "base_url": "https://jworkdog.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 193164895,
+        "body": "The day they solve that “Memory” feature, everything will align like dominos. For the moment with AI, UX feels like Memento (movie) and I feel tired to repeat myself with AI when I can’t retrieve some key context from last year or months. It requires some time to configure some source of truth with a knowledge base. \n\nAnd by the way Notion is releasing soon the AI agents where we could delegate tasks like emails replies or generating images. But they will introduce credits for preventing heavy users, before their compute goes banana 🍌 ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The day they solve that “Memory” feature, everything will align like dominos. For the moment with AI, UX feels like Memento (movie) and I feel tired to repeat myself with AI when I can’t retrieve some key context from last year or months. It requires some time to configure some source of truth with a knowledge base."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And by the way Notion is releasing soon the AI agents where we could delegate tasks like emails replies or generating images. But they will introduce credits for preventing heavy users, before their compute goes banana 🍌"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182658516,
+        "user_id": 285389951,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-30T14:21:39.914Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "El Capitano",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+        "handle": "elcapitano0o",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "elcapitano0o",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Otman Mechbal (El Capitano)",
+                "id": 5057424,
+                "base_url": "https://elcapitano0o.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 193764953,
+        "body": "I've been building my own version of this infrastructure for the past couple years, as personal cognitive scaffolding.\n\nThe part about \"coping mechanisms don't transfer\" is the key insight most people miss. As someone with ADHD, I've spent decades developing elaborate mental workarounds that only work because I'm the one executing them. The moment I try to hand off intentions to anyone (human or AI), those implicit decisions become failure points.\n\nWhere I'd push back slightly: I think memory scaffolding needs to go deeper than CLAUDE.md files. The specification skill you're describing assumes you can articulate your preferences, energy patterns, and decision frameworks on demand. But for neurodivergent folks especially, those patterns often aren't consciously accessible.  They have to be observed over time.\n\nI've ended up building automated data capture (health metrics, communications, voice memos) that feeds into structured databases rather than markdown files. The AI knows what I actually do, not just what I told it about myself. That longitudinal behavioral data is what makes the specification overhead drop to near-zero for me.\n\nYour delegation math is right, but there's a third variable: how much context does the system already have? With enough passive capture, you're not specifying from scratch each time, you're just pointing at the relevant slice.\n\nCurious if you've experimented with physiological integration (Whoop/Oura) for energy-aware recommendations. That's been the unlock that made the \"what should I work on\" question actually answerable for me.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've been building my own version of this infrastructure for the past couple years, as personal cognitive scaffolding."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The part about \"coping mechanisms don't transfer\" is the key insight most people miss. As someone with ADHD, I've spent decades developing elaborate mental workarounds that only work because I'm the one executing them. The moment I try to hand off intentions to anyone (human or AI), those implicit decisions become failure points."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Where I'd push back slightly: I think memory scaffolding needs to go deeper than "
+                        },
+                        {
+                            "type": "text",
+                            "text": "CLAUDE.md",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://claude.md"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " files. The specification skill you're describing assumes you can articulate your preferences, energy patterns, and decision frameworks on demand. But for neurodivergent folks especially, those patterns often aren't consciously accessible. They have to be observed over time."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've ended up building automated data capture (health metrics, communications, voice memos) that feeds into structured databases rather than markdown files. The AI knows what I actually do, not just what I told it about myself. That longitudinal behavioral data is what makes the specification overhead drop to near-zero for me."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your delegation math is right, but there's a third variable: how much context does the system already have? With enough passive capture, you're not specifying from scratch each time, you're just pointing at the relevant slice."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Curious if you've experimented with physiological integration (Whoop/Oura) for energy-aware recommendations. That's been the unlock that made the \"what should I work on\" question actually answerable for me."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182658516,
+        "user_id": 38372443,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-01T00:56:59.712Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jon Mick",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9aff869f-13d4-4935-8102-b2a76ec23b22_800x800.jpeg",
+        "handle": "jonmick",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jonmick",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "AI Gave Me Autism",
+                "id": 3486736,
+                "base_url": "https://www.aigavemeautism.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 193204920,
+        "body": "I've been building something in Claude Code that somewhat aligns with this but in the context of my research work. One unlock for me last month was to, in Claude Code, move a lot of context out into separate markdown files and reference them only in the CLAUDE.md file to look at when needed. I can then include more specific context that only gets pulled in as needed. I am thinking they might become skills instead of just files in my next iteration. \n\nRecently I also found the following relevant folks to this topic:\n\nOn the How I AI podcast this weekend (haven't finished the podcast yet but it's a similar idea): https://youtu.be/BTcG59ZR9sg?si=178DUjEXucjeLb95\n\nAnd the Personal AI Infrastructure from Daniel Miessler: https://danielmiessler.com/blog/personal-ai-infrastructure\n\nPAI  is open source with a Git repo. Definitely a heavier lift (that I haven't done, but have been reviewing to understand his thinking) and some interesting thinking about how to set up something. Looks like he is packaging up a lot into components that can be dropped into personal setups easier than the current design, which is interesting.\nHope people find these interesting / useful links to this discussion.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've been building something in Claude Code that somewhat aligns with this but in the context of my research work. One unlock for me last month was to, in Claude Code, move a lot of context out into separate markdown files and reference them only in the "
+                        },
+                        {
+                            "type": "text",
+                            "text": "CLAUDE.md",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://claude.md"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " file to look at when needed. I can then include more specific context that only gets pulled in as needed. I am thinking they might become skills instead of just files in my next iteration."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Recently I also found the following relevant folks to this topic:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "On the How I AI podcast this weekend (haven't finished the podcast yet but it's a similar idea): "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://youtu.be/BTcG59ZR9sg?si=178DUjEXucjeLb95",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://youtu.be/BTcG59ZR9sg?si=178DUjEXucjeLb95"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And the Personal AI Infrastructure from Daniel Miessler: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://danielmiessler.com/blog/personal-ai-infrastructure",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://danielmiessler.com/blog/personal-ai-infrastructure"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "PAI is open source with a Git repo. Definitely a heavier lift (that I haven't done, but have been reviewing to understand his thinking) and some interesting thinking about how to set up something. Looks like he is packaging up a lot into components that can be dropped into personal setups easier than the current design, which is interesting."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hope people find these interesting / useful links to this discussion."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182658516,
+        "user_id": 110183139,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-30T16:08:08.073Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Morgan Price",
+        "photo_url": null,
+        "handle": "drpriceless",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "drpriceless",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 235957746,
+        "body": "This is wild to read 4 months later",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is wild to read 4 months later"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182658516,
+        "user_id": 322889716,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-31T09:59:26.874Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Chris Vasquez",
+        "photo_url": null,
+        "handle": "chrisvasquez3",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "chrisvasquez3",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 195215485,
+        "body": "New to subscribing, so if this has been asked and answered 1000 times already kindly point me in the right direction.  My company limits AI to Co-Pilot for any work related files. I would love to try this but I would need to give access to my calendar and lots of internal files.  We don’t have Claude enterprise.  Could I lobby my IT leadership for a license or two so I could set something like this up? Will they even say yes?  Can this data be ring fenced so trade secrets and other data doesn’t get out there?  \n\nI can 100% set up a personal version and I will give it a try, but very interested in building something like this for the workday.  All the fun ideas seem to end at “we can’t let you use that tool with our data.”  I have a few team members who are willing to try lots of things to learn but we hit the same wall together.  What are some good strategies to keep pushing and learning within a conservative corporate culture.   ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "New to subscribing, so if this has been asked and answered 1000 times already kindly point me in the right direction. My company limits AI to Co-Pilot for any work related files. I would love to try this but I would need to give access to my calendar and lots of internal files. We don’t have Claude enterprise. Could I lobby my IT leadership for a license or two so I could set something like this up? Will they even say yes? Can this data be ring fenced so trade secrets and other data doesn’t get out there?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I can 100% set up a personal version and I will give it a try, but very interested in building something like this for the workday. All the fun ideas seem to end at “we can’t let you use that tool with our data.” I have a few team members who are willing to try lots of things to learn but we hit the same wall together. What are some good strategies to keep pushing and learning within a conservative corporate culture."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182658516,
+        "user_id": 120653341,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-04T19:05:05.821Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David Stearle",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9797b678-b57f-45b5-a4b4-987bf471282d_144x144.png",
+        "handle": "waassm",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "waassm",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 195082651,
+        "body": "I think Anthropic is currently leading the race. But they a lacking a good UX design. So maybe Google will kick in",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I think Anthropic is currently leading the race. But they a lacking a good UX design. So maybe Google will kick in"
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 182658516,
+        "user_id": 376945603,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-04T13:36:11.073Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Lara",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f2e72054-c083-4b0d-82d1-27743fadb0b4_1024x1024.jpeg",
+        "handle": "larasaxony",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "larasaxony",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Substack von Lara",
+                "id": 5897708,
+                "base_url": "https://laraknuth.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 193274639,
+        "body": "My q-virtual-assistant is a first approximation non-agentic version to the mini-me. It’s Nate’s “translation system”, but on steroids.\n\nGet it for free from the Q-marketplace:\n\nthe-ai-masters.com/q-marketplace\n\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My q-virtual-assistant is a first approximation non-agentic version to the mini-me. It’s Nate’s “translation system”, but on steroids."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Get it for free from the Q-marketplace:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "the-ai-masters.com/q-marketplace",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://the-ai-masters.com/q-marketplace"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182658516,
+        "user_id": 15840263,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-30T19:09:54.591Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Gabriel Rymberg",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3811ec09-21b1-4058-9644-df4016b3f5d5_848x1100.jpeg",
+        "handle": "grymberg",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "grymberg",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "A personal relationship with God",
+                "id": 1281264,
+                "base_url": "https://apersonalrelationshipwithgod.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 193231652,
+        "body": "This is another very useful post, Nate.\n\nI had just started working on the next issue of my newsletter on how working with AI makes us better at delegating to our team. \n\nYour post adds an interesting nuance by outlining a heuristic for delegation. \n\nAs a non-coder, I'm still very reluctant to dive into Claude Code. But the more I read about it, the more intrigued I am. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is another very useful post, Nate."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I had just started working on the next issue of my newsletter on how working with AI makes us better at delegating to our team."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your post adds an interesting nuance by outlining a heuristic for delegation."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "As a non-coder, I'm still very reluctant to dive into Claude Code. But the more I read about it, the more intrigued I am."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182658516,
+        "user_id": 316123,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-30T17:14:37.866Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Gaurav Mishra",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/80d146bd-79e1-4296-8754-d76148a87dba_1527x1527.jpeg",
+        "handle": "gauravonomics",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 194092222,
+                "body": "No need to be a coder *at all* to use Claude Code. The article above proves it.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "No need to be a coder *at all* to use Claude Code. The article above proves it."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 182658516,
+                "user_id": 1586834,
+                "ancestor_path": "193231652",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-01-01T23:06:55.679Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Sacha",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/53c587da-c787-4294-abc6-ebf98e94104e_144x144.png",
+                "handle": "sacha653050",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "sacha653050",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 3,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "gauravonomics",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Gauravonomics on AI Acceleration",
+                "id": 7371573,
+                "base_url": "https://www.gauravonomics.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": null,
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 193208524,
+        "body": "Nate - can you share where you learned tokenization happens locally? I haven’t found that",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate - can you share where you learned tokenization happens locally? I haven’t found that"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182658516,
+        "user_id": 110183139,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-30T16:17:03.660Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Morgan Price",
+        "photo_url": null,
+        "handle": "drpriceless",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "drpriceless",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

@@ -1,0 +1,297 @@
+[
+    {
+        "id": 1470315,
+        "body": "As an actual user researcher (qual, ABD, ~15 y.e.), I look at tools like these the way I look at no-code tools. They can really improve speed and lower barriers...but they're really, really context-dependent. Basically, if you're not a UXR, you're going to be asking the wrong questions and focusing on the wrong things; you've selected \"fast\" and \"cheap\" while leaving out \"good.\" This is...usually...better than nothing, and often better than untrained PMs trying to \"talk to customers.\" On the other hand, just as you'd think twice about deploying some no-code tool into production at scale, you should think twice about relying too heavily on surveys in general, much less \"low-code research\" tools. Corporations rely on them, usually because it makes people look busy and for the same reason that Oreos have lecithin and hydrogenated fat--fast and cheap, usually requirements for scale. \n\nFor a startup, it often makes a lot more sense to include \"good.\" Use butter in your cookies. If you survey and A/B test your way to a product, you *will* build something that needs a comprehensive overhaul later, mostly because of assumption stacks. In the old days, this usually self-corrected the hard way by the time a corporation got listed. The problem I'm seeing more and more is that a well-funded startup keeps tacking on features, the product gets increasingly difficult to use, and then the CEO wonders why everyone's abandoning the product for a new, sleeker, much simpler competitor that is more closely modeled to actual user needs and mental models.  (Let's just say Substack is doing this right now. The ship has sailed for Evernote.) By that time, calling in a (very expensive) fire team of qualified researchers may be too late. They'll tell you what's wrong down to the pixel, but you may not be able to react effectively. The worst part? You might have \"AOL syndrome\"--your numbers look good, but you don't realize it's because people have forgotten to cancel their subscription. And then they do. \n\nQual insights do need to scale--but you need to know exactly who and why. \"Everybody\" is still not an answer.",
+        "body_json": null,
+        "publication_id": 10025,
+        "post_id": 33517415,
+        "user_id": 4319082,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2021-03-11T15:38:17.452Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "TW",
+        "photo_url": null,
+        "handle": "tw12459557",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 1470445,
+                "body": "Appreciate the insights! Do you think trained user researchers can help set the company’s strategy around using tools like UserLeap so that everyone  on the team who uses them does it “right”? Just like with Looker, non-BI/data scientists can pull numbers based on the structure and framework the trained professionals put in place.",
+                "body_json": null,
+                "publication_id": 10025,
+                "post_id": 33517415,
+                "user_id": 2417812,
+                "ancestor_path": "1470315",
+                "type": "comment",
+                "deleted": false,
+                "date": "2021-03-11T15:53:09.748Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Packy McCormick",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3c6a6231-021b-4b82-9c92-6f16691b6652_400x400.jpeg",
+                "handle": "notboring",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 1471004,
+                        "body": "Absolutely, and I'm seeing this often as an expansion of the UXR role. Another emerging biggie: a research repository, anything from a wiki to a spreadsheet, that non-specialists can consult on, say, emotional vs. rational messaging in a sales page. \"We found 11/21 that lead customers prefer emotional appeals,\" for instance, with a link to the report. ",
+                        "body_json": null,
+                        "publication_id": 10025,
+                        "post_id": 33517415,
+                        "user_id": 4319082,
+                        "ancestor_path": "1470315.1470445",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2021-03-11T16:55:18.926Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "TW",
+                        "photo_url": null,
+                        "handle": "tw12459557",
+                        "reactor_names": [
+                            "Packy McCormick"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [
+                            {
+                                "id": 1471189,
+                                "body": "Makes a lot of sense! Should probably edit the post to clarify: I definitely don’t think it’s going to be unstructured chaos, more UXR setting up the structure and giving more people the power to move quickly within it. Thanks!",
+                                "body_json": null,
+                                "publication_id": 10025,
+                                "post_id": 33517415,
+                                "user_id": 2417812,
+                                "ancestor_path": "1470315.1470445.1471004",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2021-03-11T17:15:05.274Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Packy McCormick",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3c6a6231-021b-4b82-9c92-6f16691b6652_400x400.jpeg",
+                                "handle": "notboring",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 0
+                                },
+                                "reaction_count": 0,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "notboring",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": "subscribed",
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Not Boring by Packy McCormick",
+                                        "id": 10025,
+                                        "base_url": "https://www.notboring.co"
+                                    }
+                                },
+                                "user_bestseller_tier": 100,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": 100,
+                                    "subscriberTier": 10,
+                                    "leaderboard": {
+                                        "ranking": "trending",
+                                        "rank": 25,
+                                        "publicationName": "Not Boring by Packy McCormick",
+                                        "label": "Business",
+                                        "categoryId": "62",
+                                        "publicationId": 10025
+                                    },
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 100
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 5,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "tw12459557",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "TW",
+                                "id": 3141414,
+                                "base_url": "https://tw12459557.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "notboring",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Not Boring by Packy McCormick",
+                        "id": 10025,
+                        "base_url": "https://www.notboring.co"
+                    }
+                },
+                "user_bestseller_tier": 100,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 100,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "trending",
+                        "rank": 25,
+                        "publicationName": "Not Boring by Packy McCormick",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10025
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 100
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 1471540,
+                "body": "Hi TW! I'm the Head of User Research here at UserLeap. Definitely hear your concerns. We've actually done a lot of work to built templates and best practices into the platform for non-researchers and work closely with a lot of our customers. I've seen many PMs and others generate valuable insights through contextual microsurveys with UserLeap. And by the way, we work with lots of User Research teams as well!",
+                "body_json": null,
+                "publication_id": 10025,
+                "post_id": 33517415,
+                "user_id": 10125626,
+                "ancestor_path": "1470315",
+                "type": "comment",
+                "deleted": false,
+                "date": "2021-03-11T17:53:24.176Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Allison Dickin",
+                "photo_url": null,
+                "handle": null,
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 3
+                },
+                "reaction_count": 3,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "10125626-allison-dickin",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 4,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tw12459557",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "TW",
+                "id": 3141414,
+                "base_url": "https://tw12459557.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

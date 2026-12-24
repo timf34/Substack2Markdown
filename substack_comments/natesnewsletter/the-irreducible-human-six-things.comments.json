@@ -1,0 +1,2121 @@
+[
+    {
+        "id": 120736416,
+        "body": "Recently needed to take very noisy anonymously supplied data and reverse engineer a formula.  The key moment of success was to look at the sets of data that had more precision than others and assume that anywhere humans would be involved, they could be making a mistake.  The key to the solve was figuring out the data to pay attention to.  Ended up with a solution with 99.98% accuracy.  ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Recently needed to take very noisy anonymously supplied data and reverse engineer a formula. The key moment of success was to look at the sets of data that had more precision than others and assume that anywhere humans would be involved, they could be making a mistake. The key to the solve was figuring out the data to pay attention to. Ended up with a solution with 99.98% accuracy."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164565410,
+        "user_id": 4443914,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-28T01:06:49.733Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tim Storm",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9a541b3a-a9a8-4f1a-81f6-cb860033b1d6_144x144.png",
+        "handle": "tmfstorm",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 120740755,
+                "body": "I love that as a working backwards approach. Basically use human involvement as a compass to point toward data sources that are high leverage.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I love that as a working backwards approach. Basically use human involvement as a compass to point toward data sources that are high leverage."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164565410,
+                "user_id": 119476445,
+                "ancestor_path": "120736416",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-28T01:28:34.660Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tmfstorm",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 121415223,
+        "body": "I love the metaphor engine.  It reminds me of this story: \n\nThe original Shinkansen bullet trains in Japan caused explosive tunnel booms—air pressure would blast out like a gunshot as the train exited tunnels at 300 km/h.\n\nEnter Eiji Nakatsu, lead engineer and birdwatcher.\n\nHe noticed kingfishers dive into water with barely a ripple, thanks to their long, tapered beaks.\n\nSo he redesigned the train nose to match—solving the noise problem, reducing energy use, and increasing speed.\n\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I love the metaphor engine. It reminds me of this story:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The original Shinkansen bullet trains in Japan caused explosive tunnel booms—air pressure would blast out like a gunshot as the train exited tunnels at 300 km/h."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Enter Eiji Nakatsu, lead engineer and birdwatcher."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "He noticed kingfishers dive into water with barely a ripple, thanks to their long, tapered beaks."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So he redesigned the train nose to match—solving the noise problem, reducing energy use, and increasing speed."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164565410,
+        "user_id": 8800653,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-30T13:22:27.348Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Cam M",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7db46102-b7af-45a7-bdbf-0db12669966f_896x896.png",
+        "handle": "cam259014",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 121430694,
+                "body": "What a great story! Thank you for sharing. Riding a bullet train is still on my bucket list lol and this makes me want to ride it more.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "What a great story! Thank you for sharing. Riding a bullet train is still on my bucket list lol and this makes me want to ride it more."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164565410,
+                "user_id": 119476445,
+                "ancestor_path": "121415223",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-30T14:16:36.539Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 121642985,
+                        "body": "Only 10.5 hours from Seattle!  Plus at what age you want to take kids on long haul 😂 ",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Only 10.5 hours from Seattle! Plus at what age you want to take kids on long haul 😂"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 164565410,
+                        "user_id": 8800653,
+                        "ancestor_path": "121415223.121430694",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-05-31T07:49:42.141Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Cam M",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7db46102-b7af-45a7-bdbf-0db12669966f_896x896.png",
+                        "handle": "cam259014",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "cam259014",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "founding": true,
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Cam M",
+                                "id": 4864417,
+                                "base_url": "https://cam259014.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cam259014",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Cam M",
+                "id": 4864417,
+                "base_url": "https://cam259014.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 120877790,
+        "body": "Some ideas this reminds me of:\n1. Marvin Minsky's \"society of mind\" and the idea that the human mind is a collection of sometimes competing \"little machines.\" Aligns with the idea that intelligence is more than one thing.\n2. Gary Klein's \"recognition primed decision making\" - where we recognize a pattern, then simulate executing it in our minds, and only if it doesn't lead to disaster do we consider it. The second part is where humans excel and AI does not. \n3. Larry Barsalou's \"Grounded cognition\" - the observation that almost every concept the human mind can process has a neural correlate in the sensorimotor cortex, and is grounded, even if through a winding series of abstractions, in a physical experience. Meaning for humans is always grounded in our physical needs, again even if via a convoluted set of relationships and abstractions. This also reminds us that AI will never think like we do, because it will never have the same physical needs and drives we do, thus what things \"mean\" to it will always be patterns it matches not actual meaning.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Some ideas this reminds me of:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1. Marvin Minsky's \"society of mind\" and the idea that the human mind is a collection of sometimes competing \"little machines.\" Aligns with the idea that intelligence is more than one thing."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2. Gary Klein's \"recognition primed decision making\" - where we recognize a pattern, then simulate executing it in our minds, and only if it doesn't lead to disaster do we consider it. The second part is where humans excel and AI does not."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "3. Larry Barsalou's \"Grounded cognition\" - the observation that almost every concept the human mind can process has a neural correlate in the sensorimotor cortex, and is grounded, even if through a winding series of abstractions, in a physical experience. Meaning for humans is always grounded in our physical needs, again even if via a convoluted set of relationships and abstractions. This also reminds us that AI will never think like we do, because it will never have the same physical needs and drives we do, thus what things \"mean\" to it will always be patterns it matches not actual meaning."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164565410,
+        "user_id": 21144156,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-28T15:26:33.280Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Hugh Seaton",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6dbefc51-0d09-4b8e-a57c-2e23b68794c4_400x400.jpeg",
+        "handle": "hughseaton1",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 121287711,
+                "body": "It’s actually pretty valid observation. Imagine that models bout into physical robotics with sensors similar to humans that provide it input. That additional data could technically be used to allow the models to interpret a new approach for the results it provides. Rather than just a predictive next word, or a grouping of experts, they will consider the physical requirements to responses. \n\nFor example asking to do market research for a local region. What you won’t find in the inter webs is literally what cold calling experience. No one really ever talks a lot that in detail.  It a model that has a body that can capture the physical requirements might have a good input around reasonableness to be able to do certain activities. \n",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "It’s actually pretty valid observation. Imagine that models bout into physical robotics with sensors similar to humans that provide it input. That additional data could technically be used to allow the models to interpret a new approach for the results it provides. Rather than just a predictive next word, or a grouping of experts, they will consider the physical requirements to responses."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "For example asking to do market research for a local region. What you won’t find in the inter webs is literally what cold calling experience. No one really ever talks a lot that in detail. It a model that has a body that can capture the physical requirements might have a good input around reasonableness to be able to do certain activities."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164565410,
+                "user_id": 330715468,
+                "ancestor_path": "120877790",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-29T23:18:29.473Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Iggy Pop",
+                "photo_url": null,
+                "handle": "iggypop1",
+                "reactor_names": [
+                    "Nate"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 121290591,
+                        "body": "In theory, this is where Jensen wants to go in 10 years with robotics yes. I think it's 2-3 major assumptions away though. Manufacturing scaleup, PMF for robots in the wild, regulatory, memory, and information sharing all come to mind. The latter (default to magical information sharing) was the biggest issue with the AI 2027 essay in my mind. There is no indication we are getting AI that is better at information sharing, or even real order of magnitude gains in that direction.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "In theory, this is where Jensen wants to go in 10 years with robotics yes. I think it's 2-3 major assumptions away though. Manufacturing scaleup, PMF for robots in the wild, regulatory, memory, and information sharing all come to mind. The latter (default to magical information sharing) was the biggest issue with the AI 2027 essay in my mind. There is no indication we are getting AI that is better at information sharing, or even real order of magnitude gains in that direction."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 164565410,
+                        "user_id": 119476445,
+                        "ancestor_path": "120877790.121287711",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-05-29T23:32:09.556Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Nate",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                        "handle": "natesnewsletter",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [
+                            {
+                                "id": 121294795,
+                                "body": "Valid and it sounds like this isn’t an impossible dream but something that is possible in the near future. ",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Valid and it sounds like this isn’t an impossible dream but something that is possible in the near future."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 164565410,
+                                "user_id": 330715468,
+                                "ancestor_path": "120877790.121287711.121290591",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-05-29T23:52:57.773Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Iggy Pop",
+                                "photo_url": null,
+                                "handle": "iggypop1",
+                                "reactor_names": [
+                                    "Nate"
+                                ],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "iggypop1",
+                                "metadata": {
+                                    "is_author": false,
+                                    "membership_state": "subscribed",
+                                    "founding": true,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Iggy Pop",
+                                        "id": 4988198,
+                                        "base_url": "https://iggypop1.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": 1,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "subscriber",
+                                        "tier": 1,
+                                        "accent_colors": {
+                                            "fg": {
+                                                "light": {
+                                                    "r": 255,
+                                                    "g": 255,
+                                                    "b": 255,
+                                                    "a": 1
+                                                },
+                                                "dark": {
+                                                    "r": 0,
+                                                    "g": 0,
+                                                    "b": 0,
+                                                    "a": 0.8
+                                                }
+                                            },
+                                            "bg": {
+                                                "light": {
+                                                    "r": 0,
+                                                    "g": 190,
+                                                    "b": 221,
+                                                    "a": 1
+                                                },
+                                                "dark": {
+                                                    "r": 4,
+                                                    "g": 212,
+                                                    "b": 244,
+                                                    "a": 1
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 6,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "natesnewsletter",
+                        "metadata": {
+                            "is_author": true,
+                            "membership_state": null,
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Nate’s Substack",
+                                "id": 1373231,
+                                "base_url": "https://natesnewsletter.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": 10000,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": 10000,
+                            "subscriberTier": 1,
+                            "leaderboard": {
+                                "ranking": "paid",
+                                "rank": 2,
+                                "publicationName": "Nate’s Substack",
+                                "label": "Technology",
+                                "categoryId": "4",
+                                "publicationId": 1373231
+                            },
+                            "vip": false,
+                            "badge": {
+                                "type": "bestseller",
+                                "tier": 10000
+                            },
+                            "subscriber": null
+                        },
+                        "score": 5,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "iggypop1",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "founding": true,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Iggy Pop",
+                        "id": 4988198,
+                        "base_url": "https://iggypop1.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 6,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 121002510,
+                "body": "this is a really interesting series of connection points to muse on. Going to be chewing on these for a bit!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "this is a really interesting series of connection points to muse on. Going to be chewing on these for a bit!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164565410,
+                "user_id": 119476445,
+                "ancestor_path": "120877790",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-28T23:39:36.804Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "hughseaton1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "AI In Construction",
+                "id": 281197,
+                "base_url": "https://contechjournal.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 120725735,
+        "body": "THIS!! Yes! 👏👏👏 “The most powerful systems won't be pure AI or pure human, but the weird cybernetic centaurs that emerge when both parties play to their strengths. When models do what they do best—process, pattern-match, and propose—while humans do what we do best—connect, create, and choose.”",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "THIS!! Yes! 👏👏👏 “The most powerful systems won't be pure AI or pure human, but the weird cybernetic centaurs that emerge when both parties play to their strengths. When models do what they do best—process, pattern-match, and propose—while humans do what we do best—connect, create, and choose.”"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164565410,
+        "user_id": 14908498,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-28T00:14:30.832Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kristi Winternheimer",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/87f04c50-da1e-4b63-8616-745a4474e51c_433x433.png",
+        "handle": "kristiwinternheimer",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 120740392,
+                "body": "haha I wasn't sure if cybernetic centaurs worked as a phrase but I guess it did lol",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "haha I wasn't sure if cybernetic centaurs worked as a phrase but I guess it did lol"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164565410,
+                "user_id": 119476445,
+                "ancestor_path": "120725735",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-28T01:26:49.067Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 120741140,
+                        "body": "I mean, cyborgs is good too as some of us already are 🙃 right? I’m more cyborg than centaur hahaha but I get what you’re laying down. The symbiosis that results from playing to our strengths is powerful. Ai is relational. ",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I mean, cyborgs is good too as some of us already are 🙃 right? I’m more cyborg than centaur hahaha but I get what you’re laying down. The symbiosis that results from playing to our strengths is powerful. Ai is relational."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 164565410,
+                        "user_id": 14908498,
+                        "ancestor_path": "120725735.120740392",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-05-28T01:30:30.525Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Kristi Winternheimer",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/87f04c50-da1e-4b63-8616-745a4474e51c_433x433.png",
+                        "handle": "kristiwinternheimer",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [
+                            {
+                                "id": 120742310,
+                                "body": "AI is relational indeed!",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "AI is relational indeed!"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 164565410,
+                                "user_id": 119476445,
+                                "ancestor_path": "120725735.120740392.120741140",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-05-28T01:36:50.072Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Nate",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                                "handle": "natesnewsletter",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "natesnewsletter",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": null,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Nate’s Substack",
+                                        "id": 1373231,
+                                        "base_url": "https://natesnewsletter.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": 10000,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": 10000,
+                                    "subscriberTier": 1,
+                                    "leaderboard": {
+                                        "ranking": "paid",
+                                        "rank": 2,
+                                        "publicationName": "Nate’s Substack",
+                                        "label": "Technology",
+                                        "categoryId": "4",
+                                        "publicationId": 1373231
+                                    },
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 10000
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 10,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "kristiwinternheimer",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Kristi Winternheimer",
+                                "id": 5178035,
+                                "base_url": "https://kristiwinternheimer.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kristiwinternheimer",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Kristi Winternheimer",
+                "id": 5178035,
+                "base_url": "https://kristiwinternheimer.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 120672225,
+        "body": "Wow I wasn’t expecting to hear references to Michael Polanyi!  He was pretty formative to my thinking at a critical point in my life and his thinking on tacitness has woven itself deeply into the fabric of my thought. That was a fun little encounter! (Also, the way the AI reader was pronouncing it did not sound at all like his name so after a while, I was thinking “Man this sounds so much like Michael Polanyi‘s thinking!” Then realized that was who was being referenced! 🤣 I just finished “A More Beautiful Question” which is a deep dive into the nature of questions and their place in different systems in our life and in human society. I think that a nuanced synthesis of the thinking   Of Polanyi and the recommendations of the book “Greatness Can Not Be Planned” (novel search) in the exploration of those questions I find particularly compelling is slowly becoming my operating process for thinking about the feasibility horizon that is becoming visible and what I want to do about it.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Wow I wasn’t expecting to hear references to Michael Polanyi! He was pretty formative to my thinking at a critical point in my life and his thinking on tacitness has woven itself deeply into the fabric of my thought. That was a fun little encounter! (Also, the way the AI reader was pronouncing it did not sound at all like his name so after a while, I was thinking “Man this sounds so much like Michael Polanyi‘s thinking!” Then realized that was who was being referenced! 🤣 I just finished “A More Beautiful Question” which is a deep dive into the nature of questions and their place in different systems in our life and in human society. I think that a nuanced synthesis of the thinking Of Polanyi and the recommendations of the book “Greatness Can Not Be Planned” (novel search) in the exploration of those questions I find particularly compelling is slowly becoming my operating process for thinking about the feasibility horizon that is becoming visible and what I want to do about it."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164565410,
+        "user_id": 34073145,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-27T20:21:22.376Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David S Clark",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/21d38c13-4e1b-4d7d-8983-7733537cc135_400x400.png",
+        "handle": "cafe655",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 120717198,
+                "body": "Another Polanyi fan! Yeah I am on a one-man campaign to bring him more into the LLM conversation because I think his discussion of tacitness is vital to the way we think about a world built around speaking AI.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Another Polanyi fan! Yeah I am on a one-man campaign to bring him more into the LLM conversation because I think his discussion of tacitness is vital to the way we think about a world built around speaking AI."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164565410,
+                "user_id": 119476445,
+                "ancestor_path": "120672225",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-27T23:32:24.858Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cafe655",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "David S Clark",
+                "id": 4850482,
+                "base_url": "https://cafe655.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 120669405,
+        "body": "It seems to me that most of the issues you highlight here reflect AIs lack of experience in handling \"memory\" of past experiences. As \"memory\" of past experience are expensive and only starting to be used, I'm hopeful that most of these will get solutions, whether they solve them in a \"human\" way or not remains to be seen - and it may take quite a while, depending on how resource intensive these fixes are.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It seems to me that most of the issues you highlight here reflect AIs lack of experience in handling \"memory\" of past experiences. As \"memory\" of past experience are expensive and only starting to be used, I'm hopeful that most of these will get solutions, whether they solve them in a \"human\" way or not remains to be seen - and it may take quite a while, depending on how resource intensive these fixes are."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164565410,
+        "user_id": 39707421,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-27T20:09:39.023Z",
+        "edited_at": "2025-05-27T20:10:40.512Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David Pollard",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/15f98ddf-3a23-433d-b215-552658af7f54_144x144.png",
+        "handle": "davidpollard832166",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 120716268,
+                "body": "I think I’d call out that it’s not just memory per se, it’s really instantiated memory in a single entity, with emotional weight. Like ChatGPT has memory now, but it is not directionally aligned to any of this I think.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I think I’d call out that it’s not just memory per se, it’s really instantiated memory in a single entity, with emotional weight. Like ChatGPT has memory now, but it is not directionally aligned to any of this I think."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164565410,
+                "user_id": 119476445,
+                "ancestor_path": "120669405",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-27T23:28:02.624Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "davidpollard832166",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "David’s Substack",
+                "id": 4697190,
+                "base_url": "https://pollardd.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 120646162,
+        "body": "By naming and describing these so well, didn't you just make them the kinds of things that AIs will be able to get on top of at some point in the near future?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "By naming and describing these so well, didn't you just make them the kinds of things that AIs will be able to get on top of at some point in the near future?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164565410,
+        "user_id": 152087624,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-27T18:37:14.622Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Eric Cherry",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1b1a0b81-0497-47ce-a7b1-4cb527d4eef9_1024x1024.webp",
+        "handle": "ericcherry994552",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 120662049,
+                "body": "LOL I don't think so. Being able to output tokens around a larger category like this isn't the same as being able to usefully tokenize in these specific categories. In other words, I can describe this stuff at a high level and because you're human you immediately connote lots of useful specific meaning from your experience—but the LLM does not!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "LOL I don't think so. Being able to output tokens around a larger category like this isn't the same as being able to usefully tokenize in these specific categories. In other words, I can describe this stuff at a high level and because you're human you immediately connote lots of useful specific meaning from your experience—but the LLM does not!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164565410,
+                "user_id": 119476445,
+                "ancestor_path": "120646162",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-27T19:38:59.097Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ericcherry994552",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Eric Cherry",
+                "id": 5256508,
+                "base_url": "https://ericcherry994552.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 120638064,
+        "body": "Over here wishing I could give you a massive “hi 5”. As a photographer and content creator I wanna shout a loud “amen!” So many great nuggets. Thank you!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Over here wishing I could give you a massive “hi 5”. As a photographer and content creator I wanna shout a loud “amen!” So many great nuggets. Thank you!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164565410,
+        "user_id": 24834757,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-27T18:05:55.365Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Joanie Simon",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f957d3e8-0211-49ee-842a-4387b9666b4c_600x600.jpeg",
+        "handle": "thebiteshot",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 120641053,
+                "body": "Glad it resonated!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Glad it resonated!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164565410,
+                "user_id": 119476445,
+                "ancestor_path": "120638064",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-27T18:17:30.296Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "thebiteshot",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "The Bite Shot",
+                "id": 6365163,
+                "base_url": "https://joanieraysimon.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": {
+                "ranking": "trending",
+                "rank": 19,
+                "publicationName": "The Bite Shot",
+                "label": "Art & Illustration",
+                "categoryId": "15417",
+                "publicationId": 6365163
+            },
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 120817089,
+        "body": "While everybody is busy building AI coworkers, I love Gergely's advice to not model AI as humans beings, because they're not and never will be. Even if indistinguishable, we will always see them as something different. But they are amazing cognitive prosthetics. And the ability to use them as a powerful tool is yet another human superpower.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "While everybody is busy building AI coworkers, I love Gergely's advice to not model AI as humans beings, because they're not and never will be. Even if indistinguishable, we will always see them as something different. But they are amazing cognitive prosthetics. And the ability to use them as a powerful tool is yet another human superpower."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 164565410,
+        "user_id": 136578511,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-28T11:29:05.473Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Daniel Brückmann",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3b01c32d-2c26-4bf2-a78a-86674656e4a3_144x144.png",
+        "handle": "dbr78",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 120817316,
+                "body": "The kleptomanic brain is trying not to steal that scar tissue analogy. Might do it anyway... Thanks Nate!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The kleptomanic brain is trying not to steal that scar tissue analogy. Might do it anyway... Thanks Nate!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 164565410,
+                "user_id": 136578511,
+                "ancestor_path": "120817089",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-28T11:30:14.706Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Daniel Brückmann",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3b01c32d-2c26-4bf2-a78a-86674656e4a3_144x144.png",
+                "handle": "dbr78",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "dbr78",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "dbr78",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

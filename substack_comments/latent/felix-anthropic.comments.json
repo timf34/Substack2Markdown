@@ -1,0 +1,433 @@
+[
+    {
+        "id": 230720005,
+        "body": "The point about execution becoming cheap enough to run 3-4 approaches simultaneously is exactly where inference pricing matters. Claude Code workloads are output heavy and output tokens run 3.89x more than input on average across the market. As non-technical users run more parallel agentic workflows the inference bill compounds fast. We track this weekly across 1,752 SKUs and 44 vendors at a7om.com",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The point about execution becoming cheap enough to run 3-4 approaches simultaneously is exactly where inference pricing matters. Claude Code workloads are output heavy and output tokens run 3.89x more than input on average across the market. As non-technical users run more parallel agentic workflows the inference bill compounds fast. We track this weekly across 1,752 SKUs and 44 vendors at "
+                        },
+                        {
+                            "type": "text",
+                            "text": "a7om.com",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://a7om.com"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 191097767,
+        "user_id": 478720292,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-20T17:14:28.995Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "ATOM Intelligence",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6776ffaf-d063-4014-a588-05dc22f46ca8_800x800.png",
+        "handle": "a7omintelligence",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "a7omintelligence",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "ATOM Intelligence",
+                "id": 8343389,
+                "base_url": "https://a7omintelligence.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 229550219,
+        "body": "The \"non-technical people using Claude Code\" observation is my actual daily reality.\n\nI run an autonomous Claude Code setup mostly for knowledge work - automations, email replies, scheduling, research. Writing code is maybe 20% of it. The rest is judgment, memory, communication.\n\n\"Execution becoming cheap enough to build all candidates\" changed how I work, too. Stopped trying to nail the perfect instruction first time. Now I run 3-4 approaches simultaneously and keep what works.\n\nThe Cowork-wrote-itself detail is the one that lands hardest. How much of what feels like \"hard\" product work is just high execution cost that nobody challenged until now?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The \"non-technical people using Claude Code\" observation is my actual daily reality."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I run an autonomous Claude Code setup mostly for knowledge work - automations, email replies, scheduling, research. Writing code is maybe 20% of it. The rest is judgment, memory, communication."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"Execution becoming cheap enough to build all candidates\" changed how I work, too. Stopped trying to nail the perfect instruction first time. Now I run 3-4 approaches simultaneously and keep what works."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The Cowork-wrote-itself detail is the one that lands hardest. How much of what feels like \"hard\" product work is just high execution cost that nobody challenged until now?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 191097767,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-18T10:43:31.191Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 234707814,
+        "body": "Felix nails it when he says Silicon Valley is undervaluing the local computer. That's exactly the bet I'm making.\n\nI built vexp, a local context engine for AI coding agents. The core problem: every time Claude Code (or Cursor, or Copilot) prompts on your project, it reads your entire codebase file-by-file. On a real 800-file project I tracked 23 file reads per prompt, 180K tokens consumed, 70% wasted on files the model read and ignored.\n\nThe fix runs 100% locally. Rust binary, tree-sitter AST, SQLite. It pre-indexes your codebase into a dependency graph and serves only the relevant code per query via MCP. One optimized call instead of twenty-three.\n\nThe part about skills being \"more important than most people realize\" resonated. vexp is essentially a structural skill that teaches the agent how to navigate your specific codebase — not a generic instruction but a dependency-aware map of your project's architecture. The difference between telling Claude \"don't read unnecessary files\" in CLAUDE.md (which gets diluted in a 180K token context) and giving it a pre-built graph of exactly what matters for each query.\n\nFelix mentions the tension between \"approve every command\" and full autonomy. Context pre-filtering is a third path: you don't need to approve each file read if the agent only sees relevant code in the first place. Fewer decisions, fewer tokens, better output.\n\nBenchmarked on SWE-bench Verified (100 real bugs): 73% pass rate at $0.67/task vs $1.98. Same model, same budget. The only variable was context quality.\n\nhttps://vexp.dev/benchmark",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Felix nails it when he says Silicon Valley is undervaluing the local computer. That's exactly the bet I'm making."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I built vexp, a local context engine for AI coding agents. The core problem: every time Claude Code (or Cursor, or Copilot) prompts on your project, it reads your entire codebase file-by-file. On a real 800-file project I tracked 23 file reads per prompt, 180K tokens consumed, 70% wasted on files the model read and ignored."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The fix runs 100% locally. Rust binary, tree-sitter AST, SQLite. It pre-indexes your codebase into a dependency graph and serves only the relevant code per query via MCP. One optimized call instead of twenty-three."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The part about skills being \"more important than most people realize\" resonated. vexp is essentially a structural skill that teaches the agent how to navigate your specific codebase — not a generic instruction but a dependency-aware map of your project's architecture. The difference between telling Claude \"don't read unnecessary files\" in "
+                        },
+                        {
+                            "type": "text",
+                            "text": "CLAUDE.md",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://claude.md"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " (which gets diluted in a 180K token context) and giving it a pre-built graph of exactly what matters for each query."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Felix mentions the tension between \"approve every command\" and full autonomy. Context pre-filtering is a third path: you don't need to approve each file read if the agent only sees relevant code in the first place. Fewer decisions, fewer tokens, better output."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Benchmarked on SWE-bench Verified (100 real bugs): 73% pass rate at $0.67/task vs $1.98. Same model, same budget. The only variable was context quality."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://vexp.dev/benchmark",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://vexp.dev/benchmark"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 191097767,
+        "user_id": 209429297,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-28T18:00:09.405Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Nicola",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5bdf9384-fdd6-4c6f-a8d9-3c1457fe6b2a_144x144.png",
+        "handle": "nicolalessi",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "nicolalessi",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 229357657,
+        "body": "What irritates me is that everyone focuses on Anthropic coding tools - and forgets that five minutes later - and sometimes before, as in the case of Kilo Code Review - other equally competent coders will reproduce the same capabilities.\n\nIt's the LLM that matters - not all the tools that hang off it. And it's the underlying technology of LLMs that will limit its further development - as a number of people are concluding.\n\nEven Altman begins to suggest that scaling is not the answer. to getting AGI. Which is a real come-down from his constant \"we'll have AGI by Tuesday\" propaganda up to now.\n\nAnd what really irritates me about Anthropic is its toying with the notion that its LLM is \"sentient\" - which it is bloody well not. That has seriously turned me off from considering Anthropic's expensive coding tools in favor of open-source ones.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What irritates me is that everyone focuses on Anthropic coding tools - and forgets that five minutes later - and sometimes before, as in the case of Kilo Code Review - other equally competent coders will reproduce the same capabilities."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It's the LLM that matters - not all the tools that hang off it. And it's the underlying technology of LLMs that will limit its further development - as a number of people are concluding."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Even Altman begins to suggest that scaling is not the answer. to getting AGI. Which is a real come-down from his constant \"we'll have AGI by Tuesday\" propaganda up to now."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And what really irritates me about Anthropic is its toying with the notion that its LLM is \"sentient\" - which it is bloody well not. That has seriously turned me off from considering Anthropic's expensive coding tools in favor of open-source ones."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 191097767,
+        "user_id": 18914973,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-17T22:17:47.392Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "richardstevenhack",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/566643bd-415a-4f59-8cda-35303c11b535_499x480.gif",
+        "handle": "richardstevenhack",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "richardstevenhack",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The Five Essentials",
+                "id": 416518,
+                "base_url": "https://richardstevenhack.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

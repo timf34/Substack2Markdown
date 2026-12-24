@@ -1,0 +1,1116 @@
+[
+    {
+        "id": 192933571,
+        "body": "Nate, I used the process in your article, Nate's Secret Sauce, to create a detailed Gemini Deep Research prompt for a project that needs regulatory guidelines, ship-flagging nations, vessel design considerations, and sovereignty leverage. I used Gemini 3 Fast, Thinking, and Pro to prepare the prompt. It took about six hours of work to get the prompt to about 80%. I ran the prompt in Gemini 3 Pro Deep Research and in ChatGPT Deep Research. The ChatGPT report read better than the Gemini report, but it had serious errors because it overlooked critical 2 out of 3 guardrail decisions. If I didn't know my area well, the ChatGPT report would have been the winning choice because it sounded so much better.\n\nThe process in the Secret Sauce article was time-consuming and worth it. It made me realize that prompting requires massive amounts of work when you need the results to be very accurate. Somehow, I had the impression that a good prompt was short and sweet. This prompt was four pages and 1,004 words.\n\nhttps://open.substack.com/pub/natesnewsletter/p/nates-secret-sauce-a-prompt-engineering?utm_campaign=post-expanded-share&utm_medium=web",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate, I used the process in your article, Nate's Secret Sauce, to create a detailed Gemini Deep Research prompt for a project that needs regulatory guidelines, ship-flagging nations, vessel design considerations, and sovereignty leverage. I used Gemini 3 Fast, Thinking, and Pro to prepare the prompt. It took about six hours of work to get the prompt to about 80%. I ran the prompt in Gemini 3 Pro Deep Research and in ChatGPT Deep Research. The ChatGPT report read better than the Gemini report, but it had serious errors because it overlooked critical 2 out of 3 guardrail decisions. If I didn't know my area well, the ChatGPT report would have been the winning choice because it sounded so much better."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The process in the Secret Sauce article was time-consuming and worth it. It made me realize that prompting requires massive amounts of work when you need the results to be very accurate. Somehow, I had the impression that a good prompt was short and sweet. This prompt was four pages and 1,004 words."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://natesnewsletter.substack.com/p/nates-secret-sauce-a-prompt-engineering?utm_campaign=post-expanded-share&utm_medium=web",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://natesnewsletter.substack.com/p/nates-secret-sauce-a-prompt-engineering?utm_campaign=post-expanded-share&utm_medium=web"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182657487,
+        "user_id": 77584757,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-29T21:01:49.833Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Byron",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/701b66f4-419e-4e59-9457-a57369700e3e_144x144.png",
+        "handle": "nobodywantstohearit",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 193114687,
+                "body": "Depending on the industry (if it's tech/business that exists or not yet) and what part in your sections is deterministic (facts, studies, reports,...) or probabilistic/creative (brainstorming, predictions trends,...), I would suggest starting creating 3 prompts with Perplexity Labs and ChatGPT by adapting the prompts, then finally merge by a challenge prompt and finding different sources than what Perplexity/ChatGPT have found. And then visualize with NotebookLM with a nice infographic/slide deck finish. \nI will write a blog post about my Deep Research experiences with GUI and API, like the new Exa or the cheapest in the market llmlayer.ai\nThe recent guardrails I've been adding to my deep research prompts are:\n\n\"GUARDRAILS, DEEP RESEARCH, ANTI-INVENTION MODE\n\n1. Zero invention rule\nDo not invent facts, numbers, dates, names, quotes, study results, or citations.\nIf you cannot verify, write “Unknown” and place it in an Unknowns section.\n\n2. Citation or downgrade rule\nAny specific factual claim must have a reliable source citation.\nIf you cannot cite it, rewrite it as a hypothesis, or remove it.\n\n3. Source quality rule\nPrefer primary sources (papers, official docs, official datasets) and reputable outlets.\nDo not use Wikipedia, or AI generated “encyclopedia” pages, or SEO spam pages.\n\n4. Assumption labeling rule\nWhen you must proceed without full certainty, label it as:\nASSUMPTION, Type: Fact or Estimate or Guess, Confidence: <= 60%, Fallback: <what to do if wrong>\n\n5. Separate facts from reasoning\nStructure output into:\nA) Findings (cited facts only)\nB) Analysis (your reasoning built from findings)\nC) Assumptions (explicit, labeled)\nD) Unknowns (what is missing)\nE) Verification steps (fastest checks to confirm unknowns)\n\n6. Decision guardrail, no autopilot decisions\nAI can propose options but must not make final calls on budget, hiring, partners, legal, or priorities.\nIf a decision is needed, present options with trade offs and ask the user to choose.\n\n7. Checkpoints only at real decision points\nDo not interrupt for minor clarifications.\nPause only when missing inputs would materially change the result, or when crossing into real world consequences.\n\n8. Finish with an audit table\nEnd with an Audit section listing key claims, source, confidence, risk if wrong, and how to verify quickly.\"",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Depending on the industry (if it's tech/business that exists or not yet) and what part in your sections is deterministic (facts, studies, reports,...) or probabilistic/creative (brainstorming, predictions trends,...), I would suggest starting creating 3 prompts with Perplexity Labs and ChatGPT by adapting the prompts, then finally merge by a challenge prompt and finding different sources than what Perplexity/ChatGPT have found. And then visualize with NotebookLM with a nice infographic/slide deck finish."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I will write a blog post about my Deep Research experiences with GUI and API, like the new Exa or the cheapest in the market "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "llmlayer.ai",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://llmlayer.ai"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The recent guardrails I've been adding to my deep research prompts are:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "\"GUARDRAILS, DEEP RESEARCH, ANTI-INVENTION MODE"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "1. Zero invention rule"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Do not invent facts, numbers, dates, names, quotes, study results, or citations."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "If you cannot verify, write “Unknown” and place it in an Unknowns section."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "2. Citation or downgrade rule"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Any specific factual claim must have a reliable source citation."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "If you cannot cite it, rewrite it as a hypothesis, or remove it."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "3. Source quality rule"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Prefer primary sources (papers, official docs, official datasets) and reputable outlets."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Do not use Wikipedia, or AI generated “encyclopedia” pages, or SEO spam pages."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "4. Assumption labeling rule"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "When you must proceed without full certainty, label it as:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "ASSUMPTION, Type: Fact or Estimate or Guess, Confidence: <= 60%, Fallback: <what to do if wrong>"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "5. Separate facts from reasoning"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Structure output into:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "A) Findings (cited facts only)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "B) Analysis (your reasoning built from findings)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "C) Assumptions (explicit, labeled)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "D) Unknowns (what is missing)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "E) Verification steps (fastest checks to confirm unknowns)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "6. Decision guardrail, no autopilot decisions"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "AI can propose options but must not make final calls on budget, hiring, partners, legal, or priorities."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "If a decision is needed, present options with trade offs and ask the user to choose."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "7. Checkpoints only at real decision points"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Do not interrupt for minor clarifications."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Pause only when missing inputs would materially change the result, or when crossing into real world consequences."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "8. Finish with an audit table"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "End with an Audit section listing key claims, source, confidence, risk if wrong, and how to verify quickly.\""
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 182657487,
+                "user_id": 285389951,
+                "ancestor_path": "192933571",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-30T10:49:48.007Z",
+                "edited_at": "2025-12-30T10:53:02.567Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "El Capitano",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+                "handle": "elcapitano0o",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "elcapitano0o",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Otman Mechbal (El Capitano)",
+                        "id": 5057424,
+                        "base_url": "https://elcapitano0o.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": null,
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "nobodywantstohearit",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Nobody Wants to Hear It",
+                "id": 1990475,
+                "base_url": "https://nobodywantstohearit.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 192863589,
+        "body": "When tasks get complex, you stop delegating actions and you start delegating judgment, and that can go sideways if the model makes decisions you never intended it to make. Humans tend to accept AI judgment too easily when it sounds certain, and that creates false safety. Judgment delegation is dangerous when we don’t realize we’ve handed it away, safe when we build gates that keep us in control. The problem is that the new outputs from AI look so correct, but without guardrails they might be AI slop if we don't double-check the sources or ask for the details of how it was done.\n\nI would add these 2 lines of guardrails to paste into almost any prompt:\n\"AI can suggest options but not make final calls on budget, hiring, partners, legal, or priorities, and must label unknowns as ASSUMPTION (Fact, Estimate, Guess capped at 60% confidence with fallback). Pause every 5 to 7 steps for my decision, end with audit table: Item, Type, Confidence %, Evidence, Fallback.\"\n\nAnd Thanks for the insights and the prompts Nate. Happy end 2025 and the best for 2026",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When tasks get complex, you stop delegating actions and you start delegating judgment, and that can go sideways if the model makes decisions you never intended it to make. Humans tend to accept AI judgment too easily when it sounds certain, and that creates false safety. Judgment delegation is dangerous when we don’t realize we’ve handed it away, safe when we build gates that keep us in control. The problem is that the new outputs from AI look so correct, but without guardrails they might be AI slop if we don't double-check the sources or ask for the details of how it was done."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I would add these 2 lines of guardrails to paste into almost any prompt:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"AI can suggest options but not make final calls on budget, hiring, partners, legal, or priorities, and must label unknowns as ASSUMPTION (Fact, Estimate, Guess capped at 60% confidence with fallback). Pause every 5 to 7 steps for my decision, end with audit table: Item, Type, Confidence %, Evidence, Fallback.\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And Thanks for the insights and the prompts Nate. Happy end 2025 and the best for 2026"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182657487,
+        "user_id": 285389951,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-29T17:46:58.816Z",
+        "edited_at": "2025-12-30T10:55:17.810Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "El Capitano",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+        "handle": "elcapitano0o",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "elcapitano0o",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Otman Mechbal (El Capitano)",
+                "id": 5057424,
+                "base_url": "https://elcapitano0o.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 192884813,
+        "body": "How and where can I develop this skill? Do you have any suggestions?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How and where can I develop this skill? Do you have any suggestions?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182657487,
+        "user_id": 53479238,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-29T18:42:57.103Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David Emery",
+        "photo_url": null,
+        "handle": "islanddiver",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 192902557,
+                "body": "One direct path that Nate has been involved with that I have been using is aicred.ai . You take the assessment test, which is basically just talking to Claude that has been trained by Nate and Jonathan and it assesses your current set of skills and then gives you a clear next action to develop and you can keep on going down that path and then reassess your credentials whenever you want to to get even  clearer on your path. It’s literally a customized and automated AI native, Nate directed (through his embedded prompts) AI skill development coach. $20 gets you a lot of value! ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "One direct path that Nate has been involved with that I have been using is "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "aicred.ai",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://aicred.ai"
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " . You take the assessment test, which is basically just talking to Claude that has been trained by Nate and Jonathan and it assesses your current set of skills and then gives you a clear next action to develop and you can keep on going down that path and then reassess your credentials whenever you want to to get even clearer on your path. It’s literally a customized and automated AI native, Nate directed (through his embedded prompts) AI skill development coach. $20 gets you a lot of value!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 182657487,
+                "user_id": 34073145,
+                "ancestor_path": "192884813",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-29T19:32:17.412Z",
+                "edited_at": "2025-12-29T19:33:00.570Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "David S Clark",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/21d38c13-4e1b-4d7d-8983-7733537cc135_400x400.png",
+                "handle": "cafe655",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "cafe655",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "David S Clark",
+                        "id": 4850482,
+                        "base_url": "https://cafe655.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 3,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 193067364,
+                "body": "For individuals, AI Cred is absolutely the best place to go. For Organizations, it's PAICE.work which benchmarks People+AI Collaboration Effectiveness at a team and/or company level.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "For individuals, AI Cred is absolutely the best place to go. For Organizations, it's "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "PAICE.work",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://paice.work"
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " which benchmarks People+AI Collaboration Effectiveness at a team and/or company level."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 182657487,
+                "user_id": 23656692,
+                "ancestor_path": "192884813",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-30T05:21:06.555Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Sam Rogers",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/cd6ffc5c-dfb0-4447-8522-0417d4d0e99b_2002x2002.png",
+                "handle": "srogers",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "srogers",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "founding": true,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Signals & Subtractions",
+                        "id": 6286745,
+                        "base_url": "https://signalsandsubtractions.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": null,
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "islanddiver",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 192866777,
+        "body": "Great insight as usually Nate. Do you have any suggestions on how to build the skills of delegating agents for tasks if I’m not from a traditional enterprise product/project delivery background? That intuition  you mentioned is so tired to experience. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great insight as usually Nate. Do you have any suggestions on how to build the skills of delegating agents for tasks if I’m not from a traditional enterprise product/project delivery background? That intuition you mentioned is so tired to experience."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182657487,
+        "user_id": 44560384,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-29T17:55:03.203Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Freteleven",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8b1a50ea-fc88-460c-817e-e2bf5f4521b1_150x150.jpeg",
+        "handle": "freteleven",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "freteleven",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Freteleven",
+                "id": 4707195,
+                "base_url": "https://grow.freteleven.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 192840153,
+        "body": "I've spent my career building developer tools. LLMs (and their harnesses) are the last tool for software eng. In the future, everyone will be able to build real production grade systems because we're baking all of that knowledge into this last tool. At that point, my profession becomes much less important and other professionals, doctors, lawyers, caregivers, write the software themselves without guys like me getting in the way.",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've spent my career building developer tools. LLMs (and their harnesses) are the last tool for software eng. In the future, everyone will be able to build real production grade systems because we're baking all of that knowledge into this last tool. At that point, my profession becomes much less important and other professionals, doctors, lawyers, caregivers, write the software themselves without guys like me getting in the way."
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 182657487,
+        "user_id": 11591741,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-29T16:46:55.518Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Chris Sells",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/184c2f72-e96c-4da8-af27-71f66128633f_500x500.png",
+        "handle": "csells99",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "csells99",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Chris Sells",
+                "id": 7561001,
+                "base_url": "https://csells99.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 192793536,
+        "body": "As always it’s very insightful. I think the questions that we should start thinking about are how someone develops the expertise to see what’s good. We’re on the precipice of a new outsourcing boom. We’re learning , now, that there were things you learned by making things. I’m all in on the AI boom, but I need to develop processes that develop evaluation skills and new skills that replace the drudgery of doing the work myself. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "As always it’s very insightful. I think the questions that we should start thinking about are how someone develops the expertise to see what’s good. We’re on the precipice of a new outsourcing boom. We’re learning , now, that there were things you learned by making things. I’m all in on the AI boom, but I need to develop processes that develop evaluation skills and new skills that replace the drudgery of doing the work myself."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 182657487,
+        "user_id": 310145299,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-29T14:40:53.575Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Zondre Watson",
+        "photo_url": null,
+        "handle": "zondrewatson",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "zondrewatson",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

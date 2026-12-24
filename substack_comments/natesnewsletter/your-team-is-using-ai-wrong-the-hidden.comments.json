@@ -1,0 +1,1080 @@
+[
+    {
+        "id": 108506422,
+        "body": "So let me push this further - what would you recommend using for this repository?\nAre we talking notion? Confluence? Google docs? Something else?\nBasically asking for your thoughts on what should be the canvas or workbench tool to become a high performing AI team. \n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So let me push this further - what would you recommend using for this repository?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Are we talking notion? Confluence? Google docs? Something else?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Basically asking for your thoughts on what should be the canvas or workbench tool to become a high performing AI team."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 161067893,
+        "user_id": 58780550,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-13T19:51:39.664Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Xjr",
+        "photo_url": null,
+        "handle": "xjr5",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 108576301,
+                "body": "I thought about specifying that in the piece and left it open for two reasons: 1) the correct repo will vary widely by team for multiple reasons: what stack they use now, how technical they are, etc., and 2) I think there is also a tooling gap here (see my note on middleware from a week or so ago) and we need better tooling here to really level up. \n\nSo if you use google docs already, maybe that’s it for you. If you use Notion, make it a light Notion Db maybe. The point is that there is no commanding lead for any tool in this space yet because no tool was built for this—so far. ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I thought about specifying that in the piece and left it open for two reasons: 1) the correct repo will vary widely by team for multiple reasons: what stack they use now, how technical they are, etc., and 2) I think there is also a tooling gap here (see my note on middleware from a week or so ago) and we need better tooling here to really level up."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "So if you use google docs already, maybe that’s it for you. If you use Notion, make it a light Notion Db maybe. The point is that there is no commanding lead for any tool in this space yet because no tool was built for this—so far."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 161067893,
+                "user_id": 119476445,
+                "ancestor_path": "108506422",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-14T01:47:54.404Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 108891539,
+                        "body": "Thank you. With the recent announcements about larger context windows and memory of chat gpt I hope it would become easier on a personal level but for teams there is definitely a gap for creating a shared memory or shared context space. I don’t see anyone meticulously copying prompts and answers into a google doc or notion on a regular basis. \n",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thank you. With the recent announcements about larger context windows and memory of chat gpt I hope it would become easier on a personal level but for teams there is definitely a gap for creating a shared memory or shared context space. I don’t see anyone meticulously copying prompts and answers into a google doc or notion on a regular basis."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 161067893,
+                        "user_id": 58780550,
+                        "ancestor_path": "108506422.108576301",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-04-15T05:46:00.158Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Xjr",
+                        "photo_url": null,
+                        "handle": "xjr5",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [
+                            {
+                                "id": 108958485,
+                                "body": "It’s the exception, and that’s where teams have an edge. But I agree the longterm answer needs to be better tooling.",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "It’s the exception, and that’s where teams have an edge. But I agree the longterm answer needs to be better tooling."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 161067893,
+                                "user_id": 119476445,
+                                "ancestor_path": "108506422.108576301.108891539",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-04-15T13:34:22.185Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Nate",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                                "handle": "natesnewsletter",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 0
+                                },
+                                "reaction_count": 0,
+                                "children": [
+                                    {
+                                        "id": 108965807,
+                                        "body": "If you break it down to single tool use then something like chat gpt team license claims to provide a reasonable solution with shared context and memory across all team member’s conversations with chat gpt. \nI don’t know if you have experienced the team version (I haven’t) and it doesn’t solve for using multiple different LLMs but maybe that’s a simple way to start creating “team brain”. ",
+                                        "body_json": {
+                                            "type": "doc",
+                                            "attrs": {
+                                                "schemaVersion": "v1"
+                                            },
+                                            "content": [
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "If you break it down to single tool use then something like chat gpt team license claims to provide a reasonable solution with shared context and memory across all team member’s conversations with chat gpt."
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "I don’t know if you have experienced the team version (I haven’t) and it doesn’t solve for using multiple different LLMs but maybe that’s a simple way to start creating “team brain”."
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        "publication_id": 1373231,
+                                        "post_id": 161067893,
+                                        "user_id": 58780550,
+                                        "ancestor_path": "108506422.108576301.108891539.108958485",
+                                        "type": "comment",
+                                        "deleted": false,
+                                        "date": "2025-04-15T14:00:34.251Z",
+                                        "edited_at": null,
+                                        "status": "published",
+                                        "pinned_by_user_id": null,
+                                        "restacks": 0,
+                                        "name": "Xjr",
+                                        "photo_url": null,
+                                        "handle": "xjr5",
+                                        "reactor_names": [
+                                            "Nate"
+                                        ],
+                                        "reaction": null,
+                                        "reactions": {
+                                            "❤": 1
+                                        },
+                                        "reaction_count": 1,
+                                        "children": [
+                                            {
+                                                "id": 108980287,
+                                                "body": "I think OpenAI would love that vendor lock-in, but no good team only uses one tool that I've seen, so I don't think a locked solution really solves. I have used teams plans and it's not the solution here unfortunately.",
+                                                "body_json": {
+                                                    "type": "doc",
+                                                    "attrs": {
+                                                        "schemaVersion": "v1"
+                                                    },
+                                                    "content": [
+                                                        {
+                                                            "type": "paragraph",
+                                                            "content": [
+                                                                {
+                                                                    "type": "text",
+                                                                    "text": "I think OpenAI would love that vendor lock-in, but no good team only uses one tool that I've seen, so I don't think a locked solution really solves. I have used teams plans and it's not the solution here unfortunately."
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                },
+                                                "publication_id": 1373231,
+                                                "post_id": 161067893,
+                                                "user_id": 119476445,
+                                                "ancestor_path": "108506422.108576301.108891539.108958485.108965807",
+                                                "type": "comment",
+                                                "deleted": false,
+                                                "date": "2025-04-15T14:48:41.997Z",
+                                                "edited_at": null,
+                                                "status": "published",
+                                                "pinned_by_user_id": null,
+                                                "restacks": 0,
+                                                "name": "Nate",
+                                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                                                "handle": "natesnewsletter",
+                                                "reactor_names": [],
+                                                "reaction": null,
+                                                "reactions": {
+                                                    "❤": 0
+                                                },
+                                                "reaction_count": 0,
+                                                "children": [
+                                                    {
+                                                        "id": 108988410,
+                                                        "body": "Got it. Thanks. Would love an update on this “team brain” topic once you see something usable emerging.",
+                                                        "body_json": {
+                                                            "type": "doc",
+                                                            "attrs": {
+                                                                "schemaVersion": "v1"
+                                                            },
+                                                            "content": [
+                                                                {
+                                                                    "type": "paragraph",
+                                                                    "content": [
+                                                                        {
+                                                                            "type": "text",
+                                                                            "text": "Got it. Thanks. Would love an update on this “team brain” topic once you see something usable emerging."
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ]
+                                                        },
+                                                        "publication_id": 1373231,
+                                                        "post_id": 161067893,
+                                                        "user_id": 58780550,
+                                                        "ancestor_path": "108506422.108576301.108891539.108958485.108965807.108980287",
+                                                        "type": "comment",
+                                                        "deleted": false,
+                                                        "date": "2025-04-15T15:15:38.106Z",
+                                                        "edited_at": null,
+                                                        "status": "published",
+                                                        "pinned_by_user_id": null,
+                                                        "restacks": 0,
+                                                        "name": "Xjr",
+                                                        "photo_url": null,
+                                                        "handle": "xjr5",
+                                                        "reactor_names": [
+                                                            "Nate"
+                                                        ],
+                                                        "reaction": null,
+                                                        "reactions": {
+                                                            "❤": 1
+                                                        },
+                                                        "reaction_count": 1,
+                                                        "children": [],
+                                                        "bans": [],
+                                                        "suppressed": false,
+                                                        "user_banned": false,
+                                                        "user_banned_for_comment": false,
+                                                        "user_slug": "xjr5",
+                                                        "metadata": {
+                                                            "is_author": false,
+                                                            "membership_state": "unsubscribed",
+                                                            "eligibleForGift": false
+                                                        },
+                                                        "user_bestseller_tier": null,
+                                                        "can_dm": true,
+                                                        "userStatus": {
+                                                            "bestsellerTier": null,
+                                                            "subscriberTier": null,
+                                                            "leaderboard": null,
+                                                            "vip": false,
+                                                            "badge": null,
+                                                            "subscriber": null
+                                                        },
+                                                        "score": 6,
+                                                        "children_count": 0,
+                                                        "reported_by_user": false,
+                                                        "restacked": false
+                                                    }
+                                                ],
+                                                "bans": [],
+                                                "suppressed": false,
+                                                "user_banned": false,
+                                                "user_banned_for_comment": false,
+                                                "user_slug": "natesnewsletter",
+                                                "metadata": {
+                                                    "is_author": true,
+                                                    "membership_state": null,
+                                                    "eligibleForGift": false,
+                                                    "author_on_other_pub": {
+                                                        "name": "Nate’s Substack",
+                                                        "id": 1373231,
+                                                        "base_url": "https://natesnewsletter.substack.com"
+                                                    }
+                                                },
+                                                "user_bestseller_tier": 10000,
+                                                "can_dm": true,
+                                                "userStatus": {
+                                                    "bestsellerTier": 10000,
+                                                    "subscriberTier": 1,
+                                                    "leaderboard": {
+                                                        "ranking": "paid",
+                                                        "rank": 2,
+                                                        "publicationName": "Nate’s Substack",
+                                                        "label": "Technology",
+                                                        "categoryId": "4",
+                                                        "publicationId": 1373231
+                                                    },
+                                                    "vip": false,
+                                                    "badge": {
+                                                        "type": "bestseller",
+                                                        "tier": 10000
+                                                    },
+                                                    "subscriber": null
+                                                },
+                                                "score": 5,
+                                                "children_count": 1,
+                                                "reported_by_user": false,
+                                                "restacked": false
+                                            }
+                                        ],
+                                        "bans": [],
+                                        "suppressed": false,
+                                        "user_banned": false,
+                                        "user_banned_for_comment": false,
+                                        "user_slug": "xjr5",
+                                        "metadata": {
+                                            "is_author": false,
+                                            "membership_state": "unsubscribed",
+                                            "eligibleForGift": false
+                                        },
+                                        "user_bestseller_tier": null,
+                                        "can_dm": true,
+                                        "userStatus": {
+                                            "bestsellerTier": null,
+                                            "subscriberTier": null,
+                                            "leaderboard": null,
+                                            "vip": false,
+                                            "badge": null,
+                                            "subscriber": null
+                                        },
+                                        "score": 6,
+                                        "children_count": 1,
+                                        "reported_by_user": false,
+                                        "restacked": false
+                                    }
+                                ],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "natesnewsletter",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": null,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Nate’s Substack",
+                                        "id": 1373231,
+                                        "base_url": "https://natesnewsletter.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": 10000,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": 10000,
+                                    "subscriberTier": 1,
+                                    "leaderboard": {
+                                        "ranking": "paid",
+                                        "rank": 2,
+                                        "publicationName": "Nate’s Substack",
+                                        "label": "Technology",
+                                        "categoryId": "4",
+                                        "publicationId": 1373231
+                                    },
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 10000
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 5,
+                                "children_count": 1,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "xjr5",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "unsubscribed",
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "xjr5",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 108042780,
+        "body": "Hi Nate, that was super thoughtful that post, I read it twice! And the real problem I’m seeing is people get outputs without knowing what’s under the hood. Tools work too well, so they stop asking why. And when everyone’s in their own AI bubble, there’s zero shared context, no team learning, no growth, just isolated productivity hacks.\n\nFeels like we’re raising a generation of “prompt kiddies” (Script Kiddies) using AI like copy-paste scripts with no understanding.\n\nWhat’s working for us is making AI part of the team, not a solo toy. Sharing prompts, explaining the why behind workflows, syncing on what’s actually helping in a documented knowledge base, not just what’s fast.\n\nThe real 10x isn’t in the output speed, it’s in shared thinking by questioning over and over again processes. \nThis is the real AI literacy gap that needs to be covered. \n\nThanks for this diamond article, cuz now I am seeing project management in a very different angle where I’m not sure if the scrum in agile methodologies still make sense? Here rigidity and practicality are the enemy ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi Nate, that was super thoughtful that post, I read it twice! And the real problem I’m seeing is people get outputs without knowing what’s under the hood. Tools work too well, so they stop asking why. And when everyone’s in their own AI bubble, there’s zero shared context, no team learning, no growth, just isolated productivity hacks."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Feels like we’re raising a generation of “prompt kiddies” (Script Kiddies) using AI like copy-paste scripts with no understanding."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What’s working for us is making AI part of the team, not a solo toy. Sharing prompts, explaining the why behind workflows, syncing on what’s actually helping in a documented knowledge base, not just what’s fast."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The real 10x isn’t in the output speed, it’s in shared thinking by questioning over and over again processes."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is the real AI literacy gap that needs to be covered."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for this diamond article, cuz now I am seeing project management in a very different angle where I’m not sure if the scrum in agile methodologies still make sense? Here rigidity and practicality are the enemy"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 161067893,
+        "user_id": 285389951,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-11T22:21:48.518Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "El Capitano",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+        "handle": "elcapitano0o",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 108064560,
+                "body": "Thanks for sharing Otman! Glad it resonated. I think this note in particular stands out for me: \"The real 10x isn’t in the output speed, it’s in shared thinking by questioning over and over again processes.\"\n\nThat is SO true! I think we have to optimize for shared understanding vs. velocity to really leverage AI correctly longterm at the team level.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Thanks for sharing Otman! Glad it resonated. I think this note in particular stands out for me: \"The real 10x isn’t in the output speed, it’s in shared thinking by questioning over and over again processes.\""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "That is SO true! I think we have to optimize for shared understanding vs. velocity to really leverage AI correctly longterm at the team level."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 161067893,
+                "user_id": 119476445,
+                "ancestor_path": "108042780",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-12T00:05:38.305Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 108140627,
+                        "body": "Why actually your post really helps is because I’ve already started reorganizing how I handle prompts inputs and outputs which are messier and messier. To prevent AI burnout, I’m building a framework using Notion and Google Docs to centralize all my interactions with different LLMs.\n\nI’ve got at least 4 LLM subscriptions running, so I’m using the same or refined prompts across models like ChatGPT, Grok, Perplexity, Gemini, and Claude for the foundational and recently ManusAI, Genspark and RabbitOS. I start with the same prompt to put them in competition mode and then I make kind of collaborative mode with always a human in the loop to stay the decision maker, to get finally varied outputs that almost feel like reinforcement learning RL-HL.\n\nThis setup could help me avoid frustration of searching old interactions weeks ago with losing track of useful chats, which happened rarely in my chaos. \n\nThe goal of documenting all my AI interactions is I can review, synthesize, and update my ideas over time without constantly reinventing the wheel. So with higher memory context window in the future, my next step dream would be semantics to connect the dots and find patterns to get this real time mind mapping for brainstorming better ideas. But it’s just a dream, who knows 😉",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Why actually your post really helps is because I’ve already started reorganizing how I handle prompts inputs and outputs which are messier and messier. To prevent AI burnout, I’m building a framework using Notion and Google Docs to centralize all my interactions with different LLMs."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I’ve got at least 4 LLM subscriptions running, so I’m using the same or refined prompts across models like ChatGPT, Grok, Perplexity, Gemini, and Claude for the foundational and recently ManusAI, Genspark and RabbitOS. I start with the same prompt to put them in competition mode and then I make kind of collaborative mode with always a human in the loop to stay the decision maker, to get finally varied outputs that almost feel like reinforcement learning RL-HL."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "This setup could help me avoid frustration of searching old interactions weeks ago with losing track of useful chats, which happened rarely in my chaos."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "The goal of documenting all my AI interactions is I can review, synthesize, and update my ideas over time without constantly reinventing the wheel. So with higher memory context window in the future, my next step dream would be semantics to connect the dots and find patterns to get this real time mind mapping for brainstorming better ideas. But it’s just a dream, who knows 😉"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 161067893,
+                        "user_id": 285389951,
+                        "ancestor_path": "108042780.108064560",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-04-12T10:31:39.867Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "El Capitano",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66f2982f-2b11-4c42-a0b4-24ae14616a3f_1024x1024.png",
+                        "handle": "elcapitano0o",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "elcapitano0o",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Otman Mechbal (El Capitano)",
+                                "id": 5057424,
+                                "base_url": "https://elcapitano0o.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": null,
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "elcapitano0o",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Otman Mechbal (El Capitano)",
+                "id": 5057424,
+                "base_url": "https://elcapitano0o.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 108018679,
+        "body": "I think that as soon as we see platforms that enable collaboration and a way to track improvements in efficiency this will be more popular ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I think that as soon as we see platforms that enable collaboration and a way to track improvements in efficiency this will be more popular"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 161067893,
+        "user_id": 28021936,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-11T20:38:32.390Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Amy",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bc0e0627-e613-4fff-af57-ee1a75f37b50_144x144.png",
+        "handle": "amy1889712",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 108023761,
+                "body": "Yeah, I think we’re about 6 months or so away from stuff starting to break out here.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Yeah, I think we’re about 6 months or so away from stuff starting to break out here."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 161067893,
+                "user_id": 119476445,
+                "ancestor_path": "108018679",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-11T20:59:42.114Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 108038768,
+                        "body": "I’m teaching my students how to use NotebookLM. I tell them knowing how to leverage AI collaboratively for knowledge base development is a skill employers don’t know they need yet, but they will by the time you reach the workforce.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I’m teaching my students how to use NotebookLM. I tell them knowing how to leverage AI collaboratively for knowledge base development is a skill employers don’t know they need yet, but they will by the time you reach the workforce."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 161067893,
+                        "user_id": 28021936,
+                        "ancestor_path": "108018679.108023761",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-04-11T22:04:34.468Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Amy",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bc0e0627-e613-4fff-af57-ee1a75f37b50_144x144.png",
+                        "handle": "amy1889712",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "amy1889712",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Amy",
+                                "id": 4699367,
+                                "base_url": "https://amy1889712.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "amy1889712",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Amy",
+                "id": 4699367,
+                "base_url": "https://amy1889712.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

@@ -1,0 +1,905 @@
+[
+    {
+        "id": 117121832,
+        "body": "This is outrageously good. “Trust loops outweigh headcount math” might be the most important sentence anyone has written about AI product design this year.\n\nThe whole post lands like someone finally stood up and said: “Hey, maybe building AI products should feel less like hype-cycling a Transformer and more like designing a cockpit you’d actually trust at 35,000 feet.”\n\nWhat you’re doing with PromptKit is hitting exactly the pressure points you mapped in The Prompt Stack That Changed How I Work doc, but you’re building them into the foundation, not just mental models.\n\nThe architecture’s the same:\n-- Trust as heartbeat, not milestone\n-- Memory/state as UX, not afterthought\n-- Rollback, audit, and emotional safety baked in from day one\n\nI especially love that you’re dogfooding hard and treating “second use” as the real KPI. That’s where most AI projects die, right after the demo cliff.\n\nI would love to jam sometime on PromptKit x SIGNAL x Trust Value loops. There’s a meta-layer here that could help codify best practices across the whole ecosystem. You really can't go wrong with a foundation built on Trust.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is outrageously good. “Trust loops outweigh headcount math” might be the most important sentence anyone has written about AI product design this year."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The whole post lands like someone finally stood up and said: “Hey, maybe building AI products should feel less like hype-cycling a Transformer and more like designing a cockpit you’d actually trust at 35,000 feet.”"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What you’re doing with PromptKit is hitting exactly the pressure points you mapped in The Prompt Stack That Changed How I Work doc, but you’re building them into the foundation, not just mental models."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The architecture’s the same:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "-- Trust as heartbeat, not milestone"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "-- Memory/state as UX, not afterthought"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "-- Rollback, audit, and emotional safety baked in from day one"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I especially love that you’re dogfooding hard and treating “second use” as the real KPI. That’s where most AI projects die, right after the demo cliff."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I would love to jam sometime on PromptKit x SIGNAL x Trust Value loops. There’s a meta-layer here that could help codify best practices across the whole ecosystem. You really can't go wrong with a foundation built on Trust."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 163439500,
+        "user_id": 56467999,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-14T16:32:17.575Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Rachel Maron",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!vnVP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc3d0d4a7-e79b-48c6-8b17-30c7fcc9068c_1024x1024.jpeg",
+        "handle": "rachelmaron",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 117142565,
+                "body": "Glad this is resonating for you Rachel! I think you're gonna really enjoy the follow-up post on what I'm learning from comments in the signup form about what people value in these tools. And for sure--would love to brainstorm a bit on how tooling can enable easier socialization of best practices across an AI ecosystem. It's one of the biggest barriers to adoption right now and I think better tooling can be a part of the answer on making better \nAI handling practices more mainstream.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Glad this is resonating for you Rachel! I think you're gonna really enjoy the follow-up post on what I'm learning from comments in the signup form about what people value in these tools. And for sure--would love to brainstorm a bit on how tooling can enable easier socialization of best practices across an AI ecosystem. It's one of the biggest barriers to adoption right now and I think better tooling can be a part of the answer on making better"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "AI handling practices more mainstream."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 163439500,
+                "user_id": 119476445,
+                "ancestor_path": "117121832",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-14T17:47:10.844Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "rachelmaron",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The Founders @ We're Trustable - AI, BPO, CX, and Trust",
+                "id": 3947526,
+                "base_url": "https://www.trustable.blog"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 116924531,
+        "body": "I was just (as in moments before I read your article) talking to ChatGPT while I’m painting a room about trust and usability with AI. And was using as the specific use case when and why I would prefer an AI integrated Customer Service experience over a human experience. So it was perfectly timed and extremely pertinent to what I’m thinking about. Thank you for the deep dive into the postmortem on Klarna. I’ve noticed in the last few weeks, that when I call a customer service number I’m starting to hope I get a really well developed artificial intelligence Chatbot, which is a radical departure from my extreme irritation. Every time I had to interact with a computer rather than a human for the last several years",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I was just (as in moments before I read your article) talking to ChatGPT while I’m painting a room about trust and usability with AI. And was using as the specific use case when and why I would prefer an AI integrated Customer Service experience over a human experience. So it was perfectly timed and extremely pertinent to what I’m thinking about. Thank you for the deep dive into the postmortem on Klarna. I’ve noticed in the last few weeks, that when I call a customer service number I’m starting to hope I get a really well developed artificial intelligence Chatbot, which is a radical departure from my extreme irritation. Every time I had to interact with a computer rather than a human for the last several years"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 163439500,
+        "user_id": 34073145,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-13T22:06:54.454Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David S Clark",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/21d38c13-4e1b-4d7d-8983-7733537cc135_400x400.png",
+        "handle": "cafe655",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 116925080,
+                "body": "haha so glad it was timed well! Glad the deep dive resonated and yeah it's definitely possible for AI to deliver delightful experiences, but it has to be constructed well",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "haha so glad it was timed well! Glad the deep dive resonated and yeah it's definitely possible for AI to deliver delightful experiences, but it has to be constructed well"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 163439500,
+                "user_id": 119476445,
+                "ancestor_path": "116924531",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-13T22:09:21.264Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cafe655",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "David S Clark",
+                "id": 4850482,
+                "base_url": "https://cafe655.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 116847033,
+        "body": "1. Trust Loop: Build the trust loop before the model.  A company could survive a pretty-good support model if it had good recovery, transparency, and the ability to quickly switch to a live person.  Once the loop is built, you can iterate to improve the model.\n2. State: Just like ChatGPT has projects that remember a series of chats, and can draw on it all, establish a \"project\" for each customer.   The bot becomes your customer's personal valet, remembering all previous business, questions, issues, values, etc.  I picks up where the last chat left off.  What's hard: when you switch to a live person, how do they pick all that up?  There would be a large drop-off, even while the human can cut thru the mistakes of the bot.\n3. I don't understand how your Clairity and Still Cooking relate to your three points in the top section on Emotional Moat.  The three points are excellent, but how do you ensure them?  What actions could the developers take to ensure humility.  How do you test for it?\n4. Recover.  Undo button is excellent.  Minor point, but some things are not always reversible.  EG, you cancel an airline reservation and someone else could snatch it up before you reverse.  Better to ask permission before taking any big or non-reversible action.  You could also take the action, but lock the non-reversible part for a short while (and communicate appropriately to the customer).\n5. Show the delta.  This makes more sense in coding than in customer support, perhaps.  But a support bot would also have to keep the customer informed, like \"I just canceled your reservation.\"  If things got complex, then a full picture showing what changed.  So if a reservation changed, you could show the before-and-after itineraries.  The product team would need to have a concept for \"what the customer's universe looks like\" so the model can show the current picture plus any changes.\n6. The product team must really do its homework for this.  It needs to know where value is added, down to specific actions, so the UI can brag like you suggest.  Producing reports on total value delivered is useful for showing to execs.  \n\nThis was a tremendously valuable article -- thanks very much!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1. Trust Loop: Build the trust loop before the model. A company could survive a pretty-good support model if it had good recovery, transparency, and the ability to quickly switch to a live person. Once the loop is built, you can iterate to improve the model."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2. State: Just like ChatGPT has projects that remember a series of chats, and can draw on it all, establish a \"project\" for each customer. The bot becomes your customer's personal valet, remembering all previous business, questions, issues, values, etc. I picks up where the last chat left off. What's hard: when you switch to a live person, how do they pick all that up? There would be a large drop-off, even while the human can cut thru the mistakes of the bot."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "3. I don't understand how your Clairity and Still Cooking relate to your three points in the top section on Emotional Moat. The three points are excellent, but how do you ensure them? What actions could the developers take to ensure humility. How do you test for it?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "4. Recover. Undo button is excellent. Minor point, but some things are not always reversible. EG, you cancel an airline reservation and someone else could snatch it up before you reverse. Better to ask permission before taking any big or non-reversible action. You could also take the action, but lock the non-reversible part for a short while (and communicate appropriately to the customer)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "5. Show the delta. This makes more sense in coding than in customer support, perhaps. But a support bot would also have to keep the customer informed, like \"I just canceled your reservation.\" If things got complex, then a full picture showing what changed. So if a reservation changed, you could show the before-and-after itineraries. The product team would need to have a concept for \"what the customer's universe looks like\" so the model can show the current picture plus any changes."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "6. The product team must really do its homework for this. It needs to know where value is added, down to specific actions, so the UI can brag like you suggest. Producing reports on total value delivered is useful for showing to execs."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This was a tremendously valuable article -- thanks very much!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 163439500,
+        "user_id": 75508746,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-13T17:02:56.767Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Karl Warren",
+        "photo_url": null,
+        "handle": "karlwarren",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 116848500,
+                "body": "Good comments! the clarity and still cooking piece are as much notes for myself as anything. I’m noting where I have clarity on applying the princples to promptkit vs where I’m still thinking about how best to apply them",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Good comments! the clarity and still cooking piece are as much notes for myself as anything. I’m noting where I have clarity on applying the princples to promptkit vs where I’m still thinking about how best to apply them"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 163439500,
+                "user_id": 119476445,
+                "ancestor_path": "116847033",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-13T17:08:17.625Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "karlwarren",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 116802720,
+        "body": "Just want to let you know that I'm getting a TLS error when opening promptkit.pro in Chrome:\n\nwww.promptkit.pro uses an unsupported protocol.\nERR_SSL_VERSION_OR_CIPHER_MISMATCH\n\nWorks in Firefox though.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Just want to let you know that I'm getting a TLS error when opening "
+                        },
+                        {
+                            "type": "text",
+                            "text": "promptkit.pro",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://promptkit.pro"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " in Chrome:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "www.promptkit.pro",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://www.promptkit.pro"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " uses an unsupported protocol."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "ERR_SSL_VERSION_OR_CIPHER_MISMATCH"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Works in Firefox though."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 163439500,
+        "user_id": 328096507,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-13T14:34:19.667Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ben",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/75e17645-5c1f-4dd0-b4d5-fcb8bdbae79a_144x144.png",
+        "handle": "liftandcode",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 116809266,
+                "body": "Oh weird will work on that ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Oh weird will work on that"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 163439500,
+                "user_id": 119476445,
+                "ancestor_path": "116802720",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-13T14:55:21.251Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "liftandcode",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

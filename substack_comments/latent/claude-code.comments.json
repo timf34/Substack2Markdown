@@ -1,0 +1,230 @@
+[
+    {
+        "id": 115900093,
+        "body": "> So it can run bash commands, it can see all of the files in the current directory, and it does all that agentically. \n\nNowadays IDEs like Cursors can do shell commands, and MCP is enabling them to do even more things. So I'm still a bit confused about the advantages of CLI agents like Claude Code now that MCP is here, other than just appealing to those who prefer terminals. \n\nThanks for sharing!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "> So it can run bash commands, it can see all of the files in the current directory, and it does all that agentically."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nowadays IDEs like Cursors can do shell commands, and MCP is enabling them to do even more things. So I'm still a bit confused about the advantages of CLI agents like Claude Code now that MCP is here, other than just appealing to those who prefer terminals."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for sharing!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 163091105,
+        "user_id": 31765876,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-09T21:51:14.481Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Bill Prin",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/aeca0a36-d461-4a5d-8312-9906c75365e5_800x800.png",
+        "handle": "billprin",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 117016640,
+                "body": "The terminal can be abstracted. But it’s a different use case. Think of it as tools for  backend server building instead of front end app building.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The terminal can be abstracted. But it’s a different use case. Think of it as tools for backend server building instead of front end app building."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 163091105,
+                "user_id": 344302634,
+                "ancestor_path": "115900093",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-14T08:06:40.059Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Igor Rogi",
+                "photo_url": null,
+                "handle": "rogiperogi",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 117199376,
+                        "body": "In what way would a terminal be better than Cursor for building a backend server? ",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "In what way would a terminal be better than Cursor for building a backend server?"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1084089,
+                        "post_id": 163091105,
+                        "user_id": 31765876,
+                        "ancestor_path": "115900093.117016640",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-05-14T21:32:41.970Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Bill Prin",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/aeca0a36-d461-4a5d-8312-9906c75365e5_800x800.png",
+                        "handle": "billprin",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "billprin",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "AI Engineering Report",
+                                "id": 4869193,
+                                "base_url": "https://www.aiengineering.report"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "rogiperogi",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "billprin",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "AI Engineering Report",
+                "id": 4869193,
+                "base_url": "https://www.aiengineering.report"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

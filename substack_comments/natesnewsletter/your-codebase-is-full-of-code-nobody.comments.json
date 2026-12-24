@@ -1,0 +1,2376 @@
+[
+    {
+        "id": 242803493,
+        "body": "Your diagnosis is exactly right, and the reason the standard fixes fail is the one you identified: observability is retrospective, guardrails are reactive, and adding supervisory layers just moves the comprehension gap up a level without closing it. The missing piece is that comprehension has to be a structural property of the system, not a discipline teams apply on top of it. Discipline erodes under velocity pressure — that's the entire mechanism you're describing. What doesn't erode under velocity pressure is architecture.\n\nI've been working on a pattern that tries to make your three prescribed layers — spec-driven development, context engineering, and comprehension gates — durable at the ecosystem level, where individual engineering disciplines cannot reach. The core idea is a Comprehension Contract: no agent action executes without a machine-readable pre-action artefact stating what is about to happen, what else could happen, and what would cause abort, calibrated to the agent's earned trust tier and the action's blast radius across the whole dependency graph. The agent's identity document (its Agent Mirror) is the context layer, raised from per-module to per-agent-and-per-generation. Colony Memory is the decision log, raised from per-module to colony lifetime. And the Coexistence Boundary is the accountable surface you said is missing when behaviour has no team, no owner, and no on-call rotation. The full specification, with schema and worked examples, is at https://github.com/DavidROliverBA/agent-colony-pattern — would value your critique.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your diagnosis is exactly right, and the reason the standard fixes fail is the one you identified: observability is retrospective, guardrails are reactive, and adding supervisory layers just moves the comprehension gap up a level without closing it. The missing piece is that comprehension has to be a structural property of the system, not a discipline teams apply on top of it. Discipline erodes under velocity pressure — that's the entire mechanism you're describing. What doesn't erode under velocity pressure is architecture."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've been working on a pattern that tries to make your three prescribed layers — spec-driven development, context engineering, and comprehension gates — durable at the ecosystem level, where individual engineering disciplines cannot reach. The core idea is a Comprehension Contract: no agent action executes without a machine-readable pre-action artefact stating what is about to happen, what else could happen, and what would cause abort, calibrated to the agent's earned trust tier and the action's blast radius across the whole dependency graph. The agent's identity document (its Agent Mirror) is the context layer, raised from per-module to per-agent-and-per-generation. Colony Memory is the decision log, raised from per-module to colony lifetime. And the Coexistence Boundary is the accountable surface you said is missing when behaviour has no team, no owner, and no on-call rotation. The full specification, with schema and worked examples, is at "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.com/DavidROliverBA/agent-colony-pattern",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/DavidROliverBA/agent-colony-pattern"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " — would value your critique."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 193834404,
+        "user_id": 347772061,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-13T16:35:37.294Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David R Oliver",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/44f377de-1021-4d25-b68f-08257dd5552e_1125x1125.png",
+        "handle": "1davidroliver1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 242817638,
+                "body": "Thanks for sharing, similar territory to what I've been working on. You can actually make it structurally costly to ignore architecture, so that rushing ahead of governance creates friction the team feels immediately — not after the post-mortem. The trick is strict separation between what-you-intend and what-you-deploy, with adversarial evaluation at the boundary. Doesn't mean you can't choose to proceed despite gaps, but the system pulls you back towards compliance rather than relying on discipline to get you there.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Thanks for sharing, similar territory to what I've been working on. You can actually make it structurally costly to ignore architecture, so that rushing ahead of governance creates friction the team feels immediately — not after the post-mortem. The trick is strict separation between what-you-intend and what-you-deploy, with adversarial evaluation at the boundary. Doesn't mean you can't choose to proceed despite gaps, but the system pulls you back towards compliance rather than relying on discipline to get you there."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 193834404,
+                "user_id": 415554077,
+                "ancestor_path": "242803493",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-04-13T17:00:47.879Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 1,
+                "name": "Colin Apel",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8bd6d22b-4baf-4ad5-a9c4-2aa8ea863b38_1024x1024.jpeg",
+                "handle": "colinapel",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 243189443,
+                        "body": "Agreed! If you were to perform a proper risk assessment of putting any App on the Internet, you just wouldn’t do it! This is one of the problems of over-analysis: you have to have enough knowledge to accept the risk; therefore, what-you-intend and what-you-deploy need to inform each other, which is why it's best to do this in increments.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Agreed! If you were to perform a proper risk assessment of putting any App on the Internet, you just wouldn’t do it! This is one of the problems of over-analysis: you have to have enough knowledge to accept the risk; therefore, what-you-intend and what-you-deploy need to inform each other, which is why it's best to do this in increments."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 193834404,
+                        "user_id": 347772061,
+                        "ancestor_path": "242803493.242817638",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-04-14T10:23:36.114Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "David R Oliver",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/44f377de-1021-4d25-b68f-08257dd5552e_1125x1125.png",
+                        "handle": "1davidroliver1",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "1davidroliver1",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "David R Oliver",
+                                "id": 8008738,
+                                "base_url": "https://1davidroliver1.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 2,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "colinapel",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Colin Apel",
+                        "id": 8587662,
+                        "base_url": "https://colinapel.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "1davidroliver1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "David R Oliver",
+                "id": 8008738,
+                "base_url": "https://1davidroliver1.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 242783096,
+        "body": "Nate, I am not going to argue the core point here, because you're on the money. What I am going to call out is that this issue is not new. What do I mean?\n\nJust because you wrote code in a 3GL like C/C++ doesn't mean that you don't have any \"dark code.\" Why? What is the end result of the compiler output? Object code. Then linked to libraries. Resulting in an executable that runs somewhere in some environment.\n\nDid we examine and understand the underlying assembler that was generated?\n\nDid we actually inspect the object code that was produced?\n\nHow about the structure of the executable to look at how all the components were linked together?\n\nEvery time we increase the level of abstraction we work at, we introduce \"darkness\" -- some level of opacity.\n\nYes, let's be on the offense here and tackle it head on.\n\nI just don't want to be thinking that this is something new.\n\nIt's the challenge that comes along with working at this level of abstraction.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate, I am not going to argue the core point here, because you're on the money. What I am going to call out is that this issue is not new. What do I mean?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Just because you wrote code in a 3GL like C/C++ doesn't mean that you don't have any \"dark code.\" Why? What is the end result of the compiler output? Object code. Then linked to libraries. Resulting in an executable that runs somewhere in some environment."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Did we examine and understand the underlying assembler that was generated?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Did we actually inspect the object code that was produced?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How about the structure of the executable to look at how all the components were linked together?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Every time we increase the level of abstraction we work at, we introduce \"darkness\" -- some level of opacity."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Yes, let's be on the offense here and tackle it head on."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I just don't want to be thinking that this is something new."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It's the challenge that comes along with working at this level of abstraction."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 193834404,
+        "user_id": 477218811,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-13T15:58:27.212Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kenneth Gonzalez",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/56ee5c1c-2b1e-441a-8aca-75100a15c182_1024x1024.jpeg",
+        "handle": "kennethgonzalez2",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 242810752,
+                "body": "You're right that every layer of abstraction introduces opacity. But I think the question isn't whether darkness exists between layers. It's whether you have structural mechanisms at the interface that make the darkness tolerable.\n\nCompiler opacity was at least formally constrained; LLM opacity isn't. The space of possible outputs is unbounded in a way assembler never was. That's what makes structural governance at this layer not optional. It's not the same darkness, it's darker.\n\nThe challenge with AI-generated code isn't the abstraction itself. The challenge is that we're working at a new abstraction layer without having built the equivalent governance interfaces yet. That's the gap being closed.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "You're right that every layer of abstraction introduces opacity. But I think the question isn't whether darkness exists between layers. It's whether you have structural mechanisms at the interface that make the darkness tolerable."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Compiler opacity was at least formally constrained; LLM opacity isn't. The space of possible outputs is unbounded in a way assembler never was. That's what makes structural governance at this layer not optional. It's not the same darkness, it's darker."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The challenge with AI-generated code isn't the abstraction itself. The challenge is that we're working at a new abstraction layer without having built the equivalent governance interfaces yet. That's the gap being closed."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 193834404,
+                "user_id": 415554077,
+                "ancestor_path": "242783096",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-04-13T16:48:31.838Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Colin Apel",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8bd6d22b-4baf-4ad5-a9c4-2aa8ea863b38_1024x1024.jpeg",
+                "handle": "colinapel",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [
+                    {
+                        "id": 242842976,
+                        "body": "I agree with you 100%",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I agree with you 100%"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 193834404,
+                        "user_id": 477218811,
+                        "ancestor_path": "242783096.242810752",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-04-13T17:48:15.298Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Kenneth Gonzalez",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/56ee5c1c-2b1e-441a-8aca-75100a15c182_1024x1024.jpeg",
+                        "handle": "kennethgonzalez2",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "kennethgonzalez2",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 2,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "colinapel",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Colin Apel",
+                        "id": 8587662,
+                        "base_url": "https://colinapel.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 3,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kennethgonzalez2",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 242742247,
+        "body": "You gave me the inspiration for https://stirps.ai and you've independently arrived at a very similar structure. This idea is real. Governance precedes the thing it governs. Map before territory. The spec becomes the eval — you said it perfectly.\n\nWhere I think this goes next: shareable units of intent. Not just specs for your own project, but governance seeds that transfer between projects — network hardening, node provisioning, deployment patterns — each carrying enough structure to be evaluable, not just readable. Repositories of shared intent that evolve in each project they enter.\n\nKeep inspiring.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You gave me the inspiration for "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://stirps.ai",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://stirps.ai"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " and you've independently arrived at a very similar structure. This idea is real. Governance precedes the thing it governs. Map before territory. The spec becomes the eval — you said it perfectly."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Where I think this goes next: shareable units of intent. Not just specs for your own project, but governance seeds that transfer between projects — network hardening, node provisioning, deployment patterns — each carrying enough structure to be evaluable, not just readable. Repositories of shared intent that evolve in each project they enter."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Keep inspiring."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 193834404,
+        "user_id": 415554077,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-13T14:45:53.108Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Colin Apel",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8bd6d22b-4baf-4ad5-a9c4-2aa8ea863b38_1024x1024.jpeg",
+        "handle": "colinapel",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "colinapel",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Colin Apel",
+                "id": 8587662,
+                "base_url": "https://colinapel.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 243232606,
+        "body": "Apart from spec-driven development I don’t see how this is compatible with the aspirational “Dark Factory” you’ve written about.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Apart from spec-driven development I don’t see how this is compatible with the aspirational “Dark Factory” you’ve written about."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 193834404,
+        "user_id": 355616283,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-14T12:28:07.097Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Graeme R",
+        "photo_url": null,
+        "handle": "graemer276205",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "graemer276205",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Graeme R",
+                "id": 7916646,
+                "base_url": "https://graemer276205.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 242908100,
+        "body": "Nate you're the coolest nerd! I have learned so much from you and I am so grateful for what you do and who you are! Thank you for sharing!\n\nI built an ai tool. Who knows if anyone will ever find it. And I'm ok with that. The fun, learning and knowledge I have acquired along the way is worth so much more!\n\nI honestly don't think I'd have learned any where near as much if I had not been introduced to you via other nerdy friends.\n\nI just wanted to give you a shout out!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate you're the coolest nerd! I have learned so much from you and I am so grateful for what you do and who you are! Thank you for sharing!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I built an ai tool. Who knows if anyone will ever find it. And I'm ok with that. The fun, learning and knowledge I have acquired along the way is worth so much more!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I honestly don't think I'd have learned any where near as much if I had not been introduced to you via other nerdy friends."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I just wanted to give you a shout out!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 193834404,
+        "user_id": 463328707,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-13T19:51:03.952Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mikaela",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3525fc3b-f952-490f-91d5-cbfcf66fdf7c_1254x1254.jpeg",
+        "handle": "mikaelabertucci",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mikaelabertucci",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Agentic Product Ownership",
+                "id": 9253713,
+                "base_url": "https://thecodlessproductowner.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 242773268,
+        "body": "Thank you Nate! \n\nI'm curious if what I'm doing lines up. I ensure that every feature has a story and an epic with acceptance criteria, and Gerkin and every commit is tracked back to those stories.   But now I'm wondering if I should be including the stories acceptance criteria in GitHub on the PRs. \n\nAlso, I'm thinking that I might write senior engineering agent in Claude platform that runs through my code looking for dark code.  ",
+        "body_json": {
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "type": "doc",
+            "content": [
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thank you Nate! "
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm curious if what I'm doing lines up. I ensure that every feature has a story and an epic with acceptance criteria, and Gerkin and every commit is tracked back to those stories.   But now I'm wondering if I should be including the stories acceptance criteria in GitHub on the PRs. "
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "Also, I'm thinking that I might write senior engineering agent in Claude platform that runs through my code looking for dark code.  ",
+                            "type": "text"
+                        }
+                    ],
+                    "type": "paragraph"
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 193834404,
+        "user_id": 463328707,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-13T15:40:54.713Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mikaela",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3525fc3b-f952-490f-91d5-cbfcf66fdf7c_1254x1254.jpeg",
+        "handle": "mikaelabertucci",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mikaelabertucci",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Agentic Product Ownership",
+                "id": 9253713,
+                "base_url": "https://thecodlessproductowner.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 243583457,
+        "body": "Nate, thank you. You are making me smarter.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate, thank you. You are making me smarter."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 193834404,
+        "user_id": 484011195,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-15T00:25:08.213Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Sytec AI",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b231a878-2ffc-44a6-a9a5-093e20a027cf_800x800.jpeg",
+        "handle": "vitolibero762256",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "vitolibero762256",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Sytec AI",
+                "id": 9266726,
+                "base_url": "https://vitolibero762256.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 242932100,
+        "body": "I fully endorse Spec-Driven Development but am not sure about Self-Describing Systems and The Comprehension Gate because they seem like new concepts. We may not need them, or can look at them differently.\n\nError-correcting codes use *redundancy* to detect and correct codes. So we need redundancy to detect that spec and code got out of sync. Part of the redundancy is tests (generated from acceptance criteria in user stories, for instance). Comments (XML doc comments) help to add redundancy to interface definitions.\n\nI am not so sure we need to ensure code is readable, modular, and adheres to organizational standards, because if anything A.I. is a pattern completer and once we have some established pattern in specs and code and tests, A.I. is very likely to adhere to this pattern.\n\nThe Comprehension Gate may be replaced by a regular review by A.I. to find any inconsistencies (error detection) and possibly with the help of a human to correct these inconsistencies.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I fully endorse Spec-Driven Development but am not sure about Self-Describing Systems and The Comprehension Gate because they seem like new concepts. We may not need them, or can look at them differently."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Error-correcting codes use *redundancy* to detect and correct codes. So we need redundancy to detect that spec and code got out of sync. Part of the redundancy is tests (generated from acceptance criteria in user stories, for instance). Comments (XML doc comments) help to add redundancy to interface definitions."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I am not so sure we need to ensure code is readable, modular, and adheres to organizational standards, because if anything A.I. is a pattern completer and once we have some established pattern in specs and code and tests, A.I. is very likely to adhere to this pattern."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The Comprehension Gate may be replaced by a regular review by A.I. to find any inconsistencies (error detection) and possibly with the help of a human to correct these inconsistencies."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 193834404,
+        "user_id": 19664848,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-13T20:38:04.660Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Marc Schluper",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+        "handle": "marc97229",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 243016645,
+                "body": "One way of ensuring redundancy is sufficient for error correction is to check whether Claude can generate the specs from the code. So I asked Claude Sonnet to investigate whether the spec I have (that was used to generate the code and tests) could be derived from the code and tests:\n\n\"Given the code (and tests), can you generate specifications detailed enough (e.g., on intent) that they would be sufficient for you to re-generate the code and tests from these generated specifications? If not, what would need to be added to the code (and tests) for you to be able to generate complete specs?\"\n\nClaude Sonnet answered:\n\n\"Overall: ~75-80% of the what is recoverable. Virtually none of the why is.\n\nThe codebase is unusually well-structured for reverse-engineering, but there are clear gaps at two levels.\n\nWhat IS fully recoverable: <table>\n\nWhat is NOT fully recoverable from code alone:\n\nBusiness rationale and the why — the biggest gap (...)\n\nNon-functional requirements — entirely absent from code (...)\n\nDomain entity definitons— not inferrable (...)\n\nVisual / UX intent - the why of the layout (...)\n\nTest intent vs test scenario (...)\"\n\nWhat would need to be added to reach 100%\n\n...\n\nTest /// <summary> (or [Trait]) annotations stating which acceptance criterion from the User Story each test verifies — currently only the test name links them.\n\n...\n\nI have some work to do...",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "One way of ensuring redundancy is sufficient for error correction is to check whether Claude can generate the specs from the code. So I asked Claude Sonnet to investigate whether the spec I have (that was used to generate the code and tests) could be derived from the code and tests:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "\"Given the code (and tests), can you generate specifications detailed enough (e.g., on intent) that they would be sufficient for you to re-generate the code and tests from these generated specifications? If not, what would need to be added to the code (and tests) for you to be able to generate complete specs?\""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Claude Sonnet answered:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "\"Overall: ~75-80% of the what is recoverable. Virtually none of the why is."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The codebase is unusually well-structured for reverse-engineering, but there are clear gaps at two levels."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "What IS fully recoverable: <table>"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "What is NOT fully recoverable from code alone:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Business rationale and the why — the biggest gap (...)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Non-functional requirements — entirely absent from code (...)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Domain entity definitons— not inferrable (...)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Visual / UX intent - the why of the layout (...)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Test intent vs test scenario (...)\""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "What would need to be added to reach 100%"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "..."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Test /// <summary> (or [Trait]) annotations stating which acceptance criterion from the User Story each test verifies — currently only the test name links them."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "..."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I have some work to do..."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 193834404,
+                "user_id": 19664848,
+                "ancestor_path": "242932100",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-04-13T23:44:47.098Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Marc Schluper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+                "handle": "marc97229",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "marc97229",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Marc Schluper",
+                        "id": 7934609,
+                        "base_url": "https://marc97229.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "marc97229",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Marc Schluper",
+                "id": 7934609,
+                "base_url": "https://marc97229.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 242921241,
+        "body": "Running code at companies that nobody on the payroll understands is not a new thing. Not at all new. There is code that I wrote back in the 1980s that nobody on any payroll understands or has looked at. It works. It works every day. The industry has a bad habit of letting people go and picking up the pieces after the fact. Nobody touches it until it’s broken AND it is deemed a high enough priority to fix or replace. That is the reality in the world and has been for a long time.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Running code at companies that nobody on the payroll understands is not a new thing. Not at all new. There is code that I wrote back in the 1980s that nobody on any payroll understands or has looked at. It works. It works every day. The industry has a bad habit of letting people go and picking up the pieces after the fact. Nobody touches it until it’s broken AND it is deemed a high enough priority to fix or replace. That is the reality in the world and has been for a long time."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 193834404,
+        "user_id": 51456513,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-13T20:16:28.814Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Brian Taylor",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c1ac1891-ee88-458d-8466-9575f3d5a5d6_1696x1696.png",
+        "handle": "angolan",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "angolan",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Brian Taylor",
+                "id": 7453304,
+                "base_url": "https://angolan.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 242869646,
+        "body": "I am interested in ideas around how to demonstrate this ability to think about problems in an ai way, without giving away solutions that will be stolen.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I am interested in ideas around how to demonstrate this ability to think about problems in an ai way, without giving away solutions that will be stolen."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 193834404,
+        "user_id": 87382121,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-13T18:37:43.870Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Melinda Byerley",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66491940-17ed-438a-8182-985c4f034df8_321x321.png",
+        "handle": "melindabyerley",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 242878761,
+                "body": "My conclusion, it's not obvious that it is possible. The primitives are too foundational. Keep your governance obscure for as long as it remains undiscovered? But if you interface with the outside world, your process can be reversed engineered, like model distillation for governance. ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "My conclusion, it's not obvious that it is possible. The primitives are too foundational. Keep your governance obscure for as long as it remains undiscovered? But if you interface with the outside world, your process can be reversed engineered, like model distillation for governance. "
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 193834404,
+                "user_id": 415554077,
+                "ancestor_path": "242869646",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-04-13T18:54:59.460Z",
+                "edited_at": "2026-04-13T18:57:08.083Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Colin Apel",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8bd6d22b-4baf-4ad5-a9c4-2aa8ea863b38_1024x1024.jpeg",
+                "handle": "colinapel",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 242906262,
+                        "body": "That’s what i think too. The challenge is how to display the skill-solvable with an analogy\n\nNext question is ip around the reasoning layer-if your domain expertise is unique in any way how to receive compensation for value",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "That’s what i think too. The challenge is how to display the skill-solvable with an analogy"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Next question is ip around the reasoning layer-if your domain expertise is unique in any way how to receive compensation for value"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 193834404,
+                        "user_id": 87382121,
+                        "ancestor_path": "242869646.242878761",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-04-13T19:47:37.417Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Melinda Byerley",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/66491940-17ed-438a-8182-985c4f034df8_321x321.png",
+                        "handle": "melindabyerley",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "melindabyerley",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "founding": true,
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Let's Get Real",
+                                "id": 1427116,
+                                "base_url": "https://melindabyerley.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": false,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 5,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 5,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "colinapel",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Colin Apel",
+                        "id": 8587662,
+                        "base_url": "https://colinapel.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "melindabyerley",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Let's Get Real",
+                "id": 1427116,
+                "base_url": "https://melindabyerley.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 242842362,
+        "body": "Just a vibe coder but even I learned something from this. I took Pascal in the '80s and you'd get your work returned if you didn't document. Claude code has commenting but it's terse. I think my instructor would send it back. There's not enough breadcrumbs to remember what it was it did six months from now. I wonder if I can tell Claude.md to verbosely comment throughout the code. Thanks to today's video I'll at least try.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Just a vibe coder but even I learned something from this. I took Pascal in the '80s and you'd get your work returned if you didn't document. Claude code has commenting but it's terse. I think my instructor would send it back. There's not enough breadcrumbs to remember what it was it did six months from now. I wonder if I can tell "
+                        },
+                        {
+                            "type": "text",
+                            "text": "Claude.md",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://claude.md"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " to verbosely comment throughout the code. Thanks to today's video I'll at least try."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 193834404,
+        "user_id": 4172838,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-13T17:47:06.416Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Aaron Barnhart",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ffda502b-37ee-4add-b40b-fc417387a726_2009x2541.jpeg",
+        "handle": "aaronbarn",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "aaronbarn",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "The Diane Project",
+                "id": 2411412,
+                "base_url": "https://www.thedianeproject.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 242777339,
+        "body": "You wrote: \"the engineer who rushed still carried latent knowledge — dark code carries no latent knowledge at all. The comprehension gap isn’t deferred. It never existed.\"\n\nPlease replace \"It\" in the last sentence (and then delete this comment).",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You wrote: \"the engineer who rushed still carried latent knowledge — dark code carries no latent knowledge at all. The comprehension gap isn’t deferred. It never existed.\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Please replace \"It\" in the last sentence (and then delete this comment)."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 193834404,
+        "user_id": 19664848,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-13T15:48:07.796Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Marc Schluper",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+        "handle": "marc97229",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "marc97229",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Marc Schluper",
+                "id": 7934609,
+                "base_url": "https://marc97229.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

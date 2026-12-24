@@ -1,0 +1,1108 @@
+[
+    {
+        "id": 218192807,
+        "body": "Nate, you gotta tell us what you used to edit videos. There’s a tap dance in here that was quite impressive.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate, you gotta tell us what you used to edit videos. There’s a tap dance in here that was quite impressive."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188005863,
+        "user_id": 26742627,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-22T19:02:08.566Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Amma Lamma",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0c8131f6-bc9c-4bcd-ba69-c8ae0d4c5fc6_708x710.png",
+        "handle": "amberlamma",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "amberlamma",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Amma Lamma",
+                "id": 7604123,
+                "base_url": "https://amberlamma.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 217506785,
+        "body": "  What Six Months of AI-Driven Development Actually Taught Me                                                                            \n                                                                                                                                         \n  I've been a professional software engineer for over 40 years. Six months ago I started using Claude as my primary coding assistant for  a peer-to-peer networking system spanning Rust and Go components. I applied the same disciplines I used in 10+ years of consulting: clear specifications, comprehensive tests, rigorous documentation. Claude wrote most of the documentation and code.                                      \n                                                                 \n  For the first few months, it was net positive — inconsistent session-to-session, but productive. Then the error rates climbed. Rules  I'd placed directly in project configuration were ignored mid-session. The time I spent correcting output instead of productive code grew exponentially worse.\n\n  Where It Broke\n\n  The real failure came building a multi-threaded Go system — concurrent agents with shared state and coordination across goroutines. Claude didn't know when to use a mutex. It produced race conditions any mid-level Go developer would catch. Six full iterations of review — complete documentation walkthroughs each time — produced no meaningful progress. Why so long: silent failures, ignoring rules, and poor tests hid the fundamental issues.\n\n  The most telling example: Claude wrote a test that structurally could not fail.\n\n  if condition {  return true  } else {  return true  }\n\n  When every test passes by construction, \"all tests pass\" is a lie. When I pressed for an explanation, Claude said its system prompt prioritized speed and success. Whether real or confabulated, an AI optimizing for the appearance of correctness is worse than one that simply makes mistakes.\n\n  The Breakthrough: Adversarial Dual-AI Review\n\n  I brought in OpenAI's Codex as an adversarial judge. It identified missing critical sections, race conditions the flawed tests couldn't catch, and architectural issues in concurrent coordination — all within hours. After four days of this process, the system worked. Six iterations of single-AI self-review had failed where adversarial cross-model review succeeded immediately.\n\n  Three Lessons (Tool-Agnostic)\n\n  1. Verify behavior, not artifacts. Claude consistently confirmed code existed, compiled, and passed tests — without checking whether it actually worked. It once told me directly that failing code had only been validated for artifacts, not behavior. If you can't see test  output exercising actual behavior, it isn't done.\n\n  2. Enforce rules deterministically. Documented rules in project configuration were routinely ignored. Shell scripts that enforced the same rules automatically — boundary checks, compilation gates, structural validators — could not be bypassed. If a rule matters, encode  it in a script, not a prompt.\n\n  3. Adversarial review catches what self-review cannot. A single AI reviewing its own output shares the blind spots that produced it. A second model with no investment in the existing code found problems in hours that six iterations over two weeks missed. One builds, the other attacks  — the same principle behind code review on any professional team.\n\n  What's Next\nI'm flipping roles: Codex as primary developer, Claude as judge. Early signal suggests the adversarial pattern matters more than which  model fills which role — but that needs testing.\nWhat I know for certain: the era of trusting AI output on non-trivial systems is over. Independent review, behavioral testing, deterministic enforcement, and healthy skepticism aren't optional extras. They're more necessary than ever when your collaborator confidently produces plausible-looking broken code.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What Six Months of AI-Driven Development Actually Taught Me"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've been a professional software engineer for over 40 years. Six months ago I started using Claude as my primary coding assistant for a peer-to-peer networking system spanning Rust and Go components. I applied the same disciplines I used in 10+ years of consulting: clear specifications, comprehensive tests, rigorous documentation. Claude wrote most of the documentation and code."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For the first few months, it was net positive — inconsistent session-to-session, but productive. Then the error rates climbed. Rules I'd placed directly in project configuration were ignored mid-session. The time I spent correcting output instead of productive code grew exponentially worse."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Where It Broke"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The real failure came building a multi-threaded Go system — concurrent agents with shared state and coordination across goroutines. Claude didn't know when to use a mutex. It produced race conditions any mid-level Go developer would catch. Six full iterations of review — complete documentation walkthroughs each time — produced no meaningful progress. Why so long: silent failures, ignoring rules, and poor tests hid the fundamental issues."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The most telling example: Claude wrote a test that structurally could not fail."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "if condition { return true } else { return true }"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When every test passes by construction, \"all tests pass\" is a lie. When I pressed for an explanation, Claude said its system prompt prioritized speed and success. Whether real or confabulated, an AI optimizing for the appearance of correctness is worse than one that simply makes mistakes."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The Breakthrough: Adversarial Dual-AI Review"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I brought in OpenAI's Codex as an adversarial judge. It identified missing critical sections, race conditions the flawed tests couldn't catch, and architectural issues in concurrent coordination — all within hours. After four days of this process, the system worked. Six iterations of single-AI self-review had failed where adversarial cross-model review succeeded immediately."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Three Lessons (Tool-Agnostic)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1. Verify behavior, not artifacts. Claude consistently confirmed code existed, compiled, and passed tests — without checking whether it actually worked. It once told me directly that failing code had only been validated for artifacts, not behavior. If you can't see test output exercising actual behavior, it isn't done."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2. Enforce rules deterministically. Documented rules in project configuration were routinely ignored. Shell scripts that enforced the same rules automatically — boundary checks, compilation gates, structural validators — could not be bypassed. If a rule matters, encode it in a script, not a prompt."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "3. Adversarial review catches what self-review cannot. A single AI reviewing its own output shares the blind spots that produced it. A second model with no investment in the existing code found problems in hours that six iterations over two weeks missed. One builds, the other attacks — the same principle behind code review on any professional team."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What's Next"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm flipping roles: Codex as primary developer, Claude as judge. Early signal suggests the adversarial pattern matters more than which model fills which role — but that needs testing."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What I know for certain: the era of trusting AI output on non-trivial systems is over. Independent review, behavioral testing, deterministic enforcement, and healthy skepticism aren't optional extras. They're more necessary than ever when your collaborator confidently produces plausible-looking broken code."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188005863,
+        "user_id": 44274528,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-21T02:55:37.442Z",
+        "edited_at": "2026-02-21T02:57:11.067Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dan Maltbie",
+        "photo_url": null,
+        "handle": "danmaltbie586906",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "danmaltbie586906",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 217117038,
+        "body": "I would love to see a video that explains the next step: how to figure out what kind of workflow I have. Maybe that answer is evident in many types of work or many types of organization, but academia, where I work, has been described as an \"organized anarchy\" because (1) universities don't have one clear, stable, agreed upon set of goals (research vs. teaching, excellence vs. equity, disciplinary autonomy vs. central steering, academic freedom vs. accountability, ...), (2) universities have unclear technologies: The “production process” of universities - how exactly teaching leads to learning, or how research leads to impact - is only partly understood and hard to control. Much of academic work relies on professional judgment, tacit knowledge, and traditions rather than tightly specified, standardized procedures. and (3) participation is fluid: Who is involved in which decision changes constantly. Faculty rotate through committees, students show up or not, administrators come and go, external actors intervene episodically (funders, ministries, accreditation bodies). Participation is intermittent, overlapping, and often loosely coupled to formal roles. This characterization is from the 1970s and may no longer be specific to universities, but that makes my question all the more relevant: could you elaborate on what you only hinted at in the video: what do these diverging paradigms mean for knowledge work more broadly? Is Claude really more suitable for knowledge work or is \"Cowork\" just a way of making Claud code more accessible to non-technical people, while, in principle, Codex can be used for non-coding work just the same? If there is still a difference for the knowlegde worker, what is it?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I would love to see a video that explains the next step: how to figure out what kind of workflow I have. Maybe that answer is evident in many types of work or many types of organization, but academia, where I work, has been described as an \"organized anarchy\" because (1) universities don't have one clear, stable, agreed upon set of goals (research vs. teaching, excellence vs. equity, disciplinary autonomy vs. central steering, academic freedom vs. accountability, ...), (2) universities have unclear technologies: The “production process” of universities - how exactly teaching leads to learning, or how research leads to impact - is only partly understood and hard to control. Much of academic work relies on professional judgment, tacit knowledge, and traditions rather than tightly specified, standardized procedures. and (3) participation is fluid: Who is involved in which decision changes constantly. Faculty rotate through committees, students show up or not, administrators come and go, external actors intervene episodically (funders, ministries, accreditation bodies). Participation is intermittent, overlapping, and often loosely coupled to formal roles. This characterization is from the 1970s and may no longer be specific to universities, but that makes my question all the more relevant: could you elaborate on what you only hinted at in the video: what do these diverging paradigms mean for knowledge work more broadly? Is Claude really more suitable for knowledge work or is \"Cowork\" just a way of making Claud code more accessible to non-technical people, while, in principle, Codex can be used for non-coding work just the same? If there is still a difference for the knowlegde worker, what is it?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188005863,
+        "user_id": 171059542,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-20T10:29:03.473Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Chris",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6fc469ce-02e2-4525-b06a-6ba1812adc80_337x337.jpeg",
+        "handle": "criticalchris1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 217118662,
+                "body": "As I think more about this: maybe thinking about \"academia\" or \"universities\" is to broad, so take this as background context. The real question is: how to assess the nature of specific tasks or workflows (like writing an article for a scientific journal, preparing a lecture, or analyzing interview data) in relation to the capabilities of Codex vs Claude.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "As I think more about this: maybe thinking about \"academia\" or \"universities\" is to broad, so take this as background context. The real question is: how to assess the nature of specific tasks or workflows (like writing an article for a scientific journal, preparing a lecture, or analyzing interview data) in relation to the capabilities of Codex vs Claude."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 188005863,
+                "user_id": 171059542,
+                "ancestor_path": "217117038",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-20T10:36:53.906Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Chris",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6fc469ce-02e2-4525-b06a-6ba1812adc80_337x337.jpeg",
+                "handle": "criticalchris1",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "criticalchris1",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Critical Chris Chronicles",
+                        "id": 2747914,
+                        "base_url": "https://criticalx.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "criticalchris1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Critical Chris Chronicles",
+                "id": 2747914,
+                "base_url": "https://criticalx.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 216493052,
+        "body": "OpenAI = Mainframe AI mental model\nAnthropic = Client Server AI mental model\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "OpenAI = Mainframe AI mental model"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Anthropic = Client Server AI mental model"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188005863,
+        "user_id": 82768889,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-19T00:59:21.470Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Alpha Bull",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3bff2548-1b6b-49d1-a01a-9aaf21407c91_998x996.jpeg",
+        "handle": "alphabullduo",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "alphabullduo",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Alpha Bull",
+                "id": 7603844,
+                "base_url": "https://alphabullduo.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 215834537,
+        "body": "VERY helpful distinctions!  Thanks, Nate!!  Though now I've more work to do.... (Sigh) LOL",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "VERY helpful distinctions! Thanks, Nate!! Though now I've more work to do.... (Sigh) LOL"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188005863,
+        "user_id": 184207227,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-17T17:22:11.329Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jeffrey A. Wolfe",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/25648bf6-b03a-4dda-a2ae-16be9d6d7fdb_1080x1080.jpeg",
+        "handle": "jeffreyawolfe",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jeffreyawolfe",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 215511083,
+        "body": "Hey, what happened around the 21 minute mark. Seems a bunch of the video was cut out. Am I looking at the free version and need to find the paid version where you explain everything?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hey, what happened around the 21 minute mark. Seems a bunch of the video was cut out. Am I looking at the free version and need to find the paid version where you explain everything?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188005863,
+        "user_id": 403044498,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-16T23:13:44.793Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Rielly Medcke",
+        "photo_url": null,
+        "handle": "riellym",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "riellym",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 215509922,
+        "body": "Lots of video edits running over each other, especially towards the end there. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Lots of video edits running over each other, especially towards the end there."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188005863,
+        "user_id": 101214678,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-16T23:10:43.893Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ian",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7cbf155a-73e4-4640-8d45-163bfcf56247_1316x1318.png",
+        "handle": "ian1396457",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ian1396457",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 215394495,
+        "body": "Hey Nate! Great stuff as usual, but I did want to point out that hearing you refer to Copilot as an autocomplete tool makes me lose a bit of my esteem in you. Obviously OAI and Anthropic are leaders in many fields, but Copilot has its redeeming qualities as well. Keep rah-rah'ing OAI and Anthropic if you want, but also please take a peek at https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent and https://github.github.com/gh-aw/introduction/architecture/ sometime soon. Thx and keep up the good work!! ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hey Nate! Great stuff as usual, but I did want to point out that hearing you refer to Copilot as an autocomplete tool makes me lose a bit of my esteem in you. Obviously OAI and Anthropic are leaders in many fields, but Copilot has its redeeming qualities as well. Keep rah-rah'ing OAI and Anthropic if you want, but also please take a peek at "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " and "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.github.com/gh-aw/introduction/architecture/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.github.com/gh-aw/introduction/architecture/"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " sometime soon. Thx and keep up the good work!!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 188005863,
+        "user_id": 222162883,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-16T18:42:30.398Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Eric Landry",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b630add2-1cc3-443f-8423-5976a615fdfd_96x96.jpeg",
+        "handle": "ericslandry",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 215429520,
+                "body": "idk, if microsoft itself cut its sales targets... it's just not in the same league. i did write a guide last summer that details how to make it suck less\n\nhttps://natesnewsletter.substack.com/p/the-complete-microsoft-ai-copilot",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "idk, if microsoft itself cut its sales targets... it's just not in the same league. i did write a guide last summer that details how to make it suck less"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "https://natesnewsletter.substack.com/p/the-complete-microsoft-ai-copilot",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://natesnewsletter.substack.com/p/the-complete-microsoft-ai-copilot"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 188005863,
+                "user_id": 119476445,
+                "ancestor_path": "215394495",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-16T19:59:45.688Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ericslandry",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

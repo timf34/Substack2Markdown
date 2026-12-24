@@ -1,0 +1,1963 @@
+[
+    {
+        "id": 137802872,
+        "body": "This feels like a useful read for somebody who's never used projects before in their AI tool of choice, but I think it comes up well short of helping you actually build a personal AI copilot. I say this mainly because projects have serious constraints in terms of the amount of knowledge you can actually upload to them, and the amount of knowledge required to be somebody's personal copilot seems like it has to be significant.\n\nFor example, I wanted to create a project in ChatGPT to house all of the images, articles, etc. that I came across showing interior design or architecture that I found beautiful. My hope was that by doing this for multiple years, I could develop a very clear perspective on what I value most when it comes to design, and use that to inform any future theoretical home building or renovation projects I would do. However, in actuality, my project could only hold 20 images, and that kind of killed the dream for me.\n\nHow am I supposed to create something that understands me intimately when I have such a hard limit in place?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This feels like a useful read for somebody who's never used projects before in their AI tool of choice, but I think it comes up well short of helping you actually build a personal AI copilot. I say this mainly because projects have serious constraints in terms of the amount of knowledge you can actually upload to them, and the amount of knowledge required to be somebody's personal copilot seems like it has to be significant."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For example, I wanted to create a project in ChatGPT to house all of the images, articles, etc. that I came across showing interior design or architecture that I found beautiful. My hope was that by doing this for multiple years, I could develop a very clear perspective on what I value most when it comes to design, and use that to inform any future theoretical home building or renovation projects I would do. However, in actuality, my project could only hold 20 images, and that kind of killed the dream for me."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How am I supposed to create something that understands me intimately when I have such a hard limit in place?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 168592405,
+        "user_id": 17862279,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-22T16:12:05.877Z",
+        "edited_at": "2025-07-22T16:26:23.844Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ned Lindau",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c0f83673-1e06-47ee-928d-3acbe7424cb0_400x400.png",
+        "handle": "nedlindau904018",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 12
+        },
+        "reaction_count": 12,
+        "children": [
+            {
+                "id": 137845613,
+                "body": "Hey Ned! \n\nFirst of all, that is a super cool use case and getting my gears turning. \n\nYou're absolutely right: the limitations around images specifically are very real and very frustrating. I have run into those limitations myself. I'll take it even one step further: There's plenty of moments where I wish I could just upload a video or audio.... then I remember that's not possible, and I first need to transcribe it.\n\nWhere the approach really shines today is in work/professional contexts where most of the context is text-based (or can be converted to text). In that specific use case, it's been game changing for thousands of professionals and PMs in particular.\n\nIt sounds like at least right now, for what you're trying to accomplish, projects are not the right solution. I really hope they soon will be because there's so much promise and potential in such an elegant feature.\n\nThat's just another way that AI's arrival is \"uneven\" (also described as the \"jagged edge\")  though I'm encouraged at how early everything is, and how fast everything is moving. \n\nIf you're in a building mood and don't want to wait: LLMs aren't the only option out there for images. I've really enjoyed prototyping with Teachable Machine https://teachablemachine.withgoogle.com/ (this is mainly a classifier if I recall, and I'm sure there's way more out there that are better suited to what you're describing). \n\nIf an off the shelf product doesn't exist (but the capability does), your idea could be an opportunity to build for a use case that's not being served by the frontier LLM companies. \n\nIn the near term, if you have another context that is way more text-based where you can use this pattern that gives you value, it's a great way to start and build the habit and have a good intuition for when the capabilities increase. I've noticed they're increasing all the time.\n\nLong term, I would encourage you to still save up those images because I don't see a future where what you're describing doesn't become possible. \n\n-Tal\n\n\n",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Hey Ned!"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "First of all, that is a super cool use case and getting my gears turning."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "You're absolutely right: the limitations around images specifically are very real and very frustrating. I have run into those limitations myself. I'll take it even one step further: There's plenty of moments where I wish I could just upload a video or audio.... then I remember that's not possible, and I first need to transcribe it."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Where the approach really shines today is in work/professional contexts where most of the context is text-based (or can be converted to text). In that specific use case, it's been game changing for thousands of professionals and PMs in particular."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "It sounds like at least right now, for what you're trying to accomplish, projects are not the right solution. I really hope they soon will be because there's so much promise and potential in such an elegant feature."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "That's just another way that AI's arrival is \"uneven\" (also described as the \"jagged edge\") though I'm encouraged at how early everything is, and how fast everything is moving."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "If you're in a building mood and don't want to wait: LLMs aren't the only option out there for images. I've really enjoyed prototyping with Teachable Machine "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "https://teachablemachine.withgoogle.com/",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://teachablemachine.withgoogle.com/"
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " (this is mainly a classifier if I recall, and I'm sure there's way more out there that are better suited to what you're describing)."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "If an off the shelf product doesn't exist (but the capability does), your idea could be an opportunity to build for a use case that's not being served by the frontier LLM companies."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "In the near term, if you have another context that is way more text-based where you can use this pattern that gives you value, it's a great way to start and build the habit and have a good intuition for when the capabilities increase. I've noticed they're increasing all the time."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Long term, I would encourage you to still save up those images because I don't see a future where what you're describing doesn't become possible."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "-Tal"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 168592405,
+                "user_id": 3269279,
+                "ancestor_path": "137802872",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-22T18:16:27.586Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Tal Raviv",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!Sp2z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7ebe7e6-cd97-479f-95a8-c19fc3ae402c_664x664.jpeg",
+                "handle": "talsraviv",
+                "reactor_names": [
+                    "Lenny Rachitsky"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 10
+                },
+                "reaction_count": 10,
+                "children": [
+                    {
+                        "id": 138462440,
+                        "body": "Thanks for the reply! Hoping my use-case is possible in the future, too.\n\n> Where the approach really shines today is in work/professional contexts where most of the context is text-based (or can be converted to text). In that specific use case, it's been game changing for thousands of professionals and PMs in particular.\n\nI'm still not totally sure about this. The limit is based on the raw number of files, not the size of those files. In ChatGPT, that limit is 20, regardless of whether each is a tiny .txt or a folder of photos. In order for something to serve as an ongoing \"personal ai copilot,\" it needs to evolve with you, which means continuously intaking more and more content. \n\nPerhaps the workaround today is load up each .txt file with as much content as possible, but even at that point, the knowledge becomes stale the minute after you create it. How are you managing keeping this knowledge up to date given the limitations that exist today?\n\nI'm looking forward to the day when I can actually have an ambient personal ai copilot that grows its knowledge about me as I just go about my day doing stuff. \n\nUntil that point, I'm just not sure that the current folder confines make it super viable for me.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks for the reply! Hoping my use-case is possible in the future, too."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "> Where the approach really shines today is in work/professional contexts where most of the context is text-based (or can be converted to text). In that specific use case, it's been game changing for thousands of professionals and PMs in particular."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I'm still not totally sure about this. The limit is based on the raw number of files, not the size of those files. In ChatGPT, that limit is 20, regardless of whether each is a tiny .txt or a folder of photos. In order for something to serve as an ongoing \"personal ai copilot,\" it needs to evolve with you, which means continuously intaking more and more content."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Perhaps the workaround today is load up each .txt file with as much content as possible, but even at that point, the knowledge becomes stale the minute after you create it. How are you managing keeping this knowledge up to date given the limitations that exist today?"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I'm looking forward to the day when I can actually have an ambient personal ai copilot that grows its knowledge about me as I just go about my day doing stuff."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Until that point, I'm just not sure that the current folder confines make it super viable for me."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 10845,
+                        "post_id": 168592405,
+                        "user_id": 17862279,
+                        "ancestor_path": "137802872.137845613",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-07-24T14:38:17.735Z",
+                        "edited_at": "2025-07-24T14:39:16.109Z",
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Ned Lindau",
+                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c0f83673-1e06-47ee-928d-3acbe7424cb0_400x400.png",
+                        "handle": "nedlindau904018",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [
+                            {
+                                "id": 138579430,
+                                "body": "I recommend giving it a hands-on try. I think you'll find the limits aren't as constraining as you think, especially as so much of the context also lives in threads that follow particular initiatives. I recommend using project knowledge for context that spans all initiatives, which grows at a slower rate.\n\nIf in practice you actually hit those limits for your project knowledge, your workaround is one very good solution (and unfortunate that it's needed). \n\nI also recommend trying another LLM (Claude is the OG for projects, and they're increasing capacity over time).\n\nAnd I love that vision btw - of all today's available options the closest to what you describe is definitely Cursor/Claude Code working on local markdown files. A few product managers and I will be doing some live demos of that on Monday and you're welcome to join us: https://maven.com/p/0a96cb/cursor-isn-t-just-for-coding-how-ai-native-p-ms-work",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "I recommend giving it a hands-on try. I think you'll find the limits aren't as constraining as you think, especially as so much of the context also lives in threads that follow particular initiatives. I recommend using project knowledge for context that spans all initiatives, which grows at a slower rate."
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "If in practice you actually hit those limits for your project knowledge, your workaround is one very good solution (and unfortunate that it's needed)."
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "I also recommend trying another LLM (Claude is the OG for projects, and they're increasing capacity over time)."
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "And I love that vision btw - of all today's available options the closest to what you describe is definitely Cursor/Claude Code working on local markdown files. A few product managers and I will be doing some live demos of that on Monday and you're welcome to join us: "
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": "https://maven.com/p/0a96cb/cursor-isn-t-just-for-coding-how-ai-native-p-ms-work",
+                                                    "marks": [
+                                                        {
+                                                            "type": "link",
+                                                            "attrs": {
+                                                                "href": "https://maven.com/p/0a96cb/cursor-isn-t-just-for-coding-how-ai-native-p-ms-work"
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 10845,
+                                "post_id": 168592405,
+                                "user_id": 3269279,
+                                "ancestor_path": "137802872.137845613.138462440",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-07-24T20:25:49.348Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Tal Raviv",
+                                "photo_url": "https://substackcdn.com/image/fetch/$s_!Sp2z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7ebe7e6-cd97-479f-95a8-c19fc3ae402c_664x664.jpeg",
+                                "handle": "talsraviv",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 2
+                                },
+                                "reaction_count": 2,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "talsraviv",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": "subscribed",
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Build AI product sense",
+                                        "id": 3340514,
+                                        "base_url": "https://www.talraviv.co"
+                                    }
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": 1,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "subscriber",
+                                        "tier": 1,
+                                        "accent_colors": {
+                                            "fg": {
+                                                "light": {
+                                                    "r": 255,
+                                                    "g": 255,
+                                                    "b": 255,
+                                                    "a": 1
+                                                },
+                                                "dark": {
+                                                    "r": 255,
+                                                    "g": 255,
+                                                    "b": 255,
+                                                    "a": 1
+                                                }
+                                            },
+                                            "bg": {
+                                                "light": {
+                                                    "r": 244,
+                                                    "g": 124,
+                                                    "b": 85,
+                                                    "a": 1
+                                                },
+                                                "dark": {
+                                                    "r": 244,
+                                                    "g": 124,
+                                                    "b": 85,
+                                                    "a": 1
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 15,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "nedlindau904018",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 244,
+                                            "g": 124,
+                                            "b": 85,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 244,
+                                            "g": 124,
+                                            "b": 85,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "talsraviv",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Build AI product sense",
+                        "id": 3340514,
+                        "base_url": "https://www.talraviv.co"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 244,
+                                    "g": 124,
+                                    "b": 85,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 244,
+                                    "g": 124,
+                                    "b": 85,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 75,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 139082157,
+                "body": "You can’t upload many photos or documents but you can add access to a google drive or similar on many of these LLM apps, maybe try that out. You can also try products like Msty.app or AnythingLLM, they work locally and implement RAG quite transparently to the user, might work for your needs ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "You can’t upload many photos or documents but you can add access to a google drive or similar on many of these LLM apps, maybe try that out. You can also try products like "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "Msty.app",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://msty.app"
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " or AnythingLLM, they work locally and implement RAG quite transparently to the user, might work for your needs"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 168592405,
+                "user_id": 171279067,
+                "ancestor_path": "137802872",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-26T09:34:39.535Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Rui",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/21658309-f597-4891-8a5c-324c2fb79fbb_525x525.jpeg",
+                "handle": "rdpalma",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "rdpalma",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 3,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 140303576,
+                "body": "I use claude a lot and i struggle with getting it to summarize once i’ve hit the chat length limit.  Often i’ve already hit the chat limit so it won’t summarize?",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I use claude a lot and i struggle with getting it to summarize once i’ve hit the chat length limit. Often i’ve already hit the chat limit so it won’t summarize?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 168592405,
+                "user_id": 140417859,
+                "ancestor_path": "137802872",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-30T02:19:15.527Z",
+                "edited_at": "2025-07-30T02:19:52.772Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Jon",
+                "photo_url": null,
+                "handle": "jon1411327",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "jon1411327",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Jon Flaherty - CEO and Technology Strategist.",
+                        "id": 5931410,
+                        "base_url": "https://jon1411327.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 244,
+                                    "g": 124,
+                                    "b": 85,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 244,
+                                    "g": 124,
+                                    "b": 85,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "nedlindau904018",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 13,
+        "children_count": 3,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 138447729,
+        "body": "I got 10 startup ideas reading through this article! Thank you!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I got 10 startup ideas reading through this article! Thank you!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 168592405,
+        "user_id": 147246860,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-24T13:54:48.467Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Robert",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/e972a3a2-95c0-4c2c-8090-567f7edd743b_400x400.jpeg",
+        "handle": "bertmill19",
+        "reactor_names": [
+            "Lenny Rachitsky",
+            "Tal Raviv"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "bertmill19",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Robert’s Substack",
+                "id": 2450648,
+                "base_url": "https://bertmill19.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 8,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 138704983,
+        "body": "How about the privacy of all the IP you share with the LLM? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How about the privacy of all the IP you share with the LLM?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 168592405,
+        "user_id": 117189872,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-25T04:52:36.183Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mat",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/90e28275-eac7-4d1b-8693-7bd866a14d27_144x144.png",
+        "handle": "matstaz",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 151831417,
+                "body": "It's wild how many otherwise smart people are burying their head in the sand when it comes to this question... following the steps outlined in this article, there is a very high chance you will be in violation of your contract of employment as well as any confidentiality agreements you have with customers (if anything to do with your communications with customers is going up as context). \n\nThe general unspoken consensus seems to be \"but how would anyone find out\". Or have I missed a trick here? \n\nI don't want to sound too much like a downer, I can completely see how this would be a game changer, but it gives me the heebie jeebies too..",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "It's wild how many otherwise smart people are burying their head in the sand when it comes to this question... following the steps outlined in this article, there is a very high chance you will be in violation of your contract of employment as well as any confidentiality agreements you have with customers (if anything to do with your communications with customers is going up as context)."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The general unspoken consensus seems to be \"but how would anyone find out\". Or have I missed a trick here?"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I don't want to sound too much like a downer, I can completely see how this would be a game changer, but it gives me the heebie jeebies too.."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 168592405,
+                "user_id": 293562458,
+                "ancestor_path": "138704983",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-03T00:28:52.817Z",
+                "edited_at": "2025-09-03T00:29:43.569Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Kanishka",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c2c42ce6-b2fe-4db5-9bfd-d1a4c85897f0_144x144.png",
+                "handle": "kanishkamj",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "kanishkamj",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 244,
+                                    "g": 124,
+                                    "b": 85,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 244,
+                                    "g": 124,
+                                    "b": 85,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "matstaz",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 138646998,
+        "body": "Here are several startup ideas inspired by the inefficiencies and opportunities highlighted in the article.\n\n1. Dynamic Project Knowledge Sync Platform\n\nA tool that automatically syncs and curates project knowledge from various sources (docs, Slack, project management tools) into your AI copilot’s context, eliminating the manual “human API” work of updating and maintaining context.\n\nWhy: The article points out the friction of manually updating project knowledge and the desire for a “living document” that stays current as your world changes.\n\n2. Team Copilot Onboarding Layer\n\nA SaaS platform that lets teams build, share, and continuously update a collective “copilot knowledge base” so new hires or team members instantly benefit from curated company-specific templates, frameworks, and lessons learned.\n\nWhy: The author dreams of new teammates starting with a copilot that’s “80% ready to rock,” leveraging team intelligence, not just individual memory.\n\n3. Proactive AI Chief of Staff\n\nAn AI assistant that doesn’t just wait for prompts but proactively nudges users based on their calendar, project milestones, and recent activity—suggesting prep for meetings, follow-ups, or strategic focus areas.\n\nWhy: The article highlights the need for AI to “push” users, not just respond, helping overcome inertia and writer’s block.\n\n4. Selective Context Management Tool\n\nA platform that gives users granular control over which documents, threads, or initiatives their AI copilot considers in each conversation—enabling “selective context” for more relevant, less overwhelming AI support.\n\nWhy: Inspired by the wish for “selective context” like Cursor for coding, so users can mix and match relevant knowledge for each initiative.\n\n5. Event-Driven AI Automation Marketplace\n\nA marketplace of plug-and-play, event-driven AI automations tailored for knowledge workers (e.g., PMs, sales, support), focusing on “when X happens, do Y” triggers that integrate with existing SaaS tools.\n\nWhy: The article stresses the value of event-driven automations over batch tasks, and the challenge of identifying high-value, automatable workflows.\n\n6. AI “Gossip” Recorder & Contextualizer\n\nA lightweight mobile/web app that lets users quickly “gossip” (vent, update, or narrate) to their AI copilot via voice or text, which then distills and integrates these updates into ongoing project context.\n\nWhy: The “gossiping to your AI” habit is powerful but under-served by current tools; this would make it frictionless and valuable.\n\n7. Copilot Knowledge Summarizer for Context Limits\n\nA tool that automatically summarizes long chat threads and creates handoff documents when users hit LLM context window limits, preserving 90% of value in 10% of the space.\n\nWhy: The article notes the pain of context window limits and the need for seamless handoffs between threads.\n\n8. AI-Driven Retrospective & Lessons Learned Generator\n\nA service that prompts users at the end of initiatives to reflect, then distills those reflections into “lessons learned” documents, automatically updating the copilot’s knowledge base.\n\nWhy: The author describes the value of growing project knowledge over time, especially with real-world lessons and retrospectives.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Here are several startup ideas inspired by the inefficiencies and opportunities highlighted in the article."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1. Dynamic Project Knowledge Sync Platform"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A tool that automatically syncs and curates project knowledge from various sources (docs, Slack, project management tools) into your AI copilot’s context, eliminating the manual “human API” work of updating and maintaining context."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Why: The article points out the friction of manually updating project knowledge and the desire for a “living document” that stays current as your world changes."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2. Team Copilot Onboarding Layer"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A SaaS platform that lets teams build, share, and continuously update a collective “copilot knowledge base” so new hires or team members instantly benefit from curated company-specific templates, frameworks, and lessons learned."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Why: The author dreams of new teammates starting with a copilot that’s “80% ready to rock,” leveraging team intelligence, not just individual memory."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "3. Proactive AI Chief of Staff"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "An AI assistant that doesn’t just wait for prompts but proactively nudges users based on their calendar, project milestones, and recent activity—suggesting prep for meetings, follow-ups, or strategic focus areas."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Why: The article highlights the need for AI to “push” users, not just respond, helping overcome inertia and writer’s block."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "4. Selective Context Management Tool"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A platform that gives users granular control over which documents, threads, or initiatives their AI copilot considers in each conversation—enabling “selective context” for more relevant, less overwhelming AI support."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Why: Inspired by the wish for “selective context” like Cursor for coding, so users can mix and match relevant knowledge for each initiative."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "5. Event-Driven AI Automation Marketplace"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A marketplace of plug-and-play, event-driven AI automations tailored for knowledge workers (e.g., PMs, sales, support), focusing on “when X happens, do Y” triggers that integrate with existing SaaS tools."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Why: The article stresses the value of event-driven automations over batch tasks, and the challenge of identifying high-value, automatable workflows."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "6. AI “Gossip” Recorder & Contextualizer"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A lightweight mobile/web app that lets users quickly “gossip” (vent, update, or narrate) to their AI copilot via voice or text, which then distills and integrates these updates into ongoing project context."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Why: The “gossiping to your AI” habit is powerful but under-served by current tools; this would make it frictionless and valuable."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "7. Copilot Knowledge Summarizer for Context Limits"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A tool that automatically summarizes long chat threads and creates handoff documents when users hit LLM context window limits, preserving 90% of value in 10% of the space."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Why: The article notes the pain of context window limits and the need for seamless handoffs between threads."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "8. AI-Driven Retrospective & Lessons Learned Generator"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A service that prompts users at the end of initiatives to reflect, then distills those reflections into “lessons learned” documents, automatically updating the copilot’s knowledge base."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Why: The author describes the value of growing project knowledge over time, especially with real-world lessons and retrospectives."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 168592405,
+        "user_id": 12623714,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-25T00:15:12.878Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Sam Zoloth",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9c9c26bf-354d-436b-8875-77758d162066_400x400.jpeg",
+        "handle": "samzoloth",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "samzoloth",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 145613212,
+        "body": "Great detail and great writing. Thanks for doing this!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great detail and great writing. Thanks for doing this!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 168592405,
+        "user_id": 91489130,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-08-15T07:11:30.818Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Anjan",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/294b3bc3-fb8e-47cd-ad84-2cff0150596e_1284x1287.jpeg",
+        "handle": "anjanps",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "anjanps",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Anjan’s Substack",
+                "id": 1499610,
+                "base_url": "https://anjanps.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 140881415,
+        "body": "Such an ingenious methodology to build up context for AI. First define role & goal, provide initial seedings, then guide AI to kick off a Q&A / context elicitation feedback loop to fill up the missing pieces. This also allow some misunderstanding be caught early and get clarified before the actual AI context generation. This method can be applied to so many areas. Thank you for sharing and enlightening. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Such an ingenious methodology to build up context for AI. First define role & goal, provide initial seedings, then guide AI to kick off a Q&A / context elicitation feedback loop to fill up the missing pieces. This also allow some misunderstanding be caught early and get clarified before the actual AI context generation. This method can be applied to so many areas. Thank you for sharing and enlightening."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 168592405,
+        "user_id": 88393277,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-31T19:10:56.305Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Bibimbob",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2c381445-71cc-480e-9b5c-e99215bb7224_144x144.png",
+        "handle": "bibimbob",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "bibimbob",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Bibimbob’s Newsletter",
+                "id": 1030049,
+                "base_url": "https://bibimbob.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 139145772,
+        "body": "Great article. I have been experimenting with this.  Connecting Claude Desktop with  sources like Google Analytics and our product Database via mcp felt like a turning point. Now I use the chat to get insights on user behavior instead of navigating various dashboards and data queries. I am a product designer at a small team and feel that my personal copilot is great for 1. Help me to validate a problem or opportunity 2. Come up with potential solutions 3. Elaborate what this solution look like aka PRDs… but I wasn’t able to incorporate it on the later part of my process: ui design and developer handover. \n\nDo you have any suggestions on how could I improve this workflow? Thanks! ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great article. I have been experimenting with this. Connecting Claude Desktop with sources like Google Analytics and our product Database via mcp felt like a turning point. Now I use the chat to get insights on user behavior instead of navigating various dashboards and data queries. I am a product designer at a small team and feel that my personal copilot is great for 1. Help me to validate a problem or opportunity 2. Come up with potential solutions 3. Elaborate what this solution look like aka PRDs… but I wasn’t able to incorporate it on the later part of my process: ui design and developer handover."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Do you have any suggestions on how could I improve this workflow? Thanks!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 168592405,
+        "user_id": 72068741,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-26T14:45:41.453Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Raph",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0e39b15c-3b46-44a8-a3f3-fa7bb6adae96_1167x1163.jpeg",
+        "handle": "raph021",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "raph021",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Raph",
+                "id": 9684916,
+                "base_url": "https://raph021.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 138646651,
+        "body": "Claude code with Cursor as a saddle is all you need ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Claude code with Cursor as a saddle is all you need"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 168592405,
+        "user_id": 12623714,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-25T00:13:46.102Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Sam Zoloth",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9c9c26bf-354d-436b-8875-77758d162066_400x400.jpeg",
+        "handle": "samzoloth",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "samzoloth",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 138187202,
+        "body": "Tal, thanks for sharing this.\n\nCan I use Perplexity's space feature to build my copilot?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Tal, thanks for sharing this."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Can I use Perplexity's space feature to build my copilot?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 168592405,
+        "user_id": 23317362,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-23T18:09:25.334Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Guilherme Alves",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0c94a047-e0f5-4d55-915e-e3d2662041d5_1091x954.jpeg",
+        "handle": "guilhermealves1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 138202667,
+                "body": "Short answer: yes! \n\nLong answer: Perplexity is a newer entrant on the \"projects\" front, and I haven't deeply tested it, but it definitely has all the elements (plus some Perplexity-specific stuff like being able to include links as project knowledge which could be cool for some uses cases)",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Short answer: yes!"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Long answer: Perplexity is a newer entrant on the \"projects\" front, and I haven't deeply tested it, but it definitely has all the elements (plus some Perplexity-specific stuff like being able to include links as project knowledge which could be cool for some uses cases)"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 168592405,
+                "user_id": 3269279,
+                "ancestor_path": "138187202",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-07-23T18:57:22.942Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Tal Raviv",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!Sp2z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7ebe7e6-cd97-479f-95a8-c19fc3ae402c_664x664.jpeg",
+                "handle": "talsraviv",
+                "reactor_names": [
+                    "Lenny Rachitsky"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "talsraviv",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Build AI product sense",
+                        "id": 3340514,
+                        "base_url": "https://www.talraviv.co"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 244,
+                                    "g": 124,
+                                    "b": 85,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 244,
+                                    "g": 124,
+                                    "b": 85,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 30,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "guilhermealves1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

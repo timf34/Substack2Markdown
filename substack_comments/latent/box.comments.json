@@ -1,0 +1,195 @@
+[
+    {
+        "id": 223190419,
+        "body": "First, the progression of Aaron's hair color continues to break most laws of physics. I'm unsure of how that works.\n\nAlso unsure of how an agent doesn't have the same privacy and accountability and security issues that a humans has? When a software engineer borks production, whether through an agent or manually forgetting a semi-colon, these are still the same problems that we've always had? I feel like big enterprise companies are going to do what they always do: Create solutions for problems they've created for themselves and for their customers. It sounds great because their marketing is amazing, but, it's not truly novel; feels like we've heard this story before.\n\nEvery time I hear \"access controls\" I wince a bit because the magic of AI has been really about allowing it to do magic.\n\nAnd the liability convo is really strange. Software engineering and failures to do it \"right\" is not the same as a doctor failing on a surgery. The latter has real life consequences and can kill humans while engineering failures can be fixed and rolled back. This type of weird comparative creates a strange mix of FUD and isn't useful for anyone.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "First, the progression of Aaron's hair color continues to break most laws of physics. I'm unsure of how that works."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Also unsure of how an agent doesn't have the same privacy and accountability and security issues that a humans has? When a software engineer borks production, whether through an agent or manually forgetting a semi-colon, these are still the same problems that we've always had? I feel like big enterprise companies are going to do what they always do: Create solutions for problems they've created for themselves and for their customers. It sounds great because their marketing is amazing, but, it's not truly novel; feels like we've heard this story before."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Every time I hear \"access controls\" I wince a bit because the magic of AI has been really about allowing it to do magic."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And the liability convo is really strange. Software engineering and failures to do it \"right\" is not the same as a doctor failing on a surgery. The latter has real life consequences and can kill humans while engineering failures can be fixed and rolled back. This type of weird comparative creates a strange mix of FUD and isn't useful for anyone."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189936942,
+        "user_id": 54423,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-05T01:18:17.707Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "8Lee",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6992612f-3d11-4a2c-83c1-0518674db408_1024x1024.jpeg",
+        "handle": "8lee",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "8lee",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Onigiri",
+                "id": 7373375,
+                "base_url": "https://blog.yen.chat"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 227223817,
+        "body": "The agent identity problem Aaron raises is the one I keep bumping into practically.\n\n'Who is the agent?' sounds philosophical until you realize it determines what the agent will and won't do without being asked. I've been running a personal agent for six months and the biggest unlock wasn't better tools - it was building an explicit operator profile: values, constraints, recurring context, past failure logs.\n\nThe agent stopped optimizing for task completion and started optimizing for *my* version of task completion.\n\nThe liability point is interesting too - if the creator takes on liability, that's a strong argument for encoding your standards explicitly rather than hoping for alignment through prompting.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The agent identity problem Aaron raises is the one I keep bumping into practically."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "'Who is the agent?' sounds philosophical until you realize it determines what the agent will and won't do without being asked. I've been running a personal agent for six months and the biggest unlock wasn't better tools - it was building an explicit operator profile: values, constraints, recurring context, past failure logs."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The agent stopped optimizing for task completion and started optimizing for *my* version of task completion."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The liability point is interesting too - if the creator takes on liability, that's a strong argument for encoding your standards explicitly rather than hoping for alignment through prompting."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189936942,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-13T13:22:50.923Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

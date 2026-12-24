@@ -1,0 +1,2264 @@
+[
+    {
+        "id": 107079384,
+        "body": "Much needed piece of work. Thanks Lenny and Aman.\n\nOne question: Would you folks also advise to have different models at the core of your AI system and in your eval? \n\neg: My core AI model might be fine-tuned for a particular industry, however my eval model could be a quicker, light weight which can just check for tone, or do some reasoning?\n\n\n\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Much needed piece of work. Thanks Lenny and Aman."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "One question: Would you folks also advise to have different models at the core of your AI system and in your eval?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "eg: My core AI model might be fine-tuned for a particular industry, however my eval model could be a quicker, light weight which can just check for tone, or do some reasoning?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 139749337,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-08T16:25:39.689Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ankit Shukla",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4e9ebd37-3d1e-4b6f-9806-29f2cb418448_334x339.png",
+        "handle": "ankitshukla",
+        "reactor_names": [
+            "Aman Khan"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 110692304,
+                "body": "Hey Ankit! I can chime in here - there is definitely merit to picking a more specific model for evals - I'd think of this as \"optimization\" on top of your existing eval stack. Maybe that means fine tuning a model, but it could also just be prompt optimization, picking a more capable model, or breaking the eval down further - it really depends what you're optimizing for (latency, cost or better quality evals). Hope that helps!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Hey Ankit! I can chime in here - there is definitely merit to picking a more specific model for evals - I'd think of this as \"optimization\" on top of your existing eval stack. Maybe that means fine tuning a model, but it could also just be prompt optimization, picking a more capable model, or breaking the eval down further - it really depends what you're optimizing for (latency, cost or better quality evals). Hope that helps!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 160511597,
+                "user_id": 260473177,
+                "ancestor_path": "107079384",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-20T22:32:39.105Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aman khan",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fc083e71-447f-4089-b396-38846819a8b2_1226x1226.jpeg",
+                "handle": "amankhan2",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "amankhan2",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Aman khan",
+                        "id": 3442067,
+                        "base_url": "https://amankhan2.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ankitshukla",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Ankit Shukla",
+                "id": 2799425,
+                "base_url": "https://ankitshukla.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 8,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 135115146,
+        "body": "Super helpful being new to the topic. If doing a follow-up post would be useful to see an end to end case study incl tools used. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Super helpful being new to the topic. If doing a follow-up post would be useful to see an end to end case study incl tools used."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 3311342,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-07-14T12:11:03.664Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Steve Moffatt",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/aecd3cf2-89c9-4a78-bae6-87a60df61acd_144x144.png",
+        "handle": "stevemoffatt",
+        "reactor_names": [
+            "Aman Khan"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 146140170,
+                "body": "I’m also interested in that!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I’m also interested in that!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 160511597,
+                "user_id": 31598723,
+                "ancestor_path": "135115146",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-08-16T21:31:28.006Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Elena | AI Product Leader",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!RnEf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad6b36c8-e5a6-4820-b875-e7165528aae9_3000x3000.jpeg",
+                "handle": "elenacalvillo",
+                "reactor_names": [
+                    "Aman Khan"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "elenacalvillo",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Prompt-Led Product | For PMs Building in the AI Era",
+                        "id": 1252952,
+                        "base_url": "https://promptledproduct.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 10,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 10,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 6,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "stevemoffatt",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Steve Moffatt",
+                "id": 5012526,
+                "base_url": "https://stevemoffatt.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 120368699,
+        "body": "Awesome to see this summarized and written up so clearly like this. Thank you Aman!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Awesome to see this summarized and written up so clearly like this. Thank you Aman!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 6463417,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-26T18:35:20.637Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kaleem Rahman",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0a85cf6d-e5c3-41fd-94b4-97b4871c1433_1179x1179.jpeg",
+        "handle": "dislokated",
+        "reactor_names": [
+            "Aman Khan"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "dislokated",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 109271739,
+        "body": "Very helpful. Thx. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Very helpful. Thx."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 333827263,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-16T12:35:52.996Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Siding",
+        "photo_url": null,
+        "handle": "siding96",
+        "reactor_names": [
+            "Aman Khan"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "siding96",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 109208187,
+        "body": "Don't evals belong more to the QA testing space than to the PM's job? Assuming you have some QA people in your product team...",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Don't evals belong more to the QA testing space than to the PM's job? Assuming you have some QA people in your product team..."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 2607435,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-16T09:47:29.293Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Abel Caballero",
+        "photo_url": null,
+        "handle": "abelcaballero",
+        "reactor_names": [
+            "Aman Khan"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 110692609,
+                "body": "In a lot of organizations, PMs are the first line of defense for quality, and can help determine how the QA team may engage with the product team. I know that to be true from places I've worked / companies I've worked with :)",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "In a lot of organizations, PMs are the first line of defense for quality, and can help determine how the QA team may engage with the product team. I know that to be true from places I've worked / companies I've worked with :)"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 160511597,
+                "user_id": 260473177,
+                "ancestor_path": "109208187",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-20T22:34:09.576Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aman khan",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fc083e71-447f-4089-b396-38846819a8b2_1226x1226.jpeg",
+                "handle": "amankhan2",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "amankhan2",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Aman khan",
+                        "id": 3442067,
+                        "base_url": "https://amankhan2.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "abelcaballero",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Abel Caballero",
+                "id": 5591136,
+                "base_url": "https://abelcaballero.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 108901882,
+        "body": "This one was great! Thank you! ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This one was great! Thank you!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 13656111,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-15T07:27:57.123Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Arjav Jain",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0d6ed4c2-e46f-4b1f-8d6b-f34a58b8db9d_2048x2048.jpeg",
+        "handle": "iamarjavjain",
+        "reactor_names": [
+            "Aman Khan"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "iamarjavjain",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 108611567,
+        "body": "Really useful article thank you. It's quite funny. I'd been hearing about evals for the last four or five months. Initially, I just thought it was an acronym. Now I realise it stands for evaluations. 🤦‍♂️ \nThis helped really unpack what I'd been intuitively doing already. So now that I have the right word, I'll crack on. 👍 ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Really useful article thank you. It's quite funny. I'd been hearing about evals for the last four or five months. Initially, I just thought it was an acronym. Now I realise it stands for evaluations. 🤦‍♂️"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This helped really unpack what I'd been intuitively doing already. So now that I have the right word, I'll crack on. 👍"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 65216939,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-14T06:54:20.460Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Colin Brown",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7fac2dd2-0173-450f-b347-8a2d5ad620ea_800x800.jpeg",
+        "handle": "capabilitybrown",
+        "reactor_names": [
+            "Aman Khan"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "capabilitybrown",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Category Leaders",
+                "id": 1301008,
+                "base_url": "https://capabilitybrown.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 108217996,
+        "body": "Very Insightful! Thanks Lenny & Aman!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Very Insightful! Thanks Lenny & Aman!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 160016725,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-12T16:21:32.397Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Lokesh Dange",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4b86dd3d-129c-4818-a9ab-5f3e771ad90d_144x144.jpeg",
+        "handle": "lokeshhh",
+        "reactor_names": [
+            "Aman Khan"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 110692958,
+                "body": "Glad this resonated!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Glad this resonated!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 160511597,
+                "user_id": 260473177,
+                "ancestor_path": "108217996",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-20T22:35:57.121Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aman khan",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fc083e71-447f-4089-b396-38846819a8b2_1226x1226.jpeg",
+                "handle": "amankhan2",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "amankhan2",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Aman khan",
+                        "id": 3442067,
+                        "base_url": "https://amankhan2.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "lokeshhh",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The AI Product Playbook",
+                "id": 4361783,
+                "base_url": "https://lokeshhh.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 107932617,
+        "body": "eval is all you need, as one guy smartly framed!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "eval is all you need, as one guy smartly framed!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 46691075,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-11T15:29:36.545Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "im",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8c873f08-a6a8-4b70-9769-6c9a2d4e583d_144x144.png",
+        "handle": "im12668805",
+        "reactor_names": [
+            "Aman Khan"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "im12668805",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 107576259,
+        "body": "Very good content!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Very good content!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 39238707,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-10T10:00:42.609Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Amanda Farias - Disrupt Minds",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0c052165-a4d6-4d1d-a679-d465630eded9_864x864.jpeg",
+        "handle": "amandafariass",
+        "reactor_names": [
+            "Aman Khan"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "amandafariass",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Substack de Amanda",
+                "id": 7485408,
+                "base_url": "https://disruptminds.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 107505185,
+        "body": "This was great Lenny and Aman! \n\nAs I've been building products with Gen AI, I've learned that evals are the main savior when it comes to quality and building reliably, one step at a time. \n\nIf we don't capture the problem properly, design will be off the rails, and then engineering, code, and data will need rework. \n\nEssentially, using evals every step to prevent nightmare scenarios and spaghetti code down the line. This was also why Shape up episode was so helpful. Would love to know your thoughts.\n\nAlso would love to see how a company like Waymo ensures life and death level trust and quality. Would be amazing if you could bring a product or eng leader from there.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This was great Lenny and Aman!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "As I've been building products with Gen AI, I've learned that evals are the main savior when it comes to quality and building reliably, one step at a time."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If we don't capture the problem properly, design will be off the rails, and then engineering, code, and data will need rework."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Essentially, using evals every step to prevent nightmare scenarios and spaghetti code down the line. This was also why Shape up episode was so helpful. Would love to know your thoughts."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Also would love to see how a company like Waymo ensures life and death level trust and quality. Would be amazing if you could bring a product or eng leader from there."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 15850834,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-10T00:41:58.541Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David Jorj",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f7f2fdb3-9e20-40a5-85ec-8122017681ac_840x1009.jpeg",
+        "handle": "davidjorj",
+        "reactor_names": [
+            "Aman Khan"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 110692880,
+                "body": "Hey David - totally agree. A lot of thinking about evals has overlaps with self driving too (I used to be working on evals in the self driving space before this!). Agree, the bar for safety at Waymo is super high and there is a lot of learned from that approach ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Hey David - totally agree. A lot of thinking about evals has overlaps with self driving too (I used to be working on evals in the self driving space before this!). Agree, the bar for safety at Waymo is super high and there is a lot of learned from that approach"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 160511597,
+                "user_id": 260473177,
+                "ancestor_path": "107505185",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-20T22:35:31.621Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aman khan",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fc083e71-447f-4089-b396-38846819a8b2_1226x1226.jpeg",
+                "handle": "amankhan2",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "amankhan2",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Aman khan",
+                        "id": 3442067,
+                        "base_url": "https://amankhan2.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "davidjorj",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Wisdom of Systems",
+                "id": 2861135,
+                "base_url": "https://qatalyst.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 115407474,
+        "body": "In the right moment! Thx",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In the right moment! Thx"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 86919777,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-08T04:26:41.882Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Adolf CCD",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ccef4846-2331-452d-80d2-3689db9bc245_144x144.png",
+        "handle": "adolfo465051",
+        "reactor_names": [
+            "Aman Khan"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "adolfo465051",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Adolf CCD",
+                "id": 8493889,
+                "base_url": "https://adolfo465051.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 112036169,
+        "body": "Hi Aman, thank you for sharing this! Question - why not build evals into the product itself? By that I mean why not include the specificity in the eval prompt (e.g. defining the terminology of what is and isn't friendly) into the underlying prompt that is goes into your AI product vs using another LLM product (the eval) to be the judge? Similarly, why not finetune your AI product with the small sample of human-labeled data vs using that data for the eval separately? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi Aman, thank you for sharing this! Question - why not build evals into the product itself? By that I mean why not include the specificity in the eval prompt (e.g. defining the terminology of what is and isn't friendly) into the underlying prompt that is goes into your AI product vs using another LLM product (the eval) to be the judge? Similarly, why not finetune your AI product with the small sample of human-labeled data vs using that data for the eval separately?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 152003931,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-25T16:57:25.085Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tanuja",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bea82e81-719b-4182-8d4d-80bf671a65b6_144x144.png",
+        "handle": "tanujarajan",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 153132428,
+                "body": "One core reason is that the evals tell you when a change to your prompt, model, parameters, etc improves your output, has a negative impacts, or none at all.\n\nIt's like asking why you don't write more and more perfect code instead of unit tests.  The answer is that the code (API call to an LLM) will need to change as the needs of the user or business change, and you need to be able to measure the impact of the changes to see if they improve or break things.\n\nEvals tell you whether the 'improvements' you make to your prompts are working or not.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "One core reason is that the evals tell you when a change to your prompt, model, parameters, etc improves your output, has a negative impacts, or none at all."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "It's like asking why you don't write more and more perfect code instead of unit tests. The answer is that the code (API call to an LLM) will need to change as the needs of the user or business change, and you need to be able to measure the impact of the changes to see if they improve or break things."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Evals tell you whether the 'improvements' you make to your prompts are working or not."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 160511597,
+                "user_id": 4140411,
+                "ancestor_path": "112036169",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-09-06T19:53:31.534Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Dan B",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a74d99d8-0c94-4e94-a144-31c2b1b7a4ea_144x144.png",
+                "handle": "dbenn8",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "dbenn8",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 244,
+                                    "g": 124,
+                                    "b": 85,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 244,
+                                    "g": 124,
+                                    "b": 85,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tanujarajan",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 111368720,
+        "body": "What are the available tools to build eval?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What are the available tools to build eval?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 45709642,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-23T10:32:49.291Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Emmanuel",
+        "photo_url": null,
+        "handle": "manuam",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "manuam",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 111044619,
+        "body": "Is it best practice to use a different LLM for the eval than what your actual application is using? E.g. let's say I built an application to tag message threads & this is using some version of an Anthrophic model. When trying to build a second judge application to evaluate whether my original application is tagging messages accurately, is it important to pick a different LLM for this?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Is it best practice to use a different LLM for the eval than what your actual application is using? E.g. let's say I built an application to tag message threads & this is using some version of an Anthrophic model. When trying to build a second judge application to evaluate whether my original application is tagging messages accurately, is it important to pick a different LLM for this?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 75856228,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-22T05:34:53.211Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Preethi Ramani",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0b8a8c2c-5ec0-4389-95aa-6fead1489034_144x144.png",
+        "handle": "preethiramani",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 147389647,
+                "body": "Hi Preethi! You can actually use the same model as long as you are \"aligning\" the judge with the task correctly. Example above on how to do this",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Hi Preethi! You can actually use the same model as long as you are \"aligning\" the judge with the task correctly. Example above on how to do this"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 160511597,
+                "user_id": 260473177,
+                "ancestor_path": "111044619",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-08-20T18:16:28.952Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aman khan",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fc083e71-447f-4089-b396-38846819a8b2_1226x1226.jpeg",
+                "handle": "amankhan2",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "amankhan2",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Aman khan",
+                        "id": 3442067,
+                        "base_url": "https://amankhan2.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "preethiramani",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 110946850,
+        "body": "This is great! Aman - I also watched the Maven recording and it really helped reinforce all the detail in this post. Can you share the links to the test data and eval templates from the Maven recording?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is great! Aman - I also watched the Maven recording and it really helped reinforce all the detail in this post. Can you share the links to the test data and eval templates from the Maven recording?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 1380721,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-21T20:50:06.455Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jake",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/558492d5-b16d-4667-abbb-3ec4fec6800c_144x144.png",
+        "handle": "looseconnections",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 147389913,
+                "body": "Here you go Jake! https://amankhan1.substack.com/p/mastering-evals-as-an-ai-pm-session",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Here you go Jake! "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "https://amankhan1.substack.com/p/mastering-evals-as-an-ai-pm-session",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://amankhan1.substack.com/p/mastering-evals-as-an-ai-pm-session"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 160511597,
+                "user_id": 260473177,
+                "ancestor_path": "110946850",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-08-20T18:17:10.141Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aman khan",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fc083e71-447f-4089-b396-38846819a8b2_1226x1226.jpeg",
+                "handle": "amankhan2",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "amankhan2",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Aman khan",
+                        "id": 3442067,
+                        "base_url": "https://amankhan2.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "looseconnections",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Jake’s Substack",
+                "id": 1442257,
+                "base_url": "https://looseconnections.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 206432284,
+        "body": "@aman khan Thanks a lot for this article, very informative! FYI, the deeplearning.ai link in further reading, leads to their generic page vs any particular course. I assume its this course you wanted to link? https://www.deeplearning.ai/short-courses/evaluating-ai-agents/",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "@aman khan Thanks a lot for this article, very informative! FYI, the "
+                        },
+                        {
+                            "type": "text",
+                            "text": "deeplearning.ai",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://deeplearning.ai"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " link in further reading, leads to their generic page vs any particular course. I assume its this course you wanted to link? "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://www.deeplearning.ai/short-courses/evaluating-ai-agents/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.deeplearning.ai/short-courses/evaluating-ai-agents/"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 119525612,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-28T14:23:19.854Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dipanjan Sen",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ac1cd896-ca22-47fb-8888-17ee3655b91a_1200x1200.jpeg",
+        "handle": "dipanjansen2",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "dipanjansen2",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 166873337,
+        "body": "Thanks, this is helpful. But I am still a bit lost, what are we supposed to do with the evals once this is set up and running? what's next?  are we just supposed to try to modify the prompt/RAG, deploy and see the impact on evals? how to do this in the most efficient way?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks, this is helpful. But I am still a bit lost, what are we supposed to do with the evals once this is set up and running? what's next? are we just supposed to try to modify the prompt/RAG, deploy and see the impact on evals? how to do this in the most efficient way?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 160511597,
+        "user_id": 160104771,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-10-16T07:28:44.116Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "remy",
+        "photo_url": null,
+        "handle": "remydavid2",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "remydavid2",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

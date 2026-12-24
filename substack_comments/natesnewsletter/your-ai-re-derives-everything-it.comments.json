@@ -1,0 +1,3207 @@
+[
+    {
+        "id": 247694498,
+        "body": "Worth saying plainly: OB1 approximates a graph via pgvector neighbours, and Karpathy’s wiki approximates one via [[wikilinks]] inside prose. They’re not two fundamentally different systems — they’re two flattenings of the same underlying shape, each carrying a different blind spot. Schemas rigidify, wikis drift, and both still misclassify on ingest, just at different layers.\n\nBoth also hit the same concurrency problem the moment you go multi-user. Git merge handles it cleanly in a wiki. I haven’t checked what OB1 does, but it needs a strategy — race conditions are inevitable, not a corner case.\n\nEmbedded graph + LLM traversal is where this is going. The real v2 question isn’t schema-vs-wiki; it’s which graph engine, and how you layer raw captures below and rendered views above for retrieval — with the graph carrying the structure in between, and no single layer doubling as the source of truth for another.",
+        "body_json": {
+            "content": [
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Worth saying plainly: OB1 approximates a graph via pgvector neighbours, and Karpathy’s wiki approximates one via [[wikilinks]] inside prose. They’re not two fundamentally different systems — they’re two flattenings of the same underlying shape, each carrying a different blind spot. Schemas rigidify, wikis drift, and both still misclassify on ingest, just at different layers."
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Both also hit the same concurrency problem the moment you go multi-user. Git merge handles it cleanly in a wiki. I haven’t checked what OB1 does, but it needs a strategy — race conditions are inevitable, not a corner case."
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "content": [
+                        {
+                            "text": "Embedded graph + LLM traversal is where this is going. The real v2 question isn’t schema-vs-wiki; it’s which graph engine, and how you layer raw captures below and rendered views above for retrieval — with the graph carrying the structure in between, and no single layer doubling as the source of truth for another.",
+                            "type": "text"
+                        }
+                    ],
+                    "type": "paragraph"
+                }
+            ],
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 481811547,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-22T23:21:00.114Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Simon",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/139f7ef2-b0f2-462b-971d-6cdaba4f3418_499x499.jpeg",
+        "handle": "shobman",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 7
+        },
+        "reaction_count": 7,
+        "children": [
+            {
+                "id": 248279136,
+                "body": "This is 100% incorrect. ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "This is 100% incorrect. "
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 194981463,
+                "user_id": 103642339,
+                "ancestor_path": "247694498",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-04-24T01:58:57.728Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Limited Edition Jonathan",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/43c770d2-ab0c-450d-8304-02a79f44022d_1140x1140.jpeg",
+                "handle": "limitededitionjonathan",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 248319336,
+                        "body": "Which part?",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1",
+                                "title": null
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Which part?"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 194981463,
+                        "user_id": 481811547,
+                        "ancestor_path": "247694498.248279136",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-04-24T04:28:03.967Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Simon",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/139f7ef2-b0f2-462b-971d-6cdaba4f3418_499x499.jpeg",
+                        "handle": "shobman",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [
+                            {
+                                "id": 248375962,
+                                "body": "I gave it a percentage.",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1",
+                                        "title": null
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "I gave it a percentage."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 194981463,
+                                "user_id": 103642339,
+                                "ancestor_path": "247694498.248279136.248319336",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2026-04-24T09:06:28.029Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Limited Edition Jonathan",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/43c770d2-ab0c-450d-8304-02a79f44022d_1140x1140.jpeg",
+                                "handle": "limitededitionjonathan",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 2
+                                },
+                                "reaction_count": 2,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "limitededitionjonathan",
+                                "metadata": {
+                                    "is_author": false,
+                                    "membership_state": "subscribed",
+                                    "founding": true,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Limited Edition Jonathan",
+                                        "id": 5862199,
+                                        "base_url": "https://limitededitionjonathan.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": null,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": null,
+                                    "subscriber": null
+                                },
+                                "score": 3,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "shobman",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Simon",
+                                "id": 8727256,
+                                "base_url": "https://shobman.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": null
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "limitededitionjonathan",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "founding": true,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Limited Edition Jonathan",
+                        "id": 5862199,
+                        "base_url": "https://limitededitionjonathan.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "shobman",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Simon",
+                "id": 8727256,
+                "base_url": "https://shobman.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 8,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247424211,
+        "body": "Thanks, Nate. I recently read How to Take Smart Notes, and the Zettelkasten method is genius. I love that our society is starting to see the value of making individual work and thinking more connected and accessible. Done with the right intent, it could help move us toward a more productive and harmonious system",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks, Nate. I recently read How to Take Smart Notes, and the Zettelkasten method is genius. I love that our society is starting to see the value of making individual work and thinking more connected and accessible. Done with the right intent, it could help move us toward a more productive and harmonious system"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 53799323,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-22T14:58:25.149Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "PMJK",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7c3aa2e4-d46e-490b-9f73-efacdb42d133_144x144.png",
+        "handle": "pmjk1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "pmjk1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "PMJK's Substack",
+                "id": 7924198,
+                "base_url": "https://pauljulich.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 5,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247856122,
+        "body": "Great analysis, Nate. The write-time vs query-time fork is the clearest framing of this tradeoff I've seen. But I think there's a deeper structural problem that neither approach addresses — and it's one that library science solved decades ago.\n\nWhen the AI maintains a wiki, it makes word choices. \"Machine learning\" on one page, \"ML\" on another, \"statistical learning\" on a third. To the reader they look like normal variation. To the knowledge structure, they're three unconnected concepts. Same problem with identity — \"Kanban\" on five different pages with nothing connecting those\n\nreferences except string matching.\n\nControlled vocabularies (ANSI/NISO Z39.19) solved this fifty years ago with typed relationships: BT (broader term), NT (narrower term), RT (related term), UF (used for — mapping synonyms and translations to a single identity). These systems work at scale in every major library in the world. They didn't survive the transition to personal knowledge management because they require relentless human maintenance. AI changes that equation.\n\nI've been building on this. Hoard is a git extension that adds semantic metadata overlays — structured quads, controlled vocabulary, UUID-based identity, provenance via git blob hashes — to any git repo. Territory (your files) stays untouched; the map (metadata) sits in .hord/ alongside .git/. Supports both org-mode and markdown.\n\nWorking repo with a Toyota Production System demo dataset (21 records, 173 quads, concepts + people + books with typed cross-references): https://github.com/chenla/hoard.\n\nThe longer argument for why this matters:\n\nhttps://github.com/chenla/hoard/blob/main/docs/WHY-HOARD.md",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great analysis, Nate. The write-time vs query-time fork is the clearest framing of this tradeoff I've seen. But I think there's a deeper structural problem that neither approach addresses — and it's one that library science solved decades ago."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When the AI maintains a wiki, it makes word choices. \"Machine learning\" on one page, \"ML\" on another, \"statistical learning\" on a third. To the reader they look like normal variation. To the knowledge structure, they're three unconnected concepts. Same problem with identity — \"Kanban\" on five different pages with nothing connecting those"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "references except string matching."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Controlled vocabularies (ANSI/NISO Z39.19) solved this fifty years ago with typed relationships: BT (broader term), NT (narrower term), RT (related term), UF (used for — mapping synonyms and translations to a single identity). These systems work at scale in every major library in the world. They didn't survive the transition to personal knowledge management because they require relentless human maintenance. AI changes that equation."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've been building on this. Hoard is a git extension that adds semantic metadata overlays — structured quads, controlled vocabulary, UUID-based identity, provenance via git blob hashes — to any git repo. Territory (your files) stays untouched; the map (metadata) sits in .hord/ alongside .git/. Supports both org-mode and markdown."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Working repo with a Toyota Production System demo dataset (21 records, 173 quads, concepts + people + books with typed cross-references): "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.com/chenla/hoard",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/chenla/hoard"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": "."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The longer argument for why this matters:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://github.com/chenla/hoard/blob/main/docs/WHY-HOARD.md",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/chenla/hoard/blob/main/docs/WHY-HOARD.md"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 132630325,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-23T09:35:43.110Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ford Collins",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ac9a8ec0-d8fb-46ae-aa92-e3d8e8ef4c64_551x551.png",
+        "handle": "chenla",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "chenla",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Screed",
+                "id": 7496594,
+                "base_url": "https://chenla.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247588784,
+        "body": "Hi Nate — really enjoyed the piece about Kaparthy's Wiki vs. your OpenBrain. I'm already running Open Brain and love the idea of adding the wiki layer on top. I'm not very technical though, so I'm hoping for some hand-holding here! You mention the Wiki Compiler recipe is live in the OB1 repo — is there step-by-step guidance somewhere on how to actually set it up? And are the Life Engine and other extensions you reference documented in a beginner-friendly way? I just want to make sure I find the right starting point before I go down a rabbit hole. Thanks!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi Nate — really enjoyed the piece about Kaparthy's Wiki vs. your OpenBrain. I'm already running Open Brain and love the idea of adding the wiki layer on top. I'm not very technical though, so I'm hoping for some hand-holding here! You mention the Wiki Compiler recipe is live in the OB1 repo — is there step-by-step guidance somewhere on how to actually set it up? And are the Life Engine and other extensions you reference documented in a beginner-friendly way? I just want to make sure I find the right starting point before I go down a rabbit hole. Thanks!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 466747920,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-22T19:31:11.267Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "G.Subra",
+        "photo_url": null,
+        "handle": "gskywalker",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 247748963,
+                "body": "I'll second G.Subra's request for maybe a \"beginner's guide\" if one isn't already made. Something that pulls together the bigger projects. Open Brain is across 3-4 videos now and while I'm trying to work my way thru them, it's tough since I'm not a coder anymore. Outstanding work everyone, btw.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I'll second G.Subra's request for maybe a \"beginner's guide\" if one isn't already made. Something that pulls together the bigger projects. Open Brain is across 3-4 videos now and while I'm trying to work my way thru them, it's tough since I'm not a coder anymore. Outstanding work everyone, btw."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 194981463,
+                "user_id": 472905588,
+                "ancestor_path": "247588784",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-04-23T01:54:15.851Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "David Trammel",
+                "photo_url": null,
+                "handle": "davidtrammel",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 4
+                },
+                "reaction_count": 4,
+                "children": [
+                    {
+                        "id": 254811163,
+                        "body": "Being in all y'alls position I installed Nate-Jones Open-Brain-Assistant GPT and that helped quite a bit, especially with the various recipes and extensions.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1",
+                                "title": null
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Being in all y'alls position I installed Nate-Jones Open-Brain-Assistant GPT and that helped quite a bit, especially with the various recipes and extensions."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 194981463,
+                        "user_id": 368246538,
+                        "ancestor_path": "247588784.247748963",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-05-06T19:46:40.336Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Curtis Tyler",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0b1278a6-a9df-4aa0-8f74-bc4e61918b3d_96x96.png",
+                        "handle": "yreeboyy",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "yreeboyy",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "davidtrammel",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 255892809,
+                "body": "The GPT is in the Open Brain Substack news letter in the March 4, 2026 update right under \"Subscribers get all posts like these!\" and the Prompt Kit link",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The GPT is in the Open Brain Substack news letter in the March 4, 2026 update right under \"Subscribers get all posts like these!\" and the Prompt Kit link"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 194981463,
+                "user_id": 368246538,
+                "ancestor_path": "247588784",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-05-08T19:02:15.885Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Curtis Tyler",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0b1278a6-a9df-4aa0-8f74-bc4e61918b3d_96x96.png",
+                "handle": "yreeboyy",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "yreeboyy",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "gskywalker",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247516399,
+        "body": "In the end, you don’t want to duplicate knowledge, and there is only so far an RDBMS and files and folders can go before it all gets into a pickle, especially when you cross-reference one with another.\n\nI did go down the Karpathy route, but this was over a year ago, when Aider was the Claude Code, but I missed that Heptabase/Scrintal type experience, so where I am now is using KuzuDB, an embedded graph database. Now, Kuzu was doing something right because Apple bought them, so I’m in a dilemma about where to go next, but the point is (no pun intended) that data graphs are the best of both worlds, and an AI has no issue in traversing structures just like us humans; it's just a map after all.\n\nNow, where is the word to the wise when building your graph knowledge store? Think carefully about your layers of abstraction. I use the C4 model as a guide. Happy to collab on OB v2 if you want to go graph.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In the end, you don’t want to duplicate knowledge, and there is only so far an RDBMS and files and folders can go before it all gets into a pickle, especially when you cross-reference one with another."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I did go down the Karpathy route, but this was over a year ago, when Aider was the Claude Code, but I missed that Heptabase/Scrintal type experience, so where I am now is using KuzuDB, an embedded graph database. Now, Kuzu was doing something right because Apple bought them, so I’m in a dilemma about where to go next, but the point is (no pun intended) that data graphs are the best of both worlds, and an AI has no issue in traversing structures just like us humans; it's just a map after all."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Now, where is the word to the wise when building your graph knowledge store? Think carefully about your layers of abstraction. I use the C4 model as a guide. Happy to collab on OB v2 if you want to go graph."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 347772061,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-22T17:51:15.179Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David R Oliver",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/44f377de-1021-4d25-b68f-08257dd5552e_1125x1125.png",
+        "handle": "1davidroliver1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "1davidroliver1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "David R Oliver",
+                "id": 8008738,
+                "base_url": "https://1davidroliver1.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247418826,
+        "body": "Your write-time vs query-time fork is the clearest framing of this problem I've seen. But there's a third option you haven't covered: verified retrieval time. The Phase-Encoded Manifold doesn't synthesize at write time or query time — it retrieves deterministically, with mathematical certainty about what it knows and what it doesn't. Your wiki drifts. Your database misses synthesis. Ours does neither. Still happy to show you.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your write-time vs query-time fork is the clearest framing of this problem I've seen. But there's a third option you haven't covered: verified retrieval time. The Phase-Encoded Manifold doesn't synthesize at write time or query time — it retrieves deterministically, with mathematical certainty about what it knows and what it doesn't. Your wiki drifts. Your database misses synthesis. Ours does neither. Still happy to show you."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 5323696,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-22T14:48:26.424Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "ROBERT CRINGELY",
+        "photo_url": null,
+        "handle": "cringely",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cringely",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 249565935,
+        "body": "Hey Nate — your OpenBrain hybrid post hit me. I'd been running Slack and Telegram into my OpenBrain trying to capture business context from finance, legal, and ops. Both kept failing at the same thing: ops and management have no idea how the system works, so messages came in without context. That's where the linked wiki idea clicked.\n\nBut it only solves one direction. I had to extend it.\n\nThe problem: OpenBrain assumes ingest is a developer activity. Once non-technical contributors can read a wiki, they want to push back — and writing SQL isn't an option for them. So either the wiki stays one-way, or someone manually relays feedback and loses both attribution and anchor.\n\nWhat we built is basically a Redis queue. Non-technical contributors mark text on a page, comment, propose merges or splits. Every action goes through 4-eyes editorial approval, then ships to OpenBrain as a new thought with author, anchor, and original markup preserved. Append-only purity stays intact. The wiki has no trigger logic of its own — we kept as close to your hybrid concept as we could. Recompile happens automatically when OpenBrain state changes.\n\nIn schema terms it's basically one extra table on the wiki side. (We went database-backed instead of local Obsidian clients because for our team setup that just made more sense.) Everything else is queue states and a brain-ack column.\n\nThe mental model that made it click for me: a mailserver outbox. Items sit briefly in approved, get sent to OpenBrain, status flips. Under load the window stays open longer — and that's exactly when the user can stop or edit before it ships. Same affordance everyone already understands from email.\n\nThe compounding effect: I see what finance, legal, and ops are saying about a plan while I'm still building it — anchored to the artifact I'm reading anyway, not buried in a thread that scrolled past three days ago.\n\nThree weeks from running this in production. Curious whether you've thought about the bidirectional dimension, or whether others in the readership have hit the same wall.\n\n— Oliver Rohmann\n\nP.S.: And our wiki is instantly translated German ↔ English by Haiku, both directions. ❤️",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hey Nate — your OpenBrain hybrid post hit me. I'd been running Slack and Telegram into my OpenBrain trying to capture business context from finance, legal, and ops. Both kept failing at the same thing: ops and management have no idea how the system works, so messages came in without context. That's where the linked wiki idea clicked."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "But it only solves one direction. I had to extend it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The problem: OpenBrain assumes ingest is a developer activity. Once non-technical contributors can read a wiki, they want to push back — and writing SQL isn't an option for them. So either the wiki stays one-way, or someone manually relays feedback and loses both attribution and anchor."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What we built is basically a Redis queue. Non-technical contributors mark text on a page, comment, propose merges or splits. Every action goes through 4-eyes editorial approval, then ships to OpenBrain as a new thought with author, anchor, and original markup preserved. Append-only purity stays intact. The wiki has no trigger logic of its own — we kept as close to your hybrid concept as we could. Recompile happens automatically when OpenBrain state changes."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In schema terms it's basically one extra table on the wiki side. (We went database-backed instead of local Obsidian clients because for our team setup that just made more sense.) Everything else is queue states and a brain-ack column."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The mental model that made it click for me: a mailserver outbox. Items sit briefly in approved, get sent to OpenBrain, status flips. Under load the window stays open longer — and that's exactly when the user can stop or edit before it ships. Same affordance everyone already understands from email."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The compounding effect: I see what finance, legal, and ops are saying about a plan while I'm still building it — anchored to the artifact I'm reading anyway, not buried in a thread that scrolled past three days ago."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Three weeks from running this in production. Curious whether you've thought about the bidirectional dimension, or whether others in the readership have hit the same wall."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "— Oliver Rohmann"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "P.S.: And our wiki is instantly translated German ↔ English by Haiku, both directions. ❤️"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 440076697,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-26T18:58:39.107Z",
+        "edited_at": "2026-04-26T19:02:58.957Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pan",
+        "photo_url": null,
+        "handle": "pan1514975",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "pan1514975",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247470093,
+        "body": "Thanks for your insights! Being in the beginning of my AI setup journey myself, quick question: do you see a way to bypass the lack of a team-used wiki approach? I'm interested in setting up a research knowledge base and would love to have two additional users take part to some extent - view-only, data-input-only, is there a fix somehow to give them a sneak peak for a setup? Otherwise I'd be the sole builder, analyst, prompter, conclusion drawer etc etc.. super interested to hear your take on this?",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for your insights! Being in the beginning of my AI setup journey myself, quick question: do you see a way to bypass the lack of a team-used wiki approach? I'm interested in setting up a research knowledge base and would love to have two additional users take part to some extent - view-only, data-input-only, is there a fix somehow to give them a sneak peak for a setup? Otherwise I'd be the sole builder, analyst, prompter, conclusion drawer etc etc.. super interested to hear your take on this?"
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 420169319,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-22T16:23:18.425Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tatu Virta",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/50a98bc5-0cfb-402c-a215-5ab4ed74457c_1036x1156.jpeg",
+        "handle": "tatuvirta",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tatuvirta",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Tatu Virta",
+                "id": 8327905,
+                "base_url": "https://tatuvirta.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 249604371,
+        "body": "Hi — I’m a non-developer using OB1 and trying to understand the best architecture before I build too much on top of it.\n\nRight now I have my own Open Brain working. I use it from multiple AI tools/agents, such as Claude, ChatGPT/OpenAI, Hermes, and OpenClaw.\n\nMy goal is to build a 3-layer knowledge system:\n\nOpen Brain = live memory, thoughts, project state, todos, decisions\n\nLibrary = saved articles/papers/videos/transcripts with reviews and tags\n\nWiki = curated synthesized knowledge, similar to a Karpathy-style LLM wiki\n\nMy question is about adding my wife later.\n\nI would like my wife to use the same general system from her own Claude/OpenAI accounts, but I do not want her private memory, articles, todos, or wiki material mixed into mine.\n\nIdeally we would have:\n\nMy private memory/library/wiki\n\nWife's private memory/library/wiki\n\noptional shared family memory/library/wiki\n\nWhat is the recommended OB1 pattern for this?\n\nShould this be done by:\n\nA. one Supabase/Open Brain project with different MCP access keys for each person, where each key is automatically scoped to that person’s memory;\n\nB. separate scoped MCP servers/functions for each person or workspace;\n\nC. completely separate Open Brain/Supabase projects per person;\n\nD. something else?\n\nIn other words: if my wife has her own Claude or ChatGPT account, can she connect to my existing Open Brain infrastructure with her own MCP credential and be automatically kept separate from my memory? Or would the current/default OB1 setup treat everyone with an MCP key as having access to the same brain unless custom scoping is added?\n\nI’m mainly trying to avoid cross-contamination between personal memories while still leaving room for a shared family workspace.\n\nThanks — I’m trying to understand the intended architecture before implementing this.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi — I’m a non-developer using OB1 and trying to understand the best architecture before I build too much on top of it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Right now I have my own Open Brain working. I use it from multiple AI tools/agents, such as Claude, ChatGPT/OpenAI, Hermes, and OpenClaw."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My goal is to build a 3-layer knowledge system:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Open Brain = live memory, thoughts, project state, todos, decisions"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Library = saved articles/papers/videos/transcripts with reviews and tags"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Wiki = curated synthesized knowledge, similar to a Karpathy-style LLM wiki"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My question is about adding my wife later."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I would like my wife to use the same general system from her own Claude/OpenAI accounts, but I do not want her private memory, articles, todos, or wiki material mixed into mine."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Ideally we would have:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My private memory/library/wiki"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Wife's private memory/library/wiki"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "optional shared family memory/library/wiki"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What is the recommended OB1 pattern for this?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Should this be done by:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A. one Supabase/Open Brain project with different MCP access keys for each person, where each key is automatically scoped to that person’s memory;"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "B. separate scoped MCP servers/functions for each person or workspace;"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "C. completely separate Open Brain/Supabase projects per person;"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "D. something else?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In other words: if my wife has her own Claude or ChatGPT account, can she connect to my existing Open Brain infrastructure with her own MCP credential and be automatically kept separate from my memory? Or would the current/default OB1 setup treat everyone with an MCP key as having access to the same brain unless custom scoping is added?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’m mainly trying to avoid cross-contamination between personal memories while still leaving room for a shared family workspace."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks — I’m trying to understand the intended architecture before implementing this."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 458573331,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-26T20:23:31.814Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dan",
+        "photo_url": null,
+        "handle": "danrudy",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "danrudy",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 248615565,
+        "body": "Simon's framing below gets at what the binary misses: \"no single layer doubling as source of truth for another.\" In my experience, that constraint points toward promotion as the key concept. It's not just where knowledge lives, but what tier it's earned.\n\nI've been building a multi-domain knowledge architecture (Meridian) around this question. The way I think about it: the tier isn't a permanent address, it's a current one. Knowledge starts ephemeral and earns durability through a process that keeps the human in the loop at the promotion boundary, not the storage boundary. The neglected wiki problem looks different from this angle — less a discipline problem, more a missing feedback loop that surfaces drift before it compounds.\n\nOne thing I'd add to this conversation: retrieval method seems orthogonal to storage architecture. Grep, semantic search, and graph traversal answer different questions — and Ford C.'s controlled vocabulary point may be exactly a graph problem, where canonical entity identity makes the layer navigable without ambiguity.\n\nStill working through what the right v2 shape looks like — curious what others are finding.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Simon's framing below gets at what the binary misses: \"no single layer doubling as source of truth for another.\" In my experience, that constraint points toward promotion as the key concept. It's not just where knowledge lives, but what tier it's earned."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've been building a multi-domain knowledge architecture (Meridian) around this question. The way I think about it: the tier isn't a permanent address, it's a current one. Knowledge starts ephemeral and earns durability through a process that keeps the human in the loop at the promotion boundary, not the storage boundary. The neglected wiki problem looks different from this angle — less a discipline problem, more a missing feedback loop that surfaces drift before it compounds."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "One thing I'd add to this conversation: retrieval method seems orthogonal to storage architecture. Grep, semantic search, and graph traversal answer different questions — and Ford C.'s controlled vocabulary point may be exactly a graph problem, where canonical entity identity makes the layer navigable without ambiguity."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Still working through what the right v2 shape looks like — curious what others are finding."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 494546824,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-24T18:34:14.180Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jeff O'Halloran",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!m1g9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1458398b-eb7a-446d-a3e6-47590728f39a_1952x1952.jpeg",
+        "handle": "usjoh",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "usjoh",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 248494177,
+        "body": "Just heard the later part snap graph wiki and brain 🧠",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Just heard the later part snap graph wiki and brain 🧠"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 279196156,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-24T14:33:37.333Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Amanda Moore",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/41513161-c977-472e-8393-c18cfd11cb1b_500x500.png",
+        "handle": "amandajrmooreuk",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "amandajrmooreuk",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Amanda Moore",
+                "id": 5938382,
+                "base_url": "https://amandajrmooreuk.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 248493161,
+        "body": "We Built a tool on a knowledge graph FarSight deals with clusters and contradictions in a team it’s all more complicated again. Fascinating discussions . Using Karpathy and partly Team Brain with structures to reveal content. Inference at runtime can miss a lot even. In Claude in a codebase.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We Built a tool on a knowledge graph FarSight deals with clusters and contradictions in a team it’s all more complicated again. Fascinating discussions . Using Karpathy and partly Team Brain with structures to reveal content. Inference at runtime can miss a lot even. In Claude in a codebase."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 279196156,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-24T14:31:50.869Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Amanda Moore",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/41513161-c977-472e-8393-c18cfd11cb1b_500x500.png",
+        "handle": "amandajrmooreuk",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "amandajrmooreuk",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Amanda Moore",
+                "id": 5938382,
+                "base_url": "https://amandajrmooreuk.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 248236618,
+        "body": "Thanks for making this! I thought this was an excellent breakdown of the differences between the two approaches. As soon as I started learning Claude Code and seriously using the terminal to build--not that long ago-- I immediately saw the need for capturing and saving information, and more than that, a place for investigating technical terminology that is completely new to me. I needed to create my own kind of textbook. I made myself an html wiki, and it even has a style guide that I developed based on how I learn visually (I was a designer, \"before\").\n\nAt work, I've been struggling with the task of synthesizing hundreds and hundreds of documents around our business's IP, making it AI-friendly and usable across skills. Much of it I originally wrote, and much of it is redundant, conflicting, or conflated from trying to make it work with earlier LLMs. But as I've been cleaning all this up and slicing and dicing it into its essential parts, I have been wondering: how do I create a core repository of this stuff so that other people in the company can pull from it to create their own skills?\n\nEnter open brain. I haven't tried it yet. I looked at the repo and watched a couple videos about it, but I haven't actually sat down and tried to build it or use it. I confirmed today, though, with my boss, who is the owner of the agency, that we need this, and we will use Supabase. I think.\n\nAnyways... The other thing is I have been taking your video transcripts and Lennys podcast transcripts and turning them into pages in my wiki, but I only do that if the video is one where I felt compelled to take notes or it inspired a lot of ideas that I jotted down. I take a picture of my notes, feed that and the transcript into Claude for creating one of my learning pages, which is what I call my wiki.\n\nIt then creates the page based on my learning style doc and incorporates my notes in the final. It answers questions that I put into my notes that maybe were answered in the video, maybe they weren't. It creates SVGs of diagrams that I sketch out. It links out to other information. it's an excellent way to log my thoughts!\n\nI also push it through MCP to Notion because I haven't decided if I want this in Notion or in a folder directory of html pages on my computer. One is more flexible for db usage and shareable, Notion, and one is more pretty, HTML pages.\n\nAnyway, I felt really guilty about taking transcripts like that, but after you mentioned it in your video, I will just get on with it.\n\nAnd the final thing that this particular video inspired me to do just yesterday is, since I started using Opus 4.7 to help me with this massive document synthesization project (which I'm now calling IP Index because it's easier to say), Opus learns a lot about me and the project and the IP itself. That stuff all gets lost on every session because it's too much information for session logs and memory logs that get read at every startup. I took your advice. You didn't really advise it, but anyway, I asked Claude to create his own wiki, and he named it Claude Field Notes. CLAUDE FIELD NOTES. that is adorable.\n\nAnd sometimes I'll recognize that there's a nice piece of information that he just created and I will suggest he put it into field notes, but lots of times he just realizes that it is a valuable piece of information and he asks if he can put it into his wiki (\"I should write this to field notes\" -- so cute!).\n\nHaving this wiki specifically for him allows him to be as verbose as he wants in there because it's a reference library where he only pulls out the book if he needs it. He doesn't read it on every session.\n\nI noticed he's active about appending, too. As the Claude wiki gets larger, maybe he will not be as effective at appending and editing, but for now it's working. I think the ultimate goal I have is to convert that wiki into something like Open Brain. I'll be working backwards from what you described, where the wiki is not created from Open Brain, but the Open Brain entries will be created from Claude's wiki.",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for making this! I thought this was an excellent breakdown of the differences between the two approaches. As soon as I started learning Claude Code and seriously using the terminal to build--not that long ago-- I immediately saw the need for capturing and saving information, and more than that, a place for investigating technical terminology that is completely new to me. I needed to create my own kind of textbook. I made myself an html wiki, and it even has a style guide that I developed based on how I learn visually (I was a designer, \"before\")."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "At work, I've been struggling with the task of synthesizing hundreds and hundreds of documents around our business's IP, making it AI-friendly and usable across skills. Much of it I originally wrote, and much of it is redundant, conflicting, or conflated from trying to make it work with earlier LLMs. But as I've been cleaning all this up and slicing and dicing it into its essential parts, I have been wondering: how do I create a core repository of this stuff so that other people in the company can pull from it to create their own skills?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Enter open brain. I haven't tried it yet. I looked at the repo and watched a couple videos about it, but I haven't actually sat down and tried to build it or use it. I confirmed today, though, with my boss, who is the owner of the agency, that we need this, and we will use Supabase. I think."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Anyways... The other thing is I have been taking your video transcripts and Lennys podcast transcripts and turning them into pages in my wiki, but I only do that if the video is one where I felt compelled to take notes or it inspired a lot of ideas that I jotted down. I take a picture of my notes, feed that and the transcript into Claude for creating one of my learning pages, which is what I call my wiki."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It then creates the page based on my learning style doc and incorporates my notes in the final. It answers questions that I put into my notes that maybe were answered in the video, maybe they weren't. It creates SVGs of diagrams that I sketch out. It links out to other information. it's an excellent way to log my thoughts!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I also push it through MCP to Notion because I haven't decided if I want this in Notion or in a folder directory of html pages on my computer. One is more flexible for db usage and shareable, Notion, and one is more pretty, HTML pages."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Anyway, I felt really guilty about taking transcripts like that, but after you mentioned it in your video, I will just get on with it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And the final thing that this particular video inspired me to do just yesterday is, since I started using Opus 4.7 to help me with this massive document synthesization project (which I'm now calling IP Index because it's easier to say), Opus learns a lot about me and the project and the IP itself. That stuff all gets lost on every session because it's too much information for session logs and memory logs that get read at every startup. I took your advice. You didn't really advise it, but anyway, I asked Claude to create his own wiki, and he named it Claude Field Notes. CLAUDE FIELD NOTES. that is adorable."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And sometimes I'll recognize that there's a nice piece of information that he just created and I will suggest he put it into field notes, but lots of times he just realizes that it is a valuable piece of information and he asks if he can put it into his wiki (\"I should write this to field notes\" -- so cute!)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Having this wiki specifically for him allows him to be as verbose as he wants in there because it's a reference library where he only pulls out the book if he needs it. He doesn't read it on every session."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I noticed he's active about appending, too. As the Claude wiki gets larger, maybe he will not be as effective at appending and editing, but for now it's working. I think the ultimate goal I have is to convert that wiki into something like Open Brain. I'll be working backwards from what you described, where the wiki is not created from Open Brain, but the Open Brain entries will be created from Claude's wiki."
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 105077921,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-23T23:55:27.878Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Glacier",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/21e71efd-dcd6-4a0b-a266-2f5cdb219718_821x789.jpeg",
+        "handle": "glacier434",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "glacier434",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247930611,
+        "body": "I like my OpenBrain setup, but realized most of it is meeting note summaries by AI (Granola). Therefore, I’m trusting AI to get it right at write time. How are you all dropping in meeting notes into your OpenBrains? Are you sanitizing AI summaries or dumping in raw transcripts somehow?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I like my OpenBrain setup, but realized most of it is meeting note summaries by AI (Granola). Therefore, I’m trusting AI to get it right at write time. How are you all dropping in meeting notes into your OpenBrains? Are you sanitizing AI summaries or dumping in raw transcripts somehow?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 122191353,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-23T13:13:12.583Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Deez",
+        "photo_url": null,
+        "handle": "deez459853",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "deez459853",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247770801,
+        "body": "I dropped this in my Karpathy/Hybrid. :)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I dropped this in my Karpathy/Hybrid. :)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 132802962,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-23T03:04:36.530Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Rob Thompson",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/454972d2-3bea-45a1-865a-8d32b19012b2_1024x1024.webp",
+        "handle": "groktheworld",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "groktheworld",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Rob Thompson",
+                "id": 3811106,
+                "base_url": "https://groktheworld.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247681390,
+        "body": "Using a similar workflow but with cowork + Claude terminal",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Using a similar workflow but with cowork + Claude terminal"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 33115124,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-22T22:45:30.699Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Victor Cuevas",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7bbb2431-fa7a-4e4e-9ec5-11993e814d90_200x200.jpeg",
+        "handle": "theknowledgejar",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "theknowledgejar",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247540295,
+        "body": "Great video …. ",
+        "body_json": {
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "content": [
+                        {
+                            "text": "Great video …. ",
+                            "type": "text"
+                        }
+                    ],
+                    "type": "paragraph"
+                }
+            ],
+            "type": "doc"
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 108278390,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-22T18:29:31.597Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David Malone",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/45c04cd4-ca11-4c32-908e-ef1cfc319e75_640x640.png",
+        "handle": "davidmalone377617",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "davidmalone377617",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "David Malone",
+                "id": 8411272,
+                "base_url": "https://davidmalone377617.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247509368,
+        "body": "The discussion I would llove to hear is about the merits of the mempalace memory system and its possible use with Nate's Open Brain.\n\nhttps://github.com/MemPalace/mempalace",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The discussion I would llove to hear is about the merits of the mempalace memory system and its possible use with Nate's Open Brain."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://github.com/MemPalace/mempalace",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/MemPalace/mempalace"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 479062824,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-22T17:38:50.794Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "D Sanchez",
+        "photo_url": null,
+        "handle": "deosco",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "deosco",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247488377,
+        "body": "I've implemented Karpathy's LLM Wiki pattern and modified it to suit my needs by adding Executive Summary and Action Items. LLM Wiki will identify when new action items need to be created, or when a discussion resolves an existing one. I can add intentional action items myself. And action items become topics that LLM wiki ingest does a fantastic job of maintaining, adding running notes to ongoing items, etc. I'll probably switch to GitLab issues, but for now they are maintained as markdown files with the rest of the wiki pages.\n\nSo, I'm using it as a self-contained project management tool (not for software development).\n\nSample use case: We had a project meeting yesterday, recorded via MS Teams. We did a traditional walkthrough of the open action items, important/urgent first, etc. And lots of great conversation from the team about a very complex topic.\n\nAfter meeting, kick off a Claude workflow that:\n\n1. Creates meeting minutes\n\n2. Ingests knowledge and action item updates into project wiki.\n\n3. Updates executive summary, written for non-technical audiences.\n\n4. I can publish the exec summary to PDF, export the wiki to a stand-alone HTML, etc.\n\nI'm just piloting right now, but this is working utterly fantastic for me.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've implemented Karpathy's LLM Wiki pattern and modified it to suit my needs by adding Executive Summary and Action Items. LLM Wiki will identify when new action items need to be created, or when a discussion resolves an existing one. I can add intentional action items myself. And action items become topics that LLM wiki ingest does a fantastic job of maintaining, adding running notes to ongoing items, etc. I'll probably switch to GitLab issues, but for now they are maintained as markdown files with the rest of the wiki pages."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So, I'm using it as a self-contained project management tool (not for software development)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Sample use case: We had a project meeting yesterday, recorded via MS Teams. We did a traditional walkthrough of the open action items, important/urgent first, etc. And lots of great conversation from the team about a very complex topic."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "After meeting, kick off a Claude workflow that:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1. Creates meeting minutes"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2. Ingests knowledge and action item updates into project wiki."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "3. Updates executive summary, written for non-technical audiences."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "4. I can publish the exec summary to PDF, export the wiki to a stand-alone HTML, etc."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm just piloting right now, but this is working utterly fantastic for me."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 49200620,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-22T16:58:45.614Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Andy",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/166efdeb-6a66-4954-9896-a522ac71dfee_144x144.png",
+        "handle": "andy136535",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "andy136535",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247432298,
+        "body": "The write-time vs query-time fork applies to AI agent verification too. Every model provider compiles their own benchmarks at write time, publishes the scores, and nobody re-derives them independently. The gap between \"the vendor says it works\" and \"someone outside the building checked\" is the same gap you're describing between compiled understanding and raw retrieval. One looks clean. The other is actually verified.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The write-time vs query-time fork applies to AI agent verification too. Every model provider compiles their own benchmarks at write time, publishes the scores, and nobody re-derives them independently. The gap between \"the vendor says it works\" and \"someone outside the building checked\" is the same gap you're describing between compiled understanding and raw retrieval. One looks clean. The other is actually verified."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 490261741,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-22T15:13:26.160Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Keeping TABs on Your AI Agents",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/960c6349-5899-4f0d-bff3-3d14a406ad32_896x896.png",
+        "handle": "tabverified",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tabverified",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Rod Miller",
+                "id": 8728341,
+                "base_url": "https://tabverified.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 247413397,
+        "body": "I do not see why openbrain cannot be the underlying knwledge structure for a native ai startup. Wherever i looked this concept of AI native businesses is mostly about the agent capabilities (strong harness which makes sense now but not so much as the models capabilities increase), while few are really keeping main focus on the memory mechansim.",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I do not see why openbrain cannot be the underlying knwledge structure for a native ai startup. Wherever i looked this concept of AI native businesses is mostly about the agent capabilities (strong harness which makes sense now but not so much as the models capabilities increase), while few are really keeping main focus on the memory mechansim."
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 194981463,
+        "user_id": 363447369,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-22T14:38:07.442Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Marius Moldovan",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a6770328-b098-4e95-b03c-87fa6c199acc_144x144.png",
+        "handle": "mariusmoldovan3",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mariusmoldovan3",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

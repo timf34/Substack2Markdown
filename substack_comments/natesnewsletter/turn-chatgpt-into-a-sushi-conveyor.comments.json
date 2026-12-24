@@ -1,0 +1,2156 @@
+[
+    {
+        "id": 111975090,
+        "body": "Your article reminded me of the XCKD about how much time you can spend automating something before you're wasting time instead of saving it. https://xkcd.com/1205/ \n\nFor something that happens more than few times a week, the ceiling is actually pretty high in terms of hours or even in some cases multiple days worth of investment time (e.g. enough time to get a prototype agent stood up to take care of it). I wonder how the notion of \"agent maintenance and upkeep\" will evolve with this. That has a cost in time/energy too.\n\nHere's a silly ~1-2 hr replit build that takes the XCKD comic idea and parameterizes the \"over what time horizon\" variable. https://automation-worth-it.replit.app/",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your article reminded me of the XCKD about how much time you can spend automating something before you're wasting time instead of saving it. "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://xkcd.com/1205/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://xkcd.com/1205/"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For something that happens more than few times a week, the ceiling is actually pretty high in terms of hours or even in some cases multiple days worth of investment time (e.g. enough time to get a prototype agent stood up to take care of it). I wonder how the notion of \"agent maintenance and upkeep\" will evolve with this. That has a cost in time/energy too."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Here's a silly ~1-2 hr replit build that takes the XCKD comic idea and parameterizes the \"over what time horizon\" variable. "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://automation-worth-it.replit.app/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://automation-worth-it.replit.app/"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162092354,
+        "user_id": 4040085,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-25T13:23:08.845Z",
+        "edited_at": "2025-04-25T14:24:42.030Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kyle Murphy",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e87a2ff2-f688-4d96-9510-f5eff56027dc_800x558.png",
+        "handle": "noluckmurphy",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 111979787,
+                "body": "Haha I LOVE this. What a great use of Replit. Really calls out how worth it is to automate over a surprisingly wide part of the curve",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Haha I LOVE this. What a great use of Replit. Really calls out how worth it is to automate over a surprisingly wide part of the curve"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162092354,
+                "user_id": 119476445,
+                "ancestor_path": "111975090",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-25T13:41:50.766Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 111979851,
+                        "body": "Agree that agent sustainment is about to be an entire category of work",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Agree that agent sustainment is about to be an entire category of work"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 162092354,
+                        "user_id": 119476445,
+                        "ancestor_path": "111975090.111979787",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-04-25T13:42:06.268Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Nate",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                        "handle": "natesnewsletter",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 2
+                        },
+                        "reaction_count": 2,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "natesnewsletter",
+                        "metadata": {
+                            "is_author": true,
+                            "membership_state": null,
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Nate’s Substack",
+                                "id": 1373231,
+                                "base_url": "https://natesnewsletter.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": 10000,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": 10000,
+                            "subscriberTier": 1,
+                            "leaderboard": {
+                                "ranking": "paid",
+                                "rank": 2,
+                                "publicationName": "Nate’s Substack",
+                                "label": "Technology",
+                                "categoryId": "4",
+                                "publicationId": 1373231
+                            },
+                            "vip": false,
+                            "badge": {
+                                "type": "bestseller",
+                                "tier": 10000
+                            },
+                            "subscriber": null
+                        },
+                        "score": 15,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "noluckmurphy",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Kyle Murphy",
+                "id": 5444401,
+                "base_url": "https://noluckmurphy.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 9,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 111996565,
+        "body": "This is great! I modified your sample prompt to build a news intel scanner for my sector. Something I’m always trying to do by reading newsletters and other feeds. This will be a great new tool for me. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is great! I modified your sample prompt to build a news intel scanner for my sector. Something I’m always trying to do by reading newsletters and other feeds. This will be a great new tool for me."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162092354,
+        "user_id": 8119872,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-25T14:42:36.204Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Matt",
+        "photo_url": null,
+        "handle": "mrgeodesic",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 112014194,
+                "body": "haha perfect use-case! Love this",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "haha perfect use-case! Love this"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162092354,
+                "user_id": 119476445,
+                "ancestor_path": "111996565",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-25T15:43:01.948Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mrgeodesic",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 8,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 112707632,
+        "body": "I'm having an issue with tasks working well on subsequent runs.  The prompt works like a champ for the first day.  Then every future daily run just kicks out \"No material updates\" regardless of how many results it should have picked up on.  I troubleshot it by running the prompts in fresh chats without the 'create a task' language, and it would list all the new results correctly there.  So it's not like there's really 'no updates.'  \n\nA family member's own adaptations of the workflow prompts did the same thing on their account.  On hers, the phone app even crashes when she goes into the task's chat.  Crazy.  Nate or anyone run into this and have some ideas? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm having an issue with tasks working well on subsequent runs. The prompt works like a champ for the first day. Then every future daily run just kicks out \"No material updates\" regardless of how many results it should have picked up on. I troubleshot it by running the prompts in fresh chats without the 'create a task' language, and it would list all the new results correctly there. So it's not like there's really 'no updates.'"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A family member's own adaptations of the workflow prompts did the same thing on their account. On hers, the phone app even crashes when she goes into the task's chat. Crazy. Nate or anyone run into this and have some ideas?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162092354,
+        "user_id": 329679881,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-28T11:18:41.635Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jason Gray",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe38df2e6-f9f6-47c7-852b-2faf5845fcbe_1587x2352.jpeg",
+        "handle": "rangerjg",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 112763003,
+                "body": "It's very hard to troubleshoot a prompt I can't see lol\n\nI don't know the time span, the scope, the constraints, the level of effort specified, the evals, etc. Curious to see them though! ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "It's very hard to troubleshoot a prompt I can't see lol"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I don't know the time span, the scope, the constraints, the level of effort specified, the evals, etc. Curious to see them though!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162092354,
+                "user_id": 119476445,
+                "ancestor_path": "112707632",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-28T15:11:20.059Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 113005663,
+                        "body": "We're a National Park / National Forest partner nonprofit, so I adapted your Competitive Intel briefing prompt to search for information about our sites.  It gave an amazingly useful digest on the first run.  But every day since (5 days) it has returned \"CI-Digest-2025-04-2x No material updates.\"  Yet if I take the task creation language out and run it in a fresh prompt, it gives me that day's info no problem.  To be clear, even if I just have to run it myself each morning, your prompt is adding wicked value and has already helped the org a lot. \n\nPURPOSE: Develop social and tactical intelligence on BHPFA's relevant federal partners on a daily basis. This information will be used for two purposes:  1) to develop a briefing for BHPFA staff to stay informed on our partners' events, issues and news, and 2) to find ideas for BHPFA blogs and social media content to amplify our partners' efforts and issues. \n\nMODE: agentic EFFORT: standard\n\nINSTRUCTIONS\n\nEvery day at 07:00 ET, scan news sources, official social media accounts, and blogs for the following public land sites: Wind Cave National Park, Jewel Cave National Monument, Agate Fossil Beds National Monument, Scotts Bluff National Monument, National Grasslands Visitor Center, Black Hills National Forest, and Nebraska National Forest and Grasslands (including sublocations like Hudson Meng and Bessey Nursery). \n\nIf you spot a new scheduled event, interesting social update, news, project, etc, write a short brief and store it as a note in this chat. You may list more than one headline per partner if news warrants.  If nothing qualifies, store the note ‘No material updates.’ \n\nRespond by 1) scheduling a recurring task and 2) executing this prompt and immediately producing a Social Parks-Digest brief.\n\nREFERENCE:\n\n• Tools recommended: web search, python for quantitative analysis, scheduled tasks (use your judgement for additional tools to accomplish the task)\n\n• Source each headline; skip opinion pieces and rumours\n\n• Title each note **CI-Digest-<YYYY-MM-DD>**\n\nOUTPUT\n\nMarkdown note—one line per headline:\n\nDate | Partner | Headline | Two-sentence context | URL",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "We're a National Park / National Forest partner nonprofit, so I adapted your Competitive Intel briefing prompt to search for information about our sites. It gave an amazingly useful digest on the first run. But every day since (5 days) it has returned \"CI-Digest-2025-04-2x No material updates.\" Yet if I take the task creation language out and run it in a fresh prompt, it gives me that day's info no problem. To be clear, even if I just have to run it myself each morning, your prompt is adding wicked value and has already helped the org a lot."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "PURPOSE: Develop social and tactical intelligence on BHPFA's relevant federal partners on a daily basis. This information will be used for two purposes: 1) to develop a briefing for BHPFA staff to stay informed on our partners' events, issues and news, and 2) to find ideas for BHPFA blogs and social media content to amplify our partners' efforts and issues."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "MODE: agentic EFFORT: standard"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "INSTRUCTIONS"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Every day at 07:00 ET, scan news sources, official social media accounts, and blogs for the following public land sites: Wind Cave National Park, Jewel Cave National Monument, Agate Fossil Beds National Monument, Scotts Bluff National Monument, National Grasslands Visitor Center, Black Hills National Forest, and Nebraska National Forest and Grasslands (including sublocations like Hudson Meng and Bessey Nursery)."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "If you spot a new scheduled event, interesting social update, news, project, etc, write a short brief and store it as a note in this chat. You may list more than one headline per partner if news warrants. If nothing qualifies, store the note ‘No material updates.’"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Respond by 1) scheduling a recurring task and 2) executing this prompt and immediately producing a Social Parks-Digest brief."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "REFERENCE:"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "• Tools recommended: web search, python for quantitative analysis, scheduled tasks (use your judgement for additional tools to accomplish the task)"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "• Source each headline; skip opinion pieces and rumours"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "• Title each note **CI-Digest-<YYYY-MM-DD>**"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "OUTPUT"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Markdown note—one line per headline:"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Date | Partner | Headline | Two-sentence context | URL"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 162092354,
+                        "user_id": 329679881,
+                        "ancestor_path": "112707632.112763003",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-04-29T12:28:07.242Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Jason Gray",
+                        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe38df2e6-f9f6-47c7-852b-2faf5845fcbe_1587x2352.jpeg",
+                        "handle": "rangerjg",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [
+                            {
+                                "id": 113019576,
+                                "body": "I have an idea why. And I'll update the prompt as well.\n\nI think the task may keep rereading yesterday’s headlines printed in the chat and, because the search isn’t time-boxed, it assumes nothing new has popped up—hence the endless “No material updates.” Easiest rescue is to tighten the time scan: slap a recency:1 (or :2) on the web searches so it only pulls the last day or two. If you’d rather nuke its memory each morning, stick RESET_CONTEXT at the top so every run starts clean. And as a safety net, you can let it print any headline it saw before but tag true duplicates with “(repeat)” so nothing slips by.",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "I have an idea why. And I'll update the prompt as well."
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "I think the task may keep rereading yesterday’s headlines printed in the chat and, because the search isn’t time-boxed, it assumes nothing new has popped up—hence the endless “No material updates.” Easiest rescue is to tighten the time scan: slap a recency:1 (or :2) on the web searches so it only pulls the last day or two. If you’d rather nuke its memory each morning, stick RESET_CONTEXT at the top so every run starts clean. And as a safety net, you can let it print any headline it saw before but tag true duplicates with “(repeat)” so nothing slips by."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 162092354,
+                                "user_id": 119476445,
+                                "ancestor_path": "112707632.112763003.113005663",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-04-29T13:24:31.761Z",
+                                "edited_at": "2025-04-29T13:24:49.680Z",
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Nate",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                                "handle": "natesnewsletter",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "natesnewsletter",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": null,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Nate’s Substack",
+                                        "id": 1373231,
+                                        "base_url": "https://natesnewsletter.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": 10000,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": 10000,
+                                    "subscriberTier": 1,
+                                    "leaderboard": {
+                                        "ranking": "paid",
+                                        "rank": 2,
+                                        "publicationName": "Nate’s Substack",
+                                        "label": "Technology",
+                                        "categoryId": "4",
+                                        "publicationId": 1373231
+                                    },
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 10000
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 10,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "rangerjg",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "rangerjg",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 112604511,
+        "body": "New subscriber - long time YT viewer.  Appreciate the grounded insights and the quick format.  I’m in tech sales in the hospitality sector.  I’ve dabbled with the agentic sdrs like artisan and 11x.  I’ve been underwhelmed - and opted for break clauses.  Instead I’ve decided to rely on Chat to support my own skills and leverage the tooling.  I’ve been playing with tasks (in beta) before but found them buggy.  Looking forward to trying your prompts and seeing what Chat can offer in terms of automation in the coming months.  Exciting times! ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "New subscriber - long time YT viewer. Appreciate the grounded insights and the quick format. I’m in tech sales in the hospitality sector. I’ve dabbled with the agentic sdrs like artisan and 11x. I’ve been underwhelmed - and opted for break clauses. Instead I’ve decided to rely on Chat to support my own skills and leverage the tooling. I’ve been playing with tasks (in beta) before but found them buggy. Looking forward to trying your prompts and seeing what Chat can offer in terms of automation in the coming months. Exciting times!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162092354,
+        "user_id": 36618276,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-27T22:34:54.164Z",
+        "edited_at": "2025-04-27T22:42:06.382Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Paddy Davies",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ac38af3e-4410-4935-9cc6-ab5adabccbd2_504x504.jpeg",
+        "handle": "northumbriana",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 112670489,
+                "body": "Hey welcome! Good luck with the prompts—let me know how it goes!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Hey welcome! Good luck with the prompts—let me know how it goes!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162092354,
+                "user_id": 119476445,
+                "ancestor_path": "112604511",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-28T05:12:44.378Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "northumbriana",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 112374672,
+        "body": "I’m going try this for scanning newly published literature on topics that are important for me to stay current on, like new uses for CRISPR technology , Nanotechnology, and AI assisted development of novel therapeutics. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’m going try this for scanning newly published literature on topics that are important for me to stay current on, like new uses for CRISPR technology , Nanotechnology, and AI assisted development of novel therapeutics."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162092354,
+        "user_id": 28021936,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-26T23:41:02.220Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Amy",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bc0e0627-e613-4fff-af57-ee1a75f37b50_144x144.png",
+        "handle": "amy1889712",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 112401702,
+                "body": "ooooh that sounds like a really cool use-case",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "ooooh that sounds like a really cool use-case"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162092354,
+                "user_id": 119476445,
+                "ancestor_path": "112374672",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-27T02:28:10.934Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 112510833,
+                        "body": "So that was deceptively easy. In 4o I explained what I wanted to do- in this case scan NCBI PubMed and several other databases each week for articles on new uses for CRISPR technology. I uploaded the prompts you provided as examples and asked 4o to return a prompt in the same format. It did so and also asked me if I wanted to include additional prompts to summarize all the articles that month and return 5 highlights. It then suggested I test out the 1st prompt in o3 to see if the prompt needed tweaking, which I did, and it did not. I then added the “check every Monday at 6:00am” to the prompt and it ran into a roadblock. I asked 4o to help me troubleshoot and I ended up using Tasks to schedule the prompt.  o3 returned 2 responses, one of which was \n\n_______________________________\n\nScan CRISPR literature \n\nWeekly on Monday at 6:00 am\n\nGot it! I’ll send you the weekly CRISPR research digest every Monday at 6:00am ET.\n\n_______________________________\n\nI’ll probably load the articles up in NotebookLM, or find a way to figure out how to sift through them to find out what information is most appropriate to update my lectures with. ",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "text": "So that was deceptively easy. In 4o I explained what I wanted to do- in this case scan NCBI PubMed and several other databases each week for articles on new uses for CRISPR technology. I uploaded the prompts you provided as examples and asked 4o to return a prompt in the same format. It did so and also asked me if I wanted to include additional prompts to summarize all the articles that month and return 5 highlights. It then suggested I test out the 1st prompt in o3 to see if the prompt needed tweaking, which I did, and it did not. I then added the “check every Monday at 6:00am” to the prompt and it ran into a roadblock. I asked 4o to help me troubleshoot and I ended up using Tasks to schedule the prompt.  o3 returned 2 responses, one of which was ",
+                                            "type": "text"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "_______________________________"
+                                        }
+                                    ],
+                                    "type": "paragraph"
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "text": "Scan CRISPR literature ",
+                                            "type": "text"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Weekly on Monday at 6:00 am"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Got it! I’ll send you the weekly CRISPR research digest every Monday at 6:00am ET."
+                                        }
+                                    ],
+                                    "type": "paragraph"
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "text": "_______________________________",
+                                            "type": "text"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "text": "I’ll probably load the articles up in NotebookLM, or find a way to figure out how to sift through them to find out what information is most appropriate to update my lectures with. ",
+                                            "type": "text"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 162092354,
+                        "user_id": 28021936,
+                        "ancestor_path": "112374672.112401702",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-04-27T15:41:44.975Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Amy",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bc0e0627-e613-4fff-af57-ee1a75f37b50_144x144.png",
+                        "handle": "amy1889712",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [
+                            {
+                                "id": 112670603,
+                                "body": "nice! This looks like a really good use-case. Love to see models going back and forth like this",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "nice! This looks like a really good use-case. Love to see models going back and forth like this"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 162092354,
+                                "user_id": 119476445,
+                                "ancestor_path": "112374672.112401702.112510833",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-04-28T05:13:39.279Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Nate",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                                "handle": "natesnewsletter",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "natesnewsletter",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": null,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Nate’s Substack",
+                                        "id": 1373231,
+                                        "base_url": "https://natesnewsletter.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": 10000,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": 10000,
+                                    "subscriberTier": 1,
+                                    "leaderboard": {
+                                        "ranking": "paid",
+                                        "rank": 2,
+                                        "publicationName": "Nate’s Substack",
+                                        "label": "Technology",
+                                        "categoryId": "4",
+                                        "publicationId": 1373231
+                                    },
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 10000
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 10,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "amy1889712",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Amy",
+                                "id": 4699367,
+                                "base_url": "https://amy1889712.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    },
+                    {
+                        "id": 112412143,
+                        "body": "It will take me a hot minute to get the prompt right, but manually searching for this info is a huge time suck. I’m also very interested in the whole strategic business analyst use case-marketing, competitor research, and lead generation. Thank you so much for your hard work and big brain! \n",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "It will take me a hot minute to get the prompt right, but manually searching for this info is a huge time suck. I’m also very interested in the whole strategic business analyst use case-marketing, competitor research, and lead generation. Thank you so much for your hard work and big brain!"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 162092354,
+                        "user_id": 28021936,
+                        "ancestor_path": "112374672.112401702",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-04-27T03:41:56.252Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Amy",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bc0e0627-e613-4fff-af57-ee1a75f37b50_144x144.png",
+                        "handle": "amy1889712",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "amy1889712",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Amy",
+                                "id": 4699367,
+                                "base_url": "https://amy1889712.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 2,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "amy1889712",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Amy",
+                "id": 4699367,
+                "base_url": "https://amy1889712.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 112072885,
+        "body": "This is GOLD! Setting up workflow to have o3 read it back to me while I have my morning coffee. Thank you Nate. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is GOLD! Setting up workflow to have o3 read it back to me while I have my morning coffee. Thank you Nate."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162092354,
+        "user_id": 20900765,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-25T19:13:24.856Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Eric Rhodes",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d3dffa39-8a7b-4f13-b615-77620b12b49c_1080x1080.png",
+        "handle": "erickrhodes",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 112102211,
+                "body": "hahaha this is perfect",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "hahaha this is perfect"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162092354,
+                "user_id": 119476445,
+                "ancestor_path": "112072885",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-25T21:12:46.947Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "erickrhodes",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 111997635,
+        "body": "The workflow at 7 AM excites me!! This information is gold! Thank you for sharing it with us. I am in Gemini 2.5 Pro every day, trying new prompts and learning more about my thinking through these interactions with AI. Your examples, explanations, and experiments are fascinating.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The workflow at 7 AM excites me!! This information is gold! Thank you for sharing it with us. I am in Gemini 2.5 Pro every day, trying new prompts and learning more about my thinking through these interactions with AI. Your examples, explanations, and experiments are fascinating."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162092354,
+        "user_id": 77584757,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-25T14:46:17.240Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Byron",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/701b66f4-419e-4e59-9457-a57369700e3e_144x144.png",
+        "handle": "nobodywantstohearit",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 112014091,
+                "body": "Thanks Byron, glad it resonated for you! Gemini 2.5 Pro is a great model",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Thanks Byron, glad it resonated for you! Gemini 2.5 Pro is a great model"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162092354,
+                "user_id": 119476445,
+                "ancestor_path": "111997635",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-25T15:42:42.892Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "nobodywantstohearit",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Nobody Wants to Hear It",
+                "id": 1990475,
+                "base_url": "https://nobodywantstohearit.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 112556268,
+        "body": "I’ve been running a “Detect high value prospects for sale” prompt for the last 3 days. Specifically looking for LinkedIn contacts and every single link out of the 30 generated currently are hallucinated and don’t actually link to the name and position mentioned in the output. Have you had this problem Nate?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’ve been running a “Detect high value prospects for sale” prompt for the last 3 days. Specifically looking for LinkedIn contacts and every single link out of the 30 generated currently are hallucinated and don’t actually link to the name and position mentioned in the output. Have you had this problem Nate?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162092354,
+        "user_id": 4308060,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-27T18:47:41.191Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Brandon van Blerk",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5b8e7696-80e0-4937-8086-b3bf9608ebdb_342x346.png",
+        "handle": "brandonunbound",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "brandonunbound",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Brandon van Blerk",
+                "id": 6274443,
+                "base_url": "https://brandonunbound.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 112105310,
+        "body": "Thanks for this post! It taught me a lot about what o3 can do with tasks (especially because I thought Tasks were simply \"task reminders\" and not \"automations\" 😑).\n\nI'd like to extend this so the outputs are stored somewhere else and not just as a note in ChatGPT. The best solution would be for o3 to pass the output to a webhook assigned to a Zapper/Make/n8n workflow that reformats and sends the output to your preferred platform (Notion, Google Sheet, etc), but that's not allowed in o3. Would the next best solution be for one of those automations to be triggered by the email notification that is sent? Or is there an easier way?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for this post! It taught me a lot about what o3 can do with tasks (especially because I thought Tasks were simply \"task reminders\" and not \"automations\" 😑)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'd like to extend this so the outputs are stored somewhere else and not just as a note in ChatGPT. The best solution would be for o3 to pass the output to a webhook assigned to a Zapper/Make/n8n workflow that reformats and sends the output to your preferred platform (Notion, Google Sheet, etc), but that's not allowed in o3. Would the next best solution be for one of those automations to be triggered by the email notification that is sent? Or is there an easier way?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162092354,
+        "user_id": 38372443,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-25T21:25:48.172Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jon Mick",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9aff869f-13d4-4935-8102-b2a76ec23b22_800x800.jpeg",
+        "handle": "jonmick",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 112106317,
+                "body": "I suppose another solution for that could be to format the output as a webhook call each time, and then simply paste that into Postman to initiate the Zapper/n8n workflow. I'm waiting patiently for a better way though.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I suppose another solution for that could be to format the output as a webhook call each time, and then simply paste that into Postman to initiate the Zapper/n8n workflow. I'm waiting patiently for a better way though."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162092354,
+                "user_id": 38372443,
+                "ancestor_path": "112105310",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-25T21:30:06.448Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Jon Mick",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9aff869f-13d4-4935-8102-b2a76ec23b22_800x800.jpeg",
+                "handle": "jonmick",
+                "reactor_names": [
+                    "Nate"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 3
+                },
+                "reaction_count": 3,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "jonmick",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "AI Gave Me Autism",
+                        "id": 3486736,
+                        "base_url": "https://www.aigavemeautism.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 8,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jonmick",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "AI Gave Me Autism",
+                "id": 3486736,
+                "base_url": "https://www.aigavemeautism.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

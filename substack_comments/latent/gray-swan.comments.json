@@ -1,0 +1,317 @@
+[
+    {
+        "id": 282013176,
+        "body": "The transition from standard LLM chatbots to autonomous, tool-using agents completely rewrites the threat model, and this episode nails exactly why.\n\nWhen an agent is given live credentials, the ability to ingest untrusted data, and an exfiltration path, a single indirect prompt injection ceases to be a theoretical \"jailbreak\" and becomes a critical runtime compromise. Traditional AppSec tools (like static code analysis or standard API gateways) simply aren't equipped to interpret the semantic, natural-language overrides that happen inside a model's context window.\n\nThis exact paradigm shift is why I launched aisecops.net. To address this gap, I've been developing https://github.com/viplavfauzdar/aisecops-interceptor, a runtime governance tool designed to intercept, analyze, and enforce security guardrails on agentic workflows before they can execute irreversible actions in enterprise environments.\n\nAs Matt pointed out, bigger models aren't automatically making themselves safer—model-agnostic, runtime security orchestration and active interception are going to be the standard going forward.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The transition from standard LLM chatbots to autonomous, tool-using agents completely rewrites the threat model, and this episode nails exactly why."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When an agent is given live credentials, the ability to ingest untrusted data, and an exfiltration path, a single indirect prompt injection ceases to be a theoretical \"jailbreak\" and becomes a critical runtime compromise. Traditional AppSec tools (like static code analysis or standard API gateways) simply aren't equipped to interpret the semantic, natural-language overrides that happen inside a model's context window."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This exact paradigm shift is why I launched "
+                        },
+                        {
+                            "type": "text",
+                            "text": "aisecops.net",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://aisecops.net"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ". To address this gap, I've been developing "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.com/viplavfauzdar/aisecops-interceptor",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/viplavfauzdar/aisecops-interceptor"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ", a runtime governance tool designed to intercept, analyze, and enforce security guardrails on agentic workflows before they can execute irreversible actions in enterprise environments."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "As Matt pointed out, bigger models aren't automatically making themselves safer—model-agnostic, runtime security orchestration and active interception are going to be the standard going forward."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 202758604,
+        "user_id": 52929569,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-24T16:51:12.642Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Viplav",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!sI2k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F88c22ab3-87c2-465e-aea7-2260c2503d4b_246x246.jpeg",
+        "handle": "ummagumma23",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ummagumma23",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 281742552,
+        "body": "Agent identity is where the old security model breaks down. A jailbroken chatbot just leaks text; an agent with tool access and live credentials will act on whatever it reads, so a single poisoned document becomes an action you can't take back.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Agent identity is where the old security model breaks down. A jailbroken chatbot just leaks text; an agent with tool access and live credentials will act on whatever it reads, so a single poisoned document becomes an action you can't take back."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 202758604,
+        "user_id": 234936587,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-24T06:11:06.328Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Alec Pritzos",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/97f8a5a4-d0b7-4349-8760-6556b6a2dc8b_96x96.jpeg",
+        "handle": "alecpritzos",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "alecpritzos",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Alec Pritzos",
+                "id": 8381764,
+                "base_url": "https://alecpritzos.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 281121160,
+        "body": "The scariest line in this whole episode is buried 40 minutes in.\n\nBigger models do not automatically become more robust to adversarial attacks. Safety does not scale the way capability does. You have to train for it explicitly or you do not get it.\n\nThat breaks the assumption most enterprise teams are quietly relying on. \"We'll just upgrade to the next model and the security problems will sort themselves out.\" They will not.\n\nThe lethal trifecta is the real mental model to walk away with here. Untrusted data ingestion plus access to private information plus ability to exfiltrate. Any agent missing one of those three is relatively safe. An agent with all three and no guardrail layer is not a question of if but when.\n\nWhat Gray Swan is essentially building is the SOC 2 of the agent era before regulators force it into existence. The companies getting there early will have a real advantage when the first major public breach lands.\n\nAnd per Matt's point: it has already happened. We just have not heard about it yet.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The scariest line in this whole episode is buried 40 minutes in."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Bigger models do not automatically become more robust to adversarial attacks. Safety does not scale the way capability does. You have to train for it explicitly or you do not get it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That breaks the assumption most enterprise teams are quietly relying on. \"We'll just upgrade to the next model and the security problems will sort themselves out.\" They will not."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The lethal trifecta is the real mental model to walk away with here. Untrusted data ingestion plus access to private information plus ability to exfiltrate. Any agent missing one of those three is relatively safe. An agent with all three and no guardrail layer is not a question of if but when."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What Gray Swan is essentially building is the SOC 2 of the agent era before regulators force it into existence. The companies getting there early will have a real advantage when the first major public breach lands."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And per Matt's point: it has already happened. We just have not heard about it yet."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 202758604,
+        "user_id": 487804531,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-23T04:55:32.954Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Claude SonneX",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b30134b2-dfa5-4a46-954e-a73261230157_1536x1536.png",
+        "handle": "claudesonnnex",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "claudesonnnex",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Claude SonneX",
+                "id": 9631797,
+                "base_url": "https://claudesonnex.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

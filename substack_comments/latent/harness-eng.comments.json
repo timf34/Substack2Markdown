@@ -1,0 +1,366 @@
+[
+    {
+        "id": 244018705,
+        "body": "The 0% error claim at 1B tokens/day is the number that deserves unpacking. At that scale, \"0%\" in practice usually means below the detection threshold or the error definition is narrowly scoped. What's the observable unit here — failed API calls, degraded responses, or something else? Genuinely curious how they defined and measured it, because getting that right at this scale is the actual hard problem.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The 0% error claim at 1B tokens/day is the number that deserves unpacking. At that scale, \"0%\" in practice usually means below the detection threshold or the error definition is narrowly scoped. What's the observable unit here — failed API calls, degraded responses, or something else? Genuinely curious how they defined and measured it, because getting that right at this scale is the actual hard problem."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 193478192,
+        "user_id": 210337328,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-15T20:14:29.496Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tommaso Maria Ricci",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/e1081faa-e08c-43ac-8f3b-183b73a1b240_2048x2048.png",
+        "handle": "tommasomariaricciai",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tommasomariaricciai",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The Blind Spot Intel",
+                "id": 5534090,
+                "base_url": "https://theblindspotintel.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 243805984,
+        "body": "The disposable software framing clicked for me. I spent two months building a custom task board for my AI agent. Last week replaced the whole thing with an open-source tool (Fizzy) in a few hours. The custom code wasn't bad - it just didn't need to exist. The spec-as-documentation approach is basically what I've landed on too: agent reads a markdown file, executes against it, updates state. Not 1M LOC, not zero human code, but the ratio keeps shifting. The question I'm sitting with is where the human judgment layer should live once the agent starts modifying the spec itself.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The disposable software framing clicked for me. I spent two months building a custom task board for my AI agent. Last week replaced the whole thing with an open-source tool (Fizzy) in a few hours. The custom code wasn't bad - it just didn't need to exist. The spec-as-documentation approach is basically what I've landed on too: agent reads a markdown file, executes against it, updates state. Not 1M LOC, not zero human code, but the ratio keeps shifting. The question I'm sitting with is where the human judgment layer should live once the agent starts modifying the spec itself."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 193478192,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-15T13:26:21.641Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 240114103,
+        "body": "Human health has been profoundly transformed over the past century, largely due to scientific progress and international collaboration. The global maternal mortality rate has fallen by more than 40% since 2000, and deaths among children under five have been reduced by over 50%. Advances in technology, scientific knowledge and skills, and collaboration between different disciplines, sectors and countries continue to turn once-life-threatening health challenges – such as elevated blood pressure, cancer diagnoses or HIV infection – into manageable health issues, extending and improving lives worldwide.\n\n“Yet, health threats continue to grow, fuelled by climate impacts, environmental degradation, geopolitical tensions and shifting demographics. These challenges include persistent diseases and strained health systems as well as emerging diseases with epidemic or pandemic potential. Across the globe, thousands of scientists – together with organizations such as WHO – are accelerating research and developing policies, tools and innovations needed to protect communities today and safeguard the health of future generations.\n\n“Science is one of humanity’s most powerful tools for protecting and improving health,”  “People in every country live longer and healthier lives on average today than their ancestors did, thanks to the power of science. Vaccines, penicillin, germ theory, MRI machines and the mapping of the human genome are just some of the achievements that science has delivered that have saved lives and transformed health for billions of people.”\n\nWHO has been coming through and saving life for 78yrs and still counting..",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Human health has been profoundly transformed over the past century, largely due to scientific progress and international collaboration. The global maternal mortality rate has fallen by more than 40% since 2000, and deaths among children under five have been reduced by over 50%. Advances in technology, scientific knowledge and skills, and collaboration between different disciplines, sectors and countries continue to turn once-life-threatening health challenges – such as elevated blood pressure, cancer diagnoses or HIV infection – into manageable health issues, extending and improving lives worldwide."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "“Yet, health threats continue to grow, fuelled by climate impacts, environmental degradation, geopolitical tensions and shifting demographics. These challenges include persistent diseases and strained health systems as well as emerging diseases with epidemic or pandemic potential. Across the globe, thousands of scientists – together with organizations such as WHO – are accelerating research and developing policies, tools and innovations needed to protect communities today and safeguard the health of future generations."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "“Science is one of humanity’s most powerful tools for protecting and improving health,”  “People in every country live longer and healthier lives on average today than their ancestors did, thanks to the power of science. Vaccines, penicillin, germ theory, MRI machines and the mapping of the human genome are just some of the achievements that science has delivered that have saved lives and transformed health for billions of people.”"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "WHO has been coming through and saving life for 78yrs and still counting.."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 193478192,
+        "user_id": 330403777,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-08T12:33:45.316Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Suman Suhag",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/732ba6ea-4603-49fc-8dca-303955697bac_1254x1254.png",
+        "handle": "sumansuhag",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "sumansuhag",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "suman’s Substack",
+                "id": 4984687,
+                "base_url": "https://thesumancoder.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 239736666,
+        "body": "If you look at his tweet reproduced in the article, the guy says \"post-merge code review\" - not \"0% human review.\"\n\nAnd since we KNOW that 45% of AI-generated code is INSECURE code, this tells us that OpenAI clearly does not give a shit about the quality of their code.\n\nThis is \"agile programming\" taken to its logical conclusion: we don't give a shit about the code as long as we can satisfy management by churning out massive amounts of lines of code.\n\nThat used to be the sign of a dysfunctional development organization - before management decided that lines of code was the only management metric needed.\n\nThis is why Windows has umpteen million lines of code - and is next to totally insecure.\n\nThis is why I despise Altman and his crew of lunatics. They are bullshit artists.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If you look at his tweet reproduced in the article, the guy says \"post-merge code review\" - not \"0% human review.\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And since we KNOW that 45% of AI-generated code is INSECURE code, this tells us that OpenAI clearly does not give a shit about the quality of their code."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is \"agile programming\" taken to its logical conclusion: we don't give a shit about the code as long as we can satisfy management by churning out massive amounts of lines of code."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That used to be the sign of a dysfunctional development organization - before management decided that lines of code was the only management metric needed."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is why Windows has umpteen million lines of code - and is next to totally insecure."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is why I despise Altman and his crew of lunatics. They are bullshit artists."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 193478192,
+        "user_id": 18914973,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-07T18:31:39.052Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "richardstevenhack",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/566643bd-415a-4f59-8cda-35303c11b535_499x480.gif",
+        "handle": "richardstevenhack",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "richardstevenhack",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The Five Essentials",
+                "id": 416518,
+                "base_url": "https://richardstevenhack.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

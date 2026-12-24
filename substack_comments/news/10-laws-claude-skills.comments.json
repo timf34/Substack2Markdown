@@ -1,0 +1,187 @@
+[
+    {
+        "id": 257735803,
+        "body": "Thanks, this was informative. Both your skill files has a problem. The Description field has a limit of 1024 characters on Cursor and its not meeting the criteria and fails to upload.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks, this was informative. Both your skill files has a problem. The Description field has a limit of 1024 characters on Cursor and its not meeting the criteria and fails to upload."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 454003,
+        "post_id": 197014736,
+        "user_id": 433550006,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-05-12T11:50:34.416Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "WS Engineering",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/2cc10f78-2ec7-45f5-89f5-4b54365eacb3_144x144.png",
+        "handle": "wseng",
+        "reactor_names": [
+            "Aakash Gupta"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 258520016,
+                "body": "Oh my goodness, overcooked those. Just updated both files. Thanks for flagging.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Oh my goodness, overcooked those. Just updated both files. Thanks for flagging."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 454003,
+                "post_id": 197014736,
+                "user_id": 4429439,
+                "ancestor_path": "257735803",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-05-13T18:44:49.639Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Aakash Gupta",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/44d63f8b-bc3a-439a-9715-51eb54fd03bb_512x512.png",
+                "handle": "aakashgupta",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "aakashgupta",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Product Growth",
+                        "id": 454003,
+                        "base_url": "https://www.news.aakashg.com"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": null,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 7,
+                        "publicationName": "Product Growth",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 454003
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "wseng",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 75,
+                            "g": 75,
+                            "b": 75,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

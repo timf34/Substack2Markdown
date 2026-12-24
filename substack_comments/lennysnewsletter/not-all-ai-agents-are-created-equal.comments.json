@@ -1,0 +1,531 @@
+[
+    {
+        "id": 243804933,
+        "body": "The three-category split is useful but I keep landing in the gap between Category 1 and 2. My setup: deterministic tasks run on cron with a flat markdown state file, LLM only gets called when classification is ambiguous or something unexpected happens. Spent a while trying to make everything Category 2 (dynamic reasoning) and it was slower and less predictable.\n\nFor my setup, treating 70% of tasks as deterministic automation and reserving the reasoning layer for edge cases worked better. Not sure if that holds once the task surface gets more complex though.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The three-category split is useful but I keep landing in the gap between Category 1 and 2. My setup: deterministic tasks run on cron with a flat markdown state file, LLM only gets called when classification is ambiguous or something unexpected happens. Spent a while trying to make everything Category 2 (dynamic reasoning) and it was slower and less predictable."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For my setup, treating 70% of tasks as deterministic automation and reserving the reasoning layer for edge cases worked better. Not sure if that holds once the task surface gets more complex though."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 193512668,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-15T13:24:11.485Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [
+            "Hamza Farooq"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 244228614,
+                "body": "I think you’re actually sitting in a very pragmatic sweet spot, not a gap.\n\nWhat you’re describing is how most systems *end up* working in production: push as much as possible into deterministic automation, and only “pay” for reasoning when the system hits ambiguity or novelty.\n\nThe instinct to make everything Category 2 is common — but like you saw, it adds latency and unpredictability without proportional upside.\n\nWhere it *does* start to break is when edge cases stop being edge cases. If that 30% grows or starts chaining together, the system begins to feel fragmented, and that’s usually the signal to formalize a more explicit reasoning loop.\n\nUntil then, your approach is honestly the right tradeoff: keep the core fast and predictable, and let the LLM handle the mess at the boundaries.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I think you’re actually sitting in a very pragmatic sweet spot, not a gap."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "What you’re describing is how most systems *end up* working in production: push as much as possible into deterministic automation, and only “pay” for reasoning when the system hits ambiguity or novelty."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The instinct to make everything Category 2 is common — but like you saw, it adds latency and unpredictability without proportional upside."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Where it *does* start to break is when edge cases stop being edge cases. If that 30% grows or starts chaining together, the system begins to feel fragmented, and that’s usually the signal to formalize a more explicit reasoning loop."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Until then, your approach is honestly the right tradeoff: keep the core fast and predictable, and let the LLM handle the mess at the boundaries."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 193512668,
+                "user_id": 9814890,
+                "ancestor_path": "243804933",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-04-16T06:50:31.774Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Hamza Farooq",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/2ba95ae3-85b6-4812-a28e-d594a35a5061_399x399.jpeg",
+                "handle": "boringbot",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "boringbot",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "The Production Gap",
+                        "id": 1645059,
+                        "base_url": "https://boringbot.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 243638102,
+        "body": "Great framework. We're building Betula (betula.ai), a voice AI assistant platform for professionals and small businesses, and this taxonomy maps almost perfectly to the architectural decisions we're wrestling with right now.\n\nMost of our current implementation is largely Category 1 — the agent receives a voice request, classifies intent, calls the right tool (Twilio for calls etc.), and executes a known flow. It works, it ships, and it delivers value. Exactly as you describe.\n\nBut we're now staring at a use case that's forcing us into Category 2: imagine a user says \"find me the best plumber deal for a leaky faucet this week.\" The agent has to search for options, decide who to call, make actual outbound phone calls to businesses, extract quotes from those conversations, present results, and iterate based on user feedback. Each call's outcome reshapes the next step. You can't flowchart that.\n\nThe part of your post that resonated most was the idea of layered architectures — deterministic hooks for auditability, ReAct for flexible reasoning. We're converging on exactly that: define the state topology explicitly (so the agent can never skip user confirmation before booking), but let the LLM decide which transition to take at each step based on what actually happened. Rigid where safety matters, flexible where reasoning matters.\n\nAnyway — really useful framework. The \"5-minute triage\" alone would have saved us weeks of architectural debate early on.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great framework. We're building Betula ("
+                        },
+                        {
+                            "type": "text",
+                            "text": "betula.ai",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://betula.ai"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": "), a voice AI assistant platform for professionals and small businesses, and this taxonomy maps almost perfectly to the architectural decisions we're wrestling with right now."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Most of our current implementation is largely Category 1 — the agent receives a voice request, classifies intent, calls the right tool (Twilio for calls etc.), and executes a known flow. It works, it ships, and it delivers value. Exactly as you describe."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "But we're now staring at a use case that's forcing us into Category 2: imagine a user says \"find me the best plumber deal for a leaky faucet this week.\" The agent has to search for options, decide who to call, make actual outbound phone calls to businesses, extract quotes from those conversations, present results, and iterate based on user feedback. Each call's outcome reshapes the next step. You can't flowchart that."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The part of your post that resonated most was the idea of layered architectures — deterministic hooks for auditability, ReAct for flexible reasoning. We're converging on exactly that: define the state topology explicitly (so the agent can never skip user confirmation before booking), but let the LLM decide which transition to take at each step based on what actually happened. Rigid where safety matters, flexible where reasoning matters."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Anyway — really useful framework. The \"5-minute triage\" alone would have saved us weeks of architectural debate early on."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 193512668,
+        "user_id": 497289482,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-15T03:06:14.115Z",
+        "edited_at": "2026-04-15T03:06:59.764Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Betula",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/12af6128-a02f-4575-adc4-c9025ca39d3a_404x404.png",
+        "handle": "betula3",
+        "reactor_names": [
+            "Hamza Farooq"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 244228532,
+                "body": "This is exactly the point where things get interesting.\n\nWhat you’ve built in Category 1 is the part most teams get wrong — reliable execution and real user value. That foundation is what even makes Category 2 possible.\n\nYour plumber example nails it: once you’re dealing with real-world calls and changing outcomes, it’s no longer a flow — it’s decision-making under uncertainty.\n\nReally like your layered approach. The teams that get this right draw a hard line between *what must never be skipped* (e.g., user confirmation) and *what the agent can figure out dynamically*.\n\nOne thing to watch: evaluation gets much harder. It’s no longer “did it complete,” but “did it make good decisions along the way.” Logging and visibility become critical.\n\nYou’re thinking about it the right way — constrain the edges, let the middle adapt.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "This is exactly the point where things get interesting."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "What you’ve built in Category 1 is the part most teams get wrong — reliable execution and real user value. That foundation is what even makes Category 2 possible."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Your plumber example nails it: once you’re dealing with real-world calls and changing outcomes, it’s no longer a flow — it’s decision-making under uncertainty."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Really like your layered approach. The teams that get this right draw a hard line between *what must never be skipped* (e.g., user confirmation) and *what the agent can figure out dynamically*."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "One thing to watch: evaluation gets much harder. It’s no longer “did it complete,” but “did it make good decisions along the way.” Logging and visibility become critical."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "You’re thinking about it the right way — constrain the edges, let the middle adapt."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 193512668,
+                "user_id": 9814890,
+                "ancestor_path": "243638102",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-04-16T06:50:08.846Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Hamza Farooq",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/2ba95ae3-85b6-4812-a28e-d594a35a5061_399x399.jpeg",
+                "handle": "boringbot",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 244851322,
+                        "body": "Thank you very much, Hamza. This post is likely to become a guiding landmark for these times, where teams are struggling to choose between the three categories of agent complexity.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thank you very much, Hamza. This post is likely to become a guiding landmark for these times, where teams are struggling to choose between the three categories of agent complexity."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 10845,
+                        "post_id": 193512668,
+                        "user_id": 497289482,
+                        "ancestor_path": "243638102.244228532",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-04-17T12:25:04.188Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Betula",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/12af6128-a02f-4575-adc4-c9025ca39d3a_404x404.png",
+                        "handle": "betula3",
+                        "reactor_names": [
+                            "Hamza Farooq"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "betula3",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "unsubscribed",
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "boringbot",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "The Production Gap",
+                        "id": 1645059,
+                        "base_url": "https://boringbot.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "betula3",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

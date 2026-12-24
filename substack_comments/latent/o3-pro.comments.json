@@ -1,0 +1,899 @@
+[
+    {
+        "id": 124604518,
+        "body": "LLMs need to ask more questions. There is too much focus on taking up a task and making autonomous decisions when there are gaps. Instead the priority should be to help the user to refine the task first. \nI’ve seen more questions with recent models but it’s still scratching the surface.\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "LLMs need to ask more questions. There is too much focus on taking up a task and making autonomous decisions when there are gaps. Instead the priority should be to help the user to refine the task first."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’ve seen more questions with recent models but it’s still scratching the surface."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 165643712,
+        "user_id": 2805049,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-10T18:36:13.749Z",
+        "edited_at": "2025-06-10T18:36:56.017Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Eray",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0ba01212-9a16-4a17-9490-c4988c0c0672_682x682.jpeg",
+        "handle": "erayb",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 10
+        },
+        "reaction_count": 10,
+        "children": [
+            {
+                "id": 124732605,
+                "body": "I also prompt Gemini in Google AI Studios to ask me the question it needs in order to give me a good plan. \n\nRather than waiting for the model to ask you questions on its own. You can just change the default mode. Because this is more ‘system prompt’ than model design. ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I also prompt Gemini in Google AI Studios to ask me the question it needs in order to give me a good plan."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Rather than waiting for the model to ask you questions on its own. You can just change the default mode. Because this is more ‘system prompt’ than model design."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 165643712,
+                "user_id": 13153198,
+                "ancestor_path": "124604518",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-06-11T02:55:02.065Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Pamela Wang, PhD",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c5541f82-8fe2-4612-a321-fafe3da196e1_874x874.png",
+                "handle": "mwahacookie",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 4
+                },
+                "reaction_count": 4,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "mwahacookie",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Pamela Wang, PhD",
+                        "id": 6355618,
+                        "base_url": "https://mwahacookie.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 124620901,
+                "body": "In Cursor I have defaulted to Gemini 2.5 Pro as my planner model, which I prompt to ask me questions. It has large context, it reasons and you can have iterative conversations with it, unlike the o-series models.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "In Cursor I have defaulted to Gemini 2.5 Pro as my planner model, which I prompt to ask me questions. It has large context, it reasons and you can have iterative conversations with it, unlike the o-series models."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 165643712,
+                "user_id": 4902529,
+                "ancestor_path": "124604518",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-06-10T19:31:34.148Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Carl Rannaberg",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/bef2d885-936a-4b03-9e6d-7d607a0d3e26_2268x3024.jpeg",
+                "handle": "carlrannaberg773034",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 3
+                },
+                "reaction_count": 3,
+                "children": [
+                    {
+                        "id": 124632572,
+                        "body": "Interesting, I’m using a similar setup, but usually refine outside the IDE.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Interesting, I’m using a similar setup, but usually refine outside the IDE."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1084089,
+                        "post_id": 165643712,
+                        "user_id": 2805049,
+                        "ancestor_path": "124604518.124620901",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-06-10T20:11:49.514Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Eray",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0ba01212-9a16-4a17-9490-c4988c0c0672_682x682.jpeg",
+                        "handle": "erayb",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "erayb",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "carlrannaberg773034",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Carl Rannaberg",
+                        "id": 3780670,
+                        "base_url": "https://carlrannaberg773034.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 147,
+                                    "g": 51,
+                                    "b": 234,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 147,
+                                    "g": 51,
+                                    "b": 234,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 4,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "erayb",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 11,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 124806878,
+        "body": "Considering how different models require different type of prompting and context, task usage, etc to make it function optimally, is there a tool that can help select the appropriate model, tune the prompt and then run it? Like a meta reasoning model sitting atop a library of models.\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Considering how different models require different type of prompting and context, task usage, etc to make it function optimally, is there a tool that can help select the appropriate model, tune the prompt and then run it? Like a meta reasoning model sitting atop a library of models."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 165643712,
+        "user_id": 7299142,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-11T12:03:06.215Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Suraj",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4733ce2d-dc4c-405b-9076-3d8b12587e51_1196x1196.jpeg",
+        "handle": "mssuraj",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mssuraj",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Suraj’s Substack",
+                "id": 3040378,
+                "base_url": "https://mssuraj.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 125464364,
+        "body": "Fuck off.. God has nothing to do with that",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Fuck off.. God has nothing to do with that"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 165643712,
+        "user_id": 354094250,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-13T11:18:35.831Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tom",
+        "photo_url": null,
+        "handle": "tom1203971",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tom1203971",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 124612819,
+        "body": "What have you seen re:hallucination? My biggest issue with using o3 vs Claude sonnet/opus is that even though the output for o3 is often great I need to fact check absolutely everything. The o series seems much more willing to 'lie' / hallucinate than Claude or even 4o. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What have you seen re:hallucination? My biggest issue with using o3 vs Claude sonnet/opus is that even though the output for o3 is often great I need to fact check absolutely everything. The o series seems much more willing to 'lie' / hallucinate than Claude or even 4o."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 165643712,
+        "user_id": 39436547,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-10T19:04:23.882Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "John Church",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6a584690-5e55-4900-a3c0-1d95fa76dfd7_1170x1168.jpeg",
+        "handle": "churchjohnr",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "churchjohnr",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "JRC",
+                "id": 2740025,
+                "base_url": "https://johnrchurch.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 125488622,
+        "body": "Excellent Article.  I've noticed that providing expansive context to 4o also improves its ability to provide useful detailed plans and recommendations.  So it seems reasonable that more powerful models like o1, o3, and o3-Pro would benefit even more from expanded context information.  Sometimes I just dictate to it for 5 minutes all the background info I can think of.  Works great.  I've been using the approach you outlined in one of our other articles on how to structure the prompt for o1 et al  and it's really helped.  Since I haven't had access to o3-pro yet, I really appreciate the information you've provided in this article.  Super helpful.  Thank you.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Excellent Article. I've noticed that providing expansive context to 4o also improves its ability to provide useful detailed plans and recommendations. So it seems reasonable that more powerful models like o1, o3, and o3-Pro would benefit even more from expanded context information. Sometimes I just dictate to it for 5 minutes all the background info I can think of. Works great. I've been using the approach you outlined in one of our other articles on how to structure the prompt for o1 et al and it's really helped. Since I haven't had access to o3-pro yet, I really appreciate the information you've provided in this article. Super helpful. Thank you."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 165643712,
+        "user_id": 17595976,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-13T13:02:11.854Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "RonC",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c97c63c4-bd34-4bda-bff4-59b5473b61fa_393x393.jpeg",
+        "handle": "ronc77",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ronc77",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 124782292,
+        "body": "Very very cool. How did you share context while keeping it usable to the model & within window? How much pre-selection & pre-cleaning did you do, and how?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Very very cool. How did you share context while keeping it usable to the model & within window? How much pre-selection & pre-cleaning did you do, and how?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 165643712,
+        "user_id": 107254306,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-11T09:35:22.708Z",
+        "edited_at": "2025-06-11T09:36:40.397Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Thomas Mustier",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/73e3a077-1412-46a8-a63a-5f8e5e7906dd_144x144.png",
+        "handle": "thomasmustier",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "thomasmustier",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Thomas Mustier",
+                "id": 5166281,
+                "base_url": "https://thomasmustier.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 124726475,
+        "body": "Does it have that same used-car salesman feel like the other OAI models?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Does it have that same used-car salesman feel like the other OAI models?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 165643712,
+        "user_id": 163588790,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-11T02:23:59.241Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "SorenJ",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7f523492-1539-4d15-9ea4-07304ee31fb8_750x750.jpeg",
+        "handle": "sorenj",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "sorenj",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "SorenJ",
+                "id": 3611945,
+                "base_url": "https://sorenj.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 124644522,
+        "body": "Would be nice to see a \"let her rip\" prompt that we can see the output of.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Would be nice to see a \"let her rip\" prompt that we can see the output of."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 165643712,
+        "user_id": 1923253,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-10T20:54:08.209Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Joel Dietz",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a4f1389c-8e68-4509-a4de-03ac24026551_960x1280.jpeg",
+        "handle": "metameditations",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "metameditations",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "MetaMeditations ",
+                "id": 25115,
+                "base_url": "https://metameditations.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 124630726,
+        "body": "Any clear alignment concerns if you tested for that? Big issue with o3 was that its unaligned and it'd be real bad if it carried over to here",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Any clear alignment concerns if you tested for that? Big issue with o3 was that its unaligned and it'd be real bad if it carried over to here"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 165643712,
+        "user_id": 325423102,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-06-10T20:05:28.500Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Leith Pierre",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8b8493e6-eefd-4adc-b8f0-321f285568c6_144x144.png",
+        "handle": "lpwarriorcat",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "lpwarriorcat",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "\"The Most Important Thing In The World\" with Leith Pierre",
+                "id": 5838642,
+                "base_url": "https://lpwarriorcat.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

@@ -1,0 +1,1995 @@
+[
+    {
+        "id": 113307792,
+        "body": "Love this line of thinking. I’ve noticed (like a lot of others) that the OpenAI models are super eager to confirm your premise, even if you don’t realize you’re assuming something. I worry that we end up in a feedback loop with tasks like this where the model anchors on an assumption early and builds the whole thing around it. \n\nDo you notice this? Do you have thoughts on how to defend against it?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Love this line of thinking. I’ve noticed (like a lot of others) that the OpenAI models are super eager to confirm your premise, even if you don’t realize you’re assuming something. I worry that we end up in a feedback loop with tasks like this where the model anchors on an assumption early and builds the whole thing around it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Do you notice this? Do you have thoughts on how to defend against it?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162519597,
+        "user_id": 334041576,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-30T13:58:03.078Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Chris Patten",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/16b2574e-3f3a-4bbe-9eb5-a3247a158b5a_144x144.png",
+        "handle": "christopherpatten",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 113322233,
+                "body": "It absolutely anchors strongly early in the conversation. I suspect the reason is they need that anchoring for statefulness and maintenance of intent over time when they make o3 more agentic later in the year. \n\nBUT that means it’s highly dependent on your framing early. And if you want to correct the framing you have to fight it. \n\nThis is sort of a shorthand to get out of the confirmatory loop and into more interesting territory. ",
+                "body_json": {
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "type": "doc",
+                    "content": [
+                        {
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "It absolutely anchors strongly early in the conversation. I suspect the reason is they need that anchoring for statefulness and maintenance of intent over time when they make o3 more agentic later in the year. "
+                                }
+                            ],
+                            "type": "paragraph"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "BUT that means it’s highly dependent on your framing early. And if you want to correct the framing you have to fight it. "
+                                }
+                            ],
+                            "type": "paragraph"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "This is sort of a shorthand to get out of the confirmatory loop and into more interesting territory. "
+                                }
+                            ],
+                            "type": "paragraph"
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162519597,
+                "user_id": 119476445,
+                "ancestor_path": "113307792",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-30T14:48:25.734Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "christopherpatten",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 115373554,
+        "body": "Great article. The random snippets where the audio switches over to Spanish keeps you in your toes. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great article. The random snippets where the audio switches over to Spanish keeps you in your toes."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162519597,
+        "user_id": 334276425,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-08T00:56:24.113Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "TheStackHat",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9c052142-9f50-44da-b9bf-d27c5da3ef09_144x144.png",
+        "handle": "thestackhat",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 115374173,
+                "body": "wait really? if so that’s an audio defect I need to file a ticket for. What’s the time stamp?",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "wait really? if so that’s an audio defect I need to file a ticket for. What’s the time stamp?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162519597,
+                "user_id": 119476445,
+                "ancestor_path": "115373554",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-08T00:59:31.817Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 115401942,
+                        "body": "Hah yeah. Details below. \nFirst instance: - 9:10 (One-page PRD) \nIn the table at point : 4. Users / Personas\nIt switches from English and flips into Spanish (I think?)\n\nSecond instance: - 10:12 (One page PRD)\nSame table. At Critique header \n\nI’ve gone back through the episode and it appears that everyone there’s the mention of “## 3 CRITIQUE” it causes it to switch it up. \n\nAgain, great way to keep me on my toes I hadn’t had my coffee yet at that point of the morning 😆",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Hah yeah. Details below."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "First instance: - 9:10 (One-page PRD)"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "In the table at point : 4. Users / Personas"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "It switches from English and flips into Spanish (I think?)"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Second instance: - 10:12 (One page PRD)"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Same table. At Critique header"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I’ve gone back through the episode and it appears that everyone there’s the mention of “## 3 CRITIQUE” it causes it to switch it up."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Again, great way to keep me on my toes I hadn’t had my coffee yet at that point of the morning 😆"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 162519597,
+                        "user_id": 334276425,
+                        "ancestor_path": "115373554.115374173",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-05-08T03:41:17.940Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "TheStackHat",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9c052142-9f50-44da-b9bf-d27c5da3ef09_144x144.png",
+                        "handle": "thestackhat",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [
+                            {
+                                "id": 115464824,
+                                "body": "interesting, will look into it",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "interesting, will look into it"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 162519597,
+                                "user_id": 119476445,
+                                "ancestor_path": "115373554.115374173.115401942",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-05-08T12:23:05.618Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Nate",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                                "handle": "natesnewsletter",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 0
+                                },
+                                "reaction_count": 0,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "natesnewsletter",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": null,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Nate’s Substack",
+                                        "id": 1373231,
+                                        "base_url": "https://natesnewsletter.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": 10000,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": 10000,
+                                    "subscriberTier": 1,
+                                    "leaderboard": {
+                                        "ranking": "paid",
+                                        "rank": 2,
+                                        "publicationName": "Nate’s Substack",
+                                        "label": "Technology",
+                                        "categoryId": "4",
+                                        "publicationId": 1373231
+                                    },
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 10000
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 5,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "thestackhat",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "TheStackHat",
+                                "id": 8560377,
+                                "base_url": "https://thestackhat.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": false,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "thestackhat",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "TheStackHat",
+                "id": 8560377,
+                "base_url": "https://thestackhat.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 113594839,
+        "body": "I appreciate this post, Nate. \n\nI have been doing a weekly AI learning session in my research group in our university. I intentionally stopped to pivot back to some project planning core elements with the not so hidden goal of highlighting the value of planning and \"knowing what done looks like\" as those are critical skills for when everyone has an junior AI assistant they can work with, even my grad students. \n\nThis is a great example of why knowing what done looks like is even more critical to getting the meaningful output you want.\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I appreciate this post, Nate."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have been doing a weekly AI learning session in my research group in our university. I intentionally stopped to pivot back to some project planning core elements with the not so hidden goal of highlighting the value of planning and \"knowing what done looks like\" as those are critical skills for when everyone has an junior AI assistant they can work with, even my grad students."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is a great example of why knowing what done looks like is even more critical to getting the meaningful output you want."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162519597,
+        "user_id": 110183139,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-05-01T14:02:19.474Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Morgan Price",
+        "photo_url": null,
+        "handle": "drpriceless",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 113606554,
+                "body": "Yes, knowing what done looks like is critical!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Yes, knowing what done looks like is critical!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162519597,
+                "user_id": 119476445,
+                "ancestor_path": "113594839",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-01T14:42:52.793Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "drpriceless",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 113445923,
+        "body": "Awesome writeup. Was looking for the one on memory, but this was even better. Subscribed✅\n\nI’m not at all as deep as you on this, but I’ve been playing with a lightweight agentic approach using only Claude and the Notion MCP. \n\nWhat I’m doing kinda manually resembles what you accomplish in a single prompt here. \n\nToday’s work:\n\nI spent a few hours writing out my peronal values and planning framework in a consciously architected notion page structure/hierarchy.\n\nThe framework included a «team» of roles that was tasked with supporting me in living by the framework.\n\nThen I created a Agent Coordinator project in Claude and had it learn my framework thorough the mcp->Notion. It then (on the first go reading my framework) it suggested very good full prompts for all my team agents, and how to bring them to life with additional projects+nacentprompts. Claude wrote those back to Notion on its own.\n\nAs the «memory» here was in Notion  I instructed an I/O motion between the wiki and my manual reflection to ensure sensible CRUD and save time.\n\nI could then return after a human writing session in Notion to my Claude project and ask the project (agent) to refresh instructions, in a new chat, but with the/some context from the initiating chat in the project context.\n\nPossibly less efficient, but maybe a crutch to the memory problem, and a way of managing the iterative process, with the added benefit of a calm space for plain human thinking on clarity between runs.\n\nJust wish the Notion MCP would be able to learn friggin markdown. Had three runs of «ammagawd my page structure just vanished» just today after Claude messed up page updates😅",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Awesome writeup. Was looking for the one on memory, but this was even better. Subscribed✅"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’m not at all as deep as you on this, but I’ve been playing with a lightweight agentic approach using only Claude and the Notion MCP."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What I’m doing kinda manually resembles what you accomplish in a single prompt here."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Today’s work:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I spent a few hours writing out my peronal values and planning framework in a consciously architected notion page structure/hierarchy."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The framework included a «team» of roles that was tasked with supporting me in living by the framework."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Then I created a Agent Coordinator project in Claude and had it learn my framework thorough the mcp->Notion. It then (on the first go reading my framework) it suggested very good full prompts for all my team agents, and how to bring them to life with additional projects+nacentprompts. Claude wrote those back to Notion on its own."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "As the «memory» here was in Notion I instructed an I/O motion between the wiki and my manual reflection to ensure sensible CRUD and save time."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I could then return after a human writing session in Notion to my Claude project and ask the project (agent) to refresh instructions, in a new chat, but with the/some context from the initiating chat in the project context."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Possibly less efficient, but maybe a crutch to the memory problem, and a way of managing the iterative process, with the added benefit of a calm space for plain human thinking on clarity between runs."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Just wish the Notion MCP would be able to learn friggin markdown. Had three runs of «ammagawd my page structure just vanished» just today after Claude messed up page updates😅"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162519597,
+        "user_id": 140312609,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-30T22:36:29.467Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mads Nissen",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/cbb8f0a9-3160-44e3-b372-10f9c3031dbb_360x360.jpeg",
+        "handle": "madsnissen",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 113541903,
+                "body": "I love this! Very elegant little solution to maintaining some kind of intent over time—and yes I wish Notion would play nicely with markdown. Seems like a pretty easy toggle or something they could add",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I love this! Very elegant little solution to maintaining some kind of intent over time—and yes I wish Notion would play nicely with markdown. Seems like a pretty easy toggle or something they could add"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162519597,
+                "user_id": 119476445,
+                "ancestor_path": "113445923",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-01T09:24:16.711Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 113593308,
+                "body": "From within the chatGPT desktop app I wonder if this would also work, providing all your context and content to the prompt through the Notion integration (which gives permission to read an open page). I have found this useful and easy to integrate into my workflows.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "From within the chatGPT desktop app I wonder if this would also work, providing all your context and content to the prompt through the Notion integration (which gives permission to read an open page). I have found this useful and easy to integrate into my workflows."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162519597,
+                "user_id": 110183139,
+                "ancestor_path": "113445923",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-05-01T13:57:00.112Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Morgan Price",
+                "photo_url": null,
+                "handle": "drpriceless",
+                "reactor_names": [
+                    "Nate"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 113596564,
+                        "body": "Ooo. Gotta try that. Using both side-by-side in my manual wf. Is «Notion Data Integration» by communitybuilder the integration you’re using @Morgan Pierce? ",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Ooo. Gotta try that. Using both side-by-side in my manual wf. Is «Notion Data Integration» by communitybuilder the integration you’re using @Morgan Pierce?"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 162519597,
+                        "user_id": 140312609,
+                        "ancestor_path": "113445923.113593308",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-05-01T14:08:23.268Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Mads Nissen",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/cbb8f0a9-3160-44e3-b372-10f9c3031dbb_360x360.jpeg",
+                        "handle": "madsnissen",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [
+                            {
+                                "id": 113604074,
+                                "body": "In the chatGPT desktop app (MacOS I think only) it has built in integration with some apps including Notion. If you allow it and link it, it'll be able to read the currently open page. \n\nhttps://help.openai.com/en/articles/10119604-work-with-apps-on-macos",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "In the chatGPT desktop app (MacOS I think only) it has built in integration with some apps including Notion. If you allow it and link it, it'll be able to read the currently open page."
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "https://help.openai.com/en/articles/10119604-work-with-apps-on-macos",
+                                                    "marks": [
+                                                        {
+                                                            "type": "link",
+                                                            "attrs": {
+                                                                "href": "https://help.openai.com/en/articles/10119604-work-with-apps-on-macos"
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 162519597,
+                                "user_id": 110183139,
+                                "ancestor_path": "113445923.113593308.113596564",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-05-01T14:34:37.060Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Morgan Price",
+                                "photo_url": null,
+                                "handle": "drpriceless",
+                                "reactor_names": [
+                                    "Nate"
+                                ],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [
+                                    {
+                                        "id": 113658500,
+                                        "body": "found it, thanks Morgan🙏🏼 compared to Claude with the MCP it's slightly underwhelming tho, as ChatGPT explained when I had it \"connected\": \n\nHere’s the key thing: even if you’ve completed all the setup steps, ChatGPT only gains contextual access to the content currently visible in your open Notion window — and only in the desktop app on your Mac, not here in the web app or mobile version.\n\nSo, if you’re chatting with me in the ChatGPT macOS desktop app, and you’ve:\n\t•\t✅ Enabled Work with Apps\n\t•\t✅ Added Notion in Manage Apps\n\t•\t✅ Granted macOS permissions (Accessibility, etc.)\n\t•\t✅ Opened a Notion page side by side with ChatGPT\n\n…then yes, I should be able to reference the visible Notion content in your window as part of our conversation — but only within that local desktop context.\n \n",
+                                        "body_json": {
+                                            "type": "doc",
+                                            "attrs": {
+                                                "schemaVersion": "v1"
+                                            },
+                                            "content": [
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "found it, thanks Morgan🙏🏼 compared to Claude with the MCP it's slightly underwhelming tho, as ChatGPT explained when I had it \"connected\":"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "Here’s the key thing: even if you’ve completed all the setup steps, ChatGPT only gains contextual access to the content currently visible in your open Notion window — and only in the desktop app on your Mac, not here in the web app or mobile version."
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "So, if you’re chatting with me in the ChatGPT macOS desktop app, and you’ve:"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "• ✅ Enabled Work with Apps"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "• ✅ Added Notion in Manage Apps"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "• ✅ Granted macOS permissions (Accessibility, etc.)"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "• ✅ Opened a Notion page side by side with ChatGPT"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "…then yes, I should be able to reference the visible Notion content in your window as part of our conversation — but only within that local desktop context."
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        "publication_id": 1373231,
+                                        "post_id": 162519597,
+                                        "user_id": 140312609,
+                                        "ancestor_path": "113445923.113593308.113596564.113604074",
+                                        "type": "comment",
+                                        "deleted": false,
+                                        "date": "2025-05-01T17:40:01.311Z",
+                                        "edited_at": null,
+                                        "status": "published",
+                                        "pinned_by_user_id": null,
+                                        "restacks": 0,
+                                        "name": "Mads Nissen",
+                                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/cbb8f0a9-3160-44e3-b372-10f9c3031dbb_360x360.jpeg",
+                                        "handle": "madsnissen",
+                                        "reactor_names": [
+                                            "Nate"
+                                        ],
+                                        "reaction": null,
+                                        "reactions": {
+                                            "❤": 1
+                                        },
+                                        "reaction_count": 1,
+                                        "children": [],
+                                        "bans": [],
+                                        "suppressed": false,
+                                        "user_banned": false,
+                                        "user_banned_for_comment": false,
+                                        "user_slug": "madsnissen",
+                                        "metadata": {
+                                            "is_author": false,
+                                            "membership_state": "subscribed",
+                                            "founding": true,
+                                            "eligibleForGift": false,
+                                            "author_on_other_pub": {
+                                                "name": "Worth+Attention",
+                                                "id": 4673752,
+                                                "base_url": "https://madsnissen.substack.com"
+                                            }
+                                        },
+                                        "user_bestseller_tier": null,
+                                        "can_dm": true,
+                                        "userStatus": {
+                                            "bestsellerTier": null,
+                                            "subscriberTier": 1,
+                                            "leaderboard": null,
+                                            "vip": false,
+                                            "badge": {
+                                                "type": "subscriber",
+                                                "tier": 1,
+                                                "accent_colors": {
+                                                    "fg": {
+                                                        "light": {
+                                                            "r": 255,
+                                                            "g": 255,
+                                                            "b": 255,
+                                                            "a": 1
+                                                        },
+                                                        "dark": {
+                                                            "r": 0,
+                                                            "g": 0,
+                                                            "b": 0,
+                                                            "a": 0.8
+                                                        }
+                                                    },
+                                                    "bg": {
+                                                        "light": {
+                                                            "r": 0,
+                                                            "g": 190,
+                                                            "b": 221,
+                                                            "a": 1
+                                                        },
+                                                        "dark": {
+                                                            "r": 4,
+                                                            "g": 212,
+                                                            "b": 244,
+                                                            "a": 1
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            "subscriber": null
+                                        },
+                                        "score": 6,
+                                        "children_count": 0,
+                                        "reported_by_user": false,
+                                        "restacked": false
+                                    }
+                                ],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "drpriceless",
+                                "metadata": {
+                                    "is_author": false,
+                                    "membership_state": "subscribed",
+                                    "eligibleForGift": false
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": 1,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "subscriber",
+                                        "tier": 1,
+                                        "accent_colors": {
+                                            "fg": {
+                                                "light": {
+                                                    "r": 255,
+                                                    "g": 255,
+                                                    "b": 255,
+                                                    "a": 1
+                                                },
+                                                "dark": {
+                                                    "r": 0,
+                                                    "g": 0,
+                                                    "b": 0,
+                                                    "a": 0.8
+                                                }
+                                            },
+                                            "bg": {
+                                                "light": {
+                                                    "r": 0,
+                                                    "g": 190,
+                                                    "b": 221,
+                                                    "a": 1
+                                                },
+                                                "dark": {
+                                                    "r": 4,
+                                                    "g": 212,
+                                                    "b": 244,
+                                                    "a": 1
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 6,
+                                "children_count": 1,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "madsnissen",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "founding": true,
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Worth+Attention",
+                                "id": 4673752,
+                                "base_url": "https://madsnissen.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    },
+                    {
+                        "id": 113593509,
+                        "body": "oooh that's a good point it might!",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "oooh that's a good point it might!"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 162519597,
+                        "user_id": 119476445,
+                        "ancestor_path": "113445923.113593308",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-05-01T13:57:46.377Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Nate",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                        "handle": "natesnewsletter",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "natesnewsletter",
+                        "metadata": {
+                            "is_author": true,
+                            "membership_state": null,
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Nate’s Substack",
+                                "id": 1373231,
+                                "base_url": "https://natesnewsletter.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": 10000,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": 10000,
+                            "subscriberTier": 1,
+                            "leaderboard": {
+                                "ranking": "paid",
+                                "rank": 2,
+                                "publicationName": "Nate’s Substack",
+                                "label": "Technology",
+                                "categoryId": "4",
+                                "publicationId": 1373231
+                            },
+                            "vip": false,
+                            "badge": {
+                                "type": "bestseller",
+                                "tier": 10000
+                            },
+                            "subscriber": null
+                        },
+                        "score": 5,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "drpriceless",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 6,
+                "children_count": 2,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "madsnissen",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Worth+Attention",
+                "id": 4673752,
+                "base_url": "https://madsnissen.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 113392764,
+        "body": "This is one of the sharpest frameworks I’ve seen yet for practical reasoning with LLMs. You’ve nailed what most prompt guides miss: the loop isn’t just about model output; it’s about tightening human thought.\n\nIn our Trust Value Management work, we’ve been using something similar (though not as elegantly named): forcing structured critique and schema-anchored iteration to reduce trust leakage, clarify KPIs, and surface systemic gaps. Your “tokenizable thinking” language is dead-on: structured inputs aren’t just helpful, they’re how you teach the model where thinking belongs.\n\nA few things we’ve layered into this loop:\n-- Role-switching critique (“now act as your harshest stakeholder”)\n-- Risk tagging alongside assumptions\n-- Schema-lock outputs for auto-insertion into Notion/Jira/Slide decks\n\nChain-of-Refinement isn’t just a prompt; it’s a better workflow. One we teach teams to trust. Brilliant work.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is one of the sharpest frameworks I’ve seen yet for practical reasoning with LLMs. You’ve nailed what most prompt guides miss: the loop isn’t just about model output; it’s about tightening human thought."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In our Trust Value Management work, we’ve been using something similar (though not as elegantly named): forcing structured critique and schema-anchored iteration to reduce trust leakage, clarify KPIs, and surface systemic gaps. Your “tokenizable thinking” language is dead-on: structured inputs aren’t just helpful, they’re how you teach the model where thinking belongs."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A few things we’ve layered into this loop:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "-- Role-switching critique (“now act as your harshest stakeholder”)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "-- Risk tagging alongside assumptions"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "-- Schema-lock outputs for auto-insertion into Notion/Jira/Slide decks"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Chain-of-Refinement isn’t just a prompt; it’s a better workflow. One we teach teams to trust. Brilliant work."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 162519597,
+        "user_id": 56467999,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-04-30T19:03:24.122Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Rachel Maron",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!vnVP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc3d0d4a7-e79b-48c6-8b17-30c7fcc9068c_1024x1024.jpeg",
+        "handle": "rachelmaron",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 113423787,
+                "body": "Thank you! I had fun writing it. \n\nI feel like I keep needing to counter the “AI rots brains” assumptions—because I find my brain has never worked harder and my colleagues are in the same boat.\n\nWe have to get sharper ourselves to use these tools well!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Thank you! I had fun writing it."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I feel like I keep needing to counter the “AI rots brains” assumptions—because I find my brain has never worked harder and my colleagues are in the same boat."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "We have to get sharper ourselves to use these tools well!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 162519597,
+                "user_id": 119476445,
+                "ancestor_path": "113392764",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-04-30T21:05:22.889Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 3
+                },
+                "reaction_count": 3,
+                "children": [
+                    {
+                        "id": 113426286,
+                        "body": "If you ask it to challenge you, it will get downright adversarial - that's where the good thinking happens, in either defending your position or adapting.\n\nBut there is comfort in all that warm, cozy sycophancy - especially in our adversarial world. :-)",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "If you ask it to challenge you, it will get downright adversarial - that's where the good thinking happens, in either defending your position or adapting."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "But there is comfort in all that warm, cozy sycophancy - especially in our adversarial world. :-)"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 162519597,
+                        "user_id": 56467999,
+                        "ancestor_path": "113392764.113423787",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-04-30T21:15:00.824Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Rachel Maron",
+                        "photo_url": "https://substackcdn.com/image/fetch/$s_!vnVP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc3d0d4a7-e79b-48c6-8b17-30c7fcc9068c_1024x1024.jpeg",
+                        "handle": "rachelmaron",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "rachelmaron",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "The Founders @ We're Trustable - AI, BPO, CX, and Trust",
+                                "id": 3947526,
+                                "base_url": "https://www.trustable.blog"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 5,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 5,
+                                "accent_colors": null
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 20,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "rachelmaron",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The Founders @ We're Trustable - AI, BPO, CX, and Trust",
+                "id": 3947526,
+                "base_url": "https://www.trustable.blog"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

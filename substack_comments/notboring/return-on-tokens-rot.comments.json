@@ -1,0 +1,1182 @@
+[
+    {
+        "id": 274033100,
+        "body": "This was a joy to read, and the compiler-versus-runtime distinction is the cleanest cut through the token debate anyone has made. Thank you both for writing it.\n\nOne piece of history makes the case even stronger. We tried turning businesses into rules once before. The expert systems of the 1980s were exactly this dream, capture the tacit knowledge in people's heads and turn it into something a machine runs deterministically. They died of two diseases. Extraction was brutally expensive, teams of knowledge engineers interviewing experts for months. And the rules rotted, because when the world changed, updating them was manual and slow. The field even coined a name for the first problem, the knowledge acquisition bottleneck. What's described here is that old dream with both fatal bugs fixed. AI collapses the cost of extraction, and the regenerate-and-retest loop cures the rot. Poetic reads less like a new idea and more like a forty-year-old correct idea whose missing piece finally arrived, which is usually what the best companies turn out to be.\n\nThere's also a strange macro consequence hiding in the thesis. If code does the doing and tokens only burn when the world changes, token demand stops tracking how much work the economy contains and starts tracking how fast the world changes. The labs end up long volatility. Quiet years starve them, chaotic ones feed them. That's a very different business from the one the current buildout is priced for.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This was a joy to read, and the compiler-versus-runtime distinction is the cleanest cut through the token debate anyone has made. Thank you both for writing it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "One piece of history makes the case even stronger. We tried turning businesses into rules once before. The expert systems of the 1980s were exactly this dream, capture the tacit knowledge in people's heads and turn it into something a machine runs deterministically. They died of two diseases. Extraction was brutally expensive, teams of knowledge engineers interviewing experts for months. And the rules rotted, because when the world changed, updating them was manual and slow. The field even coined a name for the first problem, the knowledge acquisition bottleneck. What's described here is that old dream with both fatal bugs fixed. AI collapses the cost of extraction, and the regenerate-and-retest loop cures the rot. Poetic reads less like a new idea and more like a forty-year-old correct idea whose missing piece finally arrived, which is usually what the best companies turn out to be."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "There's also a strange macro consequence hiding in the thesis. If code does the doing and tokens only burn when the world changes, token demand stops tracking how much work the economy contains and starts tracking how fast the world changes. The labs end up long volatility. Quiet years starve them, chaotic ones feed them. That's a very different business from the one the current buildout is priced for."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 201453510,
+        "user_id": 482879427,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-10T19:08:14.065Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Scenarica",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8ba2c05a-ad7d-4ccf-b68e-fc861b438945_2577x2577.png",
+        "handle": "scenarica",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 5
+        },
+        "reaction_count": 5,
+        "children": [
+            {
+                "id": 274048302,
+                "body": "Yes! Excellent point",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Yes! Excellent point"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10025,
+                "post_id": 201453510,
+                "user_id": 2417812,
+                "ancestor_path": "274033100",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-06-10T19:36:17.846Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Packy McCormick",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3c6a6231-021b-4b82-9c92-6f16691b6652_400x400.jpeg",
+                "handle": "notboring",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "notboring",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Not Boring by Packy McCormick",
+                        "id": 10025,
+                        "base_url": "https://www.notboring.co"
+                    }
+                },
+                "user_bestseller_tier": 100,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 100,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "trending",
+                        "rank": 25,
+                        "publicationName": "Not Boring by Packy McCormick",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10025
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 100
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 276700336,
+                "body": "\"token demand stops tracking how much work the economy contains and starts tracking how fast the world changes\" faxxx",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "\"token demand stops tracking how much work the economy contains and starts tracking how fast the world changes\" faxxx"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10025,
+                "post_id": 201453510,
+                "user_id": 114290990,
+                "ancestor_path": "274033100",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-06-15T14:02:49.183Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Luca",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d5907a99-5e38-4137-aa5f-c68a81c26b01_144x144.png",
+                "handle": "lucawillask",
+                "reactor_names": [
+                    "Packy McCormick"
+                ],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lucawillask",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 7,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "scenarica",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Scenarica",
+                "id": 8415544,
+                "base_url": "https://scenarica.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 10,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 275657853,
+        "body": "So, this absolutely works, and I know this because this is what I do now. I have stumbled upon the same process by answering the very same or similar questions. What is the function we are trying to replicate? What documented process do we have? You spend 80% of your time talking to the people that do the thing, because the world is messier than the process implies. Code could never be adaptive enough previously. I embed AI at decision points of the process to help narrow what I call the probability space of what it is reasoning over. These tasks are cheap. They are specific. They compound.\n\nThe thing that I have seen already, being a non-coder before AI, is you target a manual process, and everything thereafter not only becomes better, it becomes easier, because what was a manual process with humans with tacit knowledge becomes a digital output packet that you can do absolutely anything with. It is the most fun you can have because it actually solves real world problems for real people.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So, this absolutely works, and I know this because this is what I do now. I have stumbled upon the same process by answering the very same or similar questions. What is the function we are trying to replicate? What documented process do we have? You spend 80% of your time talking to the people that do the thing, because the world is messier than the process implies. Code could never be adaptive enough previously. I embed AI at decision points of the process to help narrow what I call the probability space of what it is reasoning over. These tasks are cheap. They are specific. They compound."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The thing that I have seen already, being a non-coder before AI, is you target a manual process, and everything thereafter not only becomes better, it becomes easier, because what was a manual process with humans with tacit knowledge becomes a digital output packet that you can do absolutely anything with. It is the most fun you can have because it actually solves real world problems for real people."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 201453510,
+        "user_id": 19745685,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-13T16:16:45.566Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Will",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/65fb2127-d4ed-4f24-a2c3-a83aa04c0681_144x144.png",
+        "handle": "perferendispecco119996",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 275665677,
+                "body": "This is very cool to hear! Once you see it, hard to imagine more won’t move this way.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1",
+                        "title": null
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "This is very cool to hear! Once you see it, hard to imagine more won’t move this way."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10025,
+                "post_id": 201453510,
+                "user_id": 2417812,
+                "ancestor_path": "275657853",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-06-13T16:32:04.565Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Packy McCormick",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3c6a6231-021b-4b82-9c92-6f16691b6652_400x400.jpeg",
+                "handle": "notboring",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "notboring",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Not Boring by Packy McCormick",
+                        "id": 10025,
+                        "base_url": "https://www.notboring.co"
+                    }
+                },
+                "user_bestseller_tier": 100,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 100,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "trending",
+                        "rank": 25,
+                        "publicationName": "Not Boring by Packy McCormick",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10025
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 100
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "perferendispecco119996",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 10,
+                            "g": 78,
+                            "b": 153,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 10,
+                            "g": 78,
+                            "b": 153,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 276699848,
+        "body": "I don’t get why more ppl don’t see this, Markie is 100% right here.\n\nI recently exited my last company in the US, and now building in Italy, one of the biggest gaps is obviously automation. We just automate way less here.\n\nBut AI often isn't required to do the work. Once the logic is clear, most repeatable decisions should just be rules/code.\n\nA lot of ppl are throwing tokens at stuff cuz it’s easier than doing the annoying part (turning the process into something that runs programmatically)..\n\nWill it work most times? yeah. But it gets expensive fast and it’s never going to be 100% reliable",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I don’t get why more ppl don’t see this, Markie is 100% right here."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I recently exited my last company in the US, and now building in Italy, one of the biggest gaps is obviously automation. We just automate way less here."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "But AI often isn't required to do the work. Once the logic is clear, most repeatable decisions should just be rules/code."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A lot of ppl are throwing tokens at stuff cuz it’s easier than doing the annoying part (turning the process into something that runs programmatically).."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Will it work most times? yeah. But it gets expensive fast and it’s never going to be 100% reliable"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 201453510,
+        "user_id": 114290990,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-15T14:01:56.398Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Luca",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d5907a99-5e38-4137-aa5f-c68a81c26b01_144x144.png",
+        "handle": "lucawillask",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "lucawillask",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 274034705,
+        "body": "Thank you for writing this! It was an enjoyable read, and adds some nuance to the token spend / AI's ROT discussion. I'm working on a similar post too, but looking to calculate what it'd cost a business to use LLMs (albeit with some stylised math).",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thank you for writing this! It was an enjoyable read, and adds some nuance to the token spend / AI's ROT discussion. I'm working on a similar post too, but looking to calculate what it'd cost a business to use LLMs (albeit with some stylised math)."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 201453510,
+        "user_id": 46565509,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-10T19:11:30.375Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Les Barclays",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!W7jL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7561460a-1638-4c1f-b515-948ce174c1ec_1281x692.jpeg",
+        "handle": "lesbarclays",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 274048053,
+                "body": "Glad you enjoyed Les! Looking forward to yours",
+                "body_json": {
+                    "type": "doc",
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "text": "Glad you enjoyed Les! Looking forward to yours",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    }
+                },
+                "publication_id": 10025,
+                "post_id": 201453510,
+                "user_id": 2417812,
+                "ancestor_path": "274034705",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-06-10T19:35:50.499Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Packy McCormick",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3c6a6231-021b-4b82-9c92-6f16691b6652_400x400.jpeg",
+                "handle": "notboring",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 277428629,
+                        "body": "After some editing + verification of the math, I've finally uploaded my article (it's a very long read) titled 'What is the Return on Tokens?' Let me know what you think\n\nhttps://lesbarclays.substack.com/p/what-is-the-return-of-tokens?r=rq26d&utm_campaign=post&utm_medium=web",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1",
+                                "title": null
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "After some editing + verification of the math, I've finally uploaded my article (it's a very long read) titled 'What is the Return on Tokens?' Let me know what you think"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "https://lesbarclays.substack.com/p/what-is-the-return-of-tokens?r=rq26d&utm_campaign=post&utm_medium=web",
+                                            "marks": [
+                                                {
+                                                    "type": "link",
+                                                    "attrs": {
+                                                        "href": "https://lesbarclays.substack.com/p/what-is-the-return-of-tokens?r=rq26d&utm_campaign=post&utm_medium=web"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 10025,
+                        "post_id": 201453510,
+                        "user_id": 46565509,
+                        "ancestor_path": "274034705.274048053",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-06-16T17:19:19.283Z",
+                        "edited_at": "2026-06-16T17:20:24.973Z",
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Les Barclays",
+                        "photo_url": "https://substackcdn.com/image/fetch/$s_!W7jL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7561460a-1638-4c1f-b515-948ce174c1ec_1281x692.jpeg",
+                        "handle": "lesbarclays",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "lesbarclays",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "This Is Not Investment Advice",
+                                "id": 3629261,
+                                "base_url": "https://lesbarclays.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "notboring",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Not Boring by Packy McCormick",
+                        "id": 10025,
+                        "base_url": "https://www.notboring.co"
+                    }
+                },
+                "user_bestseller_tier": 100,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 100,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "trending",
+                        "rank": 25,
+                        "publicationName": "Not Boring by Packy McCormick",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10025
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 100
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "lesbarclays",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "This Is Not Investment Advice",
+                "id": 3629261,
+                "base_url": "https://lesbarclays.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 274012639,
+        "body": "I am motivated to write about this since LinkedIn connection Metis Analytics (St. Louis) appears to have just released their new product and I am reading a flood of posts about it but world models seem to be designed to handle this very problem with agents. I did not understand how agents did anything if there was no person coding what they were supposed to do but assumed that they did their best coding approximation of the natural language prompt.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I am motivated to write about this since LinkedIn connection Metis Analytics (St. Louis) appears to have just released their new product and I am reading a flood of posts about it but world models seem to be designed to handle this very problem with agents. I did not understand how agents did anything if there was no person coding what they were supposed to do but assumed that they did their best coding approximation of the natural language prompt."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 201453510,
+        "user_id": 25438221,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-10T18:30:05.262Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "James Borden",
+        "photo_url": null,
+        "handle": "jamesborden871068",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jamesborden871068",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "James Borden",
+                "id": 6905560,
+                "base_url": "https://jamesborden871068.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 275378604,
+        "body": "Agentic AI: Is The Emperor Naked? https://technbiz.blogspot.com/2026/06/agentic-ai-is-emperor-naked.html",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Agentic AI: Is The Emperor Naked? "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://technbiz.blogspot.com/2026/06/agentic-ai-is-emperor-naked.html",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://technbiz.blogspot.com/2026/06/agentic-ai-is-emperor-naked.html"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 201453510,
+        "user_id": 312332,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-13T01:59:11.109Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Paramendra Kumar Bhagat",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ad1b1af6-4573-4e57-937a-2d594136cff7_400x400.jpeg",
+        "handle": "paramendra",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "paramendra",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Para's Take ",
+                "id": 717869,
+                "base_url": "https://paramendra.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 274209752,
+        "body": "The highest ROT case study found so far is not at a US startup. Doubao (ByteDance) hit 120 trillion tokens processed per day as of May 2026 -- that is the runtime Markie says nobody built yet. The capital structure is why: state-adjacent funding removed the fund life pressure that kills long-burn token experiments. ByteDance could run the find-what-humans-actually-pay-for loop until they found it. The hardware implication: Doubao at that scale drives Huawei Ascend procurement decisions that are already made. Compiler and runtime both exist in China -- I cover the supply chain daily at China AI Dispatch.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The highest ROT case study found so far is not at a US startup. Doubao (ByteDance) hit 120 trillion tokens processed per day as of May 2026 -- that is the runtime Markie says nobody built yet. The capital structure is why: state-adjacent funding removed the fund life pressure that kills long-burn token experiments. ByteDance could run the find-what-humans-actually-pay-for loop until they found it. The hardware implication: Doubao at that scale drives Huawei Ascend procurement decisions that are already made. Compiler and runtime both exist in China -- I cover the supply chain daily at China AI Dispatch."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 201453510,
+        "user_id": 482682978,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-11T01:52:22.300Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Yuzu Xu",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f1490239-996f-43f1-ab2a-3a28a2356418_2048x2048.png",
+        "handle": "chinaaidispatch",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "chinaaidispatch",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "China AI Dispatch",
+                "id": 8411757,
+                "base_url": "https://chinaaidispatch.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 275672352,
+        "body": "ROT has the same trap as revenue per employee.\n\nThe ratio looks clean until you ask what got removed to make it work. Lower token spend is good if the workflow improved. It is dangerous if you just cut out judgment and called it efficiency.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "ROT has the same trap as revenue per employee."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The ratio looks clean until you ask what got removed to make it work. Lower token spend is good if the workflow improved. It is dangerous if you just cut out judgment and called it efficiency."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 201453510,
+        "user_id": 240962832,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-13T16:44:48.750Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kia Fathi",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!Eroa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8db61edf-e84d-489d-9cb6-ad2555dec86b_724x724.jpeg",
+        "handle": "kia50y",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kia50y",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Build by 50Y",
+                "id": 8596473,
+                "base_url": "https://50ybuild.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 274308467,
+        "body": "Which, if any, of the current \"business into software\" solutions are promising?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Which, if any, of the current \"business into software\" solutions are promising?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 201453510,
+        "user_id": 12246990,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-06-11T07:53:27.993Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Manuel Merki",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6ab91535-fdc3-4f2f-8be6-1eee5bf0a3ce_948x948.jpeg",
+        "handle": "merki",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "merki",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Minimal Management (with AI)",
+                "id": 6044666,
+                "base_url": "https://aimgr.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

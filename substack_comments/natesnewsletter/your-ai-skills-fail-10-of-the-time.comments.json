@@ -1,0 +1,1617 @@
+[
+    {
+        "id": 235568456,
+        "body": "I just backed into this over the weekend. The new skills dimensionality.\n\nI had Gemini scaffold an interrogation.\n\nGave it to Claude to clean up. Turn it into an interview. Got excited and then broke it.\n\nSpent increasingly frustrated hours before I realized what my problem was. It were me. I was the bug. I’m good like that.\n\nAfter epiphany, things got real. So real that I spent the entire next day in the CLI shipping the most complex work I’ve produced with Claude yet. Cleanly.\n\nClaude rewarded twice: First, at the top of the day when I suggested something might be good to remember because.. look back at my manifesto.. then the project initialization prompt.. and Claude did.. then came back and said this is actually an agile adaptation, a refinement of a couple agile ceremonies, so we made two primary skills and two utility skills. Since that was more than I’d hoped to get done in less than an hour, and I had to go, I hit pause and bounced.\n\nLater in the day, I came back to the actual project and got the second reward. Right on the cusp of code gen, Claude mentioned that it this could be accomplished with subagents and asked if it was ok to delegate. No bullshit. Straight up said this was so well structured it could go off, loop through, error correct and ship did it want me to turn it loose, yes or no? Crazy. I had questions. Claude has patience.\n\nI hadn’t yet delved into agents in such depth. The previous stuff was just about codifying how to arrive at decent output, like Nate is urging here. And we happened to arrive at orchestration and subagentry. I mean, it’s all patterns after all, and pattern precog beats pattern recog every time. But only if you do the one to refine the other and vice versa. In a chicken and egg kinda way. Whatever . Don’t think about it.\n\nI told Claude I’d never done things in this way, babbled for a couple lines reiterating what the intention was. Again. Department of Redundancy Department-style. If only for the comfort of seeing myself say it again.. like reaching for another cigarette once felt.. or a second martini of courage.. gave it what I expected, and said that it’d be cool to get kinda meta and see how the sausage was made.\n\nIt referenced my manifesto, the two primary and two utility skills we crafted earlier, the interim outputs, and then went from scaffold to production-ready to shipped in about 30 minutes. It’d have been done 20 minutes sooner if I’d switched just let fly and switched to yolo mode and also not insisted on being so nosy. But I can’t grok a pattern riff if I haven’t seen it yet. Sue me. I was born curious. Like a cat, but infinitely more mortal. And still, that thirty minutes of intermittently tapping 1 for yes was worth at least two OG days (you know: time counted in mortal years) of billable work.\n\nFrom idea to local deployment ready to push and hit Cloudflare live, in less time than it’s taken me to tell you about it.\n\nBullshit, maybe? I’m nothing if not insecure, suspicious, and uncertain. Again, that’s mortality for you: It might kill me. I should sniff it first. Lemme put down this knife n fork..\n\nSo I asked Claude if maybe playground could help me visualize one of the schemas. It showed me which template it’d need to call while it was rifling through templates to call. Yeah. Snarky bastard. Then opened a browser with a schema visualizer. Tables, detail and a tab for ORD. Beautiful. And uh oh..\n\nGuess what: a flub. Right there in the table and the fk with that other table.. and guess what the bug was..\n\nIt were me. I’m good like that. Claude inferred right where I’d been vague. And it wasn’t actually a flub. It was actually an elegant workaround that exposed a weakness in my design and my method. And it worked. Dammit.\n\nBut since we’d riffed on some agile ceremonies, it was all documented and noted in the retro and queued into the next stand up. So we’ll have words about it next session. Boom. Done.✔️ 😐",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I just backed into this over the weekend. The new skills dimensionality."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I had Gemini scaffold an interrogation."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Gave it to Claude to clean up. Turn it into an interview. Got excited and then broke it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Spent increasingly frustrated hours before I realized what my problem was. It were me. I was the bug. I’m good like that."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "After epiphany, things got real. So real that I spent the entire next day in the CLI shipping the most complex work I’ve produced with Claude yet. Cleanly."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Claude rewarded twice: First, at the top of the day when I suggested something might be good to remember because.. look back at my manifesto.. then the project initialization prompt.. and Claude did.. then came back and said this is actually an agile adaptation, a refinement of a couple agile ceremonies, so we made two primary skills and two utility skills. Since that was more than I’d hoped to get done in less than an hour, and I had to go, I hit pause and bounced."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Later in the day, I came back to the actual project and got the second reward. Right on the cusp of code gen, Claude mentioned that it this could be accomplished with subagents and asked if it was ok to delegate. No bullshit. Straight up said this was so well structured it could go off, loop through, error correct and ship did it want me to turn it loose, yes or no? Crazy. I had questions. Claude has patience."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I hadn’t yet delved into agents in such depth. The previous stuff was just about codifying how to arrive at decent output, like Nate is urging here. And we happened to arrive at orchestration and subagentry. I mean, it’s all patterns after all, and pattern precog beats pattern recog every time. But only if you do the one to refine the other and vice versa. In a chicken and egg kinda way. Whatever . Don’t think about it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I told Claude I’d never done things in this way, babbled for a couple lines reiterating what the intention was. Again. Department of Redundancy Department-style. If only for the comfort of seeing myself say it again.. like reaching for another cigarette once felt.. or a second martini of courage.. gave it what I expected, and said that it’d be cool to get kinda meta and see how the sausage was made."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It referenced my manifesto, the two primary and two utility skills we crafted earlier, the interim outputs, and then went from scaffold to production-ready to shipped in about 30 minutes. It’d have been done 20 minutes sooner if I’d switched just let fly and switched to yolo mode and also not insisted on being so nosy. But I can’t grok a pattern riff if I haven’t seen it yet. Sue me. I was born curious. Like a cat, but infinitely more mortal. And still, that thirty minutes of intermittently tapping 1 for yes was worth at least two OG days (you know: time counted in mortal years) of billable work."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "From idea to local deployment ready to push and hit Cloudflare live, in less time than it’s taken me to tell you about it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Bullshit, maybe? I’m nothing if not insecure, suspicious, and uncertain. Again, that’s mortality for you: It might kill me. I should sniff it first. Lemme put down this knife n fork.."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So I asked Claude if maybe playground could help me visualize one of the schemas. It showed me which template it’d need to call while it was rifling through templates to call. Yeah. Snarky bastard. Then opened a browser with a schema visualizer. Tables, detail and a tab for ORD. Beautiful. And uh oh.."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Guess what: a flub. Right there in the table and the fk with that other table.. and guess what the bug was.."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It were me. I’m good like that. Claude inferred right where I’d been vague. And it wasn’t actually a flub. It was actually an elegant workaround that exposed a weakness in my design and my method. And it worked. Dammit."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "But since we’d riffed on some agile ceremonies, it was all documented and noted in the retro and queued into the next stand up. So we’ll have words about it next session. Boom. Done.✔️ 😐"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192362465,
+        "user_id": 1782688,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-30T15:25:45.896Z",
+        "edited_at": "2026-03-30T18:00:01.176Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Michael",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9c0a4be8-9504-441f-8f55-7ba79e9b9ff9_160x160.jpeg",
+        "handle": "clarkmakes",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 10
+        },
+        "reaction_count": 10,
+        "children": [
+            {
+                "id": 235597831,
+                "body": "Yeah. This shoulda been a blog post. Or better yet, just left in my inside voice. The one inside.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Yeah. This shoulda been a blog post. Or better yet, just left in my inside voice. The one inside."
+                                }
+                            ],
+                            "type": "paragraph"
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 192362465,
+                "user_id": 1782688,
+                "ancestor_path": "235568456",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-30T16:22:26.089Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Michael",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9c0a4be8-9504-441f-8f55-7ba79e9b9ff9_160x160.jpeg",
+                "handle": "clarkmakes",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "clarkmakes",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Modern Midlifers",
+                        "id": 2650402,
+                        "base_url": "https://modernmidlifers.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "clarkmakes",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Modern Midlifers",
+                "id": 2650402,
+                "base_url": "https://modernmidlifers.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 11,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 235738422,
+        "body": "Ok, I have 2 issues with this. First, my 20+ years of experience with Enterprise Asset Management (Physical Assets), maintenance, and reliability has a lot of value. I have a 20+ year library and build skills all the time for real world problems in my niche. But these skills are worth a lot of money so I struggle with just giving them away. Especially when Offshoring and AI are big competition for people like me. Which leads me to my second point, giving these skills away just empowers AI and low-talent/ low-cost offshore talent and makes them even more competitive with experts like myself. It's the same reason why I don't try to sell skills. Once it leaves my possession it makes me less relevant. I would love to share skills and even the plug-ins I've made that use a bunch of skill to create crazy products. It's just a tough thing to do.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Ok, I have 2 issues with this. First, my 20+ years of experience with Enterprise Asset Management (Physical Assets), maintenance, and reliability has a lot of value. I have a 20+ year library and build skills all the time for real world problems in my niche. But these skills are worth a lot of money so I struggle with just giving them away. Especially when Offshoring and AI are big competition for people like me. Which leads me to my second point, giving these skills away just empowers AI and low-talent/ low-cost offshore talent and makes them even more competitive with experts like myself. It's the same reason why I don't try to sell skills. Once it leaves my possession it makes me less relevant. I would love to share skills and even the plug-ins I've made that use a bunch of skill to create crazy products. It's just a tough thing to do."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192362465,
+        "user_id": 107952325,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-30T21:08:13.499Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jason Brock",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c81435cd-d16c-4db5-8a2e-cbacdc70017f_480x480.png",
+        "handle": "jasonbrock",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jasonbrock",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Maximo Elements",
+                "id": 1152398,
+                "base_url": "https://jasonbrock.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 235502242,
+        "body": "I want to donate my skills 🙏🏻 pnmcguire480 @ GitHub there is a repo for agents and skills",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I want to donate my skills 🙏🏻 pnmcguire480 @ GitHub there is a repo for agents and skills"
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 192362465,
+        "user_id": 406505188,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-30T13:13:54.075Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "TheDovregubben",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f4943fcb-6170-4c5f-853a-d6dd2f7dd232_1024x1536.png",
+        "handle": "thedovregubben",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 235636954,
+                "body": "you can submit for review here - https://github.com/NateBJones-Projects/OB1/tree/main/skills\n\nhave fun!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "you can submit for review here - "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "https://github.com/NateBJones-Projects/OB1/tree/main/skills",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://github.com/NateBJones-Projects/OB1/tree/main/skills"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "have fun!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 192362465,
+                "user_id": 119476445,
+                "ancestor_path": "235502242",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-30T17:38:36.290Z",
+                "edited_at": "2026-03-30T17:39:23.296Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 235982212,
+                        "body": "there is an entire repo of skills and agents, and BrainStormer (been constantly evolving) which qualifies as a recipe between Claude(or any AI), obsidian and back.\n\nWhen I get home I'll pass them through review. 🙏🏻 Thanks Nate!",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "there is an entire repo of skills and agents, and BrainStormer (been constantly evolving) which qualifies as a recipe between Claude(or any AI), obsidian and back."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "When I get home I'll pass them through review. 🙏🏻 Thanks Nate!"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 192362465,
+                        "user_id": 406505188,
+                        "ancestor_path": "235502242.235636954",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-03-31T11:27:08.372Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "TheDovregubben",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f4943fcb-6170-4c5f-853a-d6dd2f7dd232_1024x1536.png",
+                        "handle": "thedovregubben",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "thedovregubben",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "TheDovregubben",
+                                "id": 6663320,
+                                "base_url": "https://thedovregubben.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 2,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "thedovregubben",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "TheDovregubben",
+                "id": 6663320,
+                "base_url": "https://thedovregubben.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 237104634,
+        "body": "Thanks for this one, I've been writing about skills in the last four issues of my newsletter and got some questions that this post/video answer beautifully. Will point people to it!\n\nOne thing I want to add about the organizational layer, versioning on the development side was a confusing jumble, which is why I made Skill Provenance https://github.com/snapsynapse/skill-provenance\n\nIt's opensource, tested against several different providers (Claude, Codex, Gemini, etc.). I've been trying to get the logic behind it adopted for weeks now, with some traction. But in the meantime, everyone reading this post and iterating their own skills and then getting lost when they port from one AI surface to another should know that this is a solved problem. It's super simple and lightweight and free and open and ready for you! I made it because I needed it too.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for this one, I've been writing about skills in the last four issues of my newsletter and got some questions that this post/video answer beautifully. Will point people to it!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "One thing I want to add about the organizational layer, versioning on the development side was a confusing jumble, which is why I made Skill Provenance "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.com/snapsynapse/skill-provenance",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/snapsynapse/skill-provenance"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It's opensource, tested against several different providers (Claude, Codex, Gemini, etc.). I've been trying to get the logic behind it adopted for weeks now, with some traction. But in the meantime, everyone reading this post and iterating their own skills and then getting lost when they port from one AI surface to another should know that this is a solved problem. It's super simple and lightweight and free and open and ready for you! I made it because I needed it too."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192362465,
+        "user_id": 23656692,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-02T13:39:36.764Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Sam Rogers",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/cd6ffc5c-dfb0-4447-8522-0417d4d0e99b_2002x2002.png",
+        "handle": "srogers",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "srogers",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Signals & Subtractions",
+                "id": 6286745,
+                "base_url": "https://signalsandsubtractions.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 235732850,
+        "body": "Mr Nate thank you so much ...this is exactly what I was wishing for ...  a Skills for Dummies for a noncoder....your blog is the best value for 30 bucks ever  🙏🙏🙏🙏",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Mr Nate thank you so much ...this is exactly what I was wishing for ...  a Skills for Dummies for a noncoder....your blog is the best value for 30 bucks ever  🙏🙏🙏🙏"
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 192362465,
+        "user_id": 808175,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-30T20:56:11.420Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "super-socratic",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ad9c752f-6003-4152-8d1c-5c82571eb307_1080x1080.jpeg",
+        "handle": "amersk",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "amersk",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "super-socratic",
+                "id": 7832077,
+                "base_url": "https://amersk.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 235697443,
+        "body": "Again, stopped, started, took notes. This is my new afternoon activity. I watch Nate's videos, take colorful prolific notes by hand (ADHD/memory/touch the paper memory) and learn learn learn. This is literally the highlight of my day. THANK YOU! Now I'm off to experiment and put to use what I just learned.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Again, stopped, started, took notes. This is my new afternoon activity. I watch Nate's videos, take colorful prolific notes by hand (ADHD/memory/touch the paper memory) and learn learn learn. This is literally the highlight of my day. THANK YOU! Now I'm off to experiment and put to use what I just learned."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192362465,
+        "user_id": 283722738,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-30T19:41:41.482Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Stephanie McNutt",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/e9c772bc-9112-46ef-bdfc-b46a707133f6_144x144.png",
+        "handle": "empowercare",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "empowercare",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 235696765,
+        "body": "@Nate I recall talk about a study that came out not too long ago that said that Skills are only called at best 85% of the time with a well-written description, downwards of 20% of the time if not well-written. Is there some magic method people are using to get skills to trigger 100% of the time - without manually adding it to a prompt, because that's not using a skill at that point but an instruction file. I have been hesitant to use skills or rely on them.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "@Nate I recall talk about a study that came out not too long ago that said that Skills are only called at best 85% of the time with a well-written description, downwards of 20% of the time if not well-written. Is there some magic method people are using to get skills to trigger 100% of the time - without manually adding it to a prompt, because that's not using a skill at that point but an instruction file. I have been hesitant to use skills or rely on them."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192362465,
+        "user_id": 33854115,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-30T19:40:16.458Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Cjadwick",
+        "photo_url": null,
+        "handle": "cjadwick",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cjadwick",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Cjadwick",
+                "id": 8568353,
+                "base_url": "https://cjadwick.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 236871382,
+        "body": "lmao there's various levels to the 'sell the shovels that AI use' https://github.com/paulhkang94/markview",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "lmao there's various levels to the 'sell the shovels that AI use' "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.com/paulhkang94/markview",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/paulhkang94/markview"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 192362465,
+        "user_id": 113239505,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-01T23:46:36.646Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Paul Kang",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a6e96f0d-9667-4d7c-ad01-8875da295b12_144x144.png",
+        "handle": "pkang",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "pkang",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 236448867,
+        "body": "Could you talk about skills in Copilot? You mentioned Claude skills are coming into Copilot but until then do you have any suggestions to start to learn this skill? Seems like you could use skills in copilot studio but that might be  a leap for folks. I’m curious if you have any guidance where folks could begin to dip into skills in their progression. Example, they are comfortable with prompting but aren’t ready to dive into building custom agents. One skill that seems easy would be a branding skill that’s organizationally available. Here folks can invoke the brand skill in copilots edit mode in ppt. ",
+        "body_json": {
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Could you talk about skills in Copilot? You mentioned Claude skills are coming into Copilot but until then do you have any suggestions to start to learn this skill? Seems like you could use skills in copilot studio but that might be  a leap for folks. I’m curious if you have any guidance where folks could begin to dip into skills in their progression. Example, they are comfortable with prompting but aren’t ready to dive into building custom agents. One skill that seems easy would be a branding skill that’s organizationally available. Here folks can invoke the brand skill in copilots edit mode in ppt. "
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192362465,
+        "user_id": 408299681,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-01T06:38:29.873Z",
+        "edited_at": "2026-04-01T06:54:11.488Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Stephanie Kennedy",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/17d54ea1-7255-42fb-a365-40ed5914a844_1288x966.png",
+        "handle": "boldandtrue",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "boldandtrue",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 236103021,
+        "body": "@Nate\n\nRemotion Comment: Are you able instruct Remotion that if it shows words, to use the actual words you are saying while the graphics are being shown (ideally appearing timed roughly with when you say them).\n\nI’ve been watching your stuff for a while, and I genuinely love the addition of the Remotion content, however… when the words shown on the graphic differ from the words you’re saying my brain turns both you and the graphic into white noise. 😅\n\nUsually the initial title that pops up are the exact words you just used, and the timing is usually quite good, this is a win, no need to change their. It’s just the stuff afterwards. \n\nI have yet to experiment with Remotion, so I don’t know what the limitations are. Even if you could have the text underneath the graphics be an exact quote of what you are saying while the graphic is, that would be a really helpful anchor for my brain.\n\nIf I’m an outlier don’t worry about it, it could be my ADHD, haha. \n\nAnyway, I’ve been really appreciating your stuff over the last couple of months as I’ve been bit by the agentic engineering bug (very addicting for my dopamine deprived brain 😅). I almost never miss a post. \n\nJust finished building my brain last week. Still working out some kinks cause I tried to use Google Studios free API (to make it 100% free), not sure if that was the right choice now that they’ve limited it’s use, haha. \n\nAnyway, thank you for your work and resources!",
+        "body_json": {
+            "content": [
+                {
+                    "content": [
+                        {
+                            "type": "substack_mention",
+                            "attrs": {
+                                "label": "Nate",
+                                "mentionType": "user",
+                                "id": 119476445
+                            }
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Remotion Comment: Are you able instruct Remotion that if it shows words, to use the actual words you are saying while the graphics are being shown (ideally appearing timed roughly with when you say them)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I’ve been watching your stuff for a while, and I genuinely love the addition of the Remotion content, however… when the words shown on the graphic differ from the words you’re saying my brain turns both you and the graphic into white noise. 😅"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Usually the initial title that pops up are the exact words you just used, and the timing is usually quite good, this is a win, no need to change their. It’s just the stuff afterwards. "
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have yet to experiment with Remotion, so I don’t know what the limitations are. Even if you could have the text underneath the graphics be an exact quote of what you are saying while the graphic is, that would be a really helpful anchor for my brain."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If I’m an outlier don’t worry about it, it could be my ADHD, haha. "
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Anyway, I’ve been really appreciating your stuff over the last couple of months as I’ve been bit by the agentic engineering bug (very addicting for my dopamine deprived brain 😅). I almost never miss a post. "
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Just finished building my brain last week. Still working out some kinks cause I tried to use Google Studios free API (to make it 100% free), not sure if that was the right choice now that they’ve limited it’s use, haha. "
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Anyway, thank you for your work and resources!"
+                        }
+                    ]
+                }
+            ],
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 192362465,
+        "user_id": 214853606,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-31T15:42:47.878Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Brandon Dorsey",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0979f06c-6d8b-4481-8f86-64da65b8bb7a_826x826.png",
+        "handle": "brandondorsey1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "brandondorsey1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 235617249,
+        "body": "First question - can trust and good behavior be put into a skill. I know that Alignment is a tough nut that groups like softmax.com are trying to crack. Has there been any effort to use skills as a hack to produce good agent citizens?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "First question - can trust and good behavior be put into a skill. I know that Alignment is a tough nut that groups like "
+                        },
+                        {
+                            "type": "text",
+                            "text": "softmax.com",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://softmax.com"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " are trying to crack. Has there been any effort to use skills as a hack to produce good agent citizens?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 192362465,
+        "user_id": 53011329,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-30T17:00:05.084Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Brett",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3a9ce968-d8c8-4fcc-a976-49f1d8e8e024_429x429.png",
+        "handle": "stickyduck",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "stickyduck",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Brett",
+                "id": 8460464,
+                "base_url": "https://stickyduck.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

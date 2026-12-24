@@ -1,0 +1,1685 @@
+[
+    {
+        "id": 72182655,
+        "body": "Thanks, nice essay. Just a nit: your scenarios don't seem to reflect the full impact of electricity. An H100 takes nearly a kW of electricity, so because we're assuming full utilization, the $0.01/0.03/0.10 kWh charges can approximately be subtracted from the rental rate. In that case, looking at the $1/hr scenarios, I'd expect the 3-year revenue projections to differ by a few percent, not a small fraction of a percent.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks, nice essay. Just a nit: your scenarios don't seem to reflect the full impact of electricity. An H100 takes nearly a kW of electricity, so because we're assuming full utilization, the $0.01/0.03/0.10 kWh charges can approximately be subtracted from the rental rate. In that case, looking at the $1/hr scenarios, I'd expect the 3-year revenue projections to differ by a few percent, not a small fraction of a percent."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 150077899,
+        "user_id": 194401916,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-10-11T04:29:26.400Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Richard Yeh",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d948c992-e8ab-49ec-ae90-815d56bbd40a_144x144.png",
+        "handle": "richardyeh1",
+        "reactor_names": [
+            "Latent.Space",
+            "Eugene Cheah"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 72188152,
+                "body": "Author here: it is subtracted from the rental rates - you can run through the math in the full spreadsheet here (linked at the end of the article too)\n\nhttps://docs.google.com/spreadsheets/d/1kZosZmvaecG6P4-yCPzMN7Ha3ubMcTmF9AeJNDKeo98/edit?usp=sharing\n\nDidn't go too deeply into the spreadsheet itself, cause the article was slowly entering \"too much information\" category",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Author here: it is subtracted from the rental rates - you can run through the math in the full spreadsheet here (linked at the end of the article too)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "https://docs.google.com/spreadsheets/d/1kZosZmvaecG6P4-yCPzMN7Ha3ubMcTmF9AeJNDKeo98/edit?usp=sharing",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://docs.google.com/spreadsheets/d/1kZosZmvaecG6P4-yCPzMN7Ha3ubMcTmF9AeJNDKeo98/edit?usp=sharing"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Didn't go too deeply into the spreadsheet itself, cause the article was slowly entering \"too much information\" category"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 150077899,
+                "user_id": 99170118,
+                "ancestor_path": "72182655",
+                "type": "comment",
+                "deleted": false,
+                "date": "2024-10-11T06:32:37.886Z",
+                "edited_at": "2024-10-11T06:33:24.503Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Eugene Cheah",
+                "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8dcb57e-6203-4be3-ae29-03732db5c5f7_460x460.jpeg",
+                "handle": "techtalkcto",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [
+                    {
+                        "id": 72219904,
+                        "body": "Thanks! This is correct for the $4.50 rental rate, but needs to be fixed for the other ones. For example, your cell E26 should subtract E$10 (electricity fee), not E25 (IRR from previous scenario).",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks! This is correct for the $4.50 rental rate, but needs to be fixed for the other ones. For example, your cell E26 should subtract E$10 (electricity fee), not E25 (IRR from previous scenario)."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1084089,
+                        "post_id": 150077899,
+                        "user_id": 194401916,
+                        "ancestor_path": "72182655.72188152",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2024-10-11T13:57:51.977Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Richard Yeh",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d948c992-e8ab-49ec-ae90-815d56bbd40a_144x144.png",
+                        "handle": "richardyeh1",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [
+                            {
+                                "id": 72292324,
+                                "body": "Ah ur right, thats a mix up on my side - surprisingly the changes isn't as large as I panicked it would be (given how big of a mistake it is).\n\nThere are some feedback as well as using a lower IRR as a comparison against (10% is high), so will adjust and update",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Ah ur right, thats a mix up on my side - surprisingly the changes isn't as large as I panicked it would be (given how big of a mistake it is)."
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "There are some feedback as well as using a lower IRR as a comparison against (10% is high), so will adjust and update"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1084089,
+                                "post_id": 150077899,
+                                "user_id": 99170118,
+                                "ancestor_path": "72182655.72188152.72219904",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2024-10-11T23:28:42.585Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Eugene Cheah",
+                                "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8dcb57e-6203-4be3-ae29-03732db5c5f7_460x460.jpeg",
+                                "handle": "techtalkcto",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 0
+                                },
+                                "reaction_count": 0,
+                                "children": [
+                                    {
+                                        "id": 72373761,
+                                        "body": "Hi Eugene, thanks for the article! I was wondering how you are thinking about the colocation cost ? I usually think about that as another opex item along with electricity cost. ",
+                                        "body_json": {
+                                            "type": "doc",
+                                            "attrs": {
+                                                "schemaVersion": "v1"
+                                            },
+                                            "content": [
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "Hi Eugene, thanks for the article! I was wondering how you are thinking about the colocation cost ? I usually think about that as another opex item along with electricity cost."
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        "publication_id": 1084089,
+                                        "post_id": 150077899,
+                                        "user_id": 160965795,
+                                        "ancestor_path": "72182655.72188152.72219904.72292324",
+                                        "type": "comment",
+                                        "deleted": false,
+                                        "date": "2024-10-12T18:45:06.538Z",
+                                        "edited_at": null,
+                                        "status": "published",
+                                        "pinned_by_user_id": null,
+                                        "restacks": 0,
+                                        "name": "Daniel Nishball",
+                                        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6782257b-0c3a-43af-a674-8a724ce563c7_501x527.png",
+                                        "handle": "danielnishball730869",
+                                        "reactor_names": [
+                                            "Eugene Cheah"
+                                        ],
+                                        "reaction": null,
+                                        "reactions": {
+                                            "❤": 1
+                                        },
+                                        "reaction_count": 1,
+                                        "children": [
+                                            {
+                                                "id": 72470004,
+                                                "body": "The capex items can be found listed here:\nhttps://docs.google.com/spreadsheets/d/1Ft3RbeZ-w43kYSiLfYc1vxO41mK5lmJpcPC9GOYHAWc/edit?usp=sharing\n\nI added in a naive 50k per node for facility/colocation, as a capex item, leaving only electricity as opex. Which uses a 1 (gpu) * 1.2 (system overhead) * 1.2 (facility overhead)  multiple\n\nI was honestly split between capex-vs-opex. And for nearly all other server scenerios would have left it as opex.\n\nBut decided to roll it into capex, given how many of the larger clusters are being deployed into purpose built datacenters, or retrofitted datacenters / server rooms, with upgraded cooling and power. With substantial upfront costs.\n\nI also have low faith the GPUs will last longer then 6-8 years considering the failure rates.\n\nYou folks probably have way more experience then me, in projecting the facility cost",
+                                                "body_json": {
+                                                    "type": "doc",
+                                                    "attrs": {
+                                                        "schemaVersion": "v1"
+                                                    },
+                                                    "content": [
+                                                        {
+                                                            "type": "paragraph",
+                                                            "content": [
+                                                                {
+                                                                    "type": "text",
+                                                                    "text": "The capex items can be found listed here:"
+                                                                }
+                                                            ]
+                                                        },
+                                                        {
+                                                            "type": "paragraph",
+                                                            "content": [
+                                                                {
+                                                                    "type": "text",
+                                                                    "text": "https://docs.google.com/spreadsheets/d/1Ft3RbeZ-w43kYSiLfYc1vxO41mK5lmJpcPC9GOYHAWc/edit?usp=sharing",
+                                                                    "marks": [
+                                                                        {
+                                                                            "type": "link",
+                                                                            "attrs": {
+                                                                                "href": "https://docs.google.com/spreadsheets/d/1Ft3RbeZ-w43kYSiLfYc1vxO41mK5lmJpcPC9GOYHAWc/edit?usp=sharing"
+                                                                            }
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ]
+                                                        },
+                                                        {
+                                                            "type": "paragraph",
+                                                            "content": [
+                                                                {
+                                                                    "type": "text",
+                                                                    "text": "I added in a naive 50k per node for facility/colocation, as a capex item, leaving only electricity as opex. Which uses a 1 (gpu) * 1.2 (system overhead) * 1.2 (facility overhead) multiple"
+                                                                }
+                                                            ]
+                                                        },
+                                                        {
+                                                            "type": "paragraph",
+                                                            "content": [
+                                                                {
+                                                                    "type": "text",
+                                                                    "text": "I was honestly split between capex-vs-opex. And for nearly all other server scenerios would have left it as opex."
+                                                                }
+                                                            ]
+                                                        },
+                                                        {
+                                                            "type": "paragraph",
+                                                            "content": [
+                                                                {
+                                                                    "type": "text",
+                                                                    "text": "But decided to roll it into capex, given how many of the larger clusters are being deployed into purpose built datacenters, or retrofitted datacenters / server rooms, with upgraded cooling and power. With substantial upfront costs."
+                                                                }
+                                                            ]
+                                                        },
+                                                        {
+                                                            "type": "paragraph",
+                                                            "content": [
+                                                                {
+                                                                    "type": "text",
+                                                                    "text": "I also have low faith the GPUs will last longer then 6-8 years considering the failure rates."
+                                                                }
+                                                            ]
+                                                        },
+                                                        {
+                                                            "type": "paragraph",
+                                                            "content": [
+                                                                {
+                                                                    "type": "text",
+                                                                    "text": "You folks probably have way more experience then me, in projecting the facility cost"
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                },
+                                                "publication_id": 1084089,
+                                                "post_id": 150077899,
+                                                "user_id": 99170118,
+                                                "ancestor_path": "72182655.72188152.72219904.72292324.72373761",
+                                                "type": "comment",
+                                                "deleted": false,
+                                                "date": "2024-10-13T17:06:15.008Z",
+                                                "edited_at": "2024-10-13T17:39:41.933Z",
+                                                "status": "published",
+                                                "pinned_by_user_id": null,
+                                                "restacks": 0,
+                                                "name": "Eugene Cheah",
+                                                "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8dcb57e-6203-4be3-ae29-03732db5c5f7_460x460.jpeg",
+                                                "handle": "techtalkcto",
+                                                "reactor_names": [],
+                                                "reaction": null,
+                                                "reactions": {
+                                                    "❤": 0
+                                                },
+                                                "reaction_count": 0,
+                                                "children": [
+                                                    {
+                                                        "id": 72520138,
+                                                        "body": "Thanks for sharing the capex items!\n\nFor facility cost we typically think about it as an opex item as the capex for datacenter equipment and fit out will be done by the colocation operator and we always think of it as being split into different layers. In most cases they are indeed separate people owning the GPUs vs owning the datacenter but some are vertically integrated and own both. In this case - we still like to consider it opex - i.e. transfer pricing,. \n\nAnyway - if I use $150/kW/mth over a 5y expected lifetime, I get $89k of costs over the 5 years - I also typically add some support engineers and misc direct costs of about $4k a year. But I think its best to convert this to opex to get a more accurate IRR. If you put it as a capex item it unfairly lowers your IRR because in reality you will be paying these over the 5y and not upfront. \n\nH100s could be deployed into datacenters with not too high of a rack power density, you just put only one H100 per rack, so on H100s you many not always need a retrofit or purpose built datacenter. ",
+                                                        "body_json": {
+                                                            "type": "doc",
+                                                            "attrs": {
+                                                                "schemaVersion": "v1"
+                                                            },
+                                                            "content": [
+                                                                {
+                                                                    "type": "paragraph",
+                                                                    "content": [
+                                                                        {
+                                                                            "type": "text",
+                                                                            "text": "Thanks for sharing the capex items!"
+                                                                        }
+                                                                    ]
+                                                                },
+                                                                {
+                                                                    "type": "paragraph",
+                                                                    "content": [
+                                                                        {
+                                                                            "type": "text",
+                                                                            "text": "For facility cost we typically think about it as an opex item as the capex for datacenter equipment and fit out will be done by the colocation operator and we always think of it as being split into different layers. In most cases they are indeed separate people owning the GPUs vs owning the datacenter but some are vertically integrated and own both. In this case - we still like to consider it opex - i.e. transfer pricing,."
+                                                                        }
+                                                                    ]
+                                                                },
+                                                                {
+                                                                    "type": "paragraph",
+                                                                    "content": [
+                                                                        {
+                                                                            "type": "text",
+                                                                            "text": "Anyway - if I use $150/kW/mth over a 5y expected lifetime, I get $89k of costs over the 5 years - I also typically add some support engineers and misc direct costs of about $4k a year. But I think its best to convert this to opex to get a more accurate IRR. If you put it as a capex item it unfairly lowers your IRR because in reality you will be paying these over the 5y and not upfront."
+                                                                        }
+                                                                    ]
+                                                                },
+                                                                {
+                                                                    "type": "paragraph",
+                                                                    "content": [
+                                                                        {
+                                                                            "type": "text",
+                                                                            "text": "H100s could be deployed into datacenters with not too high of a rack power density, you just put only one H100 per rack, so on H100s you many not always need a retrofit or purpose built datacenter."
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ]
+                                                        },
+                                                        "publication_id": 1084089,
+                                                        "post_id": 150077899,
+                                                        "user_id": 160965795,
+                                                        "ancestor_path": "72182655.72188152.72219904.72292324.72373761.72470004",
+                                                        "type": "comment",
+                                                        "deleted": false,
+                                                        "date": "2024-10-14T02:11:25.258Z",
+                                                        "edited_at": null,
+                                                        "status": "published",
+                                                        "pinned_by_user_id": null,
+                                                        "restacks": 0,
+                                                        "name": "Daniel Nishball",
+                                                        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6782257b-0c3a-43af-a674-8a724ce563c7_501x527.png",
+                                                        "handle": "danielnishball730869",
+                                                        "reactor_names": [],
+                                                        "reaction": null,
+                                                        "reactions": {
+                                                            "❤": 0
+                                                        },
+                                                        "reaction_count": 0,
+                                                        "children": [
+                                                            {
+                                                                "id": 72618040,
+                                                                "body": "Makes sense!\n\nThis might be a case that the contacts I communicated with, to work out the fat-tree setup cost math. Were heavily biased towards being fully integrated (owning the datacenter)\n\nI doubt anyone would be doing a fat-tree with 1 H100 node per rack haha.\n\nSince electricity is already accounted for, would you say $600/month, per node, would be a resonable amount OPEX for facility (cooling, ipmi, etc) and labor pricing. ($350 for labour, $250 for rack space and cooling)\n\nI sadly lack visibility on this number to give an accurate approximate.",
+                                                                "body_json": {
+                                                                    "type": "doc",
+                                                                    "attrs": {
+                                                                        "schemaVersion": "v1"
+                                                                    },
+                                                                    "content": [
+                                                                        {
+                                                                            "type": "paragraph",
+                                                                            "content": [
+                                                                                {
+                                                                                    "type": "text",
+                                                                                    "text": "Makes sense!"
+                                                                                }
+                                                                            ]
+                                                                        },
+                                                                        {
+                                                                            "type": "paragraph",
+                                                                            "content": [
+                                                                                {
+                                                                                    "type": "text",
+                                                                                    "text": "This might be a case that the contacts I communicated with, to work out the fat-tree setup cost math. Were heavily biased towards being fully integrated (owning the datacenter)"
+                                                                                }
+                                                                            ]
+                                                                        },
+                                                                        {
+                                                                            "type": "paragraph",
+                                                                            "content": [
+                                                                                {
+                                                                                    "type": "text",
+                                                                                    "text": "I doubt anyone would be doing a fat-tree with 1 H100 node per rack haha."
+                                                                                }
+                                                                            ]
+                                                                        },
+                                                                        {
+                                                                            "type": "paragraph",
+                                                                            "content": [
+                                                                                {
+                                                                                    "type": "text",
+                                                                                    "text": "Since electricity is already accounted for, would you say $600/month, per node, would be a resonable amount OPEX for facility (cooling, ipmi, etc) and labor pricing. ($350 for labour, $250 for rack space and cooling)"
+                                                                                }
+                                                                            ]
+                                                                        },
+                                                                        {
+                                                                            "type": "paragraph",
+                                                                            "content": [
+                                                                                {
+                                                                                    "type": "text",
+                                                                                    "text": "I sadly lack visibility on this number to give an accurate approximate."
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                },
+                                                                "publication_id": 1084089,
+                                                                "post_id": 150077899,
+                                                                "user_id": 99170118,
+                                                                "ancestor_path": "72182655.72188152.72219904.72292324.72373761.72470004.72520138",
+                                                                "type": "comment",
+                                                                "deleted": false,
+                                                                "date": "2024-10-14T20:21:47.845Z",
+                                                                "edited_at": null,
+                                                                "status": "published",
+                                                                "pinned_by_user_id": null,
+                                                                "restacks": 0,
+                                                                "name": "Eugene Cheah",
+                                                                "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8dcb57e-6203-4be3-ae29-03732db5c5f7_460x460.jpeg",
+                                                                "handle": "techtalkcto",
+                                                                "reactor_names": [],
+                                                                "reaction": null,
+                                                                "reactions": {
+                                                                    "❤": 0
+                                                                },
+                                                                "reaction_count": 0,
+                                                                "children": [
+                                                                    {
+                                                                        "id": 72656513,
+                                                                        "body": "Hi Eugene - we have a few helpful tables on our article we did last week on Neocloud total cost of ownership that has the opex breakdown. If you want to DM me I can take you through it.",
+                                                                        "body_json": {
+                                                                            "type": "doc",
+                                                                            "attrs": {
+                                                                                "schemaVersion": "v1"
+                                                                            },
+                                                                            "content": [
+                                                                                {
+                                                                                    "type": "paragraph",
+                                                                                    "content": [
+                                                                                        {
+                                                                                            "type": "text",
+                                                                                            "text": "Hi Eugene - we have a few helpful tables on our article we did last week on Neocloud total cost of ownership that has the opex breakdown. If you want to DM me I can take you through it."
+                                                                                        }
+                                                                                    ]
+                                                                                }
+                                                                            ]
+                                                                        },
+                                                                        "publication_id": 1084089,
+                                                                        "post_id": 150077899,
+                                                                        "user_id": 160965795,
+                                                                        "ancestor_path": "72182655.72188152.72219904.72292324.72373761.72470004.72520138.72618040",
+                                                                        "type": "comment",
+                                                                        "deleted": false,
+                                                                        "date": "2024-10-15T02:47:40.194Z",
+                                                                        "edited_at": null,
+                                                                        "status": "published",
+                                                                        "pinned_by_user_id": null,
+                                                                        "restacks": 0,
+                                                                        "name": "Daniel Nishball",
+                                                                        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6782257b-0c3a-43af-a674-8a724ce563c7_501x527.png",
+                                                                        "handle": "danielnishball730869",
+                                                                        "reactor_names": [],
+                                                                        "reaction": null,
+                                                                        "reactions": {
+                                                                            "❤": 0
+                                                                        },
+                                                                        "reaction_count": 0,
+                                                                        "children": [],
+                                                                        "bans": [],
+                                                                        "suppressed": false,
+                                                                        "user_banned": false,
+                                                                        "user_banned_for_comment": false,
+                                                                        "user_slug": "danielnishball730869",
+                                                                        "metadata": {
+                                                                            "is_author": false,
+                                                                            "membership_state": "free_signup",
+                                                                            "eligibleForGift": true
+                                                                        },
+                                                                        "user_bestseller_tier": null,
+                                                                        "can_dm": false,
+                                                                        "userStatus": {
+                                                                            "bestsellerTier": null,
+                                                                            "subscriberTier": 1,
+                                                                            "leaderboard": null,
+                                                                            "vip": false,
+                                                                            "badge": {
+                                                                                "type": "subscriber",
+                                                                                "tier": 1,
+                                                                                "accent_colors": null
+                                                                            },
+                                                                            "subscriber": null
+                                                                        },
+                                                                        "score": 1,
+                                                                        "children_count": 0,
+                                                                        "reported_by_user": false,
+                                                                        "restacked": false
+                                                                    }
+                                                                ],
+                                                                "bans": [],
+                                                                "suppressed": false,
+                                                                "user_banned": false,
+                                                                "user_banned_for_comment": false,
+                                                                "user_slug": "techtalkcto",
+                                                                "metadata": {
+                                                                    "is_author": true,
+                                                                    "membership_state": "subscribed",
+                                                                    "eligibleForGift": false,
+                                                                    "author_on_other_pub": {
+                                                                        "name": "Tech Talk CTO",
+                                                                        "id": 1004639,
+                                                                        "base_url": "https://substack.tech-talk-cto.com"
+                                                                    }
+                                                                },
+                                                                "user_bestseller_tier": null,
+                                                                "can_dm": true,
+                                                                "userStatus": {
+                                                                    "bestsellerTier": null,
+                                                                    "subscriberTier": 1,
+                                                                    "leaderboard": null,
+                                                                    "vip": false,
+                                                                    "badge": {
+                                                                        "type": "subscriber",
+                                                                        "tier": 1,
+                                                                        "accent_colors": {
+                                                                            "fg": {
+                                                                                "light": {
+                                                                                    "r": 255,
+                                                                                    "g": 255,
+                                                                                    "b": 255,
+                                                                                    "a": 1
+                                                                                },
+                                                                                "dark": {
+                                                                                    "r": 255,
+                                                                                    "g": 255,
+                                                                                    "b": 255,
+                                                                                    "a": 1
+                                                                                }
+                                                                            },
+                                                                            "bg": {
+                                                                                "light": {
+                                                                                    "r": 147,
+                                                                                    "g": 51,
+                                                                                    "b": 234,
+                                                                                    "a": 1
+                                                                                },
+                                                                                "dark": {
+                                                                                    "r": 147,
+                                                                                    "g": 51,
+                                                                                    "b": 234,
+                                                                                    "a": 1
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    },
+                                                                    "subscriber": null
+                                                                },
+                                                                "score": 5,
+                                                                "children_count": 1,
+                                                                "reported_by_user": false,
+                                                                "restacked": false
+                                                            }
+                                                        ],
+                                                        "bans": [],
+                                                        "suppressed": false,
+                                                        "user_banned": false,
+                                                        "user_banned_for_comment": false,
+                                                        "user_slug": "danielnishball730869",
+                                                        "metadata": {
+                                                            "is_author": false,
+                                                            "membership_state": "free_signup",
+                                                            "eligibleForGift": true
+                                                        },
+                                                        "user_bestseller_tier": null,
+                                                        "can_dm": false,
+                                                        "userStatus": {
+                                                            "bestsellerTier": null,
+                                                            "subscriberTier": 1,
+                                                            "leaderboard": null,
+                                                            "vip": false,
+                                                            "badge": {
+                                                                "type": "subscriber",
+                                                                "tier": 1,
+                                                                "accent_colors": null
+                                                            },
+                                                            "subscriber": null
+                                                        },
+                                                        "score": 1,
+                                                        "children_count": 1,
+                                                        "reported_by_user": false,
+                                                        "restacked": false
+                                                    }
+                                                ],
+                                                "bans": [],
+                                                "suppressed": false,
+                                                "user_banned": false,
+                                                "user_banned_for_comment": false,
+                                                "user_slug": "techtalkcto",
+                                                "metadata": {
+                                                    "is_author": true,
+                                                    "membership_state": "subscribed",
+                                                    "eligibleForGift": false,
+                                                    "author_on_other_pub": {
+                                                        "name": "Tech Talk CTO",
+                                                        "id": 1004639,
+                                                        "base_url": "https://substack.tech-talk-cto.com"
+                                                    }
+                                                },
+                                                "user_bestseller_tier": null,
+                                                "can_dm": true,
+                                                "userStatus": {
+                                                    "bestsellerTier": null,
+                                                    "subscriberTier": 1,
+                                                    "leaderboard": null,
+                                                    "vip": false,
+                                                    "badge": {
+                                                        "type": "subscriber",
+                                                        "tier": 1,
+                                                        "accent_colors": {
+                                                            "fg": {
+                                                                "light": {
+                                                                    "r": 255,
+                                                                    "g": 255,
+                                                                    "b": 255,
+                                                                    "a": 1
+                                                                },
+                                                                "dark": {
+                                                                    "r": 255,
+                                                                    "g": 255,
+                                                                    "b": 255,
+                                                                    "a": 1
+                                                                }
+                                                            },
+                                                            "bg": {
+                                                                "light": {
+                                                                    "r": 147,
+                                                                    "g": 51,
+                                                                    "b": 234,
+                                                                    "a": 1
+                                                                },
+                                                                "dark": {
+                                                                    "r": 147,
+                                                                    "g": 51,
+                                                                    "b": 234,
+                                                                    "a": 1
+                                                                }
+                                                            }
+                                                        }
+                                                    },
+                                                    "subscriber": null
+                                                },
+                                                "score": 5,
+                                                "children_count": 1,
+                                                "reported_by_user": false,
+                                                "restacked": false
+                                            }
+                                        ],
+                                        "bans": [],
+                                        "suppressed": false,
+                                        "user_banned": false,
+                                        "user_banned_for_comment": false,
+                                        "user_slug": "danielnishball730869",
+                                        "metadata": {
+                                            "is_author": false,
+                                            "membership_state": "free_signup",
+                                            "eligibleForGift": true
+                                        },
+                                        "user_bestseller_tier": null,
+                                        "can_dm": false,
+                                        "userStatus": {
+                                            "bestsellerTier": null,
+                                            "subscriberTier": 1,
+                                            "leaderboard": null,
+                                            "vip": false,
+                                            "badge": {
+                                                "type": "subscriber",
+                                                "tier": 1,
+                                                "accent_colors": null
+                                            },
+                                            "subscriber": null
+                                        },
+                                        "score": 6,
+                                        "children_count": 1,
+                                        "reported_by_user": false,
+                                        "restacked": false
+                                    }
+                                ],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "techtalkcto",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": "subscribed",
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Tech Talk CTO",
+                                        "id": 1004639,
+                                        "base_url": "https://substack.tech-talk-cto.com"
+                                    }
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": 1,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "subscriber",
+                                        "tier": 1,
+                                        "accent_colors": {
+                                            "fg": {
+                                                "light": {
+                                                    "r": 255,
+                                                    "g": 255,
+                                                    "b": 255,
+                                                    "a": 1
+                                                },
+                                                "dark": {
+                                                    "r": 255,
+                                                    "g": 255,
+                                                    "b": 255,
+                                                    "a": 1
+                                                }
+                                            },
+                                            "bg": {
+                                                "light": {
+                                                    "r": 147,
+                                                    "g": 51,
+                                                    "b": 234,
+                                                    "a": 1
+                                                },
+                                                "dark": {
+                                                    "r": 147,
+                                                    "g": 51,
+                                                    "b": 234,
+                                                    "a": 1
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 5,
+                                "children_count": 1,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "richardyeh1",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "techtalkcto",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Tech Talk CTO",
+                        "id": 1004639,
+                        "base_url": "https://substack.tech-talk-cto.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 147,
+                                    "g": 51,
+                                    "b": 234,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 147,
+                                    "g": 51,
+                                    "b": 234,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "richardyeh1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 8,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 72197872,
+        "body": "Very strong work. I have numerous confirming datapoints about GPU supply,",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Very strong work. I have numerous confirming datapoints about GPU supply,"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 150077899,
+        "user_id": 75148,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-10-11T10:04:27.943Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dave Burstein",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b4a603c-495a-4ed6-9984-4df95ff25be5_144x144.png",
+        "handle": "daveburstein",
+        "reactor_names": [
+            "Latent.Space",
+            "Eugene Cheah"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 72292369,
+                "body": "If you can elaborate (on datapoints), would love to hear more",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "If you can elaborate (on datapoints), would love to hear more"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 150077899,
+                "user_id": 99170118,
+                "ancestor_path": "72197872",
+                "type": "comment",
+                "deleted": false,
+                "date": "2024-10-11T23:29:14.528Z",
+                "edited_at": "2024-10-13T17:42:56.928Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Eugene Cheah",
+                "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8dcb57e-6203-4be3-ae29-03732db5c5f7_460x460.jpeg",
+                "handle": "techtalkcto",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "techtalkcto",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Tech Talk CTO",
+                        "id": 1004639,
+                        "base_url": "https://substack.tech-talk-cto.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 147,
+                                    "g": 51,
+                                    "b": 234,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 147,
+                                    "g": 51,
+                                    "b": 234,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "daveburstein",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Dave on AI",
+                "id": 1830164,
+                "base_url": "https://daveburstein.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 72268539,
+        "body": "Excellent deep dive, well done Eugene. Really crisp insights",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Excellent deep dive, well done Eugene. Really crisp insights"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 150077899,
+        "user_id": 2295132,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-10-11T19:44:42.480Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ryan Cunningham",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!cF6f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e40b64a-002f-4b1b-bc62-16df254e2f7b_995x995.png",
+        "handle": "machineyearning",
+        "reactor_names": [
+            "Eugene Cheah"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "machineyearning",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Machine Yearning",
+                "id": 108589,
+                "base_url": "https://www.machineyearning.io"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 73569830,
+        "body": "Another case. Last year, there was a 15% profit margin to get H100 into China. But this year, only 1% profit margin. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Another case. Last year, there was a 15% profit margin to get H100 into China. But this year, only 1% profit margin."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 150077899,
+        "user_id": 126917700,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-10-22T01:49:40.021Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Robert Feng",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f9bb6864-e513-4c05-b2e9-202664e0420d_144x144.png",
+        "handle": "robertfpx",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "robertfpx",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Robert Feng",
+                "id": 3798860,
+                "base_url": "https://robertfpx.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 73124989,
+        "body": "Excellent article! Maybe a silly question, but looking at the H100 instances on AWS, Azure, and Google Cloud, the prices for H100 are still above $4 per GPU on 3-year commitments and over $10 on-demand. Is there any trade-off in using these resellers instead of the three big cloud providers, or is this IaaS commoditized? I’m thinking about this more to assess the ROI of cloud providers—should their prices converge to around $2 as well (given that the free market is clearing at this price), or are their services/features so different from the resellers that it is a different market?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Excellent article! Maybe a silly question, but looking at the H100 instances on AWS, Azure, and Google Cloud, the prices for H100 are still above $4 per GPU on 3-year commitments and over $10 on-demand. Is there any trade-off in using these resellers instead of the three big cloud providers, or is this IaaS commoditized? I’m thinking about this more to assess the ROI of cloud providers—should their prices converge to around $2 as well (given that the free market is clearing at this price), or are their services/features so different from the resellers that it is a different market?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 150077899,
+        "user_id": 58201251,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-10-18T15:08:38.447Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Diego",
+        "photo_url": null,
+        "handle": "atmdk",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "atmdk",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 72957315,
+        "body": "Hi Eugene. Great essay, thanks! I'm new to your substack, so pardon my question if it's been answered already in another post. Any thoughts on inference economics, especially in light of chain-of-thought models like o1 and future open-source models that will do the same?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi Eugene. Great essay, thanks! I'm new to your substack, so pardon my question if it's been answered already in another post. Any thoughts on inference economics, especially in light of chain-of-thought models like o1 and future open-source models that will do the same?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 150077899,
+        "user_id": 1652593,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-10-17T10:24:44.714Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Abdullah Alzabin",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/47772d46-e1ff-40b6-8578-2cdff00b2704_556x556.png",
+        "handle": "alzabin",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "alzabin",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Alzabin's Substack",
+                "id": 3375510,
+                "base_url": "https://alzabin.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 72919750,
+        "body": "Wildly interesting. Thanks for sharing. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Wildly interesting. Thanks for sharing."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 150077899,
+        "user_id": 469533,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-10-16T23:59:59.683Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Zach Magdovitz",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/749e2769-c42a-4435-9882-1b35275e4a68_1024x1024.png",
+        "handle": "magdovitz",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "magdovitz",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 72412808,
+        "body": "Eugene, my question is if the demand for GPUs are supposedly falling because only a very small number of companies need them, and this number continues to decline, and all the demand is going to inferencing, then why is demand for Blackwell even higher? And why is Hopper demand still so strong in this current quarter??",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Eugene, my question is if the demand for GPUs are supposedly falling because only a very small number of companies need them, and this number continues to decline, and all the demand is going to inferencing, then why is demand for Blackwell even higher? And why is Hopper demand still so strong in this current quarter??"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 150077899,
+        "user_id": 153727385,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-10-13T03:00:56.013Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dickson Pau",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/97cad6fd-288f-4bc9-9f03-e13e89078037_144x144.png",
+        "handle": "dpaufm",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 72470746,
+                "body": "Time lag is a major factor. Before this article, I am aware of new H100 clusters still being pitched+fundraised+being-built, these datacenter buildouts are in 6 month+ cycles.\n\nFor Blackwell superclusters, its very likely a handful of companies with the billion+ funding that is purchasing the bulk of the orders. Microsoft, OpenAI, Facebook, X.ai, all have confirmed publicly that they purchased Blackwell chips\n\nDue to the unique requirements for training, I have little doubt as long as those billions get raised, that the purchase cycle for blackwell will remain strong.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Time lag is a major factor. Before this article, I am aware of new H100 clusters still being pitched+fundraised+being-built, these datacenter buildouts are in 6 month+ cycles."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "For Blackwell superclusters, its very likely a handful of companies with the billion+ funding that is purchasing the bulk of the orders. Microsoft, OpenAI, Facebook, "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "X.ai",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "http://x.ai"
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": ", all have confirmed publicly that they purchased Blackwell chips"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Due to the unique requirements for training, I have little doubt as long as those billions get raised, that the purchase cycle for blackwell will remain strong."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 150077899,
+                "user_id": 99170118,
+                "ancestor_path": "72412808",
+                "type": "comment",
+                "deleted": false,
+                "date": "2024-10-13T17:13:17.226Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Eugene Cheah",
+                "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8dcb57e-6203-4be3-ae29-03732db5c5f7_460x460.jpeg",
+                "handle": "techtalkcto",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "techtalkcto",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Tech Talk CTO",
+                        "id": 1004639,
+                        "base_url": "https://substack.tech-talk-cto.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 147,
+                                    "g": 51,
+                                    "b": 234,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 147,
+                                    "g": 51,
+                                    "b": 234,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "dpaufm",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Dickson Pau",
+                "id": 7944575,
+                "base_url": "https://dpaufm.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

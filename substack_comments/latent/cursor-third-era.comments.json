@@ -1,0 +1,168 @@
+[
+    {
+        "id": 223726322,
+        "body": "The entire growing industry of “cloud agents” is enough dry powder to right-size the bullshit that “SaaS is Ded” rhetoric. If most folks opt for a cloud solution — because they can’t find a mac mini to save their life — they resort to cloud services.\n\nSaaS is the itch that no one can ever fully scratch.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The entire growing industry of “cloud agents” is enough dry powder to right-size the bullshit that “SaaS is Ded” rhetoric. If most folks opt for a cloud solution — because they can’t find a mac mini to save their life — they resort to cloud services."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "SaaS is the itch that no one can ever fully scratch."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 190063769,
+        "user_id": 54423,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-06T02:48:26.165Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "8Lee",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6992612f-3d11-4a2c-83c1-0518674db408_1024x1024.jpeg",
+        "handle": "8lee",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "8lee",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Onigiri",
+                "id": 7373375,
+                "base_url": "https://blog.yen.chat"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 227229735,
+        "body": "Persistent VMs are the infrastructure answer to a problem I've been solving at the context layer.\n\nCursor's approach - snapshots, persistent state, long-running workflows - solves continuity through compute. What I've found working with a personal agent is that you also need continuity at the values layer: what the agent should prioritize, what failure patterns it's already learned, what mistakes not to repeat.\n\nThe parallel execution angle is interesting - running N agents and picking the best output is powerful, but without a consistent identity profile across those runs you end up with N different opinions about what 'best' means.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Persistent VMs are the infrastructure answer to a problem I've been solving at the context layer."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Cursor's approach - snapshots, persistent state, long-running workflows - solves continuity through compute. What I've found working with a personal agent is that you also need continuity at the values layer: what the agent should prioritize, what failure patterns it's already learned, what mistakes not to repeat."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The parallel execution angle is interesting - running N agents and picking the best output is powerful, but without a consistent identity profile across those runs you end up with N different opinions about what 'best' means."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 190063769,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-13T13:35:50.409Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

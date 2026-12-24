@@ -1,0 +1,1307 @@
+[
+    {
+        "id": 61402022,
+        "body": "I'm sorry, but the human examples you're comparing against are just plain bad. The first one (strategy) is a typo-ridden bullet list of features. If I submitted that to my CEO, I'd lose my job. The answers to the second one (north star metric) are both terrible. Again, the human one has typos.\n\nNeither of them dive into the why, neither of them are designed to drive engagement, set context, or drive conversation. They're both, objectively, very poor answers to the question.\n\nAll we seemed to have validated here is that there a lot of PMs (or potential PMs) who need a LOT of coaching to be effective and don't receive it and that AI can do a passable job at impersonating someone who is at the very beginning of their product career.\n\nI'd also point out that if these are the BEST answers that a full-time prompt engineer can goad out of ChatGPT and that ChatGPT is completely incapable of doing the actual hard work of writing a strategy -- driving buy-in, agreement, etc. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm sorry, but the human examples you're comparing against are just plain bad. The first one (strategy) is a typo-ridden bullet list of features. If I submitted that to my CEO, I'd lose my job. The answers to the second one (north star metric) are both terrible. Again, the human one has typos."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Neither of them dive into the why, neither of them are designed to drive engagement, set context, or drive conversation. They're both, objectively, very poor answers to the question."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "All we seemed to have validated here is that there a lot of PMs (or potential PMs) who need a LOT of coaching to be effective and don't receive it and that AI can do a passable job at impersonating someone who is at the very beginning of their product career."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'd also point out that if these are the BEST answers that a full-time prompt engineer can goad out of ChatGPT and that ChatGPT is completely incapable of doing the actual hard work of writing a strategy -- driving buy-in, agreement, etc."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 146316676,
+        "user_id": 16127177,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-07-09T12:54:45.668Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Beau Blinder",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/363e878e-bc3b-4cb1-83ed-01ec986932fc_2880x2880.jpeg",
+        "handle": "beaublinder",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 22
+        },
+        "reaction_count": 22,
+        "children": [
+            {
+                "id": 61416660,
+                "body": "The difficulty in doing an experiment like this is that: \na) everybody has a different idea of what a good answer is (hundreds of Lenny's audience voted in this poll and many preferred the AI)\nb) the real answers to questions like this are not published publicly (exponent is one of the rare places they are, and these were among the highest rated answers)\nc) it's hard to know how much effort to put into beating the human (I spent a few hours on each prompt to make the article interesting, but there's aways more to optimize)\n\nI feel like this exercise was enough to prove the point and start a discussion. It's at least interesting that hundreds of people voted for AI over highly rated human answers to a task. What that says about the state of product management vs the rise of AI is an exercise for the reader. :-)\n\nFYI we're planning a more comprehensive follow up. If you'd be open to it, I'd love to do a 'stretch' experiment as a follow up where you submit your answer to a task, I try and beat it with AI, and we run another experiment. We could include it in our PM hard evaluation benchmark we're constructing as a next step to see if these results hold. Can't do it properly without more real human answers from top experts though!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The difficulty in doing an experiment like this is that:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "a) everybody has a different idea of what a good answer is (hundreds of Lenny's audience voted in this poll and many preferred the AI)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "b) the real answers to questions like this are not published publicly (exponent is one of the rare places they are, and these were among the highest rated answers)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "c) it's hard to know how much effort to put into beating the human (I spent a few hours on each prompt to make the article interesting, but there's aways more to optimize)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I feel like this exercise was enough to prove the point and start a discussion. It's at least interesting that hundreds of people voted for AI over highly rated human answers to a task. What that says about the state of product management vs the rise of AI is an exercise for the reader. :-)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "FYI we're planning a more comprehensive follow up. If you'd be open to it, I'd love to do a 'stretch' experiment as a follow up where you submit your answer to a task, I try and beat it with AI, and we run another experiment. We could include it in our PM hard evaluation benchmark we're constructing as a next step to see if these results hold. Can't do it properly without more real human answers from top experts though!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 146316676,
+                "user_id": 94219774,
+                "ancestor_path": "61402022",
+                "type": "comment",
+                "deleted": false,
+                "date": "2024-07-09T15:01:46.780Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "hammer_mt",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3cfda8dc-ac60-44f6-8fd1-a6613cb70f9b_144x144.png",
+                "handle": "hammermt270158",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 8
+                },
+                "reaction_count": 8,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "hammermt270158",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "hammer_mt",
+                        "id": 3385002,
+                        "base_url": "https://hammermt270158.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 9,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "beaublinder",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Beau Blinder",
+                "id": 37241,
+                "base_url": "https://beaublinder.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 23,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 62776137,
+        "body": "This was one of the best reads I have had about such topics. Thanks for sharing more on the prompt engineering and the examples. Very cool",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This was one of the best reads I have had about such topics. Thanks for sharing more on the prompt engineering and the examples. Very cool"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 146316676,
+        "user_id": 112836164,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-07-21T15:26:50.327Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Yoav Achiam",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/65a4f375-a086-4d1f-b730-d1d1994bebec_337x337.jpeg",
+        "handle": "yoavac",
+        "reactor_names": [
+            "Lenny Rachitsky",
+            "Mike Taylor"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 6
+        },
+        "reaction_count": 6,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "yoavac",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "The product management burger 🍔",
+                "id": 1263143,
+                "base_url": "https://yoavac.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 244,
+                            "g": 124,
+                            "b": 85,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 11,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 61423176,
+        "body": "Thank you for putting this together! Just bought your book and am excited to read more.\n\nAs you've shown, LLMs can produce high-quality responses, but only with very detailed prompts for each question. The challenge here is that the LLM overfits to that specific question and would perform poorly on the wide spectrum of possible questions. \n\nSimilar to classical ML, the ideal approach would be to prompt an LLM with many examples of questions and see how that single LLM performs over diverse questions. Have you discovered prompting techniques that can teach the LLM to become a generally smart PM to provide good responses across diverse questions?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thank you for putting this together! Just bought your book and am excited to read more."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "As you've shown, LLMs can produce high-quality responses, but only with very detailed prompts for each question. The challenge here is that the LLM overfits to that specific question and would perform poorly on the wide spectrum of possible questions."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Similar to classical ML, the ideal approach would be to prompt an LLM with many examples of questions and see how that single LLM performs over diverse questions. Have you discovered prompting techniques that can teach the LLM to become a generally smart PM to provide good responses across diverse questions?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 146316676,
+        "user_id": 202674432,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-07-09T15:54:59.636Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "James Pratama",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/41cffebc-8efb-4caa-adad-9d567b732c58_1428x1428.png",
+        "handle": "jamespratama",
+        "reactor_names": [
+            "Mike Taylor"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 61426811,
+                "body": "Yes really good point. I think I can use the standardised patterns I used in these prompts to automatically generate new prompts for any PM task. Though the process is still quite brittle.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Yes really good point. I think I can use the standardised patterns I used in these prompts to automatically generate new prompts for any PM task. Though the process is still quite brittle."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 146316676,
+                "user_id": 2153547,
+                "ancestor_path": "61423176",
+                "type": "comment",
+                "deleted": false,
+                "date": "2024-07-09T16:24:54.422Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Mike Taylor",
+                "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4e00a9e-6bd9-4df8-93e8-58340504d506_400x400.jpeg",
+                "handle": "hammermt",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "hammermt",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Mike Taylor",
+                        "id": 2916178,
+                        "base_url": "https://hammermt.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jamespratama",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "James’s Substack",
+                "id": 2425519,
+                "base_url": "https://jamespratama.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 9,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 61431758,
+        "body": "I see we've spent time nit-picking the experiment, which is totally valid. I'm more interested in the conclusions of the experiment. Let's say that AI improves and can outperform product managers in 24 months, what does that look like? According to Carta's most recent reports, PM job hiring has significantly decreased in the last year. Are we already seeing the impact of AI on product? Will our jobs become obsolete?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I see we've spent time nit-picking the experiment, which is totally valid. I'm more interested in the conclusions of the experiment. Let's say that AI improves and can outperform product managers in 24 months, what does that look like? According to Carta's most recent reports, PM job hiring has significantly decreased in the last year. Are we already seeing the impact of AI on product? Will our jobs become obsolete?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 146316676,
+        "user_id": 134830212,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-07-09T17:05:33.716Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Katherine",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/49973ab9-523a-4ccb-bdab-8b0c82a1cd41_1125x2436.png",
+        "handle": "katherineinthesun",
+        "reactor_names": [
+            "Mike Taylor"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 61434283,
+                "body": "I suspect the slow down is more related to the end of the ZIRP era rather than AI. It's still too early and still not enough companies have adopted it fully. Rather than the end of the job I just suspect good PMs will be expected to have higher output. The companies I contract with haven't fired anyone but they have been slow to hire, so I think it'll be a sort of stasis at worst.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I suspect the slow down is more related to the end of the ZIRP era rather than AI. It's still too early and still not enough companies have adopted it fully. Rather than the end of the job I just suspect good PMs will be expected to have higher output. The companies I contract with haven't fired anyone but they have been slow to hire, so I think it'll be a sort of stasis at worst."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 146316676,
+                "user_id": 2153547,
+                "ancestor_path": "61431758",
+                "type": "comment",
+                "deleted": false,
+                "date": "2024-07-09T17:26:24.080Z",
+                "edited_at": "2024-07-09T17:26:39.835Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Mike Taylor",
+                "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4e00a9e-6bd9-4df8-93e8-58340504d506_400x400.jpeg",
+                "handle": "hammermt",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "hammermt",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Mike Taylor",
+                        "id": 2916178,
+                        "base_url": "https://hammermt.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "katherineinthesun",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Katherine’s Substack",
+                "id": 1601486,
+                "base_url": "https://katherineinthesun.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 61415818,
+        "body": "The fundamental flaw I found with this is experiment is that it requires a corpus of known good data (strategy docs, specs, etc.) to start with. Setting aside whether the content from Exponent is good or not (it’s actually quite bad), all that we’ve demonstrated is that AI is great at regurgitating similar content when properly prompted. You’ll also notice that all the examples were for well-known B2C products for which everyone has an opinion on what should be the next move. But no such corpus of data exists for the startup nobody’s heard of.\n\nTrue, if we get to a world in which AI is listening into and transcribing every single business conversation we have inside a company (an Orwellian future, but who knows) then AI might start to approach the output quality of a good PM. But will it actually be able to exercise good judgment or propose original ideas, or simply parrot what’s popular from that corpus? If it can truly do those things, then we’ve created sentience, and I’m not sure we should be worried solely about AI replacing PMs at that point.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The fundamental flaw I found with this is experiment is that it requires a corpus of known good data (strategy docs, specs, etc.) to start with. Setting aside whether the content from Exponent is good or not (it’s actually quite bad), all that we’ve demonstrated is that AI is great at regurgitating similar content when properly prompted. You’ll also notice that all the examples were for well-known B2C products for which everyone has an opinion on what should be the next move. But no such corpus of data exists for the startup nobody’s heard of."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "True, if we get to a world in which AI is listening into and transcribing every single business conversation we have inside a company (an Orwellian future, but who knows) then AI might start to approach the output quality of a good PM. But will it actually be able to exercise good judgment or propose original ideas, or simply parrot what’s popular from that corpus? If it can truly do those things, then we’ve created sentience, and I’m not sure we should be worried solely about AI replacing PMs at that point."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 146316676,
+        "user_id": 3589841,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-07-09T14:55:17.567Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Julian Dunn",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3a909d19-cb02-427a-8ae8-2d63f985e318_5835x3890.jpeg",
+        "handle": "juliandunn",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 61417211,
+                "body": "Yes I find that point very encouraging: we can offload all of our regurgitation tasks to the LLMs and spend all our time developing eclectic tastes to more interesting and innovative work. We can put those unique blends of preferences into the prompts to give the AI better context and data to make more interesting strategic decisions. That would be a huge win for the PM profession! I guess what this shows is just how much of the PM role as it currently stands can be done by regurgitating repeating patterns.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Yes I find that point very encouraging: we can offload all of our regurgitation tasks to the LLMs and spend all our time developing eclectic tastes to more interesting and innovative work. We can put those unique blends of preferences into the prompts to give the AI better context and data to make more interesting strategic decisions. That would be a huge win for the PM profession! I guess what this shows is just how much of the PM role as it currently stands can be done by regurgitating repeating patterns."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 146316676,
+                "user_id": 94219774,
+                "ancestor_path": "61415818",
+                "type": "comment",
+                "deleted": false,
+                "date": "2024-07-09T15:06:09.726Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "hammer_mt",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3cfda8dc-ac60-44f6-8fd1-a6613cb70f9b_144x144.png",
+                "handle": "hammermt270158",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "hammermt270158",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "hammer_mt",
+                        "id": 3385002,
+                        "base_url": "https://hammermt270158.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "juliandunn",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 61641950,
+        "body": "... so, won't be replacing at all? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "... so, won't be replacing at all?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 146316676,
+        "user_id": 14609849,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-07-11T15:09:34.828Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "stephen",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/be6d7822-d3aa-4413-b3bb-a1b1140cd656_400x400.jpeg",
+        "handle": "smw2",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "smw2",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 61495032,
+        "body": "Interesting experiment but I'm left with a lot of questions. \nFirst, if the prompt demands the response to be similar to the provided example, what attributes are we expecting to be different between human and AI outputs? Whats the goal here? To compare comprehensiveness between two outputs using very similar approaches? \n\nSecond, strong reservations on the inputs/examples used, Beau has articulated those very well in another comment.\n\nThird, disagree with the author that the fact that 100s of people voted for an AI response is a meaningful takeaway in itself. It's a good way to get engagement on socials but doesn't tell us any more. \n\nI like the experiment's idea but it warrants more rigorous analysis. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Interesting experiment but I'm left with a lot of questions."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "First, if the prompt demands the response to be similar to the provided example, what attributes are we expecting to be different between human and AI outputs? Whats the goal here? To compare comprehensiveness between two outputs using very similar approaches?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Second, strong reservations on the inputs/examples used, Beau has articulated those very well in another comment."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Third, disagree with the author that the fact that 100s of people voted for an AI response is a meaningful takeaway in itself. It's a good way to get engagement on socials but doesn't tell us any more."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I like the experiment's idea but it warrants more rigorous analysis."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 146316676,
+        "user_id": 14190371,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-07-10T05:40:24.078Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Param",
+        "photo_url": null,
+        "handle": "param921121",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 61495374,
+                "body": "How would you have designed the experiment differently? The goal is to follow up with more rigorous analysis given the interesting results of this test.\n\na) with prompt engineering the goal is usually to match human expectations on a task done my an LLM, so very often you have examples of the existing task done by a human, and you rate the responses based on human preferences as we have done here. Everyone has subjective differences of opinion on what a 'good' answer is on these fuzzy tasks so the best you can do is try to maximise on their subjective preferences.\nb) I addressed beau's comment but essentially this relates to subjectivity. Exponent has some of the best publicly available examples of real PM work, and these are among the best rates examples. Everyone keeps telling me these examples aren't good and they have better examples internally, yet if there aren't good examples we can point to publicly it's hard to advance the state of product management.\nc) human preference voting is precisely how models are evaluated by researchers. Our experiment wasn't designed to be held up to rigorous academic standards as I'm an operator not a researcher, but I am not sure what we could use other than human preferences to settle the debate on which answers are better.\nAny thoughts?",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "How would you have designed the experiment differently? The goal is to follow up with more rigorous analysis given the interesting results of this test."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "a) with prompt engineering the goal is usually to match human expectations on a task done my an LLM, so very often you have examples of the existing task done by a human, and you rate the responses based on human preferences as we have done here. Everyone has subjective differences of opinion on what a 'good' answer is on these fuzzy tasks so the best you can do is try to maximise on their subjective preferences."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "b) I addressed beau's comment but essentially this relates to subjectivity. Exponent has some of the best publicly available examples of real PM work, and these are among the best rates examples. Everyone keeps telling me these examples aren't good and they have better examples internally, yet if there aren't good examples we can point to publicly it's hard to advance the state of product management."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "c) human preference voting is precisely how models are evaluated by researchers. Our experiment wasn't designed to be held up to rigorous academic standards as I'm an operator not a researcher, but I am not sure what we could use other than human preferences to settle the debate on which answers are better."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Any thoughts?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 146316676,
+                "user_id": 2153547,
+                "ancestor_path": "61495032",
+                "type": "comment",
+                "deleted": false,
+                "date": "2024-07-10T05:49:56.040Z",
+                "edited_at": "2024-07-10T07:00:21.196Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Mike Taylor",
+                "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4e00a9e-6bd9-4df8-93e8-58340504d506_400x400.jpeg",
+                "handle": "hammermt",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "hammermt",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Mike Taylor",
+                        "id": 2916178,
+                        "base_url": "https://hammermt.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "param921121",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Param",
+                "id": 7481768,
+                "base_url": "https://param921121.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 62642280,
+        "body": "It's a great article, and I really appreciated the methodology you used and the rigor of the analysis.\nI think a lot of current PM tasks i.e. stuff we all do to achieve the outcome needed, will get augmented or replaced with LLMs (and other tools).\n\nThe part that'll take longer is the true PM Agent - the initiative someone needs to take and the grit and judgement you need to show. It's not impossible either. Over time I can see a lot of functions collapsing.\n\nI tried to write something up about this a little while ago..\nhttps://salgar.substack.com/publish/post/140727611\n\nThanks for the article! ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It's a great article, and I really appreciated the methodology you used and the rigor of the analysis."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I think a lot of current PM tasks i.e. stuff we all do to achieve the outcome needed, will get augmented or replaced with LLMs (and other tools)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The part that'll take longer is the true PM Agent - the initiative someone needs to take and the grit and judgement you need to show. It's not impossible either. Over time I can see a lot of functions collapsing."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I tried to write something up about this a little while ago.."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://salgar.substack.com/publish/post/140727611",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://salgar.substack.com/publish/post/140727611"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for the article!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10845,
+        "post_id": 146316676,
+        "user_id": 109974,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-07-20T01:34:12.875Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Satyajeet Salgar",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c27fb2a3-fcf7-4f59-9468-8b4ff1243b94_399x399.jpeg",
+        "handle": "salgar",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 62700503,
+                "body": "Agreed",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Agreed"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10845,
+                "post_id": 146316676,
+                "user_id": 1849774,
+                "ancestor_path": "62642280",
+                "type": "comment",
+                "deleted": false,
+                "date": "2024-07-20T17:53:29.855Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Lenny Rachitsky",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+                "handle": "lenny",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lenny",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Lenny's Newsletter",
+                        "id": 10845,
+                        "base_url": "https://www.lennysnewsletter.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": false,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 1,
+                        "publicationName": "Lenny's Newsletter",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10845
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "salgar",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "\"Another question I asked myself\" by Satyajeet Salgar",
+                "id": 396504,
+                "base_url": "https://salgar.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

@@ -1,0 +1,945 @@
+[
+    {
+        "id": 226570440,
+        "body": "This is good to look at from the POV of Baconian systematic inquiry, with a shot of David Deutsch as a clarifier.\n\nThe Baconian case\n\nBacon’s core argument in the Novum Organum was that individual genius operating in one shot — what he called the “anticipator of nature” — was the wrong model for producing reliable knowledge. E.g., the Aristotelian scholar who reasons from first principles to conclusions in a single chain was producing impressive-sounding output that was epistemically fragile. Instead, Bacon wanted systematic, iterative, institutionalized inquiry: decompose the problem, run structured observations, accumulate partial results, verify at each stage, revise.\n\nWhat’s striking is that in New Atlantis he literally described a research institution with specialized roles — some members travel and gather data, some run experiments, some interpret results, some compile and synthesize.\n\nThat is almost verbatim Planner-Worker-Judge. He invented the organizational architecture; we just waited 400 years to instantiate it in silicon.\n\nSo the article’s central claim — that single-shot prompting was never a model of intelligence but an artifact of removing all organizational structure — is essentially a rediscovery of Bacon’s complaint about Aristotelian scholasticism. The “brilliant intern” framing the article criticizes is precisely the lone-genius-in-one-shot model Bacon was arguing against in 1620. The harness is Baconian method, operationalized.\n\nWhere Deutsch adds something distinct\n\nDavid Deutsch’s dictum, “all problems are soluble,” is importantly different from Baconian optimism, and the difference matters here with the harness as well.\n\nBacon was an inductivist — accumulate enough observations and the pattern emerges.\n\nDeutsch, following Popper, thinks that’s the wrong account of how knowledge actually grows. Knowledge doesn’t accumulate upward from data. It grows through bold conjecture subjected to severe criticism — you propose a good explanation, you try hard to break it, what survives is your provisional knowledge. The engine is criticism, not accumulation.\n\nMapped onto the harness: the Workers aren’t primarily accumulating — they’re conjecturing. The Judge isn’t summarizing results — it’s criticizing. Restart cycles aren’t iteration in the Baconian inductive sense — they’re the survival of explanations that withstand attack. The harness is arguably more Deutschian/Popperian than strictly Baconian.\n\nSO: Deutsch’s “all problems are soluble” then maps onto the article’s architectural optimism precisely: there’s no domain that is in principle resistant to good epistemology. The reason the Cursor harness could transfer from code to spectral graph theory without modification is that the epistemological structure — conjecture, criticism, restart — is domain-invariant.\n\nWhich is exactly what Deutsch would predict. Good explanatory method doesn’t care what the subject matter is.\n\nBut Deutsch would push back on the article’s strongest claims, and this is where it gets interesting.\n\nDeutsch draws a hard line between problems that are soluble by computation over a known problem space and problems that require genuinely creative conjecture — new explanatory frameworks that couldn’t have been predicted from within the old one. He thinks the latter is what makes humans (and potentially AGI) “universal explainers,” and he’s skeptical that it’s reducible to any algorithm, however sophisticated.\n\nThe article’s Tier 3 — original theory-building, identifying which questions are worth asking — is precisely what Deutsch would say the harness cannot touch, not because of insufficient compute or architecture, but because creative conjecture isn’t a search problem. You can’t parallelize your way to a genuinely new explanation, because you don’t know what space you’re searching.\n\nThe Cursor result, on this reading, is impressive but not a counterexample to Deutsch’s limit. It improved a bound within an existing framework using a known technique (Marcus-Spielman-Srivastava). That’s Tier 2 by the article’s own classification — “involved but routine,” requiring sophistication but not a new explanatory leap. Deutsch would say: of course. The harness is a very good epistemological institution for everything short of the creative leap. And the creative leap is precisely what “all problems are soluble” requires — it just can’t be automated, because the whole point is that genuine solutions require new explanations we can’t currently see.\n\nSo: the harness is Baconian method in its organizational structure, and it’s Deutschian in its underlying epistemology (conjecture + criticism rather than induction). The convergence of four organizations on the same architecture is exactly what both Bacon and Deutsch would predict — good method is constrained by the structure of the problem, so independent discoverers converge on it.\n\nWhat Deutsch adds that Bacon doesn’t is the limit: “all problems are soluble” doesn’t mean all problems are harness-soluble. It means all problems yield to minds capable of genuinely creative explanation. The harness is the institutionalization of good epistemology for the parts of problems that are structured enough to criticize. The rest still requires what Deutsch calls a “universal explainer” — something that can create new explanatory frameworks, not just search existing ones more efficiently.\n\nThe article is probably right that we’ve been dramatically underestimating Tier 2. Deutsch would say we may be overestimating how much of Tier 3 the harness will eventually reach.​​​​​​​​​​​​​​​​",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is good to look at from the POV of Baconian systematic inquiry, with a shot of David Deutsch as a clarifier."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The Baconian case"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Bacon’s core argument in the Novum Organum was that individual genius operating in one shot — what he called the “anticipator of nature” — was the wrong model for producing reliable knowledge. E.g., the Aristotelian scholar who reasons from first principles to conclusions in a single chain was producing impressive-sounding output that was epistemically fragile. Instead, Bacon wanted systematic, iterative, institutionalized inquiry: decompose the problem, run structured observations, accumulate partial results, verify at each stage, revise."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What’s striking is that in New Atlantis he literally described a research institution with specialized roles — some members travel and gather data, some run experiments, some interpret results, some compile and synthesize."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That is almost verbatim Planner-Worker-Judge. He invented the organizational architecture; we just waited 400 years to instantiate it in silicon."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So the article’s central claim — that single-shot prompting was never a model of intelligence but an artifact of removing all organizational structure — is essentially a rediscovery of Bacon’s complaint about Aristotelian scholasticism. The “brilliant intern” framing the article criticizes is precisely the lone-genius-in-one-shot model Bacon was arguing against in 1620. The harness is Baconian method, operationalized."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Where Deutsch adds something distinct"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "David Deutsch’s dictum, “all problems are soluble,” is importantly different from Baconian optimism, and the difference matters here with the harness as well."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Bacon was an inductivist — accumulate enough observations and the pattern emerges."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Deutsch, following Popper, thinks that’s the wrong account of how knowledge actually grows. Knowledge doesn’t accumulate upward from data. It grows through bold conjecture subjected to severe criticism — you propose a good explanation, you try hard to break it, what survives is your provisional knowledge. The engine is criticism, not accumulation."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Mapped onto the harness: the Workers aren’t primarily accumulating — they’re conjecturing. The Judge isn’t summarizing results — it’s criticizing. Restart cycles aren’t iteration in the Baconian inductive sense — they’re the survival of explanations that withstand attack. The harness is arguably more Deutschian/Popperian than strictly Baconian."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "SO: Deutsch’s “all problems are soluble” then maps onto the article’s architectural optimism precisely: there’s no domain that is in principle resistant to good epistemology. The reason the Cursor harness could transfer from code to spectral graph theory without modification is that the epistemological structure — conjecture, criticism, restart — is domain-invariant."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Which is exactly what Deutsch would predict. Good explanatory method doesn’t care what the subject matter is."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "But Deutsch would push back on the article’s strongest claims, and this is where it gets interesting."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Deutsch draws a hard line between problems that are soluble by computation over a known problem space and problems that require genuinely creative conjecture — new explanatory frameworks that couldn’t have been predicted from within the old one. He thinks the latter is what makes humans (and potentially AGI) “universal explainers,” and he’s skeptical that it’s reducible to any algorithm, however sophisticated."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The article’s Tier 3 — original theory-building, identifying which questions are worth asking — is precisely what Deutsch would say the harness cannot touch, not because of insufficient compute or architecture, but because creative conjecture isn’t a search problem. You can’t parallelize your way to a genuinely new explanation, because you don’t know what space you’re searching."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The Cursor result, on this reading, is impressive but not a counterexample to Deutsch’s limit. It improved a bound within an existing framework using a known technique (Marcus-Spielman-Srivastava). That’s Tier 2 by the article’s own classification — “involved but routine,” requiring sophistication but not a new explanatory leap. Deutsch would say: of course. The harness is a very good epistemological institution for everything short of the creative leap. And the creative leap is precisely what “all problems are soluble” requires — it just can’t be automated, because the whole point is that genuine solutions require new explanations we can’t currently see."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So: the harness is Baconian method in its organizational structure, and it’s Deutschian in its underlying epistemology (conjecture + criticism rather than induction). The convergence of four organizations on the same architecture is exactly what both Bacon and Deutsch would predict — good method is constrained by the structure of the problem, so independent discoverers converge on it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What Deutsch adds that Bacon doesn’t is the limit: “all problems are soluble” doesn’t mean all problems are harness-soluble. It means all problems yield to minds capable of genuinely creative explanation. The harness is the institutionalization of good epistemology for the parts of problems that are structured enough to criticize. The rest still requires what Deutsch calls a “universal explainer” — something that can create new explanatory frameworks, not just search existing ones more efficiently."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The article is probably right that we’ve been dramatically underestimating Tier 2. Deutsch would say we may be overestimating how much of Tier 3 the harness will eventually reach.​​​​​​​​​​​​​​​​"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190401002,
+        "user_id": 1241324,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-12T02:32:34.558Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Dan Collison",
+        "photo_url": null,
+        "handle": "satisfieduser",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "satisfieduser",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Dan Collison",
+                "id": 4149913,
+                "base_url": "https://satisfieduser.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 226271280,
+        "body": "So the takeaway, Nate, for job security is to specialize in work that can’t be verified… fortune telling, divining rods, that sort of thing?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So the takeaway, Nate, for job security is to specialize in work that can’t be verified… fortune telling, divining rods, that sort of thing?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190401002,
+        "user_id": 21456643,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-11T15:07:20.151Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Joël Pittet",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9e5f6820-c8e4-4fe5-9f95-8730edf60a2f_144x144.png",
+        "handle": "joelpittet",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [
+            {
+                "id": 226293745,
+                "body": "Manage Value Creation:\n\n* Design - discern and define potential value. E.g. design business processes, products, and services that better serve people.\n\n* Decompose - dissect an epic into smaller user stories that can be individually verified and together lead to success.\n\n* Recover - if you made a mistake, find a way to get back on track.\n\n* Evaluate - recognize quality.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Manage Value Creation:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "* Design - discern and define potential value. E.g. design business processes, products, and services that better serve people."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "* Decompose - dissect an epic into smaller user stories that can be individually verified and together lead to success."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "* Recover - if you made a mistake, find a way to get back on track."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "* Evaluate - recognize quality."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 190401002,
+                "user_id": 19664848,
+                "ancestor_path": "226271280",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-11T15:51:22.113Z",
+                "edited_at": "2026-03-11T17:25:23.884Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Marc Schluper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+                "handle": "marc97229",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "marc97229",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Marc Schluper",
+                        "id": 7934609,
+                        "base_url": "https://marc97229.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 3,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joelpittet",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 226605485,
+        "body": "We no longer need much better LLM models. We now need to design and implement agentic orchestrating harnesses. I'm building an agentic harness using biomimetics to emulate organic metabolic processes, and using proven organizational methodologies to build systematically verifiable governance and observability, using what I call \"token metabolism\" to administer and optimize token consumption. I've even designed and built a \"digital mitochondria\" to regulate the agentic metabolism. I'm a \"team of one\", and working with very limited budget, but I'm very confident, I will soon be able to have a functional beta demo for the community to try. ✨",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We no longer need much better LLM models. We now need to design and implement agentic orchestrating harnesses. I'm building an agentic harness using biomimetics to emulate organic metabolic processes, and using proven organizational methodologies to build systematically verifiable governance and observability, using what I call \"token metabolism\" to administer and optimize token consumption. I've even designed and built a \"digital mitochondria\" to regulate the agentic metabolism. I'm a \"team of one\", and working with very limited budget, but I'm very confident, I will soon be able to have a functional beta demo for the community to try. ✨"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190401002,
+        "user_id": 323037953,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-12T04:52:33.673Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ciber",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8eea3377-50ea-482c-98f1-df67a5283809_150x150.png",
+        "handle": "ciber1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ciber1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Ciber",
+                "id": 8315298,
+                "base_url": "https://ciber1.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 226482387,
+        "body": "Meta skills are the way forward - views across domains and sub-domains, for Marketing, many layers could be resolved if we structure the thinking used for the sniff tests - is the marketing strategy any good... decode, and you will get there. I think meta skills can link to spatial awareness of real world business execution - until agents can see this they are executing with gaps that only we can see. Great post",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Meta skills are the way forward - views across domains and sub-domains, for Marketing, many layers could be resolved if we structure the thinking used for the sniff tests - is the marketing strategy any good... decode, and you will get there. I think meta skills can link to spatial awareness of real world business execution - until agents can see this they are executing with gaps that only we can see. Great post"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190401002,
+        "user_id": 33095589,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-11T22:29:30.250Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Craig Hazledine",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0d8f6c4c-17c7-452a-a0d7-a268000aac29_974x974.png",
+        "handle": "craighazledine",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "craighazledine",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 227045897,
+        "body": "Hi Nate, another great video, I'm with you 100%. I want to share an interesting things that actually is completely expected (because it's kind of how we work) and yet still fascinating. I'm using Claude Code and Claude Desktop on a side project. I use Claude Desktop (Opus) to plan my tasks and overall project, then I have it write tasks for Claude Code (usually Sonnet). The fascinating but completely predictable result is that when I immediately ask Claude Desktop to read the task it just produced, \"looking for problems, ambiguities, vagueness, or imprecision\" (yeah, I'm not a great prompter), 100% of the time it comes back with something significant it would change in the task instructions. Usually it takes me 3-4 iterations to get it down to minor or no comments. Sometimes I give the task to Claude Code after 2 or 3 times because I'm lazy.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Hi Nate, another great video, I'm with you 100%. I want to share an interesting things that actually is completely expected (because it's kind of how we work) and yet still fascinating. I'm using Claude Code and Claude Desktop on a side project. I use Claude Desktop (Opus) to plan my tasks and overall project, then I have it write tasks for Claude Code (usually Sonnet). The fascinating but completely predictable result is that when I immediately ask Claude Desktop to read the task it just produced, \"looking for problems, ambiguities, vagueness, or imprecision\" (yeah, I'm not a great prompter), 100% of the time it comes back with something significant it would change in the task instructions. Usually it takes me 3-4 iterations to get it down to minor or no comments. Sometimes I give the task to Claude Code after 2 or 3 times because I'm lazy."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190401002,
+        "user_id": 115855535,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-13T01:23:19.161Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jon Jingleberry",
+        "photo_url": null,
+        "handle": "jonjingleberry",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jonjingleberry",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 226996895,
+        "body": "My thought on tier 3, coming from a creative background is that some good amount here is also solveable, potentially using the types of organizing principles that have yielded outsized innovation in human systems and culture. Additional meta layers on the existing harness to evaluate the plans, strengthen test discrimination, intuitively point to expanding capabilities for the tier 2 set and equates roughly to well organized, successful and stable, leaning conservative though and with the risk of stagnation. Going further into creative realms, counterintuitive approaches, and chance discovery may require corresponding approaches from an agentic perspective. Things like mentor-mentee relationships with eager and oppositional students, competitions for commissions and \"prizes\", opinionated critique panels, and ultimately the development of aesthetics within the context of model interpreation. Stochastic behavior is not a bad substitute for creativity when used at scale, though perhaps closer to genetic evolution another commenter mentioned. The length of processing and time to solution for the truly novel is unknowable but the truth is that within business contexts, good enough now is almost always better than perfect later. That leaves just the portion of tier 3 or possibly its own tier where true novel and unexpected discoveries.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My thought on tier 3, coming from a creative background is that some good amount here is also solveable, potentially using the types of organizing principles that have yielded outsized innovation in human systems and culture. Additional meta layers on the existing harness to evaluate the plans, strengthen test discrimination, intuitively point to expanding capabilities for the tier 2 set and equates roughly to well organized, successful and stable, leaning conservative though and with the risk of stagnation. Going further into creative realms, counterintuitive approaches, and chance discovery may require corresponding approaches from an agentic perspective. Things like mentor-mentee relationships with eager and oppositional students, competitions for commissions and \"prizes\", opinionated critique panels, and ultimately the development of aesthetics within the context of model interpreation. Stochastic behavior is not a bad substitute for creativity when used at scale, though perhaps closer to genetic evolution another commenter mentioned. The length of processing and time to solution for the truly novel is unknowable but the truth is that within business contexts, good enough now is almost always better than perfect later. That leaves just the portion of tier 3 or possibly its own tier where true novel and unexpected discoveries."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190401002,
+        "user_id": 25154194,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-12T23:08:26.995Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Shawn Shafer",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/891565ee-6a15-4100-a3fb-c5007cdd1934_598x598.jpeg",
+        "handle": "shawnshafer",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "shawnshafer",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": null,
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 226445135,
+        "body": "Problem decomposition has been front and center for me the last week.\n\nConcepts: Structurally require separation of function and form, and slice the design thinly.\n\nhttps://x.com/rpggio_/status/2031833402899644657",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Problem decomposition has been front and center for me the last week."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Concepts: Structurally require separation of function and form, and slice the design thinly."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://x.com/rpggio_/status/2031833402899644657",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://x.com/rpggio_/status/2031833402899644657"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190401002,
+        "user_id": 201747003,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-11T21:02:33.070Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ryan",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/e084375c-68ee-4aae-943e-2961dedeec29_144x144.png",
+        "handle": "ryan673038",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ryan673038",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 226328895,
+        "body": "Brilliant. Structured systems simply perform better when it’s clear and concise. I hope we give AI a chance to really showcase its capabilities when they have those capabilities structured.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Brilliant. Structured systems simply perform better when it’s clear and concise. I hope we give AI a chance to really showcase its capabilities when they have those capabilities structured."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 190401002,
+        "user_id": 360797876,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-11T17:00:41.329Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "TJNAI",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6e2a0e01-9d46-4214-91b9-0b5176b1321c_2048x2048.jpeg",
+        "handle": "tjnai",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tjnai",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

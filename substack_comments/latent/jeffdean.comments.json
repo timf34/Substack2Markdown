@@ -1,0 +1,250 @@
+[
+    {
+        "id": 216136679,
+        "body": "The AI engineering focus here fills a real gap in the ecosystem.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The AI engineering focus here fills a real gap in the ecosystem."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 187741497,
+        "user_id": 365671558,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-18T09:22:49.168Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Alex Lastovetskiy",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/90598010-96a1-4348-911d-bce83d2fe450_356x356.jpeg",
+        "handle": "lastovetskiy",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "lastovetskiy",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Claw Code",
+                "id": 8532408,
+                "base_url": "https://clawcode.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 215843446,
+        "body": "Great interview, I really enjoyed it! 💚 🥃 ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great interview, I really enjoyed it! 💚 🥃"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 187741497,
+        "user_id": 2917490,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-17T17:41:31.876Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Liberty",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c3832cb4-be73-4bb5-a36d-9e4d584fa32e_48x48.png",
+        "handle": "libertyrpf",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "libertyrpf",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Liberty’s Highlights",
+                "id": 70226,
+                "base_url": "https://www.libertyrpf.com"
+            }
+        },
+        "user_bestseller_tier": 100,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": 100,
+            "subscriberTier": 1,
+            "leaderboard": {
+                "ranking": "paid",
+                "rank": 84,
+                "publicationName": "Liberty’s Highlights",
+                "label": "Technology",
+                "categoryId": "4",
+                "publicationId": 70226
+            },
+            "vip": false,
+            "badge": {
+                "type": "bestseller",
+                "tier": 100
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 215674485,
+        "body": "Jeff's framing of energy cost in picojoules as the real optimization target reframes how I think about model selection entirely. I spent weeks obsessing over benchmark scores before realizing the actual cost driver in my AI agent was data movement, not compute. When I switched from Opus for everything to routing tasks by complexity — Haiku for reads/searches, Opus for multi-step reasoning - costs dropped 80%. \n\nThe hierarchy logic matches Jeff's Flash vs Pro model: distill capability downward, not just shrink the model. Documented the actual numbers here: https://thoughts.jock.pl/p/claude-model-optimization-opus-haiku-ai-agent-costs-2026",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Jeff's framing of energy cost in picojoules as the real optimization target reframes how I think about model selection entirely. I spent weeks obsessing over benchmark scores before realizing the actual cost driver in my AI agent was data movement, not compute. When I switched from Opus for everything to routing tasks by complexity — Haiku for reads/searches, Opus for multi-step reasoning - costs dropped 80%."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The hierarchy logic matches Jeff's Flash vs Pro model: distill capability downward, not just shrink the model. Documented the actual numbers here: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://thoughts.jock.pl/p/claude-model-optimization-opus-haiku-ai-agent-costs-2026",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://thoughts.jock.pl/p/claude-model-optimization-opus-haiku-ai-agent-costs-2026"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 187741497,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-17T10:10:12.627Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

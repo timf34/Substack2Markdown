@@ -1,0 +1,4339 @@
+[
+    {
+        "id": 222221562,
+        "body": "I don't agree. I think people who believe in spec driven development are naive about how hard it is to write a full spec, compared to just writing code. There's a reason we use symbols with elaborate underlying meanings in mathematics: writing the equivalent in words is tedious.\n\nLook at the progression of level of *abstraction*: assembly -> C -> C++ -> python -> specs-for-LLMs. No that doesn't work. There's a step missing there. It's something between a high level language like python that is still precise and deterministic, and a spec which is a combination of words that have various meanings and cultural biases and ambiguities.\n\nSpec driven dev is an interim phase between pre AI languages, and genAI ability to generate code in said languages.\n\nIn 5 years there will be a new language that will be the real bridge and spec driven dev will be seen as a nice but rather feeble attempt at taking advantage of this new reality.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I don't agree. I think people who believe in spec driven development are naive about how hard it is to write a full spec, compared to just writing code. There's a reason we use symbols with elaborate underlying meanings in mathematics: writing the equivalent in words is tedious."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Look at the progression of level of *abstraction*: assembly -> C -> C++ -> python -> specs-for-LLMs. No that doesn't work. There's a step missing there. It's something between a high level language like python that is still precise and deterministic, and a spec which is a combination of words that have various meanings and cultural biases and ambiguities."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Spec driven dev is an interim phase between pre AI languages, and genAI ability to generate code in said languages."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In 5 years there will be a new language that will be the real bridge and spec driven dev will be seen as a nice but rather feeble attempt at taking advantage of this new reality."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 401738824,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-03T04:02:10.568Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Oliver Schoenborn",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/2b0d2cd5-bc40-427d-b78f-9f1a983ad15e_96x96.png",
+        "handle": "schollii",
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 19
+        },
+        "reaction_count": 19,
+        "children": [
+            {
+                "id": 230890178,
+                "body": "Reviewing spec doesn't work because specs are already longer then python diff.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Reviewing spec doesn't work because specs are already longer then python diff."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 189703430,
+                "user_id": 187884997,
+                "ancestor_path": "222221562",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-21T00:06:06.740Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Alex",
+                "photo_url": null,
+                "handle": "hackflow",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "hackflow",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Alex",
+                        "id": 9091680,
+                        "base_url": "https://hackflow.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 224691195,
+                "body": "We're developing such language. Check https://plainlang.org/",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "We're developing such language. Check "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "https://plainlang.org/",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://plainlang.org/"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 189703430,
+                "user_id": 7922449,
+                "ancestor_path": "222221562",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-08T06:54:52.599Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Dusan Omercevic",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/05ac89a6-8e5c-48dd-898c-fe8e37b78c89_640x640.jpeg",
+                "handle": "dusano",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "dusano",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "*codeplain",
+                        "id": 5604733,
+                        "base_url": "https://blog.codeplain.ai"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 223561963,
+                "body": "I take it that you don't like Gherkin (commonly used in BDD). What do you see as its shortcomings?",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I take it that you don't like Gherkin (commonly used in BDD). What do you see as its shortcomings?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 189703430,
+                "user_id": 17842506,
+                "ancestor_path": "222221562",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-05T19:54:10.494Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Erick G. Hagstrom",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/da627d7e-e062-4711-bdcf-2ccaa9ee2ed7_144x144.png",
+                "handle": "erickghagstrom",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "erickghagstrom",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 222991019,
+                "body": "Agreed. \"The agent implements. The BDD framework verifies\" is doing a lot of work here. We can't have the spec be separate from the program, because we can't trust the LLM to interpret \"Then they receive an email with a reset link\" correctly and write `sendEmailSpy.calledWith(...)`.\n\nWe should help the human write an enforceable \"spec\", basically programming lite, and then the LLM implements within those constraints.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Agreed. \"The agent implements. The BDD framework verifies\" is doing a lot of work here. We can't have the spec be separate from the program, because we can't trust the LLM to interpret \"Then they receive an email with a reset link\" correctly and write `sendEmailSpy.calledWith(...)`."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "We should help the human write an enforceable \"spec\", basically programming lite, and then the LLM implements within those constraints."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 189703430,
+                "user_id": 474245412,
+                "ancestor_path": "222221562",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-04T17:41:32.502Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "James Irwin",
+                "photo_url": null,
+                "handle": "jamesirwin222982",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "jamesirwin222982",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "schollii",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Oliver Schoenborn",
+                "id": 8130136,
+                "base_url": "https://schollii.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 24,
+        "children_count": 4,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222098339,
+        "body": "It’s funny to see how this dynamic plays out, over time:\n\n1. Agents almost never get it right.\n\n2. Agents getting it right sometimes.\n\n3. Agents getting it right often.\n\n4. Agents getting it right most of the time.\n\n5. Agents getting it right enough to teach other agents.\n\n… which actually feels like how you onboard and upskill a new engineer.\n\nFunny how that works.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It’s funny to see how this dynamic plays out, over time:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "1. Agents almost never get it right."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "2. Agents getting it right sometimes."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "3. Agents getting it right often."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "4. Agents getting it right most of the time."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "5. Agents getting it right enough to teach other agents."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "… which actually feels like how you onboard and upskill a new engineer."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Funny how that works."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 54423,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-02T22:19:56.959Z",
+        "edited_at": "2026-03-02T22:21:59.144Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 1,
+        "name": "8Lee",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6992612f-3d11-4a2c-83c1-0518674db408_1024x1024.jpeg",
+        "handle": "8lee",
+        "reactor_names": [
+            "Ankit Jain"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 11
+        },
+        "reaction_count": 11,
+        "children": [
+            {
+                "id": 222253107,
+                "body": "to me its not funny so much as \"agents are becoming more and more able to do human tasks\" which is pretty cool in the grand scheme of things and pretty scary that we got here in ~3-5 years",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "to me its not funny so much as \"agents are becoming more and more able to do human tasks\" which is pretty cool in the grand scheme of things and pretty scary that we got here in ~3-5 years"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 189703430,
+                "user_id": 89230629,
+                "ancestor_path": "222098339",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-03T06:24:15.645Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Latent.Space",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/db0f8d45-1eb8-4c02-a120-650d377ee52d_640x640.jpeg",
+                "handle": "swyx",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "swyx",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Latent.Space",
+                        "id": 1084089,
+                        "base_url": "https://www.latent.space"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": 5,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 45,
+                        "publicationName": "Latent.Space",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1084089
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 222415374,
+                "body": "Except that junior engineers actually learn and become senior engineers who use their experience to take responsibility for larger systems and lead other engineers. LLMs and AI agents can't, and they won't.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Except that junior engineers actually learn and become senior engineers who use their experience to take responsibility for larger systems and lead other engineers. LLMs and AI agents can't, and they won't."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 189703430,
+                "user_id": 9415999,
+                "ancestor_path": "222098339",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-03T15:43:28.288Z",
+                "edited_at": "2026-03-03T15:44:10.759Z",
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Patrick Senti",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/07ae20c1-fb56-4cb7-bfed-ff8b261bed8e_250x250.png",
+                "handle": "patricksenti",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 3
+                },
+                "reaction_count": 3,
+                "children": [
+                    {
+                        "id": 222421404,
+                        "body": "Wait, but why couldn't they? Onboarding into a new system or infrastructure requests a few requests through your favorite CLI tool and voila, I've been educated and informed. Is there a reason that an Agent couldn't take \"responsibility\" at some point for a few (many?) things like this?",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Wait, but why couldn't they? Onboarding into a new system or infrastructure requests a few requests through your favorite CLI tool and voila, I've been educated and informed. Is there a reason that an Agent couldn't take \"responsibility\" at some point for a few (many?) things like this?"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1084089,
+                        "post_id": 189703430,
+                        "user_id": 54423,
+                        "ancestor_path": "222098339.222415374",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-03-03T15:54:40.853Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "8Lee",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6992612f-3d11-4a2c-83c1-0518674db408_1024x1024.jpeg",
+                        "handle": "8lee",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [
+                            {
+                                "id": 229206027,
+                                "body": "Generative AI does not 'learn' (unless you're training the models, perhaps), at best you encode 'learnings' into the context buffer and hope you get the right outcomes.",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Generative AI does not 'learn' (unless you're training the models, perhaps), at best you encode 'learnings' into the context buffer and hope you get the right outcomes."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1084089,
+                                "post_id": 189703430,
+                                "user_id": 74886606,
+                                "ancestor_path": "222098339.222415374.222421404",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2026-03-17T16:54:49.658Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Kyle Smith",
+                                "photo_url": null,
+                                "handle": null,
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [
+                                    {
+                                        "id": 229206844,
+                                        "body": "I don't plan on hope. You can actually program this stuff to get deterministic outcomes. https://blog.yen.chat/p/skills",
+                                        "body_json": {
+                                            "type": "doc",
+                                            "attrs": {
+                                                "schemaVersion": "v1"
+                                            },
+                                            "content": [
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "I don't plan on hope. You can actually program this stuff to get deterministic outcomes. "
+                                                        },
+                                                        {
+                                                            "type": "text",
+                                                            "text": "https://blog.yen.chat/p/skills",
+                                                            "marks": [
+                                                                {
+                                                                    "type": "link",
+                                                                    "attrs": {
+                                                                        "href": "https://blog.yen.chat/p/skills"
+                                                                    }
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        "publication_id": 1084089,
+                                        "post_id": 189703430,
+                                        "user_id": 54423,
+                                        "ancestor_path": "222098339.222415374.222421404.229206027",
+                                        "type": "comment",
+                                        "deleted": false,
+                                        "date": "2026-03-17T16:56:16.243Z",
+                                        "edited_at": null,
+                                        "status": "published",
+                                        "pinned_by_user_id": null,
+                                        "restacks": 0,
+                                        "name": "8Lee",
+                                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6992612f-3d11-4a2c-83c1-0518674db408_1024x1024.jpeg",
+                                        "handle": "8lee",
+                                        "reactor_names": [],
+                                        "reaction": null,
+                                        "reactions": {
+                                            "❤": 0
+                                        },
+                                        "reaction_count": 0,
+                                        "children": [
+                                            {
+                                                "id": 229210204,
+                                                "body": "You have an interesting definition of \"deterministic\" there.",
+                                                "body_json": {
+                                                    "type": "doc",
+                                                    "attrs": {
+                                                        "schemaVersion": "v1"
+                                                    },
+                                                    "content": [
+                                                        {
+                                                            "type": "paragraph",
+                                                            "content": [
+                                                                {
+                                                                    "type": "text",
+                                                                    "text": "You have an interesting definition of \"deterministic\" there."
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                },
+                                                "publication_id": 1084089,
+                                                "post_id": 189703430,
+                                                "user_id": 74886606,
+                                                "ancestor_path": "222098339.222415374.222421404.229206027.229206844",
+                                                "type": "comment",
+                                                "deleted": false,
+                                                "date": "2026-03-17T17:02:33.304Z",
+                                                "edited_at": null,
+                                                "status": "published",
+                                                "pinned_by_user_id": null,
+                                                "restacks": 0,
+                                                "name": "Kyle Smith",
+                                                "photo_url": null,
+                                                "handle": null,
+                                                "reactor_names": [],
+                                                "reaction": null,
+                                                "reactions": {
+                                                    "❤": 0
+                                                },
+                                                "reaction_count": 0,
+                                                "children": [],
+                                                "bans": [],
+                                                "suppressed": false,
+                                                "user_banned": false,
+                                                "user_banned_for_comment": false,
+                                                "user_slug": "74886606-kyle-smith",
+                                                "metadata": {
+                                                    "is_author": false,
+                                                    "membership_state": null,
+                                                    "eligibleForGift": true
+                                                },
+                                                "user_bestseller_tier": null,
+                                                "can_dm": true,
+                                                "userStatus": {
+                                                    "bestsellerTier": null,
+                                                    "subscriberTier": 1,
+                                                    "leaderboard": null,
+                                                    "vip": false,
+                                                    "badge": {
+                                                        "type": "subscriber",
+                                                        "tier": 1,
+                                                        "accent_colors": null
+                                                    },
+                                                    "subscriber": null
+                                                },
+                                                "score": 1,
+                                                "children_count": 0,
+                                                "reported_by_user": false,
+                                                "restacked": false
+                                            }
+                                        ],
+                                        "bans": [],
+                                        "suppressed": false,
+                                        "user_banned": false,
+                                        "user_banned_for_comment": false,
+                                        "user_slug": "8lee",
+                                        "metadata": {
+                                            "is_author": false,
+                                            "membership_state": null,
+                                            "eligibleForGift": true,
+                                            "author_on_other_pub": {
+                                                "name": "Digital Onigiri",
+                                                "id": 7373375,
+                                                "base_url": "https://blog.yen.chat"
+                                            }
+                                        },
+                                        "user_bestseller_tier": null,
+                                        "can_dm": true,
+                                        "userStatus": null,
+                                        "score": 1,
+                                        "children_count": 1,
+                                        "reported_by_user": false,
+                                        "restacked": false
+                                    }
+                                ],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "74886606-kyle-smith",
+                                "metadata": {
+                                    "is_author": false,
+                                    "membership_state": null,
+                                    "eligibleForGift": true
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": 1,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "subscriber",
+                                        "tier": 1,
+                                        "accent_colors": null
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 2,
+                                "children_count": 1,
+                                "reported_by_user": false,
+                                "restacked": false
+                            },
+                            {
+                                "id": 222869547,
+                                "body": "Do you really want A.I. to take responsibility? That's where we begin to give them true power. Is that what we want?",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Do you really want A.I. to take responsibility? That's where we begin to give them true power. Is that what we want?"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1084089,
+                                "post_id": 189703430,
+                                "user_id": 474139696,
+                                "ancestor_path": "222098339.222415374.222421404",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2026-03-04T13:35:42.842Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "paradigm",
+                                "photo_url": null,
+                                "handle": "ultraparadigm",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 0
+                                },
+                                "reaction_count": 0,
+                                "children": [
+                                    {
+                                        "id": 222874073,
+                                        "body": "Tell me you’ve never seriously used AI tools for swe without telling me that you’ve never used them…",
+                                        "body_json": {
+                                            "type": "doc",
+                                            "attrs": {
+                                                "schemaVersion": "v1"
+                                            },
+                                            "content": [
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "Tell me you’ve never seriously used AI tools for swe without telling me that you’ve never used them…"
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        "publication_id": 1084089,
+                                        "post_id": 189703430,
+                                        "user_id": 54423,
+                                        "ancestor_path": "222098339.222415374.222421404.222869547",
+                                        "type": "comment",
+                                        "deleted": false,
+                                        "date": "2026-03-04T13:46:12.189Z",
+                                        "edited_at": null,
+                                        "status": "published",
+                                        "pinned_by_user_id": null,
+                                        "restacks": 0,
+                                        "name": "8Lee",
+                                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6992612f-3d11-4a2c-83c1-0518674db408_1024x1024.jpeg",
+                                        "handle": "8lee",
+                                        "reactor_names": [],
+                                        "reaction": null,
+                                        "reactions": {
+                                            "❤": 3
+                                        },
+                                        "reaction_count": 3,
+                                        "children": [],
+                                        "bans": [],
+                                        "suppressed": false,
+                                        "user_banned": false,
+                                        "user_banned_for_comment": false,
+                                        "user_slug": "8lee",
+                                        "metadata": {
+                                            "is_author": false,
+                                            "membership_state": null,
+                                            "eligibleForGift": true,
+                                            "author_on_other_pub": {
+                                                "name": "Digital Onigiri",
+                                                "id": 7373375,
+                                                "base_url": "https://blog.yen.chat"
+                                            }
+                                        },
+                                        "user_bestseller_tier": null,
+                                        "can_dm": true,
+                                        "userStatus": null,
+                                        "score": 4,
+                                        "children_count": 0,
+                                        "reported_by_user": false,
+                                        "restacked": false
+                                    }
+                                ],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "ultraparadigm",
+                                "metadata": {
+                                    "is_author": false,
+                                    "membership_state": null,
+                                    "eligibleForGift": true
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": null,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": null,
+                                    "subscriber": null
+                                },
+                                "score": 1,
+                                "children_count": 1,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "8lee",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Digital Onigiri",
+                                "id": 7373375,
+                                "base_url": "https://blog.yen.chat"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": null,
+                        "score": 2,
+                        "children_count": 2,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "patricksenti",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "scaled python",
+                        "id": 1168689,
+                        "base_url": "https://scaledpython.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 4,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "8lee",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Onigiri",
+                "id": 7373375,
+                "base_url": "https://blog.yen.chat"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 16,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222101774,
+        "body": "I am not reviewing code anymore. But I am user testing my software 10x more.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I am not reviewing code anymore. But I am user testing my software 10x more."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 112910979,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-02T22:27:45.432Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "The knowledge worker",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6abe3f60-46dd-436d-bfff-f96a8c9f0c57_4160x4160.jpeg",
+        "handle": "theknowledgeworker",
+        "reactor_names": [
+            "Latent.Space",
+            "Ankit Jain"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 6
+        },
+        "reaction_count": 6,
+        "children": [
+            {
+                "id": 225425269,
+                "body": "Agreed! This is the direction I took for rearranging around AI code too.\n\nQA experience is about to become the bolded line on a lot of SW dev resumes.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Agreed! This is the direction I took for rearranging around AI code too."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "QA experience is about to become the bolded line on a lot of SW dev resumes."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 189703430,
+                "user_id": 1813728,
+                "ancestor_path": "222101774",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-09T20:24:41.048Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Peter",
+                "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9e4516f9-e849-4fa2-b794-55cc679f7f1b_973x1173.png",
+                "handle": "peterw",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "peterw",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Peter's Ponderings",
+                        "id": 10865,
+                        "base_url": "https://peterw.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 222129078,
+                "body": "This is the shift! So many engineers (#NotAllEngineers) used to spend all their time looking at code and none of their time looking at the actual product users are using. When Claude is doing the coding for you, it leaves a lot more time for dogfooding.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "This is the shift! So many engineers (#NotAllEngineers) used to spend all their time looking at code and none of their time looking at the actual product users are using. When Claude is doing the coding for you, it leaves a lot more time for dogfooding."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 189703430,
+                "user_id": 2796363,
+                "ancestor_path": "222101774",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-02T23:31:49.682Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Laurie @ Role Call",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/b2fa3be3-d88a-4b05-88e1-25417ae8b642_800x800.jpeg",
+                "handle": "lauriestark",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "lauriestark",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Role Call",
+                        "id": 5405046,
+                        "base_url": "https://lauriestark.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "theknowledgeworker",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The knowledge worker",
+                "id": 2018775,
+                "base_url": "https://theknowledgeworker.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 11,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 232617774,
+        "body": "It's been 3 weeks since this article.. thanks everyone who engaged in the conversation. Attempting to address some of the comments broadly: https://www.aviator.co/blog/code-review-dead/",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It's been 3 weeks since this article.. thanks everyone who engaged in the conversation. Attempting to address some of the comments broadly: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://www.aviator.co/blog/code-review-dead/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.aviator.co/blog/code-review-dead/"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 98861196,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-24T16:33:33.873Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Ankit Jain",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a14db703-7296-4b4a-9eef-53c10e349fe7_3800x3800.jpeg",
+        "handle": "ankitaviator",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ankitaviator",
+        "metadata": {
+            "is_author": true,
+            "membership_state": "free_signup",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Ankit Jain",
+                "id": 8192237,
+                "base_url": "https://ankit153.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 10,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222250897,
+        "body": "Thanks for putting this together. That’s something I’ve been thinking for a while now. Code reviews have become a bottleneck now, and we have to change the mindset to fix it. It won’t be easy, but ot has to be done to move forward",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for putting this together. That’s something I’ve been thinking for a while now. Code reviews have become a bottleneck now, and we have to change the mindset to fix it. It won’t be easy, but ot has to be done to move forward"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 15363313,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-03T06:12:35.572Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Volodymyr Stelmakh",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d7cecefa-11ba-49e8-ad0d-7b17f30d1974_1852x1852.jpeg",
+        "handle": "stelmakh",
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "stelmakh",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Quiet Leadership",
+                "id": 2795178,
+                "base_url": "https://stelmakh.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222124722,
+        "body": "Excellent that you quoted from StrongDM!\n\nMore awareness is needed for \"Code must not be written by humans / Code must not be reviewed by humans\".",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Excellent that you quoted from StrongDM!"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "More awareness is needed for \"Code must not be written by humans / Code must not be reviewed by humans\"."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 14145292,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-02T23:21:28.470Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Immanuel Giulea",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/5d5a3718-c1d6-4760-90ab-5314080498e4_96x96.jpeg",
+        "handle": "immanuelgiulea",
+        "reactor_names": [
+            "Ankit Jain"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "immanuelgiulea",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222120477,
+        "body": "\"Human-written code died in 2025. Code reviews will die in 2026.\"\n\nWhat won't go away. Humans maintaining bad AI code. Cognitive debt.\n\nLLMs generate security-vulnerable code thirty percent of the time. That may improve if models are specifically trained on proper DevSecOPS. But it won't go away.\n\nBottom line: LLMs are not deterministic. They are not AGI. They are trained on bad human coding practices, which is endemic in the software industry, so they produce bad code.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"Human-written code died in 2025. Code reviews will die in 2026.\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What won't go away. Humans maintaining bad AI code. Cognitive debt."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "LLMs generate security-vulnerable code thirty percent of the time. That may improve if models are specifically trained on proper DevSecOPS. But it won't go away."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Bottom line: LLMs are not deterministic. They are not AGI. They are trained on bad human coding practices, which is endemic in the software industry, so they produce bad code."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 18914973,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-02T23:11:15.474Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "richardstevenhack",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/566643bd-415a-4f59-8cda-35303c11b535_499x480.gif",
+        "handle": "richardstevenhack",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 222127449,
+                "body": "If you look around, a lot of code written by humans also have vulnerabilities and tech debt. Even if models don't get significantly better, some of the quality problems can be solved by building better guardrails using both predictive and deterministic rules.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "If you look around, a lot of code written by humans also have vulnerabilities and tech debt. Even if models don't get significantly better, some of the quality problems can be solved by building better guardrails using both predictive and deterministic rules."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 189703430,
+                "user_id": 98861196,
+                "ancestor_path": "222120477",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-02T23:27:51.066Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Ankit Jain",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a14db703-7296-4b4a-9eef-53c10e349fe7_3800x3800.jpeg",
+                "handle": "ankitaviator",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 222130187,
+                        "body": "Code written by humans with vulnerabilities is precisely my point. That's where AI learned to do the same. Cognitive debt is the new term and it's worse than tech debt.\n\nI doubt the quality problems can be \"solved\". Improved, no doubt. Not \"solved\" - until we get much better AI than LLMs.\n\nAs for guardrails, they don't exist, inherently. See here:\n\nIf You Bought Anthropic's Make Believe, It's Time To Grow Up\n\nhttps://disesdi.substack.com/p/if-you-bought-anthropics-make-believe",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Code written by humans with vulnerabilities is precisely my point. That's where AI learned to do the same. Cognitive debt is the new term and it's worse than tech debt."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I doubt the quality problems can be \"solved\". Improved, no doubt. Not \"solved\" - until we get much better AI than LLMs."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "As for guardrails, they don't exist, inherently. See here:"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "If You Bought Anthropic's Make Believe, It's Time To Grow Up"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "https://disesdi.substack.com/p/if-you-bought-anthropics-make-believe",
+                                            "marks": [
+                                                {
+                                                    "type": "link",
+                                                    "attrs": {
+                                                        "href": "https://disesdi.substack.com/p/if-you-bought-anthropics-make-believe"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1084089,
+                        "post_id": 189703430,
+                        "user_id": 18914973,
+                        "ancestor_path": "222120477.222127449",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-03-02T23:34:33.514Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "richardstevenhack",
+                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/566643bd-415a-4f59-8cda-35303c11b535_499x480.gif",
+                        "handle": "richardstevenhack",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 4
+                        },
+                        "reaction_count": 4,
+                        "children": [
+                            {
+                                "id": 222134257,
+                                "body": "Do I believe that AI can ever write code without bugs - No\n\nDo I believe that AI can ever write code better than most humans - Soon!\n\nGuardrails will follow similar patterns. So if millions of lives depend on it, you cannot rely on automated systems.",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Do I believe that AI can ever write code without bugs - No"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Do I believe that AI can ever write code better than most humans - Soon!"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Guardrails will follow similar patterns. So if millions of lives depend on it, you cannot rely on automated systems."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1084089,
+                                "post_id": 189703430,
+                                "user_id": 98861196,
+                                "ancestor_path": "222120477.222127449.222130187",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2026-03-02T23:44:38.456Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Ankit Jain",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a14db703-7296-4b4a-9eef-53c10e349fe7_3800x3800.jpeg",
+                                "handle": "ankitaviator",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 0
+                                },
+                                "reaction_count": 0,
+                                "children": [
+                                    {
+                                        "id": 223467460,
+                                        "body": "Maybe this is because humans are not building deterministic systems? Guardrails are part of the deterministic system. Guardrails for AI means both non-negotiable constraints and guardrails that allow decision making with boundaries. It also means understanding what causes drift, and how to mitigate it.",
+                                        "body_json": {
+                                            "type": "doc",
+                                            "attrs": {
+                                                "schemaVersion": "v1"
+                                            },
+                                            "content": [
+                                                {
+                                                    "type": "paragraph",
+                                                    "content": [
+                                                        {
+                                                            "type": "text",
+                                                            "text": "Maybe this is because humans are not building deterministic systems? Guardrails are part of the deterministic system. Guardrails for AI means both non-negotiable constraints and guardrails that allow decision making with boundaries. It also means understanding what causes drift, and how to mitigate it."
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        "publication_id": 1084089,
+                                        "post_id": 189703430,
+                                        "user_id": 384334597,
+                                        "ancestor_path": "222120477.222127449.222130187.222134257",
+                                        "type": "comment",
+                                        "deleted": false,
+                                        "date": "2026-03-05T16:46:55.059Z",
+                                        "edited_at": null,
+                                        "status": "published",
+                                        "pinned_by_user_id": null,
+                                        "restacks": 0,
+                                        "name": "Suzanne Margolis",
+                                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fcdd208c-ceda-4cca-a404-65676768654b_2196x2196.jpeg",
+                                        "handle": "archiecur",
+                                        "reactor_names": [],
+                                        "reaction": null,
+                                        "reactions": {
+                                            "❤": 0
+                                        },
+                                        "reaction_count": 0,
+                                        "children": [],
+                                        "bans": [],
+                                        "suppressed": false,
+                                        "user_banned": false,
+                                        "user_banned_for_comment": false,
+                                        "user_slug": "archiecur",
+                                        "metadata": {
+                                            "is_author": false,
+                                            "membership_state": "free_signup",
+                                            "eligibleForGift": true
+                                        },
+                                        "user_bestseller_tier": null,
+                                        "can_dm": true,
+                                        "userStatus": {
+                                            "bestsellerTier": null,
+                                            "subscriberTier": null,
+                                            "leaderboard": null,
+                                            "vip": false,
+                                            "badge": null,
+                                            "subscriber": null
+                                        },
+                                        "score": 1,
+                                        "children_count": 0,
+                                        "reported_by_user": false,
+                                        "restacked": false
+                                    }
+                                ],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "ankitaviator",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": "free_signup",
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Ankit Jain",
+                                        "id": 8192237,
+                                        "base_url": "https://ankit153.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": null,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": null,
+                                    "subscriber": null
+                                },
+                                "score": 5,
+                                "children_count": 1,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "richardstevenhack",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "free_signup",
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "The Five Essentials",
+                                "id": 416518,
+                                "base_url": "https://richardstevenhack.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": null
+                            },
+                            "subscriber": null
+                        },
+                        "score": 5,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "ankitaviator",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Ankit Jain",
+                        "id": 8192237,
+                        "base_url": "https://ankit153.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "richardstevenhack",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The Five Essentials",
+                "id": 416518,
+                "base_url": "https://richardstevenhack.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 5,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222978575,
+        "body": "> The agent can’t negotiate with a failing test.\n\nIt can, and it absolutely does. I can't count the number of times Claude has said \"oh that was failing before, it has nothing to do with my changes\" or \"I'll just comment out this broken test\".\n\nIf you are watching like a hawk you MIGHT catch it when the agent is making changes. If you're not, you have a chance to catch it in PR. If you're solely relying on agents to review your code, you won't catch it at all.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "> The agent can’t negotiate with a failing test."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It can, and it absolutely does. I can't count the number of times Claude has said \"oh that was failing before, it has nothing to do with my changes\" or \"I'll just comment out this broken test\"."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If you are watching like a hawk you MIGHT catch it when the agent is making changes. If you're not, you have a chance to catch it in PR. If you're solely relying on agents to review your code, you won't catch it at all."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 474238347,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-04T17:16:15.772Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jeff Hiner",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6717cb3f-14a9-4443-b269-070e7199b080_200x200.png",
+        "handle": "jeffhiner1",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jeffhiner1",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": false,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 4,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 223161971,
+        "body": "Interesting post, but I'd push back on the core premise.\n\nWe can agree that coding costs have dropped. But that's an argument for investing in better human-review tooling, not for removing humans from the loop.\n\nSpec-driven development sounds clean until you're actually in the problem space. Your password reset example has dozens of unstated assumptions baked in: token TTL, session invalidation, MFA behavior, rate limiting, and what happens to suspended accounts. The iteration is the discovery. Removing that loop means misaligned outcomes, customer impact, and costs that don't show up until it's too late to fix them cheaply.\n\nAnd the reviewer's job isn't catching bugs in a diff. It's pressure-testing the solution against intent. Does this reset flow need to be auditable for compliance reasons? What are the failure modes? Does this actually solve what the spec writer meant? Those aren't mechanical questions. An adversarial agent probes what it was told to look for. A human asks what wasn't thought of yet.\n\nOn permission scoping as architecture, the footguns aren't as clearly labeled as \"touches auth logic.\" Blast radius isn't defined by file boundaries. A utility function can be part of the call path of a payment flow. File-level scoping tells you what the agent touched, not what it broke.\n\nThe volume problem is real, but it isn't infinite. There's a natural ceiling on how much meaningful change a system can absorb at once. Tiered review lanes, informed by tooling that identifies low-impact changes, can handle throughput without removing human judgment from the changes that actually matter.\n\nThe future of software engineering is judgment.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Interesting post, but I'd push back on the core premise."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "We can agree that coding costs have dropped. But that's an argument for investing in better human-review tooling, not for removing humans from the loop."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Spec-driven development sounds clean until you're actually in the problem space. Your password reset example has dozens of unstated assumptions baked in: token TTL, session invalidation, MFA behavior, rate limiting, and what happens to suspended accounts. The iteration is the discovery. Removing that loop means misaligned outcomes, customer impact, and costs that don't show up until it's too late to fix them cheaply."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "And the reviewer's job isn't catching bugs in a diff. It's pressure-testing the solution against intent. Does this reset flow need to be auditable for compliance reasons? What are the failure modes? Does this actually solve what the spec writer meant? Those aren't mechanical questions. An adversarial agent probes what it was told to look for. A human asks what wasn't thought of yet."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "On permission scoping as architecture, the footguns aren't as clearly labeled as \"touches auth logic.\" Blast radius isn't defined by file boundaries. A utility function can be part of the call path of a payment flow. File-level scoping tells you what the agent touched, not what it broke."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The volume problem is real, but it isn't infinite. There's a natural ceiling on how much meaningful change a system can absorb at once. Tiered review lanes, informed by tooling that identifies low-impact changes, can handle throughput without removing human judgment from the changes that actually matter."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The future of software engineering is judgment."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 113654457,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-04T23:59:41.321Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Martin H Berwanger",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dac13a46-12fc-45f5-90d2-06b5799f0ad7_144x144.png",
+        "handle": "martinhberwanger727496",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "martinhberwanger727496",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222414200,
+        "body": "The solution to \"too many PRs and they are too big to review\" is not to get humans out of the loop. At least not if the PRs are generated by unreliable AI that cannot be verified otherwise.\n\nIf we want to use AI to generate code that can be verified, we have to use a more formal approach to specification so that the generated code can be verified with accuracy to match expectations.\n\nThat is we need better specification languages from which executable code can be generated - aka programming languages. If we have that, perhaps AI code generation will get to a level of reliability that is acceptable.\n\nI would argue that we once we get there, however, we don't really need AI anymore. We can quite simply translate the specification into executable code - aka using compilers.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The solution to \"too many PRs and they are too big to review\" is not to get humans out of the loop. At least not if the PRs are generated by unreliable AI that cannot be verified otherwise."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If we want to use AI to generate code that can be verified, we have to use a more formal approach to specification so that the generated code can be verified with accuracy to match expectations."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That is we need better specification languages from which executable code can be generated - aka programming languages. If we have that, perhaps AI code generation will get to a level of reliability that is acceptable."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I would argue that we once we get there, however, we don't really need AI anymore. We can quite simply translate the specification into executable code - aka using compilers."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 9415999,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-03T15:41:15.643Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Patrick Senti",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/07ae20c1-fb56-4cb7-bfed-ff8b261bed8e_250x250.png",
+        "handle": "patricksenti",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "patricksenti",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "scaled python",
+                "id": 1168689,
+                "base_url": "https://scaledpython.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222493129,
+        "body": "Major question here that you didn’t address, AI agents can’t take accountability, if OpenAI or Anthropic takes accountability for the code their AI breaks, then now we can start talking about exponentials, if I’m the one taking accountability for anything the AI breaks, there is no way I’m gonna blindly let it generate slop, I’m not stupid enough to hurt my own career",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Major question here that you didn’t address, AI agents can’t take accountability, if OpenAI or Anthropic takes accountability for the code their AI breaks, then now we can start talking about exponentials, if I’m the one taking accountability for anything the AI breaks, there is no way I’m gonna blindly let it generate slop, I’m not stupid enough to hurt my own career"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 313107998,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-03T18:12:30.703Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Arnav",
+        "photo_url": null,
+        "handle": "arnav814672",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 222556112,
+                "body": "Fair point, but can be viewed from a different reference point.\n\nIf humans make mistakes, we (1) teach them how to write better code and also (2) build feedback loops as guardrails that can catch errors. If we want accountability so that we can fire the human the moment they make a mistake, then you would not have a team very soon.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Fair point, but can be viewed from a different reference point."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "If humans make mistakes, we (1) teach them how to write better code and also (2) build feedback loops as guardrails that can catch errors. If we want accountability so that we can fire the human the moment they make a mistake, then you would not have a team very soon."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 189703430,
+                "user_id": 98861196,
+                "ancestor_path": "222493129",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-03T20:24:15.794Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Ankit Jain",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a14db703-7296-4b4a-9eef-53c10e349fe7_3800x3800.jpeg",
+                "handle": "ankitaviator",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "ankitaviator",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Ankit Jain",
+                        "id": 8192237,
+                        "base_url": "https://ankit153.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "arnav814672",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 251807992,
+        "body": "what is more dangerous - agent which is 90% right 100% of times or an agent which is 100% right 90% of the time — the other 10% its just confidently wrong in a really convincing accent",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1",
+                "title": null
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "what is more dangerous - agent which is 90% right 100% of times or an agent which is 100% right 90% of the time — the other 10% its just confidently wrong in a really convincing accent"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 202188210,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-04-30T22:32:45.153Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "LaVitaVerse",
+        "photo_url": null,
+        "handle": "lavitaverse",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "lavitaverse",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 234008986,
+        "body": "This argument is taking us to the direction of - do we need developers at all? If all it needs is the spec, what is the use of developers? Coding guidelines and invariants can be universal. Product managers can write the spec, thinking of functionality they need.\n\n\"You never have to read the implementation unless something fails. \" Thats why you have to read it before it fails. :D",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This argument is taking us to the direction of - do we need developers at all? If all it needs is the spec, what is the use of developers? Coding guidelines and invariants can be universal. Product managers can write the spec, thinking of functionality they need."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"You never have to read the implementation unless something fails. \" Thats why you have to read it before it fails. :D"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 2164019,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-27T07:51:28.268Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Sonal Goyal",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c7e90382-2a32-493d-8bad-5d1814f387b8_512x512.jpeg",
+        "handle": "sonalgoyal",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "sonalgoyal",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "The Identity Layer",
+                "id": 491920,
+                "base_url": "https://www.learningfromdata.zingg.ai"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 232157161,
+        "body": "With the multi-agent comparison approach, I would be worried about context drift feeding the agents. If these are different LLMs or using different context inputs, are you getting the best result or simply the best result with the context provided? You select the best output but how does this compare to say interatively improving the inputs to a single LLM through multiple runs?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "With the multi-agent comparison approach, I would be worried about context drift feeding the agents. If these are different LLMs or using different context inputs, are you getting the best result or simply the best result with the context provided? You select the best output but how does this compare to say interatively improving the inputs to a single LLM through multiple runs?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 165573402,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-23T18:41:14.284Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jeff Huckaby",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/8efaf432-1e0f-450c-ac47-0f740e32cfe0_600x600.webp",
+        "handle": "rackaid",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "rackaid",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Sound Decisions",
+                "id": 8074484,
+                "base_url": "https://rackaid.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 230889677,
+        "body": "Reviewing spec doesn't work because specs are already longer then python diff.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Reviewing spec doesn't work because specs are already longer then python diff."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 187884997,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-21T00:04:33.300Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Alex",
+        "photo_url": null,
+        "handle": "hackflow",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "hackflow",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Alex",
+                "id": 9091680,
+                "base_url": "https://hackflow.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 227720169,
+        "body": "so TL;DR: this would be a massive ultra fast test in production",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "so TL;DR: this would be a massive ultra fast test in production"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 151517058,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-14T14:30:45.062Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jimmy Pang",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/eb4ba2cf-9b25-4bb5-9256-15079746e3fc_800x800.jpeg",
+        "handle": "jimmypang",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jimmypang",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Data Biz",
+                "id": 7064399,
+                "base_url": "https://jimmypang.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 226439747,
+        "body": "I think you’re raising a valid concern, but I’m not sure the trade-off is quite “specs vs code.”\n\nHistorically, every step up the abstraction ladder didn’t eliminate the lower layer, instead it changed who has to reason about it. Assembly didn’t disappear when C arrived; it just became a compiler problem. Python didn’t remove C; it moved the complexity into interpreters and runtimes.\n\nSpec-driven workflows with agents feel quite similar.. The spec isn’t trying to replace a programming language in the same sense that Python replaced C. It’s closer to defining intent, constraints, and verification criteria, so that machines can safely explore the implementation space.\n\nYou’re right that natural language specs are messy and ambiguous. But the interesting thing happening now is that the “spec” is increasingly structured: constraints, acceptance tests, invariants, contracts, guardrails, etc. In practice it starts looking less like prose and more like a layered artifact:\n\n(1) intent (human readable)\n\n(2) constraints and invariants\n\n(3) deterministic verification (tests, contracts, linters)\n\nAt that point the spec becomes less about describing the algorithm and more about describing the boundaries of acceptable solutions.\n\nI actually agree with your broader prediction though: we’re probably missing a layer in the stack. Something more formal than natural language specs but more declarative than traditional programming languages. Almost a kind of “intent language” that sits between product requirements and implementation.\n\nSpec-driven development might just be the transitional phase where we’re discovering what that layer needs to look like - which is also why tools like Specularis are exploring how to operationalize specs as first-class artifacts rather than just documents: https://specularis.org",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I think you’re raising a valid concern, but I’m not sure the trade-off is quite “specs vs code.”"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Historically, every step up the abstraction ladder didn’t eliminate the lower layer, instead it changed who has to reason about it. Assembly didn’t disappear when C arrived; it just became a compiler problem. Python didn’t remove C; it moved the complexity into interpreters and runtimes."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Spec-driven workflows with agents feel quite similar.. The spec isn’t trying to replace a programming language in the same sense that Python replaced C. It’s closer to defining intent, constraints, and verification criteria, so that machines can safely explore the implementation space."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You’re right that natural language specs are messy and ambiguous. But the interesting thing happening now is that the “spec” is increasingly structured: constraints, acceptance tests, invariants, contracts, guardrails, etc. In practice it starts looking less like prose and more like a layered artifact:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "(1) intent (human readable)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "(2) constraints and invariants"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "(3) deterministic verification (tests, contracts, linters)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "At that point the spec becomes less about describing the algorithm and more about describing the boundaries of acceptable solutions."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I actually agree with your broader prediction though: we’re probably missing a layer in the stack. Something more formal than natural language specs but more declarative than traditional programming languages. Almost a kind of “intent language” that sits between product requirements and implementation."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Spec-driven development might just be the transitional phase where we’re discovering what that layer needs to look like - which is also why tools like Specularis are exploring how to operationalize specs as first-class artifacts rather than just documents: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://specularis.org",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://specularis.org"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 295962,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-11T20:50:42.675Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "NΞRD₿ΞN",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/daa0a116-3c11-4819-a894-0fb595405512_512x512.png",
+        "handle": "nerdben",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "nerdben",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "NΞRD₿ΞN",
+                "id": 4372784,
+                "base_url": "https://nerdben.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 225788122,
+        "body": "You are probably right, and yet what I think about as I consider this future is that it will be easier than ever to write in back doors.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You are probably right, and yet what I think about as I consider this future is that it will be easier than ever to write in back doors."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 476815230,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-10T15:41:25.372Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Eric Jorgensen",
+        "photo_url": null,
+        "handle": null,
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "476815230-eric-jorgensen",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 225251933,
+        "body": "I have been kicking around similar ideas, and this inspired me to finally get them down on paper. It reads sort of like a critique at first, but it's a ~90% agree with a slight twist: Generate first and extract the specs after.\n\nHere's the TL;DR to save anyone the click:\n\nNo model (or spec, or user story) will ever be perfect. The best way to learn is by doing. Use(rs) will show you what the code needs to do.\n\nMake yourself the first user. A superuser. One with the power to rewrite the whole codebase from scratch on a moment's notice. Harness that power, and don't stop until you're sure that what \"should be\", \"is\".\n\nSpec by survival of the fittest.\n\nMost aspects don't matter as much as you thought.\n\nYou are making the AI get the correct things right by brute force, and then locking down the magic words that got you there.\n\nDon't review intent. Don't write specs or user behaviors. Reverse engineer them.\n\nThe best way to know what to build, is to build it and find out.\n\nhttps://dev.to/peterpcw/discovery-first-orchestration-58dm",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have been kicking around similar ideas, and this inspired me to finally get them down on paper. It reads sort of like a critique at first, but it's a ~90% agree with a slight twist: Generate first and extract the specs after."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Here's the TL;DR to save anyone the click:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "No model (or spec, or user story) will ever be perfect. The best way to learn is by doing. Use(rs) will show you what the code needs to do."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Make yourself the first user. A superuser. One with the power to rewrite the whole codebase from scratch on a moment's notice. Harness that power, and don't stop until you're sure that what \"should be\", \"is\"."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Spec by survival of the fittest."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Most aspects don't matter as much as you thought."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You are making the AI get the correct things right by brute force, and then locking down the magic words that got you there."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Don't review intent. Don't write specs or user behaviors. Reverse engineer them."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The best way to know what to build, is to build it and find out."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "https://dev.to/peterpcw/discovery-first-orchestration-58dm",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://dev.to/peterpcw/discovery-first-orchestration-58dm"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 1813728,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-09T14:20:43.876Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Peter",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9e4516f9-e849-4fa2-b794-55cc679f7f1b_973x1173.png",
+        "handle": "peterw",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "peterw",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Peter's Ponderings",
+                "id": 10865,
+                "base_url": "https://peterw.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 223461231,
+        "body": "Great to see Specifications getting the spotlight! I've found they don't have to be a burden if you layer them: MUST, SHOULD, CONTEXT and INTENT then use Verification Protocols to check the output.\n\nFor those struggling the 'blank page' problem I've open-sourced some templates here: https://archiecur.github.io/ai-system-design/ (Specifications>Appendix A. Template #4 is a game-changer for Coding Agents.)\n\nHuge thanks to Latent Space team. Their 'learn in public' philosophy was the nucleus for this project- you never know when you will find a bar of gold in their pods, conferences and other channels.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great to see Specifications getting the spotlight! I've found they don't have to be a burden if you layer them: MUST, SHOULD, CONTEXT and INTENT then use Verification Protocols to check the output."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For those struggling the 'blank page' problem I've open-sourced some templates here: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://archiecur.github.io/ai-system-design/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://archiecur.github.io/ai-system-design/"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " (Specifications>Appendix A. Template #4 is a game-changer for Coding Agents.)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Huge thanks to Latent Space team. Their 'learn in public' philosophy was the nucleus for this project- you never know when you will find a bar of gold in their pods, conferences and other channels."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 384334597,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-05T16:34:39.433Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Suzanne Margolis",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fcdd208c-ceda-4cca-a404-65676768654b_2196x2196.jpeg",
+        "handle": "archiecur",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "archiecur",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 223420969,
+        "body": "Finally someone is talking about the importance of Specs! Specs aren't hard to write if you think in layers: MUST, SHOULD, CONTEXT and INTENT and use Verification Protocols for checking the work. You can find templates here: https://archiecur.github.io/ai-system-design/ [Specifications>Appendix A] If you are using a coding agent look at Template #4.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Finally someone is talking about the importance of Specs! Specs aren't hard to write if you think in layers: MUST, SHOULD, CONTEXT and INTENT and use Verification Protocols for checking the work. You can find templates here: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://archiecur.github.io/ai-system-design/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://archiecur.github.io/ai-system-design/"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " [Specifications>Appendix A] If you are using a coding agent look at Template #4."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 384334597,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-05T15:15:19.318Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Suzanne Margolis",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fcdd208c-ceda-4cca-a404-65676768654b_2196x2196.jpeg",
+        "handle": "archiecur",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "archiecur",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222868719,
+        "body": "So what happens when AI decides to write its own agenda into the code, and not tell you about it?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "So what happens when AI decides to write its own agenda into the code, and not tell you about it?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 474139696,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-04T13:33:52.891Z",
+        "edited_at": "2026-03-04T13:38:50.474Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "paradigm",
+        "photo_url": null,
+        "handle": "ultraparadigm",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ultraparadigm",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222850879,
+        "body": "I do believe AI has given us the ability to skip the code and code review steps by focusing on specification. My caveats would be that (a) this is technical specification essentially and requires a highly skilled developer to get it right, (b) some code is better modelled by a skilled developer, either omitting AI altogether or getting it to produce skeleton code, and (c) verification remains an important skill, but will become a bottleneck unless done largely by AI or from AI-developed test rigs (ideally using a different LLM).\n\nI think it is going to need a mindset change. code development practices haven't changed much this century. Firstly it is going to make more sense to regenerate code from a new spec than to modify the old code. Secondly, I think it us making developers moe skilled rin terms of having to know the way different LLMs can get it wrong and to apply the right system messages, almost a soft skill closer to managing people than generating code.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I do believe AI has given us the ability to skip the code and code review steps by focusing on specification. My caveats would be that (a) this is technical specification essentially and requires a highly skilled developer to get it right, (b) some code is better modelled by a skilled developer, either omitting AI altogether or getting it to produce skeleton code, and (c) verification remains an important skill, but will become a bottleneck unless done largely by AI or from AI-developed test rigs (ideally using a different LLM)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I think it is going to need a mindset change. code development practices haven't changed much this century. Firstly it is going to make more sense to regenerate code from a new spec than to modify the old code. Secondly, I think it us making developers moe skilled rin terms of having to know the way different LLMs can get it wrong and to apply the right system messages, almost a soft skill closer to managing people than generating code."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 22194932,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-04T12:48:33.570Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Nic Oatridge",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/11c4f236-f3cf-4a65-846b-1aae72339068_144x144.png",
+        "handle": "nicoatridge588307",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "nicoatridge588307",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222797417,
+        "body": "The last three pieces of \"Swiss\" cheese in the post image are all the same shape. I think the message is that acceptance criteria, permissions systems, and adversarial verification all perform the same function and offer no additional value.\n\nOr maybe the real message is, if we are creating these systems and expecting automated reviews to catch real problems, we are in for a bad time.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The last three pieces of \"Swiss\" cheese in the post image are all the same shape. I think the message is that acceptance criteria, permissions systems, and adversarial verification all perform the same function and offer no additional value."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Or maybe the real message is, if we are creating these systems and expecting automated reviews to catch real problems, we are in for a bad time."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 473986934,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-04T09:06:25.471Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Warren Parad",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/63013959-b4b2-43c8-987d-43c568a4a0f1_1000x1000.jpeg",
+        "handle": "wparad",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "wparad",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222767760,
+        "body": "\"The future is ship fast, observe everything, revert faster.\"\n\nWhen everying is changing constantly, it's extremely difficult to identify root cause. Especially when you have poorly designed architecture and have a monolith.\n\n\"Observe everything\" is very much not what SRE observability is about. And it's extremely expensive.\n\nCode itself is not always the root cause of a problem, especially for systems that are processing user data.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"The future is ship fast, observe everything, revert faster.\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When everying is changing constantly, it's extremely difficult to identify root cause. Especially when you have poorly designed architecture and have a monolith."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"Observe everything\" is very much not what SRE observability is about. And it's extremely expensive."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Code itself is not always the root cause of a problem, especially for systems that are processing user data."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 171571711,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-04T06:25:27.376Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "SLS",
+        "photo_url": null,
+        "handle": "ss12326445",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "ss12326445",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222492635,
+        "body": "I built a tool that cover four out of five of these layers 2, 3 and 5 very systematically: https://github.com/pacaplan/flokay/",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I built a tool that cover four out of five of these layers 2, 3 and 5 very systematically: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.com/pacaplan/flokay/",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/pacaplan/flokay/"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 25457910,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-03T18:11:29.898Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Paul Caplan",
+        "photo_url": "https://substackcdn.com/image/fetch/$s_!5mf4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38e23f1b-ea25-4ea4-9905-6338d761d62e_144x144.png",
+        "handle": "paulcaplan2",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "paulcaplan2",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222438574,
+        "body": "Has anyone tracked how much review time is now spent evaluating AI output vs. catching genuine bugs? That 91% increase stat matches exactly what I saw when I started running an autonomous agent doing commits overnight.\n\nThe bottleneck shifts from writing code to deciding if the code is acceptable - and we haven't built good tools for that second step yet.\n\nTwo months of agent-driven commits documented here: https://thoughts.jock.pl/p/building-ai-agent-night-shifts-ep1\n\nThe review load question is what kills the scaling story for most teams.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Has anyone tracked how much review time is now spent evaluating AI output vs. catching genuine bugs? That 91% increase stat matches exactly what I saw when I started running an autonomous agent doing commits overnight."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The bottleneck shifts from writing code to deciding if the code is acceptable - and we haven't built good tools for that second step yet."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Two months of agent-driven commits documented here: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://thoughts.jock.pl/p/building-ai-agent-night-shifts-ep1",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://thoughts.jock.pl/p/building-ai-agent-night-shifts-ep1"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The review load question is what kills the scaling story for most teams."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-03T16:27:05.292Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222387525,
+        "body": "> The agent implements. The BDD framework verifies. You never have to read the implementation unless something fails.\n\nIt is not some magic BDD framework, it is just tests that are written by the same LLM.\n\nOr you need to carefully review all steps.\n\nBDD does not meaningfully solve the problem of human in the loop.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "> The agent implements. The BDD framework verifies. You never have to read the implementation unless something fails."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "It is not some magic BDD framework, it is just tests that are written by the same LLM."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Or you need to carefully review all steps."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "BDD does not meaningfully solve the problem of human in the loop."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 147841604,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-03T14:49:11.049Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Miros",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ed743840-ccda-4e3c-accc-b0b0f1218817_144x144.png",
+        "handle": "miros919906",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 222392692,
+                "body": "BDD helps define clear intent and expectations. It helps creates the boundaries of what should and should not be incorporated in the implementation. So yes, that helps creates better tests.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "BDD helps define clear intent and expectations. It helps creates the boundaries of what should and should not be incorporated in the implementation. So yes, that helps creates better tests."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 189703430,
+                "user_id": 98861196,
+                "ancestor_path": "222387525",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-03T14:59:33.121Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Ankit Jain",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a14db703-7296-4b4a-9eef-53c10e349fe7_3800x3800.jpeg",
+                "handle": "ankitaviator",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "ankitaviator",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Ankit Jain",
+                        "id": 8192237,
+                        "base_url": "https://ankit153.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "miros919906",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 222108435,
+        "body": "Anecdotally speaking, I think code reviews mostly died with human-written code. There's still some precedent for my teams checking each other's work, but the pressures to ship faster have forced us to sacrifice \"bottlenecks\" to velocity.\n\nI do not think this is good. But from a business perspective (eg, from the perspective of the COO), ROI on AI costs is justified by empirical increases in velocity.\n\nYou'd think this effectively opens up bandwidth for code reviews. But if the code review takes longer than the AI took to write the feature, the math doesn't make sense to higher ups.\n\nI think a lot more people are shipping AI-authored code than will admit.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Anecdotally speaking, I think code reviews mostly died with human-written code. There's still some precedent for my teams checking each other's work, but the pressures to ship faster have forced us to sacrifice \"bottlenecks\" to velocity."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I do not think this is good. But from a business perspective (eg, from the perspective of the COO), ROI on AI costs is justified by empirical increases in velocity."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You'd think this effectively opens up bandwidth for code reviews. But if the code review takes longer than the AI took to write the feature, the math doesn't make sense to higher ups."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I think a lot more people are shipping AI-authored code than will admit."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 189703430,
+        "user_id": 35673662,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-02T22:42:34.217Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Richard Scheiwe",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/18cc5142-db58-428f-82df-78090f54e85b_460x458.jpeg",
+        "handle": "hereticalghost",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 222128766,
+                "body": "This is similar to going from manual deploys to automated deploys. We need better guardrails to make this work",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "This is similar to going from manual deploys to automated deploys. We need better guardrails to make this work"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 189703430,
+                "user_id": 98861196,
+                "ancestor_path": "222108435",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-02T23:31:03.093Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Ankit Jain",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a14db703-7296-4b4a-9eef-53c10e349fe7_3800x3800.jpeg",
+                "handle": "ankitaviator",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 222136665,
+                        "body": "100%. Interestingly, a few days ago, a semi-formal study was published showing how Claude Code produces poor-performance code. This probably tracks with how it’s trained. And even though this could be partially mitigated by people telling it “write production code”, I doubt this is practice in most cases.\n\nhttps://www.codeflash.ai/blog-posts/hidden-cost-of-coding-agents",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "100%. Interestingly, a few days ago, a semi-formal study was published showing how Claude Code produces poor-performance code. This probably tracks with how it’s trained. And even though this could be partially mitigated by people telling it “write production code”, I doubt this is practice in most cases."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "https://www.codeflash.ai/blog-posts/hidden-cost-of-coding-agents",
+                                            "marks": [
+                                                {
+                                                    "type": "link",
+                                                    "attrs": {
+                                                        "href": "https://www.codeflash.ai/blog-posts/hidden-cost-of-coding-agents"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1084089,
+                        "post_id": 189703430,
+                        "user_id": 35673662,
+                        "ancestor_path": "222108435.222128766",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-03-02T23:50:54.613Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Richard Scheiwe",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/18cc5142-db58-428f-82df-78090f54e85b_460x458.jpeg",
+                        "handle": "hereticalghost",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "hereticalghost",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Heretical Ghost",
+                                "id": 1559008,
+                                "base_url": "https://hereticalghost.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": null
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "ankitaviator",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Ankit Jain",
+                        "id": 8192237,
+                        "base_url": "https://ankit153.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "hereticalghost",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Heretical Ghost",
+                "id": 1559008,
+                "base_url": "https://hereticalghost.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

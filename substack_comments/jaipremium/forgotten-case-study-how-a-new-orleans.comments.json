@@ -1,0 +1,958 @@
+[
+    {
+        "id": 176398879,
+        "body": "FYI: For anyone who wants to test the prompt using their LinkedIn profile as input — it works fine with ChatGPT, but not with Jay-I, which \"can’t directly access or analyze LinkedIn profiles.\"",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "FYI: For anyone who wants to test the prompt using their LinkedIn profile as input — it works fine with ChatGPT, but not with Jay-I, which \"can’t directly access or analyze LinkedIn profiles.\""
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 4089458,
+        "post_id": 178461191,
+        "user_id": 320864159,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-11-12T13:45:05.736Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Frederic",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7daf4e17-6371-4dd3-9d9a-2b98ed2a4492_144x144.png",
+        "handle": "fredericdm",
+        "reactor_names": [
+            "Max Bernstein"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 176511674,
+                "body": "I would try exporting your profile as a PDF, copying the text out of it and pasting it into Jay-I.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I would try exporting your profile as a PDF, copying the text out of it and pasting it into Jay-I."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 4089458,
+                "post_id": 178461191,
+                "user_id": 7880191,
+                "ancestor_path": "176398879",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-11-12T18:46:43.803Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Max Bernstein",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!1BSr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8002e13d-d86c-461d-933c-706faaf3b287_1024x1024.png",
+                "handle": "maxbernstein3",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 4
+                },
+                "reaction_count": 4,
+                "children": [
+                    {
+                        "id": 176860889,
+                        "body": "Directly copy/pasting the text from LinkedIn should also work I guess...\nAnyway, that is a detail, need to \"play\" further with the prompt :)",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Directly copy/pasting the text from LinkedIn should also work I guess..."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Anyway, that is a detail, need to \"play\" further with the prompt :)"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 4089458,
+                        "post_id": 178461191,
+                        "user_id": 320864159,
+                        "ancestor_path": "176398879.176511674",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-11-13T17:27:26.640Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Frederic",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7daf4e17-6371-4dd3-9d9a-2b98ed2a4492_144x144.png",
+                        "handle": "fredericdm",
+                        "reactor_names": [
+                            "Max Bernstein"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 2
+                        },
+                        "reaction_count": 2,
+                        "children": [
+                            {
+                                "id": 176918170,
+                                "body": "Yeah the PDF export formats all of your data and sections nicely so could shortcut it for you.\n\nMain profile page -> resources -> save to pdf",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Yeah the PDF export formats all of your data and sections nicely so could shortcut it for you."
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Main profile page -> resources -> save to pdf"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 4089458,
+                                "post_id": 178461191,
+                                "user_id": 7880191,
+                                "ancestor_path": "176398879.176511674.176860889",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-11-13T20:09:06.535Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Max Bernstein",
+                                "photo_url": "https://substackcdn.com/image/fetch/$s_!1BSr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8002e13d-d86c-461d-933c-706faaf3b287_1024x1024.png",
+                                "handle": "maxbernstein3",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "maxbernstein3",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": null,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Cognitive Fingerprint™ ",
+                                        "id": 3426942,
+                                        "base_url": "https://www.signalovernoise.ai"
+                                    }
+                                },
+                                "user_bestseller_tier": 100,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": 100,
+                                    "subscriberTier": 5,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 100
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 10,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "fredericdm",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "Frederic",
+                                "id": 6516642,
+                                "base_url": "https://fredericdm.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 7,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "maxbernstein3",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Cognitive Fingerprint™ ",
+                        "id": 3426942,
+                        "base_url": "https://www.signalovernoise.ai"
+                    }
+                },
+                "user_bestseller_tier": 100,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 100,
+                    "subscriberTier": 5,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 100
+                    },
+                    "subscriber": null
+                },
+                "score": 25,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "fredericdm",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Frederic",
+                "id": 6516642,
+                "base_url": "https://fredericdm.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 184361424,
+        "body": "I love all of the Prompts so far but this one is the best. It laid out a complete plan for getting partners to promote me with no out of pocket expense that I've started using and it works like a charm. Can't thank you guys enough for creating this program",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I love all of the Prompts so far but this one is the best. It laid out a complete plan for getting partners to promote me with no out of pocket expense that I've started using and it works like a charm. Can't thank you guys enough for creating this program"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 4089458,
+        "post_id": 178461191,
+        "user_id": 1624683,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-05T01:34:44.135Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 1,
+        "name": "Rocky Tapscott",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/aab5d02c-5c0c-4fc7-aca5-42d73280f70a_144x144.png",
+        "handle": "rockytapscott",
+        "reactor_names": [
+            "Max Bernstein"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 184381841,
+                "body": "That's SOOO awesome.  I would love to hear more about the output and what you did with it.\n\nIt sounds like you took quick, massive action, which is where we see so many people getting stuck.  Well done!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "That's SOOO awesome. I would love to hear more about the output and what you did with it."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "It sounds like you took quick, massive action, which is where we see so many people getting stuck. Well done!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 4089458,
+                "post_id": 178461191,
+                "user_id": 7880191,
+                "ancestor_path": "184361424",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-05T02:57:54.335Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Max Bernstein",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!1BSr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8002e13d-d86c-461d-933c-706faaf3b287_1024x1024.png",
+                "handle": "maxbernstein3",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 184612432,
+                        "body": "Hey Max, I have a community where I teach members how to partner with creators and repurpose their content with their permission and turn it into Digital Vending Machines. We then put those DVMs into the partners existing flow, and find new distribution channels they wouldn't have access to on their own. Once deployed the DVMs produce passive income for months or years without any involvement on our part.\n\nThe JAI Prompt breakthrough was instead of competing with everybody selling MMO and online marketing, to pivot and incorporate what I am doing into the existing F.I.R.E. community to show F.I.R.E. members how to create new income streams to reach their F.I. date much sooner than by just reducing spending and saving alone.\n\nAdding a couple of easy to create DVMs can cut a decade or more off their F.I.R.E. journey with Asset Based income from work done one time compared to most other side hustles that require getting paid one time for hours worked. There is virtually no risk when compared to buying property or trading stocks, and it's something fun they can teach their children that generates a legacy for their family.\n\nBy tapping into the existing F.I.R.E. ecosystem, I have something to offer community leaders and influencers that complements what they are doing and helps their members, making them look like a hero. Plus I'm not adding any more work to their plate since they just give away a free PDF I give them and their work is done. They can also earn an affiliate commission if they choose to.\n\nI would never have considered this distribution method if I hadn't used the Prompt to find hidden resources and potential partnerships. Your Prompts are truly outstanding. Thankyou for putting this all together.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Hey Max, I have a community where I teach members how to partner with creators and repurpose their content with their permission and turn it into Digital Vending Machines. We then put those DVMs into the partners existing flow, and find new distribution channels they wouldn't have access to on their own. Once deployed the DVMs produce passive income for months or years without any involvement on our part."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "The JAI Prompt breakthrough was instead of competing with everybody selling MMO and online marketing, to pivot and incorporate what I am doing into the existing F.I.R.E. community to show F.I.R.E. members how to create new income streams to reach their F.I. date much sooner than by just reducing spending and saving alone."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Adding a couple of easy to create DVMs can cut a decade or more off their F.I.R.E. journey with Asset Based income from work done one time compared to most other side hustles that require getting paid one time for hours worked. There is virtually no risk when compared to buying property or trading stocks, and it's something fun they can teach their children that generates a legacy for their family."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "By tapping into the existing F.I.R.E. ecosystem, I have something to offer community leaders and influencers that complements what they are doing and helps their members, making them look like a hero. Plus I'm not adding any more work to their plate since they just give away a free PDF I give them and their work is done. They can also earn an affiliate commission if they choose to."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "I would never have considered this distribution method if I hadn't used the Prompt to find hidden resources and potential partnerships. Your Prompts are truly outstanding. Thankyou for putting this all together."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 4089458,
+                        "post_id": 178461191,
+                        "user_id": 1624683,
+                        "ancestor_path": "184361424.184381841",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-12-05T19:00:27.869Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Rocky Tapscott",
+                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/aab5d02c-5c0c-4fc7-aca5-42d73280f70a_144x144.png",
+                        "handle": "rockytapscott",
+                        "reactor_names": [
+                            "Max Bernstein"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 2
+                        },
+                        "reaction_count": 2,
+                        "children": [
+                            {
+                                "id": 184697706,
+                                "body": "What an amazing story!  Thanks for sharing!",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "What an amazing story! Thanks for sharing!"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 4089458,
+                                "post_id": 178461191,
+                                "user_id": 7880191,
+                                "ancestor_path": "184361424.184381841.184612432",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-12-05T23:31:02.907Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Max Bernstein",
+                                "photo_url": "https://substackcdn.com/image/fetch/$s_!1BSr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8002e13d-d86c-461d-933c-706faaf3b287_1024x1024.png",
+                                "handle": "maxbernstein3",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "maxbernstein3",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": null,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Cognitive Fingerprint™ ",
+                                        "id": 3426942,
+                                        "base_url": "https://www.signalovernoise.ai"
+                                    }
+                                },
+                                "user_bestseller_tier": 100,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": 100,
+                                    "subscriberTier": 5,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 100
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 10,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "rockytapscott",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 215,
+                                            "g": 178,
+                                            "b": 91,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 230,
+                                            "g": 192,
+                                            "b": 104,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 7,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "maxbernstein3",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Cognitive Fingerprint™ ",
+                        "id": 3426942,
+                        "base_url": "https://www.signalovernoise.ai"
+                    }
+                },
+                "user_bestseller_tier": 100,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 100,
+                    "subscriberTier": 5,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 100
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "rockytapscott",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 215,
+                            "g": 178,
+                            "b": 91,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 230,
+                            "g": 192,
+                            "b": 104,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 177183321,
+        "body": "Diagnosis from the prompt is accurate for my situation :\n\n\"I’d call this Yellow leaning Green: strong upside if you target the right shows and position this as a high-value diagnostic for bank tech leaders. It’s not a mass play; it’s a sniper play.\"\n\nNow checking whether there are podcasts that actually fit the identified criteria :)\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Diagnosis from the prompt is accurate for my situation :"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"I’d call this Yellow leaning Green: strong upside if you target the right shows and position this as a high-value diagnostic for bank tech leaders. It’s not a mass play; it’s a sniper play.\""
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Now checking whether there are podcasts that actually fit the identified criteria :)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 4089458,
+        "post_id": 178461191,
+        "user_id": 320864159,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-11-14T15:18:00.564Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Frederic",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7daf4e17-6371-4dd3-9d9a-2b98ed2a4492_144x144.png",
+        "handle": "fredericdm",
+        "reactor_names": [
+            "Max Bernstein"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "fredericdm",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Frederic",
+                "id": 6516642,
+                "base_url": "https://fredericdm.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 176372851,
+        "body": "This is so exciting! Just curious, what does 25 credits mean for Jay-I? And how many words is one credit? It's a loaded question, I know!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is so exciting! Just curious, what does 25 credits mean for Jay-I? And how many words is one credit? It's a loaded question, I know!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 4089458,
+        "post_id": 178461191,
+        "user_id": 320865381,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-11-12T12:07:30.383Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Daniel",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/62701345-2db2-4b24-8da3-864176c29e1a_1188x1188.png",
+        "handle": "daniel921290",
+        "reactor_names": [
+            "Max Bernstein"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 184382246,
+                "body": "Sorry for the delay! One credit is one interaction (chat input).  We tried to make the prompt do a lot of the heavy lifting, so most of the data only takes one credit.\n\nIt gets reset every month for you.  ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Sorry for the delay! One credit is one interaction (chat input). We tried to make the prompt do a lot of the heavy lifting, so most of the data only takes one credit."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "It gets reset every month for you."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 4089458,
+                "post_id": 178461191,
+                "user_id": 7880191,
+                "ancestor_path": "176372851",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-12-05T02:59:51.644Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Max Bernstein",
+                "photo_url": "https://substackcdn.com/image/fetch/$s_!1BSr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8002e13d-d86c-461d-933c-706faaf3b287_1024x1024.png",
+                "handle": "maxbernstein3",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "maxbernstein3",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Cognitive Fingerprint™ ",
+                        "id": 3426942,
+                        "base_url": "https://www.signalovernoise.ai"
+                    }
+                },
+                "user_bestseller_tier": 100,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 100,
+                    "subscriberTier": 5,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 100
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "daniel921290",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

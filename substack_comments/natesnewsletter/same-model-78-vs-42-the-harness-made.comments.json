@@ -1,0 +1,1480 @@
+[
+    {
+        "id": 224041328,
+        "body": "I was diving Into this concept (the harness is what matters) and just had to share what Gemini pulled together when I dumped my experience in. Read the room or what. That vibe is exactly it. 😂\n\nThe Vibe: Driving a Ferrari in a school zone.\n\n​The Architecture: This is exactly what you observed. When you use GPT-5 natively on OpenAI's site, it is blazingly fast and incredibly capable. When you use that exact same model inside Microsoft Copilot, it feels downgraded, hallucination-prone, and sluggish.\n\nWhy? Because the Copilot harness forces the model to jump through hoops. Before it answers you, it must run a search through Microsoft Graph, check Azure OpenAI\n\ntenant-level rate limits (Tokens Per Minute/Requests Per Minute), verify user-level document permissions, and apply safety filters.\n\nHarness matters.",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I was diving Into this concept (the harness is what matters) and just had to share what Gemini pulled together when I dumped my experience in. Read the room or what. That vibe is exactly it. 😂"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The Vibe: Driving a Ferrari in a school zone."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "​The Architecture: This is exactly what you observed. When you use GPT-5 natively on OpenAI's site, it is blazingly fast and incredibly capable. When you use that exact same model inside Microsoft Copilot, it feels downgraded, hallucination-prone, and sluggish."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Why? Because the Copilot harness forces the model to jump through hoops. Before it answers you, it must run a search through Microsoft Graph, check Azure OpenAI"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "tenant-level rate limits (Tokens Per Minute/Requests Per Minute), verify user-level document permissions, and apply safety filters."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Harness matters."
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 189946424,
+        "user_id": 389237094,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-06T19:11:52.678Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "AI_chemyst",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6517ad4e-7815-4cee-aa16-112cc5aac806_678x720.jpeg",
+        "handle": "aichemyst",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 224067560,
+                "body": "Would the same apply to cursor I wonder? ",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Would the same apply to cursor I wonder? "
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 189946424,
+                "user_id": 304987733,
+                "ancestor_path": "224041328",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-06T20:10:59.446Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Jonathan Ferrier",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d4b54114-aea3-4af1-a48b-b73b9059f8e2_96x96.jpeg",
+                "handle": "jonathanferrier",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 224184578,
+                        "body": "Cursor uses a very similar context organization structure to Claude code i.e. builds rules and skills to codify architecture, instructions and code samples, etc. I manually  build and compact context and write to files to aid agents as of now.\n\n Cursor, with the same underlying context architecture as Claude code (based on my time with the tool), I’d imagine it can be forced to go about orchestrating and applying rules the same way as Cursor.\n\nWhether Cursor would operate the same way by default like Claude code to intelligently store context and orchestrate the same way is a questions for someone who is more versed with Cursor to answer. \n\nHappy Coding!",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Cursor uses a very similar context organization structure to Claude code i.e. builds rules and skills to codify architecture, instructions and code samples, etc. I manually  build and compact context and write to files to aid agents as of now."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": " Cursor, with the same underlying context architecture as Claude code (based on my time with the tool), I’d imagine it can be forced to go about orchestrating and applying rules the same way as Cursor."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Whether Cursor would operate the same way by default like Claude code to intelligently store context and orchestrate the same way is a questions for someone who is more versed with Cursor to answer. "
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Happy Coding!"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 189946424,
+                        "user_id": 6053814,
+                        "ancestor_path": "224041328.224067560",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-03-07T01:19:36.984Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Ram C",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b7bb851-37f4-4a9c-a818-8b858b598ed9_144x144.png",
+                        "handle": "chatwithramc",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "chatwithramc",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 1,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 1,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    },
+                    {
+                        "id": 224098040,
+                        "body": "Would love to know..i dont have cursor experience..still a CC terminal knowledge worker. but i might have a dig.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Would love to know..i dont have cursor experience..still a CC terminal knowledge worker. but i might have a dig."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 189946424,
+                        "user_id": 389237094,
+                        "ancestor_path": "224041328.224067560",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2026-03-06T21:22:11.003Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "AI_chemyst",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6517ad4e-7815-4cee-aa16-112cc5aac806_678x720.jpeg",
+                        "handle": "aichemyst",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "aichemyst",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "The distil_AI_tion",
+                                "id": 6441556,
+                                "base_url": "https://aichemyst.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 5,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 5,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "jonathanferrier",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 2,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "aichemyst",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "The distil_AI_tion",
+                "id": 6441556,
+                "base_url": "https://aichemyst.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 224898750,
+        "body": "how are you viewing copilots evolution? it seems like it's got both the CLI human in the loop, build up small primatives approach and the sandboxed IDE approach?",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "how are you viewing copilots evolution? it seems like it's got both the CLI human in the loop, build up small primatives approach and the sandboxed IDE approach?"
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 189946424,
+        "user_id": 146701968,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-08T18:29:48.444Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jose Palafox",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9845b955-76cc-4952-9910-77b54cb2084d_96x96.png",
+        "handle": "josepalafox",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "josepalafox",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 224898703,
+        "body": "how are you viewing copilots evolution? it seems like it's got both the CLI human in the loop, build up small primatives approach and the sandboxed IDE approach?",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "how are you viewing copilots evolution? it seems like it's got both the CLI human in the loop, build up small primatives approach and the sandboxed IDE approach?"
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 189946424,
+        "user_id": 146701968,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-08T18:29:42.436Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jose Palafox",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/9845b955-76cc-4952-9910-77b54cb2084d_96x96.png",
+        "handle": "josepalafox",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "josepalafox",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 224898200,
+        "body": "@Nate whats been your experience with Opencode as a harness?  Closer to Claude code or codex?  Looking into this as an alternative to harness and model lockin",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "substack_mention",
+                            "attrs": {
+                                "id": 119476445,
+                                "mentionType": "user",
+                                "label": "Nate"
+                            }
+                        },
+                        {
+                            "type": "text",
+                            "text": " whats been your experience with Opencode as a harness?  Closer to Claude code or codex?  Looking into this as an alternative to harness and model lockin"
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 189946424,
+        "user_id": 325970535,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-08T18:28:33.244Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Wayne",
+        "photo_url": null,
+        "handle": "optionjedi",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "optionjedi",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 224812385,
+        "body": "Nate, one dimension missing from the harness comparison... the deterministic safeguard layer.\n\nYou correctly identify the trust boundary difference, Claude Code runs on your workstation with full access, Codex runs in a sandbox. But you stop at the philosophical framing. The operational question for anyone deploying these in an enterprise is, what happens between tool execution and context ingestion? Can you intercept, validate, block?\n\nGemini CLI actually shipped this. Their hook system includes AfterTool hooks that fire after tool execution and can block or transform results before the model sees them, BeforeModel hooks that fire after tool results return but before the model processes anything, AfterModel hooks for real-time output redaction and PII filtering. These run synchronously in the agent loop, deterministic scripts, not probabilistic prompt instructions.\n\nClaude Code has PreToolUse and PostToolUse hooks, but PostToolUse cannot modify tool results. Content enters the context window before any hook can sanitize it. There is no interception point between \"tool returns external content\" and \"model processes that content as instructions.\" This is the exact gap that prompt injection exploits, every major AI assistant has been hit through this vector in the last 12 months, Claude Cowork, Microsoft Copilot, Slack AI, Notion AI, Google Antigravity.\n\nThere is an open feature request on Claude Code for a ToolResultTransform hook that would close this gap (github.com/anthropics/claude-code/issues/18653), community engagement suggests people are waiting for it. It has been open since January.\n\nThis matters for the harness comparison because it is a third philosophy you did not cover. Not just \"full access managed by incrementalism\" vs \"sandbox managed by isolation\", but whether the harness provides deterministic control points at all. Gemini CLI went there. Claude Code and also Codex have not, yet. For anyone evaluating harness lock-in from a security governance perspective, this is a dimension that compounds just as hard as the workflow ones you described.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate, one dimension missing from the harness comparison... the deterministic safeguard layer."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You correctly identify the trust boundary difference, Claude Code runs on your workstation with full access, Codex runs in a sandbox. But you stop at the philosophical framing. The operational question for anyone deploying these in an enterprise is, what happens between tool execution and context ingestion? Can you intercept, validate, block?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Gemini CLI actually shipped this. Their hook system includes AfterTool hooks that fire after tool execution and can block or transform results before the model sees them, BeforeModel hooks that fire after tool results return but before the model processes anything, AfterModel hooks for real-time output redaction and PII filtering. These run synchronously in the agent loop, deterministic scripts, not probabilistic prompt instructions."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Claude Code has PreToolUse and PostToolUse hooks, but PostToolUse cannot modify tool results. Content enters the context window before any hook can sanitize it. There is no interception point between \"tool returns external content\" and \"model processes that content as instructions.\" This is the exact gap that prompt injection exploits, every major AI assistant has been hit through this vector in the last 12 months, Claude Cowork, Microsoft Copilot, Slack AI, Notion AI, Google Antigravity."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "There is an open feature request on Claude Code for a ToolResultTransform hook that would close this gap ("
+                        },
+                        {
+                            "type": "text",
+                            "text": "github.com/anthropics/claude-code/issues/18653",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://github.com/anthropics/claude-code/issues/18653"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": "), community engagement suggests people are waiting for it. It has been open since January."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This matters for the harness comparison because it is a third philosophy you did not cover. Not just \"full access managed by incrementalism\" vs \"sandbox managed by isolation\", but whether the harness provides deterministic control points at all. Gemini CLI went there. Claude Code and also Codex have not, yet. For anyone evaluating harness lock-in from a security governance perspective, this is a dimension that compounds just as hard as the workflow ones you described."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 189946424,
+        "user_id": 51008154,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-08T15:10:05.113Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Peeter Pratka",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6421a3c5-5fca-4cb4-bd14-692316f32a14_96x96.png",
+        "handle": "peeterpratka",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "peeterpratka",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 224198372,
+        "body": "My company is in the process of attempting to push copilot down onto the dev in my organization. Truthfully I had no experience with it until today when I installed and played around with the CLI, my previous experience is only Claude. I'm trying to figure out how to articulate the difference between these especially when copilot is running Sonnet 4.6 or Opus 4.6 so the thinking part between the two is the same, so I'm curious about some thoughts on potential differences within these. I was honestly impressed with copilot, I went in with the expectation it would be hot garbage, but I was able to fairly easily hook it up to my company jira and bitbucket and create an agent that can grab a jira, do some work, test some work and create a pr. Thoughts?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My company is in the process of attempting to push copilot down onto the dev in my organization. Truthfully I had no experience with it until today when I installed and played around with the CLI, my previous experience is only Claude. I'm trying to figure out how to articulate the difference between these especially when copilot is running Sonnet 4.6 or Opus 4.6 so the thinking part between the two is the same, so I'm curious about some thoughts on potential differences within these. I was honestly impressed with copilot, I went in with the expectation it would be hot garbage, but I was able to fairly easily hook it up to my company jira and bitbucket and create an agent that can grab a jira, do some work, test some work and create a pr. Thoughts?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 189946424,
+        "user_id": 185245139,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-07T02:04:18.013Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Steve",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/ff57620b-ff87-408b-aa74-178cef7f350c_144x144.png",
+        "handle": "steveko23",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [
+            {
+                "id": 224223130,
+                "body": "About a month ago I switched from Claude Code to Copilot (inside VS Code) on a very large and complex multi-repo codebase, because my organization leans toward all things Microsoft and I wanted to comply. I too have been pleasantly surprised at how well Copilot does with Claude Opus. I tried using GPT-5.3-Codex with Copilot and ended up going in circles on a code fix until I switched back to Claude Opus. I switched the default shell in VS Code from bash to Powershell when I switched, so that Copilot could work with its native shell, even though I prefer bash. I haven't found it necessary to setup any MCP connections. We use Azure Devops as the remote. I have Copilot run all my git commands.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "About a month ago I switched from Claude Code to Copilot (inside VS Code) on a very large and complex multi-repo codebase, because my organization leans toward all things Microsoft and I wanted to comply. I too have been pleasantly surprised at how well Copilot does with Claude Opus. I tried using GPT-5.3-Codex with Copilot and ended up going in circles on a code fix until I switched back to Claude Opus. I switched the default shell in VS Code from bash to Powershell when I switched, so that Copilot could work with its native shell, even though I prefer bash. I haven't found it necessary to setup any MCP connections. We use Azure Devops as the remote. I have Copilot run all my git commands."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 189946424,
+                "user_id": 3101178,
+                "ancestor_path": "224198372",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-03-07T03:33:44.641Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Dan",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d8f9d163-08a4-4929-9c54-71d02073c29f_144x144.png",
+                "handle": "dan1918567",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "dan1918567",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "steveko23",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 224111314,
+        "body": "Claude Octopus is not a harness but a Claude Code plugin that makes it dramatically better by orchestrating itself, codex and gemini https://github.com/nyldn/claude-octopus Best of every world with no blindspots. Works with the Factory AI hardness too.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Claude Octopus is not a harness but a Claude Code plugin that makes it dramatically better by orchestrating itself, codex and gemini "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://github.com/nyldn/claude-octopus",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://github.com/nyldn/claude-octopus"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": " Best of every world with no blindspots. Works with the Factory AI hardness too."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 189946424,
+        "user_id": 10356566,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-06T21:53:44.419Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Chris S",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/240adaec-ce8e-4987-b245-815c3544f06e_48x48.jpeg",
+        "handle": "nyldn",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "nyldn",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 224107705,
+        "body": "You’re exactly right that the harness is the real differentiator.\n\nThe same model can feel like a 4/10 tool or a 7/10 one depending on the environment around it. Codex historically lived inside the repo—great for deterministic work like edits, tests, and commits—while Claude agents pushed toward operating across the whole computer.\n\nWhat’s interesting is that this boundary basically shifted yesterday with OpenAI’s CUA (Computer Use Agent). The same model can now move between repo-native work and full environment control—files, apps, browsers.\n\nWhich reinforces your thesis: the model isn’t the leverage point anymore. The harness is.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You’re exactly right that the harness is the real differentiator."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The same model can feel like a 4/10 tool or a 7/10 one depending on the environment around it. Codex historically lived inside the repo—great for deterministic work like edits, tests, and commits—while Claude agents pushed toward operating across the whole computer."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What’s interesting is that this boundary basically shifted yesterday with OpenAI’s CUA (Computer Use Agent). The same model can now move between repo-native work and full environment control—files, apps, browsers."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Which reinforces your thesis: the model isn’t the leverage point anymore. The harness is."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 189946424,
+        "user_id": 7837803,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-06T21:45:17.312Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tony Cecala",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f2699310-f496-4992-9244-9b6e99e3df26_1024x1024.jpeg",
+        "handle": "tonycecala",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tonycecala",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "New World Awakening",
+                "id": 1205148,
+                "base_url": "https://tonycecala.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 224064173,
+        "body": "I'm an oldbee non coder with some ideate JV experience with a software development company 2 decades ago, costly. Now I'm running wild with several apps on the go and ideas every day. I have been naturally using most Ai platforms for various stages. I use Cursor mainly with sonnet and opus as chats but presently moved to Claude cli to get more automated. I have tried to escape cursor a couple of times because of cost. I use gpt, Claude, gemini, grok separately for scoping, planning, research, understanding of structural concepts  within openclaw, obsidian etc that I liked and apply to my builds. My problem is tying it all together. I'm building Open Brain to try and create some order within the chaos but struggling with the individual Ai platform mining of chat threads / project folders. Nate is turning into my complete mind f..K and addiction, the more I learn the less I know on an epic scale. The thing that has most resonated from Nate's currently is -\n\nCalvin French-Owen, who helped launch the Codex web product and now uses both tools extensively, describes the practical result: he picks his coding agent as a function of how much time he has and how long he wants it to run autonomously. Claude Code for planning, orchestrating his terminal, and explaining how parts of the codebase work. Opus spins up sub-agents simultaneously, delegates exploration to fast Haiku instances, and is “more creative” in terms of suggesting things the developer forgot to mention. Codex for the actual code, “the Codex code just straight up has fewer bugs.” He starts with Claude Code and keeps it open, then flips to Codex when he’s ready to implement. Every so often, he has Codex review Claude’s work, and it catches mistakes Claude missed. These aren't interchangeable tools. They’re complementary architectures that reward different kinds of investment.\n\nHow do I replicate this into my work flow. Do I just live with cursor or try working with VS Code using Claude and gpt within that.",
+        "body_json": {
+            "type": "doc",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm an oldbee non coder with some ideate JV experience with a software development company 2 decades ago, costly. Now I'm running wild with several apps on the go and ideas every day. I have been naturally using most Ai platforms for various stages. I use Cursor mainly with sonnet and opus as chats but presently moved to Claude cli to get more automated. I have tried to escape cursor a couple of times because of cost. I use gpt, Claude, gemini, grok separately for scoping, planning, research, understanding of structural concepts  within openclaw, obsidian etc that I liked and apply to my builds. My problem is tying it all together. I'm building Open Brain to try and create some order within the chaos but struggling with the individual Ai platform mining of chat threads / project folders. Nate is turning into my complete mind f..K and addiction, the more I learn the less I know on an epic scale. The thing that has most resonated from Nate's currently is -"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Calvin French-Owen, who helped launch the Codex web product and now uses both tools extensively, describes the practical result: he picks his coding agent as a function of how much time he has and how long he wants it to run autonomously. Claude Code for planning, orchestrating his terminal, and explaining how parts of the codebase work. Opus spins up sub-agents simultaneously, delegates exploration to fast Haiku instances, and is “more creative” in terms of suggesting things the developer forgot to mention. Codex for the actual code, “the Codex code just straight up has fewer bugs.” He starts with Claude Code and keeps it open, then flips to Codex when he’s ready to implement. Every so often, he has Codex review Claude’s work, and it catches mistakes Claude missed. These aren't interchangeable tools. They’re complementary architectures that reward different kinds of investment."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "How do I replicate this into my work flow. Do I just live with cursor or try working with VS Code using Claude and gpt within that."
+                        }
+                    ]
+                }
+            ],
+            "attrs": {
+                "schemaVersion": "v1"
+            }
+        },
+        "publication_id": 1373231,
+        "post_id": 189946424,
+        "user_id": 304987733,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-06T20:03:10.018Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jonathan Ferrier",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d4b54114-aea3-4af1-a48b-b73b9059f8e2_96x96.jpeg",
+        "handle": "jonathanferrier",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jonathanferrier",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 224053828,
+        "body": "I'm a computer scientist working at a US Fed Gov agency. Harness lock-in anxiety is very real right now. I've invested a lot in getting CC doing very good work for me in a way that works for me within my work environment. Now I'm just waiting for the axe to fall. I'm not the only one at my agency feeling it. Also...we don't have any immediate pathway for accessing Codex. Gemini CLI is going to be what we're left with...or Goose, Pi, etc..",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm a computer scientist working at a US Fed Gov agency. Harness lock-in anxiety is very real right now. I've invested a lot in getting CC doing very good work for me in a way that works for me within my work environment. Now I'm just waiting for the axe to fall. I'm not the only one at my agency feeling it. Also...we don't have any immediate pathway for accessing Codex. Gemini CLI is going to be what we're left with...or Goose, Pi, etc.."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 189946424,
+        "user_id": 465769427,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-03-06T19:39:36.948Z",
+        "edited_at": "2026-03-06T19:40:54.464Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Michael Faughn",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a932f212-50fd-4537-9a10-2a92ab8b80ec_200x200.jpeg",
+        "handle": "mfaughn",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mfaughn",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

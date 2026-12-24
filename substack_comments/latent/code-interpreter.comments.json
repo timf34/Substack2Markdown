@@ -1,0 +1,745 @@
+[
+    {
+        "id": 18486444,
+        "body": "Great conversation! Code Interpreter is really exciting. I'm still able to get OS command execution via `subprocess` or other libraries very easily. Also, it seems that after a few successful command executions, it will execute commands from natural language - no need to pass \"Please run import subprocess; subprocess.call()\". With a prompt like \"How many users are on the system?\", the code interpreter will pick the shell command itself and run it through subprocess. Very interesting stuff.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great conversation! Code Interpreter is really exciting. I'm still able to get OS command execution via `subprocess` or other libraries very easily. Also, it seems that after a few successful command executions, it will execute commands from natural language - no need to pass \"Please run import subprocess; "
+                        },
+                        {
+                            "type": "text",
+                            "text": "subprocess.call",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://subprocess.call"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": "()\". With a prompt like \"How many users are on the system?\", the code interpreter will pick the shell command itself and run it through subprocess. Very interesting stuff."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 134257068,
+        "user_id": 44079324,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-07-12T17:01:36.352Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Adam Swanda",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/62422e70-9a49-4e02-8fb9-5f3b6ee28dfa_2295x2295.jpeg",
+        "handle": "deadbits",
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 21026849,
+                "body": "great tip!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "great tip!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 134257068,
+                "user_id": 89230629,
+                "ancestor_path": "18486444",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-07-19T17:15:03.029Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Latent.Space",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/db0f8d45-1eb8-4c02-a120-650d377ee52d_640x640.jpeg",
+                "handle": "swyx",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "swyx",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Latent.Space",
+                        "id": 1084089,
+                        "base_url": "https://www.latent.space"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": 5,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 45,
+                        "publicationName": "Latent.Space",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1084089
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "deadbits",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Modes of Thought in Cybersecurity",
+                "id": 1575473,
+                "base_url": "https://blog.deadbits.ai"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 18441251,
+        "body": "The intro to this essay is not just a summary of the Twitter Spaces session (which was quite good btw). It is an argument that Code Interpreter is a fundamental leap forward, not unlike the leap forwards we’ve seen from foundational model releases. Well reasoned, and A+ on the footnotes / links.\n\nMy only add is that Plug-ins and Code Interpreter have proven, somewhat paradoxically, to be opposites.\n\nChatGPT Plug-ins released with major hype and fanfare but never quite found PMF, while Code Interpreter had a super quiet release and yet seems to have achieved PMF within 6 hours of people using it.\n\nIs the market signaling something here?\n\nPerhaps Plug-ins was merely a feature while Code Interpreter, as your essay says, is a breakthrough.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The intro to this essay is not just a summary of the Twitter Spaces session (which was quite good btw). It is an argument that Code Interpreter is a fundamental leap forward, not unlike the leap forwards we’ve seen from foundational model releases. Well reasoned, and A+ on the footnotes / links."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My only add is that Plug-ins and Code Interpreter have proven, somewhat paradoxically, to be opposites."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "ChatGPT Plug-ins released with major hype and fanfare but never quite found PMF, while Code Interpreter had a super quiet release and yet seems to have achieved PMF within 6 hours of people using it."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Is the market signaling something here?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Perhaps Plug-ins was merely a feature while Code Interpreter, as your essay says, is a breakthrough."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 134257068,
+        "user_id": 81315899,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-07-12T02:23:48.943Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jason Meaux",
+        "photo_url": null,
+        "handle": "jasonmeaux",
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 21026823,
+                "body": "haha thank you! i put a lot of effort into the footnotes but i'm not sure people even read them.\n\nyes exactly, the market is telling us that so far \"code core\" approaches are more useful than \"LLM core\" - which makes sense if you consider that we are still in very early days of LLMs and anything that requires the LLM to be the execution engine is limited by LLM capabilities which we don't yet have words for",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "haha thank you! i put a lot of effort into the footnotes but i'm not sure people even read them."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "yes exactly, the market is telling us that so far \"code core\" approaches are more useful than \"LLM core\" - which makes sense if you consider that we are still in very early days of LLMs and anything that requires the LLM to be the execution engine is limited by LLM capabilities which we don't yet have words for"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 134257068,
+                "user_id": 89230629,
+                "ancestor_path": "18441251",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-07-19T17:14:35.823Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Latent.Space",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/db0f8d45-1eb8-4c02-a120-650d377ee52d_640x640.jpeg",
+                "handle": "swyx",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 21028975,
+                        "body": "Thanks Swyx, I like your nomenclature and it matches experience. Everything I’ve built that doesn’t break so far is code core.\n\nP.S. I was talking to someone at the Pinecone conference last week about this essay and they also mentioned the footnotes, haha. Keep it up!",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks Swyx, I like your nomenclature and it matches experience. Everything I’ve built that doesn’t break so far is code core."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "P.S. I was talking to someone at the Pinecone conference last week about this essay and they also mentioned the footnotes, haha. Keep it up!"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1084089,
+                        "post_id": 134257068,
+                        "user_id": 81315899,
+                        "ancestor_path": "18441251.21026823",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2023-07-19T17:53:22.240Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Jason Meaux",
+                        "photo_url": null,
+                        "handle": "jasonmeaux",
+                        "reactor_names": [
+                            "Latent.Space"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "jasonmeaux",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "swyx",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Latent.Space",
+                        "id": 1084089,
+                        "base_url": "https://www.latent.space"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": 5,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 45,
+                        "publicationName": "Latent.Space",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1084089
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jasonmeaux",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 18383435,
+        "body": "This Substack is a great resource to keep up-to-date without wasting hours on Twitter/hacker news/etc.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This Substack is a great resource to keep up-to-date without wasting hours on Twitter/hacker news/etc."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 134257068,
+        "user_id": 38616182,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-07-11T08:18:37.154Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Georgio",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca61f5b9-7c47-4987-b102-f0d759ec12d4_1068x449.jpeg",
+        "handle": "menyhei",
+        "reactor_names": [
+            "Latent.Space"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 21026841,
+                "body": "sadly i have to waste my hours in order to do it 😭",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "sadly i have to waste my hours in order to do it 😭"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1084089,
+                "post_id": 134257068,
+                "user_id": 89230629,
+                "ancestor_path": "18383435",
+                "type": "comment",
+                "deleted": false,
+                "date": "2023-07-19T17:14:51.725Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Latent.Space",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/db0f8d45-1eb8-4c02-a120-650d377ee52d_640x640.jpeg",
+                "handle": "swyx",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 21028264,
+                        "body": "So we don’t 😎",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "So we don’t 😎"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1084089,
+                        "post_id": 134257068,
+                        "user_id": 38616182,
+                        "ancestor_path": "18383435.21026841",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2023-07-19T17:39:39.644Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Georgio",
+                        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca61f5b9-7c47-4987-b102-f0d759ec12d4_1068x449.jpeg",
+                        "handle": "menyhei",
+                        "reactor_names": [
+                            "Latent.Space"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "menyhei",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": null,
+                            "eligibleForGift": true,
+                            "author_on_other_pub": {
+                                "name": "A Grain of Paprika",
+                                "id": 369454,
+                                "base_url": "https://www.magyar.blog"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "swyx",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Latent.Space",
+                        "id": 1084089,
+                        "base_url": "https://www.latent.space"
+                    }
+                },
+                "user_bestseller_tier": 1000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 1000,
+                    "subscriberTier": 5,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 45,
+                        "publicationName": "Latent.Space",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1084089
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 1000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "menyhei",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "A Grain of Paprika",
+                "id": 369454,
+                "base_url": "https://www.magyar.blog"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 39183245,
+        "body": "Great information! I have a question: When using Code Interpreter to analyze probability and statistics data, can the final result allow Code Interpreter to directly generate a self-operating software for us (that is, implement the program: write the code for the data analysis program, including any necessary user interface and input/output mechanism, which we can then download to our PC for easy use.)? Thanks!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great information! I have a question: When using Code Interpreter to analyze probability and statistics data, can the final result allow Code Interpreter to directly generate a self-operating software for us (that is, implement the program: write the code for the data analysis program, including any necessary user interface and input/output mechanism, which we can then download to our PC for easy use.)? Thanks!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1084089,
+        "post_id": 134257068,
+        "user_id": 148373514,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2023-08-28T13:04:35.198Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Andy Cao",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/37b71096-3070-4a16-be84-17ad40bf3545_144x144.png",
+        "handle": "andycao843560",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "andycao843560",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

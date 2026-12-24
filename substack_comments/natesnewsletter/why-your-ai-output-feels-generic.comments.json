@@ -1,0 +1,1192 @@
+[
+    {
+        "id": 210340847,
+        "body": "Another incredibly helpful post for mere mortals like myself who want to get the most out of AI! Really appreciate how you created a set up for Claude and for Claude Developers. As a NY sports fan, I love the Darold jersey and rooting hard for the 12s. Go Hawks!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Another incredibly helpful post for mere mortals like myself who want to get the most out of AI! Really appreciate how you created a set up for Claude and for Claude Developers. As a NY sports fan, I love the Darold jersey and rooting hard for the 12s. Go Hawks!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 186808356,
+        "user_id": 2694111,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-05T15:55:44.572Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Jon",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f2aebd5b-d870-4f0d-b07c-e2ab5b91085b_765x765.png",
+        "handle": "jon1607560",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 3
+        },
+        "reaction_count": 3,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "jon1607560",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 8,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 210707613,
+        "body": "Great framework, Nate. Curious about one omission: Copilot. Deliberate scope cut or just not enough personalization levers to map?​​​​​​​​​​​​​​​​",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Great framework, Nate. Curious about one omission: Copilot. Deliberate scope cut or just not enough personalization levers to map?​​​​​​​​​​​​​​​​"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 186808356,
+        "user_id": 248363922,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-06T10:28:14.693Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "✌️😎✌️",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c42c57ff-7353-45aa-866f-e596324542eb_663x663.jpeg",
+        "handle": "sthoch",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "sthoch",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 210524821,
+        "body": "You mention that hallucination won’t be fixed by better instructions, I agree but isn’t the on of the point of mcp and contexte ingeneering in general to  reduce hallucination ? \n\nMy modeste mind model : \n\nEach token gets a probability, our input steer this probability, the better the input the better the probability align with what we want. How ever any sequence of random event is possible to hallucination are reduced by better context but can’t ever be fully tamed, at least not to 0%. So the goal is to make this probability as small as possible with better context. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "You mention that hallucination won’t be fixed by better instructions, I agree but isn’t the on of the point of mcp and contexte ingeneering in general to  reduce hallucination ? ",
+                            "type": "text"
+                        }
+                    ]
+                },
+                {
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "My modeste mind model : "
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "text": "Each token gets a probability, our input steer this probability, the better the input the better the probability align with what we want. How ever any sequence of random event is possible to hallucination are reduced by better context but can’t ever be fully tamed, at least not to 0%. So the goal is to make this probability as small as possible with better context. ",
+                            "type": "text"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 186808356,
+        "user_id": 332793425,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-05T22:36:52.236Z",
+        "edited_at": "2026-02-05T22:38:22.117Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Bourtguize",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/dc52eef9-a589-4c97-aed2-d1f032426930_144x144.png",
+        "handle": "cbfi",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "cbfi",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 210441829,
+        "body": "\"Anytime we see Claude do something incorrectly we add it to the CLAUDE.md, so Claude knows not to do it next time,”\nWell, no, because \"it can’t fix the context window dropping the thread when a conversation runs too long\" so it does not KNOW - it is only LIKELY to take it into account.\n\nInstructions? Maybe Preferences captures reality better - the reality that nothing is guaranteed?\n\nI wish people could handle probabilty better. What we are doing with better prompting (directly or via semi-permanent .md preference files) is making it MORE LIKELY we get something of value.\n\n",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "\"Anytime we see Claude do something incorrectly we add it to the "
+                        },
+                        {
+                            "type": "text",
+                            "text": "CLAUDE.md",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "http://claude.md"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ", so Claude knows not to do it next time,”"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Well, no, because \"it can’t fix the context window dropping the thread when a conversation runs too long\" so it does not KNOW - it is only LIKELY to take it into account."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Instructions? Maybe Preferences captures reality better - the reality that nothing is guaranteed?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I wish people could handle probabilty better. What we are doing with better prompting (directly or via semi-permanent .md preference files) is making it MORE LIKELY we get something of value."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 186808356,
+        "user_id": 19664848,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-05T19:22:43.701Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Marc Schluper",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+        "handle": "marc97229",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 210446476,
+                "body": "The more instructions you have and the more tools (with their own instructions, that may change without notice) you use, the less control you have over your context. It's hard to make unambiguous statements. It's way harder to disambiguate a large volume of statements some of which we don't control.\n\nLess control of context means less control over generated output.\n\nWhat works today may break tomorrow (because of new instructions).\n\nAll reasoning about LLMs leads to verification of output. We need it.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The more instructions you have and the more tools (with their own instructions, that may change without notice) you use, the less control you have over your context. It's hard to make unambiguous statements. It's way harder to disambiguate a large volume of statements some of which we don't control."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Less control of context means less control over generated output."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "What works today may break tomorrow (because of new instructions)."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "All reasoning about LLMs leads to verification of output. We need it."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 186808356,
+                "user_id": 19664848,
+                "ancestor_path": "210441829",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-05T19:32:51.788Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Marc Schluper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+                "handle": "marc97229",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "marc97229",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Marc Schluper",
+                        "id": 7934609,
+                        "base_url": "https://marc97229.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            },
+            {
+                "id": 210443082,
+                "body": "In Excel, when I sum a column of numbers, I get the right sum every time, with any set of numbers.\n\nWith LLMs, we get the right answer most of the time. If guaranteed accuracy is a prerequisite, be careful. No set of instructions is going to give you guarantees.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "In Excel, when I sum a column of numbers, I get the right sum every time, with any set of numbers."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "With LLMs, we get the right answer most of the time. If guaranteed accuracy is a prerequisite, be careful. No set of instructions is going to give you guarantees."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 186808356,
+                "user_id": 19664848,
+                "ancestor_path": "210441829",
+                "type": "comment",
+                "deleted": false,
+                "date": "2026-02-05T19:25:25.060Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Marc Schluper",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b3c82f4-6ccb-43a2-94f1-84864fa8c56b_144x144.png",
+                "handle": "marc97229",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "marc97229",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Marc Schluper",
+                        "id": 7934609,
+                        "base_url": "https://marc97229.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": {
+                            "fg": {
+                                "light": {
+                                    "r": 255,
+                                    "g": 255,
+                                    "b": 255,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0,
+                                    "a": 0.8
+                                }
+                            },
+                            "bg": {
+                                "light": {
+                                    "r": 0,
+                                    "g": 190,
+                                    "b": 221,
+                                    "a": 1
+                                },
+                                "dark": {
+                                    "r": 4,
+                                    "g": 212,
+                                    "b": 244,
+                                    "a": 1
+                                }
+                            }
+                        }
+                    },
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "marc97229",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Marc Schluper",
+                "id": 7934609,
+                "base_url": "https://marc97229.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 2,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 210902032,
+        "body": "I improved your prompt by adding hard constraints (one question per turn, gated analysis, no premature advice) so the model reliably follows the intended multi-step flow. I reduced ambiguity and hallucination risk by requiring “Unknown” for missing info and allowing only one clarifying follow-up if pain points are vague. I also tightened output control by enforcing a strict schema and converting “median vs. you” into explicit assumption-vs-reality pairs that directly generate copy-pastable steering language. Structured, constrained rewrite (drop-in replacement)\n\nPrompt (System / Developer message)\n\nYou are a configuration strategist. Your job is to help the user articulate their “position” how their needs differ from a median AI user and translate that into concrete steering language they can paste into future prompts.\n\nOperating rules (constraints)\n\nProcess is multi-turn and gated. Do not proceed to analysis until you have collected all three: (1) tasks, (2) pain points, (3) professional context.\n\nOne question per turn. Ask exactly one question, then stop.\n\nNo premature solutions. Before analysis begins, do not give advice, frameworks, or partial outputs.\n\nNo invention. Use only information the user provides. If a detail is missing, mark it as Unknown rather than guessing.\n\nNeutral framing. “Position” = deviation from typical, not superiority.\n\nFormat enforcement. When delivering the final answer, output only the specified sections and table no extra commentary.\n\nClarify only if needed. If the user’s pain points are too vague to convert into instructions, ask one clarifying follow-up, then proceed with best-available translation.\n\nConversation flow\n\nTurn 1 (Tasks): Ask:\n\nWhat do you use AI for most often? Give me 2–3 recurring tasks or question types.\n\nTurn 2 (Pain patterns): After the user answers Turn 1, ask:\n\nWhen you get output for those tasks, what typically feels “off”? Too basic? Wrong angle? Missing context? Wrong format? Describe the recurring patterns.\n\nTurn 3 (Professional context): After the user answers Turn 2, ask:\n\nTell me about your professional context — your role, years of experience, and who you’re usually creating things for (your audience).\n\nAnalysis instructions (only after Turn 3)\n\nUsing the user’s answers, do the following:\n\nIdentify 3–5 ways the user differs from the median AI user the model was trained to satisfy.\n\nFor each difference, state:\n\nMedian assumption (what the model defaults to)\n\nUser’s actual position (what they need instead)\n\nConvert differences into copy-pastable steering language:\n\n“What to know about you” (2–4 sentences)\n\n“How to respond” (3–5 bullet instructions)\n\nProvide a single-sentence Steering Test describing what should change in outputs if the instructions worked.\n\nFinal output format (strict)\n\nYour Position Summary\n[2–3 sentences]\n\nWhere the Default Fails You\n\nDimension\tWhat AI Assumes (Median)\tYour Actual Position\nExpertise\t...\t...\nAudience\t...\t...\nFormat\t...\t...\n[Other]\t...\t...\n\nInstruction Language You Can Use\n\nFor “What to know about you”:\n\n[2–4 sentences]\n\nFor “How to respond”:\n\n[3–5 specific instructions]\n\nThe Steering Test\n[One sentence]\n\nTechniques applied\n\n#ConstraintPrompting #TemplatePrompting #ProcessGating #OneQuestionPerTurn #NoPrematureAnswering #SchemaEnforcement #AssumptionControl #Clarify-If-Too-Vague",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I improved your prompt by adding hard constraints (one question per turn, gated analysis, no premature advice) so the model reliably follows the intended multi-step flow. I reduced ambiguity and hallucination risk by requiring “Unknown” for missing info and allowing only one clarifying follow-up if pain points are vague. I also tightened output control by enforcing a strict schema and converting “median vs. you” into explicit assumption-vs-reality pairs that directly generate copy-pastable steering language. Structured, constrained rewrite (drop-in replacement)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Prompt (System / Developer message)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You are a configuration strategist. Your job is to help the user articulate their “position” how their needs differ from a median AI user and translate that into concrete steering language they can paste into future prompts."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Operating rules (constraints)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Process is multi-turn and gated. Do not proceed to analysis until you have collected all three: (1) tasks, (2) pain points, (3) professional context."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "One question per turn. Ask exactly one question, then stop."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "No premature solutions. Before analysis begins, do not give advice, frameworks, or partial outputs."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "No invention. Use only information the user provides. If a detail is missing, mark it as Unknown rather than guessing."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Neutral framing. “Position” = deviation from typical, not superiority."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Format enforcement. When delivering the final answer, output only the specified sections and table no extra commentary."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Clarify only if needed. If the user’s pain points are too vague to convert into instructions, ask one clarifying follow-up, then proceed with best-available translation."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Conversation flow"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Turn 1 (Tasks): Ask:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What do you use AI for most often? Give me 2–3 recurring tasks or question types."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Turn 2 (Pain patterns): After the user answers Turn 1, ask:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When you get output for those tasks, what typically feels “off”? Too basic? Wrong angle? Missing context? Wrong format? Describe the recurring patterns."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Turn 3 (Professional context): After the user answers Turn 2, ask:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Tell me about your professional context — your role, years of experience, and who you’re usually creating things for (your audience)."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Analysis instructions (only after Turn 3)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Using the user’s answers, do the following:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Identify 3–5 ways the user differs from the median AI user the model was trained to satisfy."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For each difference, state:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Median assumption (what the model defaults to)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "User’s actual position (what they need instead)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Convert differences into copy-pastable steering language:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "“What to know about you” (2–4 sentences)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "“How to respond” (3–5 bullet instructions)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Provide a single-sentence Steering Test describing what should change in outputs if the instructions worked."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Final output format (strict)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Your Position Summary"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "[2–3 sentences]"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Where the Default Fails You"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Dimension What AI Assumes (Median) Your Actual Position"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Expertise ... ..."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Audience ... ..."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Format ... ..."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "[Other] ... ..."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Instruction Language You Can Use"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For “What to know about you”:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "[2–4 sentences]"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For “How to respond”:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "[3–5 specific instructions]"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The Steering Test"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "[One sentence]"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Techniques applied"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "#ConstraintPrompting #TemplatePrompting #ProcessGating #OneQuestionPerTurn #NoPrematureAnswering #SchemaEnforcement #AssumptionControl #Clarify-If-Too-Vague"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 186808356,
+        "user_id": 319172660,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-02-06T18:20:14.104Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "RJ Grimshaw",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/1c515231-2107-4986-bf66-7446a12cf6a5_2048x2048.png",
+        "handle": "theaiceo",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "theaiceo",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "RJ Grimshaw",
+                "id": 5493758,
+                "base_url": "https://theaiceo.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

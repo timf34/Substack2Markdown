@@ -1,0 +1,1030 @@
+[
+    {
+        "id": 162324174,
+        "body": "When you're using Claude with Excel.\nAre you doing that in the standard desktop Claude app?\nOr Claude code or api?\nDo you upload the CSV data and then give the prompt.\nOr upload an existing xlsx and prompt for edits changes?\nFor whatever reason, I'm having a hard time wrapping my head around the workflow on this. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "When you're using Claude with Excel."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Are you doing that in the standard desktop Claude app?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Or Claude code or api?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Do you upload the CSV data and then give the prompt."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Or upload an existing xlsx and prompt for edits changes?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For whatever reason, I'm having a hard time wrapping my head around the workflow on this."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 175063196,
+        "user_id": 14624616,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-10-02T20:39:50.949Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Iain",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/c9de30cf-a73e-4ae6-8ebe-49d674f3f3ae_1024x1024.png",
+        "handle": "shellofi",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 162431915,
+                "body": "the desktop app will work, the web app will work, it makes it from scratch, it edits them. no api or claude code needed. just enable the skill and go to town. From a couple weeks ago but still true: https://www.anthropic.com/news/create-files",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "the desktop app will work, the web app will work, it makes it from scratch, it edits them. no api or claude code needed. just enable the skill and go to town. From a couple weeks ago but still true: "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "https://www.anthropic.com/news/create-files",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://www.anthropic.com/news/create-files"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 175063196,
+                "user_id": 119476445,
+                "ancestor_path": "162324174",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-10-03T03:59:32.961Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 2
+                },
+                "reaction_count": 2,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 15,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "shellofi",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Iain",
+                "id": 6531541,
+                "base_url": "https://shellofi.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 162246053,
+        "body": "I think I just blew a GPU reading your prompts!  For someone who wishes they would have paid more attention years ago (many) to mastering excel - this is something I can implement immediately.  Thank you.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I think I just blew a GPU reading your prompts! For someone who wishes they would have paid more attention years ago (many) to mastering excel - this is something I can implement immediately. Thank you."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 175063196,
+        "user_id": 114305900,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-10-02T16:44:10.155Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Corey Hayes",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/abd11eb6-548d-480e-b841-036056224640_601x601.png",
+        "handle": "coreyhayes",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 162431696,
+                "body": "hahaha I love it when people strain GPUs after reading my posts lol glad it helped!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "hahaha I love it when people strain GPUs after reading my posts lol glad it helped!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 175063196,
+                "user_id": 119476445,
+                "ancestor_path": "162246053",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-10-03T03:58:16.542Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "coreyhayes",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Corey Hayes",
+                "id": 6193181,
+                "base_url": "https://coreyhayes.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 162221811,
+        "body": "Thanks for the video, I share your excitement for any meaningful use of AI within Excel.  I think it would go a long way for MS or Anthropic to have some kind of trial period for the top tier plans.  For MS, just to kick the tires for CoPilot in Excel requires committing to a year subscription.  Although you could argue ~$400person is not a lot, you would also need to get a team of people to genuinely commit to focused time to push the boundaries of what it was capable of.  I asked around and manager's eyes just rolled over even at $400/person.  ¯\\_(ツ)_/¯",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thanks for the video, I share your excitement for any meaningful use of AI within Excel. I think it would go a long way for MS or Anthropic to have some kind of trial period for the top tier plans. For MS, just to kick the tires for CoPilot in Excel requires committing to a year subscription. Although you could argue ~$400person is not a lot, you would also need to get a team of people to genuinely commit to focused time to push the boundaries of what it was capable of. I asked around and manager's eyes just rolled over even at $400/person. ¯\\_(ツ)_/¯"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 175063196,
+        "user_id": 36090955,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-10-02T15:35:53.710Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Kenneth Chang",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f4fd855-6db3-4557-a1ee-a3a05a8b2566_144x144.png",
+        "handle": "kchang808",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 162432083,
+                "body": "yeah this is why I write exec circle posts on how leaders need to think about budgeting for employee tooling differently in the age of AI. You wanna pay $400 a person, or do you want to add extra heads on the P/L? That's what it is looking like for the best companies more and more.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "yeah this is why I write exec circle posts on how leaders need to think about budgeting for employee tooling differently in the age of AI. You wanna pay $400 a person, or do you want to add extra heads on the P/L? That's what it is looking like for the best companies more and more."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 175063196,
+                "user_id": 119476445,
+                "ancestor_path": "162221811",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-10-03T04:00:31.016Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 4
+                },
+                "reaction_count": 4,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 25,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "kchang808",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 7,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 164819987,
+        "body": "These prompts are impressive. But they completely failed. Curious how you got them to work for you. Here was my process (simplified): \n-Used Claude Sonnet 4.5 ext thinking mode\n-Set up a project with directional context around the business model, revenue model, etc. \n-Fed each prompt in the prompt chain in one by one. \n-Claude would take each one and create a new version. I was cruising. \n-Then I got to step 8 the scenario and I got the dreaded message the Claude hit the max length for the conversation. \n-Ok I can do without the scenario tab, so I downloaded the previous version. And it was an absolute mess. Yes the structure was correct with all the right tabs and sections but the formulas were all a mess, none of the validation checks were passing.\n-It would require going line by line, cell by cell to ensure each formula was correct. Maybe that is what is required? And maybe that is still faster than building from scratch? \n\nAny thoughts on how you got to a ready to share institutional grade model? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "These prompts are impressive. But they completely failed. Curious how you got them to work for you. Here was my process (simplified):"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "-Used Claude Sonnet 4.5 ext thinking mode"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "-Set up a project with directional context around the business model, revenue model, etc."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "-Fed each prompt in the prompt chain in one by one."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "-Claude would take each one and create a new version. I was cruising."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "-Then I got to step 8 the scenario and I got the dreaded message the Claude hit the max length for the conversation."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "-Ok I can do without the scenario tab, so I downloaded the previous version. And it was an absolute mess. Yes the structure was correct with all the right tabs and sections but the formulas were all a mess, none of the validation checks were passing."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "-It would require going line by line, cell by cell to ensure each formula was correct. Maybe that is what is required? And maybe that is still faster than building from scratch?"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Any thoughts on how you got to a ready to share institutional grade model?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 175063196,
+        "user_id": 183620814,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-10-10T02:26:11.683Z",
+        "edited_at": "2025-10-10T02:26:42.031Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Bo",
+        "photo_url": null,
+        "handle": "southrose",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 176819886,
+                "body": "Same issue for me. Sounds great but fails to compute correctly. I would need to go over every calculation to correct them (example : calculation uses the wrong assumption from the assumptions sheet). Plus it does basic Excel calcs, not dynamic arrays, so updating will be very manual. Still a good starting point (if you do not already have a template to start from), but not production ready as far as I am concerned",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Same issue for me. Sounds great but fails to compute correctly. I would need to go over every calculation to correct them (example : calculation uses the wrong assumption from the assumptions sheet). Plus it does basic Excel calcs, not dynamic arrays, so updating will be very manual. Still a good starting point (if you do not already have a template to start from), but not production ready as far as I am concerned"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 175063196,
+                "user_id": 410593287,
+                "ancestor_path": "164819987",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-11-13T15:38:40.235Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Edouard",
+                "photo_url": null,
+                "handle": "ed154904",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "ed154904",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": null,
+                    "eligibleForGift": true
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "southrose",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 170966239,
+        "body": "In the fantastic IC Excel AI Prompt Pack, is Tier 3 not missing? Or did I miss something in the article in regards to it. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In the fantastic IC Excel AI Prompt Pack, is Tier 3 not missing? Or did I miss something in the article in regards to it."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 175063196,
+        "user_id": 407931764,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-10-28T09:46:28.495Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mygutfholo",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/86f9383b-f25c-4167-b718-e3b44eca0847_144x144.png",
+        "handle": "mygutfholo",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mygutfholo",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Mygutfholo's Substack",
+                "id": 6719218,
+                "base_url": "https://mygutfholo.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 163774280,
+        "body": "You truly \"excelled\" at this one! That's an example of tangible, practice oriented, real-life value you consistently deliver. ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "You truly \"excelled\" at this one! That's an example of tangible, practice oriented, real-life value you consistently deliver."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 175063196,
+        "user_id": 318604710,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-10-07T05:59:18.407Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "ClairityLab",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/56845048-4df0-4e8d-ab22-c1c8511f5c19_1080x1080.png",
+        "handle": "clairitylab",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "clairitylab",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "ClairityLab",
+                "id": 5985564,
+                "base_url": "https://clairitylab.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": null,
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 163245750,
+        "body": "I'm in Technology working on a large complex billing migration project.  Much of my team uses Excel for all sorts of data validation, clean-up and exploration.  Can't tell you how excited I am to start using this Monday.  Recently upgraded to your paid substack and you are knocking it out of the park for me.  Thanks!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I'm in Technology working on a large complex billing migration project. Much of my team uses Excel for all sorts of data validation, clean-up and exploration. Can't tell you how excited I am to start using this Monday. Recently upgraded to your paid substack and you are knocking it out of the park for me. Thanks!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 175063196,
+        "user_id": 14864893,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-10-05T17:41:19.347Z",
+        "edited_at": "2025-10-05T17:42:03.300Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Michael",
+        "photo_url": null,
+        "handle": "michael114305",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "michael114305",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

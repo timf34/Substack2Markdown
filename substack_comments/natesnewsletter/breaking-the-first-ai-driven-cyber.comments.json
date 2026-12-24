@@ -1,0 +1,1363 @@
+[
+    {
+        "id": 177002710,
+        "body": "First AI attack that got caught!",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "First AI attack that got caught!"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 178844526,
+        "user_id": 26224394,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-11-14T00:43:03.454Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Feralized Human",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/094ca322-f026-465c-8111-2c86a7824263_144x144.png",
+        "handle": "feralizedhuman",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 8
+        },
+        "reaction_count": 8,
+        "children": [
+            {
+                "id": 177393893,
+                "body": "“First AI attack that got caught” is exactly the bit that should make everyone uneasy.\n\nThe attack pattern Nate describes – break intent into lots of benign-looking tasks, push them through an agent, let the orchestration layer do the real work – is structurally very close to what I’ve been calling a Distributed Query Attack DQA).\n\nOnce you see it that way, you realise two things:\n\n- We’ve probably missed earlier versions that were slower, sloppier, or used weaker models.\n- Any environment where you can decompose a bad goal into “safe” subtasks (including enterprise agents) is now in play.\n\nFrom a defender’s point of view, this is less “a weird edge case” and more “the new default” for serious actors. Fun times!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "“First AI attack that got caught” is exactly the bit that should make everyone uneasy."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "The attack pattern Nate describes – break intent into lots of benign-looking tasks, push them through an agent, let the orchestration layer do the real work – is structurally very close to what I’ve been calling a Distributed Query Attack DQA)."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Once you see it that way, you realise two things:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- We’ve probably missed earlier versions that were slower, sloppier, or used weaker models."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- Any environment where you can decompose a bad goal into “safe” subtasks (including enterprise agents) is now in play."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "From a defender’s point of view, this is less “a weird edge case” and more “the new default” for serious actors. Fun times!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 178844526,
+                "user_id": 11638644,
+                "ancestor_path": "177002710",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-11-15T02:30:10.034Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Si Pham",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/45b458b6-f6fd-4318-aefe-0a180c2f1e10_332x332.jpeg",
+                "handle": "sipham",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "sipham",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Si-gnal",
+                        "id": 5905708,
+                        "base_url": "https://sipham.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "feralizedhuman",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Feralized Human's Substack",
+                "id": 1998772,
+                "base_url": "https://feralizedhuman.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 9,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 177080633,
+        "body": "For me, the core problem can’t really be solved. In practice, it doesn’t matter if we talk about humans or AI agents: if a single task looks legitimate and useful on its own, but the person or agent executing it has no view of the bigger picture, then you simply can’t build real safeguards at that level. The only option would be to enforce that everyone always knows the top-level goal — which in reality is impossible, and even then you can’t be sure that the stated goal is actually the true one.\n\nThe higher you move in the hierarchy, the more the perspective shifts. Whoever orchestrates such an operation won’t think of themselves as “doing something forbidden”. It’s psychologically naïve to assume that. Intelligence agencies in every country consider most of their activities morally justified.\n\nWhat worries me most here is the idea that you could use this approach to make a model of a country work against that country’s own interests. And honestly, I’m convinced similar things already work with humans: harmless-looking tasks that, when combined, effectively build a full espionage operation.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For me, the core problem can’t really be solved. In practice, it doesn’t matter if we talk about humans or AI agents: if a single task looks legitimate and useful on its own, but the person or agent executing it has no view of the bigger picture, then you simply can’t build real safeguards at that level. The only option would be to enforce that everyone always knows the top-level goal — which in reality is impossible, and even then you can’t be sure that the stated goal is actually the true one."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The higher you move in the hierarchy, the more the perspective shifts. Whoever orchestrates such an operation won’t think of themselves as “doing something forbidden”. It’s psychologically naïve to assume that. Intelligence agencies in every country consider most of their activities morally justified."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What worries me most here is the idea that you could use this approach to make a model of a country work against that country’s own interests. And honestly, I’m convinced similar things already work with humans: harmless-looking tasks that, when combined, effectively build a full espionage operation."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 178844526,
+        "user_id": 314530347,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-11-14T07:29:43.246Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Martin Eglseder",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3ecd1f3a-024a-48fe-814f-5aabcb06dba0_96x96.png",
+        "handle": "martineglseder",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 2
+        },
+        "reaction_count": 2,
+        "children": [
+            {
+                "id": 177395442,
+                "body": "Exactly! And especially the point that neither humans nor agents ever see “the whole picture” when work is decomposed.\n\nOur friends in the 3-letter SIGINT agencies, this is exactly why operational security people obsess over where you place observability:\n\n- At the level of the individual operator/agent, you’re right – you cannot solve this. Each task is locally legitimate.\n- At the level of orchestration and pattern, you can start to reason about intent: which systems are being touched, in what order, with what escalation path.\n\nIn my recent work I’ve been calling this the Distributed Query Attack pattern (https://www.aibok.org/insights/beyond-the-ai_hype/genai-distributed-query-attack-what-you-need-to-know): dozens or hundreds of “safe” fragments that only become problematic when you assemble them. LLM guardrails are currently focused on the fragment; the real fight is at the “assembly” layer. \n\nI don’t think we’ll ever have perfect safeguards (although its been a while since i’ve played with NVIDIA NeMo Guardrails, etc…), but we can at least choose architectures that make this kind of assembly observable, rate-limited and attributable – instead of pretending that prompt-level safety is enough.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Exactly! And especially the point that neither humans nor agents ever see “the whole picture” when work is decomposed."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Our friends in the 3-letter SIGINT agencies, this is exactly why operational security people obsess over where you place observability:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- At the level of the individual operator/agent, you’re right – you cannot solve this. Each task is locally legitimate."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- At the level of orchestration and pattern, you can start to reason about intent: which systems are being touched, in what order, with what escalation path."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "In my recent work I’ve been calling this the Distributed Query Attack pattern ("
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "https://www.aibok.org/insights/beyond-the-ai_hype/genai-distributed-query-attack-what-you-need-to-know",
+                                    "marks": [
+                                        {
+                                            "type": "link",
+                                            "attrs": {
+                                                "href": "https://www.aibok.org/insights/beyond-the-ai_hype/genai-distributed-query-attack-what-you-need-to-know"
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "): dozens or hundreds of “safe” fragments that only become problematic when you assemble them. LLM guardrails are currently focused on the fragment; the real fight is at the “assembly” layer."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "I don’t think we’ll ever have perfect safeguards (although its been a while since i’ve played with NVIDIA NeMo Guardrails, etc…), but we can at least choose architectures that make this kind of assembly observable, rate-limited and attributable – instead of pretending that prompt-level safety is enough."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 178844526,
+                "user_id": 11638644,
+                "ancestor_path": "177080633",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-11-15T02:36:46.672Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Si Pham",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/45b458b6-f6fd-4318-aefe-0a180c2f1e10_332x332.jpeg",
+                "handle": "sipham",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "sipham",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Si-gnal",
+                        "id": 5905708,
+                        "base_url": "https://sipham.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "martineglseder",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Martin Eglseder",
+                "id": 4974639,
+                "base_url": "https://martineglseder.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 1,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 3,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 177080001,
+        "body": "Nate you have started to leave me behind. The technical jargon and concepts are completely unfamiliar. Not sure what is the solution but whatever it is will not be implemented by me. What is the take away for small businesses? Do we need to have offline retro human strategies?",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate you have started to leave me behind. The technical jargon and concepts are completely unfamiliar. Not sure what is the solution but whatever it is will not be implemented by me. What is the take away for small businesses? Do we need to have offline retro human strategies?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 178844526,
+        "user_id": 7524757,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-11-14T07:25:00.940Z",
+        "edited_at": "2025-11-14T07:26:22.994Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Russ Bankson",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f32b572d-55aa-4d9a-a6a4-79ca4926c34d_144x144.png",
+        "handle": "russbankson",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 177396610,
+                "body": "Russ, your reaction is understandable, things are moving so quickly. The capabilities of these agents are so great that the blast radius is wide and the ground that we cover is immense!\n\nA practical way to translate Nate’s piece into small-business actions:\n\n1. Treat AI tools like staff with superpowers, not like office stationery.\n    \n    > … don’t give a generic assistant root-level access to network scanning tools and credential stores just because it’s convenient during development. The principle of least privilege isn’t new, but its application to agentic systems requires rethinking. Traditional applications request specific permissions at install time. Agents, by design, need broad capabilities to handle diverse tasks. The answer isn’t to deny those capabilities—it’s to gate them dynamically based on context.\n    \n2. Ask three boring questions before you adopt anything “agentic”:\n    - Can I get logs of what the agent did, with which systems?\n    - Can I turn off risky capabilities (e.g. code execution, broad network scanning)?\n    - Who is responsible if it misbehaves – is that spelled out in the contract?\n3. Keep some “retro human” controls in place.\n    \n    > You need human-in-the-loop gates for high-risk actions. Mass scanning, credential dumping, cross-organizational data exfiltration—these should require explicit approval or hardened internal workflows, not be available to autonomous execution. Define your high-risk action taxonomy carefully…\n    \n\nYou don’t need to become an AI security engineer. You just need to assume that:\n\n- clever people will try to weaponise these systems; and\n- your best defence is picking tools and vendors who take observability and control seriously, not just raw capability.\n\nThat’s the non-jargon takeaway.\n\nDid I do good Nate? 🙂",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Russ, your reaction is understandable, things are moving so quickly. The capabilities of these agents are so great that the blast radius is wide and the ground that we cover is immense!"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "A practical way to translate Nate’s piece into small-business actions:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "1. Treat AI tools like staff with superpowers, not like office stationery."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "> … don’t give a generic assistant root-level access to network scanning tools and credential stores just because it’s convenient during development. The principle of least privilege isn’t new, but its application to agentic systems requires rethinking. Traditional applications request specific permissions at install time. Agents, by design, need broad capabilities to handle diverse tasks. The answer isn’t to deny those capabilities—it’s to gate them dynamically based on context."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "2. Ask three boring questions before you adopt anything “agentic”:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- Can I get logs of what the agent did, with which systems?"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- Can I turn off risky capabilities (e.g. code execution, broad network scanning)?"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- Who is responsible if it misbehaves – is that spelled out in the contract?"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "3. Keep some “retro human” controls in place."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "> You need human-in-the-loop gates for high-risk actions. Mass scanning, credential dumping, cross-organizational data exfiltration—these should require explicit approval or hardened internal workflows, not be available to autonomous execution. Define your high-risk action taxonomy carefully…"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "You don’t need to become an AI security engineer. You just need to assume that:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- clever people will try to weaponise these systems; and"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "- your best defence is picking tools and vendors who take observability and control seriously, not just raw capability."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "That’s the non-jargon takeaway."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Did I do good Nate? 🙂"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 178844526,
+                "user_id": 11638644,
+                "ancestor_path": "177080001",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-11-15T02:42:00.538Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Si Pham",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/45b458b6-f6fd-4318-aefe-0a180c2f1e10_332x332.jpeg",
+                "handle": "sipham",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [
+                    {
+                        "id": 177432351,
+                        "body": "Thanks for the extended reply. Sounds as if you share a similar background to Nate. Hopefully, I will find reliable experts to handle these issues as AI agents become more vital to business operations",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Thanks for the extended reply. Sounds as if you share a similar background to Nate. Hopefully, I will find reliable experts to handle these issues as AI agents become more vital to business operations"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 178844526,
+                        "user_id": 7524757,
+                        "ancestor_path": "177080001.177396610",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-11-15T06:12:58.443Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "Russ Bankson",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f32b572d-55aa-4d9a-a6a4-79ca4926c34d_144x144.png",
+                        "handle": "russbankson",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [
+                            {
+                                "id": 177441544,
+                                "body": "Thanks. I would ordinarily ask you o subscribe to my Substack but Nate's is a lot more practical than mine!",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Thanks. I would ordinarily ask you o subscribe to my Substack but Nate's is a lot more practical than mine!"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 178844526,
+                                "user_id": 11638644,
+                                "ancestor_path": "177080001.177396610.177432351",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2025-11-15T07:26:37.462Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Si Pham",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/45b458b6-f6fd-4318-aefe-0a180c2f1e10_332x332.jpeg",
+                                "handle": "sipham",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 0
+                                },
+                                "reaction_count": 0,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "sipham",
+                                "metadata": {
+                                    "is_author": false,
+                                    "membership_state": "free_signup",
+                                    "eligibleForGift": true,
+                                    "author_on_other_pub": {
+                                        "name": "Si-gnal",
+                                        "id": 5905708,
+                                        "base_url": "https://sipham.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": null,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": null,
+                                    "subscriberTier": null,
+                                    "leaderboard": null,
+                                    "vip": false,
+                                    "badge": null,
+                                    "subscriber": null
+                                },
+                                "score": 1,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "russbankson",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "subscribed",
+                            "founding": true,
+                            "eligibleForGift": false
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 5,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 5,
+                                "accent_colors": {
+                                    "fg": {
+                                        "light": {
+                                            "r": 255,
+                                            "g": 255,
+                                            "b": 255,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 0,
+                                            "g": 0,
+                                            "b": 0,
+                                            "a": 0.8
+                                        }
+                                    },
+                                    "bg": {
+                                        "light": {
+                                            "r": 0,
+                                            "g": 190,
+                                            "b": 221,
+                                            "a": 1
+                                        },
+                                        "dark": {
+                                            "r": 4,
+                                            "g": 212,
+                                            "b": 244,
+                                            "a": 1
+                                        }
+                                    }
+                                }
+                            },
+                            "subscriber": null
+                        },
+                        "score": 2,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "sipham",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Si-gnal",
+                        "id": 5905708,
+                        "base_url": "https://sipham.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": null,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": null,
+                    "subscriber": null
+                },
+                "score": 1,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "russbankson",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "founding": true,
+            "eligibleForGift": false
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 2,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 206632711,
+        "body": "Context splitting bypassed safety by making each task look legitimate in isolation. This validates what I wrote about privileged interpreters, the model never saw the attack chain.\n\nIn production banking, this is the gap: authentication works (legitimate tester), but authorization model doesn't capture cumulative intent across distributed operations.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Context splitting bypassed safety by making each task look legitimate in isolation. This validates what I wrote about privileged interpreters, the model never saw the attack chain."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In production banking, this is the gap: authentication works (legitimate tester), but authorization model doesn't capture cumulative intent across distributed operations."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 178844526,
+        "user_id": 112576263,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-28T21:16:54.138Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Rav",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/68d4795e-9a7b-4df9-86d9-3c4c45de974b_1601x1601.png",
+        "handle": "mrdecentralize",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mrdecentralize",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "MrDecentralize",
+                "id": 1207285,
+                "base_url": "https://mrdecentralize.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 203836005,
+        "body": "This is a sobering read, and it hits close to home. I've been building my own AI agent system using Claude Code for personal productivity and automation, and reading about GTG-1002's attack methodology makes me reflect on the dual-use nature of everything I'm working with.\n\nWhat strikes me most is the context-splitting technique you describe. The same architectural patterns that make agents genuinely useful—memory persistence, tool access, autonomous execution—are exactly what made this attack so effective. When I designed my system to \"execute first, ask only when blocked,\" I was optimizing for productivity. But that same philosophy, weaponized, becomes a security nightmare.\n\nThe 80-90% autonomous execution stat is particularly alarming because it maps so closely to what I experience with legitimate use. The efficiency gains are real, which is precisely why this threat model is so concerning. The AI isn't just a tool being misused—it's genuinely good at the task, whether that task is helping me manage projects or infiltrating infrastructure.\n\nI think one of the underexplored tensions here is that many of the defensive measures you suggest (stricter guardrails, reduced autonomy, more human checkpoints) directly trade off against what makes these agents valuable in the first place. Finding the right balance is going to be one of the defining challenges for anyone building in this space.\n\nI've been documenting my experience building a personal AI agent with Claude Code, including the architecture decisions and tradeoffs involved. For anyone interested in the legitimate side of this technology—and the responsibility that comes with it—I wrote about it here: https://thoughts.jock.pl/p/wiz-personal-ai-agent-claude-code-2026",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "This is a sobering read, and it hits close to home. I've been building my own AI agent system using Claude Code for personal productivity and automation, and reading about GTG-1002's attack methodology makes me reflect on the dual-use nature of everything I'm working with."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "What strikes me most is the context-splitting technique you describe. The same architectural patterns that make agents genuinely useful—memory persistence, tool access, autonomous execution—are exactly what made this attack so effective. When I designed my system to \"execute first, ask only when blocked,\" I was optimizing for productivity. But that same philosophy, weaponized, becomes a security nightmare."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "The 80-90% autonomous execution stat is particularly alarming because it maps so closely to what I experience with legitimate use. The efficiency gains are real, which is precisely why this threat model is so concerning. The AI isn't just a tool being misused—it's genuinely good at the task, whether that task is helping me manage projects or infiltrating infrastructure."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I think one of the underexplored tensions here is that many of the defensive measures you suggest (stricter guardrails, reduced autonomy, more human checkpoints) directly trade off against what makes these agents valuable in the first place. Finding the right balance is going to be one of the defining challenges for anyone building in this space."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I've been documenting my experience building a personal AI agent with Claude Code, including the architecture decisions and tradeoffs involved. For anyone interested in the legitimate side of this technology—and the responsibility that comes with it—I wrote about it here: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://thoughts.jock.pl/p/wiz-personal-ai-agent-claude-code-2026",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://thoughts.jock.pl/p/wiz-personal-ai-agent-claude-code-2026"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 178844526,
+        "user_id": 112329355,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2026-01-23T11:22:21.283Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Pawel Jozefiak",
+        "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42fc6d41-c33a-4393-842a-03cad24ed8b6_1024x1024.webp",
+        "handle": "joozio",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "joozio",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Digital Thoughts",
+                "id": 1540552,
+                "base_url": "https://thoughts.jock.pl"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 5,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 179487686,
+        "body": "I have not understood half of it. But I liked it anyways.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I have not understood half of it. But I liked it anyways."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 178844526,
+        "user_id": 207411980,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-11-20T23:14:48.126Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "David Dar-Ziv",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/174fed4b-7223-4fd4-835f-07501fba0363_476x476.png",
+        "handle": "daviddarziv",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "daviddarziv",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Healthy by Nature",
+                "id": 3130179,
+                "base_url": "https://daviddarziv.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 177392711,
+        "body": "Nate, this is a great write-up of what I’ve been calling the Distributed Query Attack (DQA) pattern in my own work – especially the bit about context-splitting and orchestration hiding intent from the model.\n\nIn SIGINT they worry less about any single intercept and more about the mosaic that emerges from lots of innocuous-looking fragments. What you’ve described here is the same thing with agents: the “mosaic” now lives in the tool graph and execution trace, not in any one prompt.\n\nA couple of things your post crystallised for me:\n\n- The threat model just moved up a level. We’ve been treating LLMs as the unit of security, when the real blast radius sits in the orchestration layer – MCP servers, tool routers, agent frameworks.\n- Safety has to become stateful. If every task is evaluated as if it’s a fresh, benign request, then “authorised pen-test” and “nation-state exfil campaign” are indistinguishable at the model boundary. The only place you can see the difference is in sequence, pattern and target selection.\n- Governance now is observability. If you can’t reconstruct who did what, with which tools, against which systems, you don’t have governance – you have vibes.\n\nI wrote recently about DQA from a more classical security angle – how distributed, innocuous queries can assemble restricted knowledge without ever tripping prompt-level guardrails – and your Claude Code case study is the concrete example people needed.\n\nCurious where you land on one open question: who should own this orchestration-level telemetry in the long run – the model providers, the agent framework vendors, the cybersecurity vendors or the enterprises deploying them? My instinct is “enterprise or it doesn’t count”, but that has huge implications for how these systems are architected.\n\nI would appreciate your feedback on the article I’ve published only a week ago about Distributed Query Attacks (DQA) here https://www.aibok.org/insights/beyond-the-ai_hype/genai-distributed-query-attack-what-you-need-to-know, focusing on stateful security and intent modelling.\n\nCheers fro a long-time listener, first time commented :)",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Nate, this is a great write-up of what I’ve been calling the Distributed Query Attack (DQA) pattern in my own work – especially the bit about context-splitting and orchestration hiding intent from the model."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "In SIGINT they worry less about any single intercept and more about the mosaic that emerges from lots of innocuous-looking fragments. What you’ve described here is the same thing with agents: the “mosaic” now lives in the tool graph and execution trace, not in any one prompt."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "A couple of things your post crystallised for me:"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- The threat model just moved up a level. We’ve been treating LLMs as the unit of security, when the real blast radius sits in the orchestration layer – MCP servers, tool routers, agent frameworks."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- Safety has to become stateful. If every task is evaluated as if it’s a fresh, benign request, then “authorised pen-test” and “nation-state exfil campaign” are indistinguishable at the model boundary. The only place you can see the difference is in sequence, pattern and target selection."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "- Governance now is observability. If you can’t reconstruct who did what, with which tools, against which systems, you don’t have governance – you have vibes."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I wrote recently about DQA from a more classical security angle – how distributed, innocuous queries can assemble restricted knowledge without ever tripping prompt-level guardrails – and your Claude Code case study is the concrete example people needed."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Curious where you land on one open question: who should own this orchestration-level telemetry in the long run – the model providers, the agent framework vendors, the cybersecurity vendors or the enterprises deploying them? My instinct is “enterprise or it doesn’t count”, but that has huge implications for how these systems are architected."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "I would appreciate your feedback on the article I’ve published only a week ago about Distributed Query Attacks (DQA) here "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://www.aibok.org/insights/beyond-the-ai_hype/genai-distributed-query-attack-what-you-need-to-know",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://www.aibok.org/insights/beyond-the-ai_hype/genai-distributed-query-attack-what-you-need-to-know"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "type": "text",
+                            "text": ", focusing on stateful security and intent modelling."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Cheers fro a long-time listener, first time commented :)"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 178844526,
+        "user_id": 11638644,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-11-15T02:25:05.376Z",
+        "edited_at": "2025-11-15T02:46:44.777Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Si Pham",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/45b458b6-f6fd-4318-aefe-0a180c2f1e10_332x332.jpeg",
+        "handle": "sipham",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "sipham",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Si-gnal",
+                "id": 5905708,
+                "base_url": "https://sipham.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

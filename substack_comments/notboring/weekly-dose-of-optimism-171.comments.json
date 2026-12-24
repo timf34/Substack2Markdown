@@ -1,0 +1,653 @@
+[
+    {
+        "id": 179706096,
+        "body": "One thing I’m seeing across multiple sectors is that AI isn’t just accelerating innovation, it’s exposing how little spare power capacity our grids actually have. The next wave of breakthroughs won’t come from chips alone, but from the ability to deliver reliable, high-density electricity at scale.\n\nThat’s why firm power, especially nuclear and modular reactors, is starting to show up in the planning discussions for AI infrastructure. Optimism accelerates when the physical layer can keep up.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "One thing I’m seeing across multiple sectors is that AI isn’t just accelerating innovation, it’s exposing how little spare power capacity our grids actually have. The next wave of breakthroughs won’t come from chips alone, but from the ability to deliver reliable, high-density electricity at scale."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "That’s why firm power, especially nuclear and modular reactors, is starting to show up in the planning discussions for AI infrastructure. Optimism accelerates when the physical layer can keep up."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 179492418,
+        "user_id": 413441878,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-11-21T15:49:14.316Z",
+        "edited_at": "2025-11-21T15:51:00.582Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "A Dechamp",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a0688396-191c-40c0-bbd1-c9f1c361b535_144x144.png",
+        "handle": "fissionfrontier",
+        "reactor_names": [
+            "Packy McCormick"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 179713471,
+                "body": "More energy = more vibes\n\nBut totally agreed- I'm 2/3 through writing a series on 1) why energy (among other things) is an AI bottleneck 2) what that means for hyperscalers 3) what happens when they get through that bottleneck and inference costs crater\n\nAlso agree that nuclear's generation style is a great fit for the smooth/consistent energy needs of data centers, so super excited to see progress there both in established methods and startups like Valar and Radiant",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "More energy = more vibes"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "But totally agreed- I'm 2/3 through writing a series on 1) why energy (among other things) is an AI bottleneck 2) what that means for hyperscalers 3) what happens when they get through that bottleneck and inference costs crater"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Also agree that nuclear's generation style is a great fit for the smooth/consistent energy needs of data centers, so super excited to see progress there both in established methods and startups like Valar and Radiant"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10025,
+                "post_id": 179492418,
+                "user_id": 132609566,
+                "ancestor_path": "179706096",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-11-21T16:08:25.611Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Matthew Jensen",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fc5844da-bb3e-401c-b3ca-7bbb89fc089b_613x613.png",
+                "handle": "theuncredentialed",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 179745819,
+                        "body": "100%, energy is becoming the primary rate limiter for hyperscale AI. Once inference cost curves flatten, the next competitive edge is who can secure stable, high-density power with predictable costs.\n\nWhat’s interesting with Valar and Radiant is that they’re designing around that exact requirement: high availability, low operational complexity, and fast siting. That’s where modular nuclear starts looking less like “energy” and more like infrastructure strategy.",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "100%, energy is becoming the primary rate limiter for hyperscale AI. Once inference cost curves flatten, the next competitive edge is who can secure stable, high-density power with predictable costs."
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "What’s interesting with Valar and Radiant is that they’re designing around that exact requirement: high availability, low operational complexity, and fast siting. That’s where modular nuclear starts looking less like “energy” and more like infrastructure strategy."
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 10025,
+                        "post_id": 179492418,
+                        "user_id": 413441878,
+                        "ancestor_path": "179706096.179713471",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2025-11-21T17:35:46.817Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "A Dechamp",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a0688396-191c-40c0-bbd1-c9f1c361b535_144x144.png",
+                        "handle": "fissionfrontier",
+                        "reactor_names": [],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 0
+                        },
+                        "reaction_count": 0,
+                        "children": [],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "fissionfrontier",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "unsubscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "Fission Frontier",
+                                "id": 6873175,
+                                "base_url": "https://fissionfrontier.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": null,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": null,
+                            "subscriber": null
+                        },
+                        "score": 1,
+                        "children_count": 0,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "theuncredentialed",
+                "metadata": {
+                    "is_author": false,
+                    "membership_state": "free_signup",
+                    "eligibleForGift": true,
+                    "author_on_other_pub": {
+                        "name": "Uncredentialed",
+                        "id": 6041647,
+                        "base_url": "https://theuncredentialed.substack.com"
+                    }
+                },
+                "user_bestseller_tier": null,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": null,
+                    "subscriberTier": 1,
+                    "leaderboard": null,
+                    "vip": false,
+                    "badge": {
+                        "type": "subscriber",
+                        "tier": 1,
+                        "accent_colors": null
+                    },
+                    "subscriber": null
+                },
+                "score": 2,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "fissionfrontier",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Fission Frontier",
+                "id": 6873175,
+                "base_url": "https://fissionfrontier.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 9,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 179762884,
+        "body": "Curious about the Bezos image generation prompt, since it was Icarus who flew too close to the sun. Prometheus stole the fire from the gods. It was maybe the expected outcome but with a mythological mistake ignored? ",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Curious about the Bezos image generation prompt, since it was Icarus who flew too close to the sun. Prometheus stole the fire from the gods. It was maybe the expected outcome but with a mythological mistake ignored?"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 179492418,
+        "user_id": 36964221,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-11-21T18:22:52.678Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Mateo Sallés",
+        "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c4e65716-db80-48e1-befa-29c77f904d44_144x144.png",
+        "handle": "mateosalls711172",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 4
+        },
+        "reaction_count": 4,
+        "children": [
+            {
+                "id": 179870650,
+                "body": "Oh very odd! Good catch",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Oh very odd! Good catch"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 10025,
+                "post_id": 179492418,
+                "user_id": 2417812,
+                "ancestor_path": "179762884",
+                "type": "comment",
+                "deleted": false,
+                "date": "2025-11-22T00:06:00.392Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Packy McCormick",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/3c6a6231-021b-4b82-9c92-6f16691b6652_400x400.jpeg",
+                "handle": "notboring",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "notboring",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": "subscribed",
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Not Boring by Packy McCormick",
+                        "id": 10025,
+                        "base_url": "https://www.notboring.co"
+                    }
+                },
+                "user_bestseller_tier": 100,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 100,
+                    "subscriberTier": 10,
+                    "leaderboard": {
+                        "ranking": "trending",
+                        "rank": 25,
+                        "publicationName": "Not Boring by Packy McCormick",
+                        "label": "Business",
+                        "categoryId": "62",
+                        "publicationId": 10025
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 100
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "mateosalls711172",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 5,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 184778237,
+        "body": "Thank you. In case anyone is new to all the new slides/infographics generation from Gemini/Nano Banana/NotebookLM, here's a writeup https://acaiberry.substack.com/p/google-gemini-creates-informative",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Thank you. In case anyone is new to all the new slides/infographics generation from Gemini/Nano Banana/NotebookLM, here's a writeup "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://acaiberry.substack.com/p/google-gemini-creates-informative",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://acaiberry.substack.com/p/google-gemini-creates-informative"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 179492418,
+        "user_id": 274200388,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-12-06T06:18:51.422Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Justin",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/fe5b252e-2c59-41f7-947c-b158e8d38c6f_686x686.jpeg",
+        "handle": "justin490728",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "justin490728",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "based on true stories",
+                "id": 3119583,
+                "base_url": "https://acaiberry.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 182598184,
+        "body": "Irelands gigantic offshore wind potential: https://open.substack.com/pub/yenurmasem/p/the-great-atlantic-engine-a-600gw?r=6w0ag&utm_medium=ios",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Irelands gigantic offshore wind potential: "
+                        },
+                        {
+                            "type": "text",
+                            "text": "https://yenurmasem.substack.com/p/the-great-atlantic-engine-a-600gw?r=6w0ag&utm_medium=ios",
+                            "marks": [
+                                {
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://yenurmasem.substack.com/p/the-great-atlantic-engine-a-600gw?r=6w0ag&utm_medium=ios"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 179492418,
+        "user_id": 11571064,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-11-30T07:04:34.380Z",
+        "edited_at": "2025-11-30T07:04:54.894Z",
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "John",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/25bcad41-ba59-4c21-bba5-c6eeed6c53eb_552x552.png",
+        "handle": "irishlonggame",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "irishlonggame",
+        "metadata": {
+            "is_author": false,
+            "membership_state": null,
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Irish Long Game",
+                "id": 1728336,
+                "base_url": "https://irishlonggame.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 179804220,
+        "body": "Another super uplifting post... want 3 of the Sunday robots for the holidays... spare my back.. :-) \n\nIf power is the bottleneck, it feels like China has a huge advantage and perhaps factors into our geopolitical decisions beyond rare earths",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Another super uplifting post... want 3 of the Sunday robots for the holidays... spare my back.. :-)"
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "If power is the bottleneck, it feels like China has a huge advantage and perhaps factors into our geopolitical decisions beyond rare earths"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 10025,
+        "post_id": 179492418,
+        "user_id": 25163,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2025-11-21T20:23:32.584Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Iggy Fanlo",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/072e4724-5af5-484d-9fb9-471a53ef6311_2x2.jpeg",
+        "handle": "iggyfanlo",
+        "reactor_names": [],
+        "reaction": null,
+        "reactions": {
+            "❤": 0
+        },
+        "reaction_count": 0,
+        "children": [],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "iggyfanlo",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "free_signup",
+            "eligibleForGift": true,
+            "author_on_other_pub": {
+                "name": "Iggy’s Substack",
+                "id": 2548802,
+                "base_url": "https://iggyfanlo.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": null,
+            "leaderboard": null,
+            "vip": false,
+            "badge": null,
+            "subscriber": null
+        },
+        "score": 1,
+        "children_count": 0,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]

@@ -1,0 +1,545 @@
+[
+    {
+        "id": 82780966,
+        "body": "Good analysis. I've been thinking for a while that Open AI and the others are overvalued and will not ultimately capture the gains of consumer giants like Meta and Google.\n\nAnother comparison might be relational databases. I believe LLMs will become foundational to most applications in the same way that MySQL and PostgreSQL have. But as a developer who's used those products for 25 years, I have never spent any money on them! I've paid for hosting them, but not the technology itself.\n\nFor most apps I suspect basic LLM capabilities like you can get for free from Llama will be enough.",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Good analysis. I've been thinking for a while that Open AI and the others are overvalued and will not ultimately capture the gains of consumer giants like Meta and Google."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Another comparison might be relational databases. I believe LLMs will become foundational to most applications in the same way that MySQL and PostgreSQL have. But as a developer who's used those products for 25 years, I have never spent any money on them! I've paid for hosting them, but not the technology itself."
+                        }
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "For most apps I suspect basic LLM capabilities like you can get for free from Llama will be enough."
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 153510380,
+        "user_id": 283686,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-12-23T14:53:04.227Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "DJ",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d1f7fbb8-8d17-445f-b1c5-019ae6d8178f_1566x1852.jpeg",
+        "handle": "djscruggs",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 82788075,
+                "body": "That's a really interesting analogy, and it lines up well with the idea that we're going to have LLMs baked into the wallpaper across virtually every knowledge work task set. The unit economics of how all this works are very much up for grabs—how do you make money off of something when there's an alternative good for 95% of your use-cases that's free? Either by monetizing the 5% heavily or by the same old business model we've had since cloud—monetizing the compute and infrastructure layer. There may be an interesting memory monetization use-case too but I need to think about it more.",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "That's a really interesting analogy, and it lines up well with the idea that we're going to have LLMs baked into the wallpaper across virtually every knowledge work task set. The unit economics of how all this works are very much up for grabs—how do you make money off of something when there's an alternative good for 95% of your use-cases that's free? Either by monetizing the 5% heavily or by the same old business model we've had since cloud—monetizing the compute and infrastructure layer. There may be an interesting memory monetization use-case too but I need to think about it more."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 153510380,
+                "user_id": 119476445,
+                "ancestor_path": "82780966",
+                "type": "comment",
+                "deleted": false,
+                "date": "2024-12-23T15:43:21.561Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 1
+                },
+                "reaction_count": 1,
+                "children": [
+                    {
+                        "id": 82803401,
+                        "body": "Memory could be very useful. I've been building a proof of concept RAG that remembers every site I visit. The use case is something like \"a few months ago I saw a video on YouTube about ABC and it had a professor talking about XYZ. What was the professor's name and where does he work?\" \n\nThis happens to me all the time. In fact, it happened to me a couple weeks ago and the answer was Nate! I met with a guy who looked kind of like you and I said \"there's this AI influencer I've seen on TikTok who you look like but i can't remember his name!\"\n\nApple could build that into  iOS such that it ties together all your texts, calendars tasks etc\n",
+                        "body_json": {
+                            "type": "doc",
+                            "attrs": {
+                                "schemaVersion": "v1"
+                            },
+                            "content": [
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Memory could be very useful. I've been building a proof of concept RAG that remembers every site I visit. The use case is something like \"a few months ago I saw a video on YouTube about ABC and it had a professor talking about XYZ. What was the professor's name and where does he work?\""
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "This happens to me all the time. In fact, it happened to me a couple weeks ago and the answer was Nate! I met with a guy who looked kind of like you and I said \"there's this AI influencer I've seen on TikTok who you look like but i can't remember his name!\""
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "content": [
+                                        {
+                                            "type": "text",
+                                            "text": "Apple could build that into iOS such that it ties together all your texts, calendars tasks etc"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "publication_id": 1373231,
+                        "post_id": 153510380,
+                        "user_id": 283686,
+                        "ancestor_path": "82780966.82788075",
+                        "type": "comment",
+                        "deleted": false,
+                        "date": "2024-12-23T17:24:41.859Z",
+                        "edited_at": null,
+                        "status": "published",
+                        "pinned_by_user_id": null,
+                        "restacks": 0,
+                        "name": "DJ",
+                        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/d1f7fbb8-8d17-445f-b1c5-019ae6d8178f_1566x1852.jpeg",
+                        "handle": "djscruggs",
+                        "reactor_names": [
+                            "Nate"
+                        ],
+                        "reaction": null,
+                        "reactions": {
+                            "❤": 1
+                        },
+                        "reaction_count": 1,
+                        "children": [
+                            {
+                                "id": 82872407,
+                                "body": "Ha I'm about to do an entire Substack on the memory problem! ",
+                                "body_json": {
+                                    "type": "doc",
+                                    "attrs": {
+                                        "schemaVersion": "v1"
+                                    },
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Ha I'm about to do an entire Substack on the memory problem!"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "publication_id": 1373231,
+                                "post_id": 153510380,
+                                "user_id": 119476445,
+                                "ancestor_path": "82780966.82788075.82803401",
+                                "type": "comment",
+                                "deleted": false,
+                                "date": "2024-12-24T03:40:46.329Z",
+                                "edited_at": null,
+                                "status": "published",
+                                "pinned_by_user_id": null,
+                                "restacks": 0,
+                                "name": "Nate",
+                                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                                "handle": "natesnewsletter",
+                                "reactor_names": [],
+                                "reaction": null,
+                                "reactions": {
+                                    "❤": 1
+                                },
+                                "reaction_count": 1,
+                                "children": [],
+                                "bans": [],
+                                "suppressed": false,
+                                "user_banned": false,
+                                "user_banned_for_comment": false,
+                                "user_slug": "natesnewsletter",
+                                "metadata": {
+                                    "is_author": true,
+                                    "membership_state": null,
+                                    "eligibleForGift": false,
+                                    "author_on_other_pub": {
+                                        "name": "Nate’s Substack",
+                                        "id": 1373231,
+                                        "base_url": "https://natesnewsletter.substack.com"
+                                    }
+                                },
+                                "user_bestseller_tier": 10000,
+                                "can_dm": true,
+                                "userStatus": {
+                                    "bestsellerTier": 10000,
+                                    "subscriberTier": 1,
+                                    "leaderboard": {
+                                        "ranking": "paid",
+                                        "rank": 2,
+                                        "publicationName": "Nate’s Substack",
+                                        "label": "Technology",
+                                        "categoryId": "4",
+                                        "publicationId": 1373231
+                                    },
+                                    "vip": false,
+                                    "badge": {
+                                        "type": "bestseller",
+                                        "tier": 10000
+                                    },
+                                    "subscriber": null
+                                },
+                                "score": 10,
+                                "children_count": 0,
+                                "reported_by_user": false,
+                                "restacked": false
+                            }
+                        ],
+                        "bans": [],
+                        "suppressed": false,
+                        "user_banned": false,
+                        "user_banned_for_comment": false,
+                        "user_slug": "djscruggs",
+                        "metadata": {
+                            "is_author": false,
+                            "membership_state": "unsubscribed",
+                            "eligibleForGift": false,
+                            "author_on_other_pub": {
+                                "name": "DJ Codes",
+                                "id": 2065747,
+                                "base_url": "https://djcodes.substack.com"
+                            }
+                        },
+                        "user_bestseller_tier": null,
+                        "can_dm": true,
+                        "userStatus": {
+                            "bestsellerTier": null,
+                            "subscriberTier": 10,
+                            "leaderboard": null,
+                            "vip": false,
+                            "badge": {
+                                "type": "subscriber",
+                                "tier": 10,
+                                "accent_colors": null
+                            },
+                            "subscriber": null
+                        },
+                        "score": 6,
+                        "children_count": 1,
+                        "reported_by_user": false,
+                        "restacked": false
+                    }
+                ],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 10,
+                "children_count": 1,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "djscruggs",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "unsubscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "DJ Codes",
+                "id": 2065747,
+                "base_url": "https://djcodes.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": null
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    },
+    {
+        "id": 82738487,
+        "body": "Exactly! Love the comparisons - and especially the blow-by-blow recap. Thanks for framing the chaos so it makes a little more sense! 😆",
+        "body_json": {
+            "type": "doc",
+            "attrs": {
+                "schemaVersion": "v1"
+            },
+            "content": [
+                {
+                    "type": "paragraph",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Exactly! Love the comparisons - and especially the blow-by-blow recap. Thanks for framing the chaos so it makes a little more sense! 😆"
+                        }
+                    ]
+                }
+            ]
+        },
+        "publication_id": 1373231,
+        "post_id": 153510380,
+        "user_id": 229926,
+        "ancestor_path": "",
+        "type": "comment",
+        "deleted": false,
+        "date": "2024-12-23T04:38:37.164Z",
+        "edited_at": null,
+        "status": "published",
+        "pinned_by_user_id": null,
+        "restacks": 0,
+        "name": "Tim Brunelle",
+        "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/13594673-af4d-499a-8a86-e1d7e32027b8_1836x1836.png",
+        "handle": "tbrunelle",
+        "reactor_names": [
+            "Nate"
+        ],
+        "reaction": null,
+        "reactions": {
+            "❤": 1
+        },
+        "reaction_count": 1,
+        "children": [
+            {
+                "id": 82873996,
+                "body": "Glad you enjoyed it!",
+                "body_json": {
+                    "type": "doc",
+                    "attrs": {
+                        "schemaVersion": "v1"
+                    },
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Glad you enjoyed it!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "publication_id": 1373231,
+                "post_id": 153510380,
+                "user_id": 119476445,
+                "ancestor_path": "82738487",
+                "type": "comment",
+                "deleted": false,
+                "date": "2024-12-24T04:01:18.457Z",
+                "edited_at": null,
+                "status": "published",
+                "pinned_by_user_id": null,
+                "restacks": 0,
+                "name": "Nate",
+                "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a37385e3-0387-487a-9f2c-e13aa963da4c_1080x1080.png",
+                "handle": "natesnewsletter",
+                "reactor_names": [],
+                "reaction": null,
+                "reactions": {
+                    "❤": 0
+                },
+                "reaction_count": 0,
+                "children": [],
+                "bans": [],
+                "suppressed": false,
+                "user_banned": false,
+                "user_banned_for_comment": false,
+                "user_slug": "natesnewsletter",
+                "metadata": {
+                    "is_author": true,
+                    "membership_state": null,
+                    "eligibleForGift": false,
+                    "author_on_other_pub": {
+                        "name": "Nate’s Substack",
+                        "id": 1373231,
+                        "base_url": "https://natesnewsletter.substack.com"
+                    }
+                },
+                "user_bestseller_tier": 10000,
+                "can_dm": true,
+                "userStatus": {
+                    "bestsellerTier": 10000,
+                    "subscriberTier": 1,
+                    "leaderboard": {
+                        "ranking": "paid",
+                        "rank": 2,
+                        "publicationName": "Nate’s Substack",
+                        "label": "Technology",
+                        "categoryId": "4",
+                        "publicationId": 1373231
+                    },
+                    "vip": false,
+                    "badge": {
+                        "type": "bestseller",
+                        "tier": 10000
+                    },
+                    "subscriber": null
+                },
+                "score": 5,
+                "children_count": 0,
+                "reported_by_user": false,
+                "restacked": false
+            }
+        ],
+        "bans": [],
+        "suppressed": false,
+        "user_banned": false,
+        "user_banned_for_comment": false,
+        "user_slug": "tbrunelle",
+        "metadata": {
+            "is_author": false,
+            "membership_state": "subscribed",
+            "eligibleForGift": false,
+            "author_on_other_pub": {
+                "name": "Curiosity+Courage ",
+                "id": 1293256,
+                "base_url": "https://timbrunelle.substack.com"
+            }
+        },
+        "user_bestseller_tier": null,
+        "can_dm": true,
+        "userStatus": {
+            "bestsellerTier": null,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+                "type": "subscriber",
+                "tier": 10,
+                "accent_colors": {
+                    "fg": {
+                        "light": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 0.8
+                        }
+                    },
+                    "bg": {
+                        "light": {
+                            "r": 0,
+                            "g": 190,
+                            "b": 221,
+                            "a": 1
+                        },
+                        "dark": {
+                            "r": 4,
+                            "g": 212,
+                            "b": 244,
+                            "a": 1
+                        }
+                    }
+                }
+            },
+            "subscriber": null
+        },
+        "score": 6,
+        "children_count": 1,
+        "reported_by_user": false,
+        "restacked": false
+    }
+]
